@@ -1,0 +1,43 @@
+# Debug tool: `tools/debug/warp.lua` (verified by `tools/debug/scenes.tsv`)
+
+Cold boot, New Game with the default name, then the first script (`s01_op`) is swapped:
+
+| Scene form | What it does |
+|---|---|
+| a `SCENES` name | menus, modes, battle screens (see the table in warp.lua) |
+| `sc_<SCRIPT>` | runs `RES/SCRIPT/<SCRIPT>.BIN` |
+| `map_<01-50>` | battle map formation screen (`FF 20 n-1`) |
+| `ops:<hex>` | runs script command bytes (op first, no leading `FF`) |
+| `str:<SCRIPT>:<hex offset>` (`str_<SCRIPT>_<hex>` in scenes.tsv) | string viewer: runs the script from that offset, in the game's own box. Start at the `FF` that opens the message (`FF 50` / `FF 56`), else no box draws |
+
+```
+python -X utf8 tools/run_skill.py emu.py "rom/<dump>" --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='str:S03_03TEIEN:ba'" --frames 4200 --sheet
+```
+
+`SCRIPT/S02_OP_.BIN` is an unused older draft of `S02_OP` (only `DIR.TXT` names it; runs black). map_50..59
+share one formation screen, so their proof shots match.
+
+Menu, SYSTEM.DAT and ELF strings have no viewer: they are reached by their screen's scene.
+
+## RAM (v2.01)
+
+| Address | What |
+|---|---|
+| 0x13F3B0 | load script: a0 = path, copied to 0x1EFC18, but the loader keeps reading a0: to rename, hook the entry and repoint a0 |
+| 0x1DB160 | money (u32) |
+| 0x1405D8 | script reader loop: `00` end, `0A` newline, `FF` command, else 2-byte char |
+| 0x1407E0 | command handler; jump table 0x1C52FC, script pointer `gp-0x6008` (past the `FF`) |
+| 0x1DA278 | game mode word |
+
+`python -X utf8 tools/debug/regen.py` regenerates every state (`work/states`) with a proof shot and loads the
+stress saves. It writes the base save itself (`work/saves/base.ps2`) when missing. Only maps 01-30, 32-35, 50-59 exist.
+
+## Save data
+
+`tools/debug/save.py IN.ps2 OUT.ps2 [--money N] [--family/--given/--nick NAME]`; `tools/debug/mc.py CARD` lists or
+extracts card files (528-byte pages; `write` recomputes ECC). File `BISLPM-65598/BISLPM-65598`, 103424 bytes:
+`SYS1` block at 0, `SCR1` slot blocks of 0xC00 from 0x2C00. Block +4 = sum of the u32 words from +8 (ELF 0x112920),
+money at +0x24 (loaded to 0x1DB160) and +0x0C (copy), +0xA76 family name (7 bytes), +0xA7D given (7), +0xA84 nickname (11).
+
+Script commands that switch mode: `1E` effect/message, `1F len "sNN.bin" a b` map, `20 n` battle map n+1,
+`21 n` shop, `22` fortune, `23 n` training, `26 02 00` chapter end (record / next / quit).

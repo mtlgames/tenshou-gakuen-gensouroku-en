@@ -6,6 +6,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 tools/build.py`  -> build/gensouroku_en.iso (written in phase 3; must call `tools/check_rom.py` first)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/gensouroku_en.iso`  (no argument: the original disc)
+- Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot, ~1 h; `--resume` skips proven ones; scene forms in `docs/re/debug.md`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 
