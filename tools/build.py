@@ -23,6 +23,7 @@ import extract
 import fields
 import font
 import gfx
+import iso9660
 import movies
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,6 +63,28 @@ def build(work, out, replace=None, elf=None):
     shutil.copy(ROOT / "tools/disc.xml", work / "disc.xml")
     subprocess.run([MKPS2ISO / "mkps2iso.exe", "-q", "-y", "-o", out.resolve(), work / "disc.xml"], check=True)
     fix_udf_dummy(out)
+
+
+def verify(out, replace, elf):
+    """Reads the built disc back: every file and IMAGE.BIN entry is the original's, except those in replace and the
+    executable, which are exactly what was asked for."""
+    with open(arc.ISO, "rb") as a, open(out, "rb") as b:
+        old, new = ({path: (lba * 2048, size) for path, lba, size, _ in iso9660.listing(f)} for f in (a, b))
+        assert old.keys() == new.keys(), f"files differ: {sorted(old.keys() ^ new.keys())}"
+        for path, (at, size) in old.items():
+            if path == "/IMAGE.BIN":
+                was, got = arc.entries(a, at), arc.entries(b, new[path][0])
+                assert [e[0] for e in was] == [e[0] for e in got], "IMAGE.BIN names differ"
+                assert set(replace) <= {e[0] for e in was}
+                for e, f in zip(was, got):
+                    want = replace[e[0]] if e[0] in replace else arc.read(a, e, at)
+                    assert arc.read(b, f, new[path][0]) == want, f"IMAGE.BIN {e[0]} is not what was meant"
+                continue
+            a.seek(at)
+            want = elf if elf and path == "/" + exe.NAME.upper() else a.read(size)
+            b.seek(new[path][0])
+            assert b.read(new[path][1]) == want, f"{path} is not what was meant"
+    print(f"verified: {len(replace)} IMAGE.BIN entries and {exe.NAME} changed, nothing else")
 
 
 def english(texts, work):
@@ -105,5 +128,7 @@ if __name__ == "__main__":
     WORK = ROOT / "build/work"
     changed, elf = english(script_texts(), WORK)
     changed |= gfx.patches(changed)
-    build(WORK, OUT, changed | movies.made(), elf)
+    changed |= movies.made()
+    build(WORK, OUT, changed, elf)
+    verify(OUT, changed, elf)
     print(f"built {OUT.relative_to(ROOT)}")

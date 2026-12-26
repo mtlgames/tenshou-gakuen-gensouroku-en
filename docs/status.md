@@ -2,10 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: next. The build already inserts text, pictures and movies (built and smoke-tested 2026-12-26).
-  Left: one command that runs `tools/check.py`, `batches.py check`, `width_gate.py` and a test that the build changes only the
-  files it means to (`romdiff.py` or per `IMAGE.BIN` entry); set it as phase 7's `check`. There is no `docs/polish.md`: every
-  Minor was fixed at once.
+- **Phase:** 8. QA in the emulator: next.
+- **Phase 7 passed (2026-12-27):** `tools/gate.py` (tests, `batches.py check`, width gate, `docs/polish.md`, build, smoke).
+  `tools/build.py` reads the disc back: only the meant `IMAGE.BIN` entries (796) and the executable differ. The third
+  review of phase 6 (copies of a line with different English passed the check) is fixed.
 - **Phase 6 passed (2026-12-26):** every line is English (12678 unique), reviewed per batch and per chapter by codex (reports and
   verdicts in `work/qa/story/`, gitignored; findings turned down, with reasons: `reports/*.settled.txt`). A changed line re-opens its
   chapter: `batches.py check` compares the script as it is now with the reviewed chapters and says when to run
