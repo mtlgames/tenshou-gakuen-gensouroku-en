@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `archive.md` | disc, `IMAGE.BIN` (ARC), sub-containers, executable, free space | verified / containers partly guessed |
+| `text.md` | encoding, script bytecode, jumps, text ranges | verified for scenario script; battle/table formats partly guessed |
+| `font.md` | the two `.GF` fonts | layout verified by rendering; draw path not traced |
+| `graphics.md` | every Japanese element drawn as graphics or burned into video | static sweep done; no emulator tour yet |
