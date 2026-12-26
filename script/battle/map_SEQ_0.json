@@ -25,6 +25,20 @@
    "kind": "condition",
    "jp": "seq_1.bin",
    "en": ""
+  },
+  {
+   "id": "07155c",
+   "kind": "dlg",
+   "speaker": "紫上",
+   "jp": "うわー、やられたー",
+   "en": ""
+  },
+  {
+   "id": "07159c",
+   "kind": "dlg",
+   "speaker": "紫上",
+   "jp": "わーい、勝ったー",
+   "en": ""
   }
  ]
 }

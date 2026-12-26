@@ -13,6 +13,7 @@
    "id": "00601b",
    "kind": "dlg",
    "speaker": "#20",
+   "joined": "after",
    "jp": "そして……神子・",
    "en": ""
   },
@@ -20,6 +21,7 @@
    "id": "006033",
    "kind": "dlg",
    "speaker": "#20",
+   "joined": "both",
    "jp": "　",
    "en": ""
   },
@@ -27,6 +29,7 @@
    "id": "00603d",
    "kind": "dlg",
    "speaker": "#20",
+   "joined": "before",
    "jp": "！！",
    "en": ""
   },
@@ -46,6 +49,13 @@
    "id": "0060a3",
    "kind": "condition",
    "jp": "%1の戦闘不能",
+   "en": ""
+  },
+  {
+   "id": "2363f4",
+   "kind": "dlg",
+   "speaker": "#20",
+   "jp": "お、おのれぇええええええ！！！",
    "en": ""
   }
  ]

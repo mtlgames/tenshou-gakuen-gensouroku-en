@@ -26,6 +26,43 @@
    "kind": "condition",
    "jp": "味方全員の戦闘不能",
    "en": ""
+  },
+  {
+   "id": "0ebb32",
+   "kind": "dlg",
+   "speaker": "伽月",
+   "jp": "そこまで！！",
+   "en": ""
+  },
+  {
+   "id": "0ebb89",
+   "kind": "dlg",
+   "speaker": "飛河",
+   "jp": "ふぅ……",
+   "en": ""
+  },
+  {
+   "id": "0ebbca",
+   "kind": "dlg",
+   "speaker": "若林",
+   "jp": "どういう事なんだよ……",
+   "en": ""
+  },
+  {
+   "id": "0ebbef",
+   "kind": "dlg",
+   "speaker": "若林",
+   "joined": "after",
+   "jp": "総代！！",
+   "en": ""
+  },
+  {
+   "id": "0ebc0e",
+   "kind": "dlg",
+   "speaker": "若林",
+   "joined": "before",
+   "jp": "きっちり説明してもらおうか！！",
+   "en": ""
   }
  ]
 }

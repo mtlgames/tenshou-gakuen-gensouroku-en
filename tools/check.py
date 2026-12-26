@@ -18,6 +18,15 @@ def run(step):
 
 tests = sorted((ROOT / "tests").glob("test_*.py"))
 assert tests, "no tests found"
-steps = [["-m", "pytest", "-q", f.relative_to(ROOT).as_posix()] for f in tests]
+SLOW = {"test_extract.py": ("no_other_file", "longer_text")}  # tests that run beside the rest of their file
+
+
+def parts(name):
+    slow = SLOW.get(name)
+    return [["-k", k] for k in (*slow, " and ".join(f"not {k}" for k in slow))] if slow else [[]]
+
+
+steps = [["-m", "pytest", "-q", *only, f.relative_to(ROOT).as_posix()] for f in tests for only in parts(f.name)]
+steps.sort(key=lambda s: "-k" not in s)  # the long ones first
 with ThreadPoolExecutor(4) as pool:
     sys.exit(int(any(list(pool.map(run, steps)))))

@@ -1,13 +1,15 @@
 """BATTLE/MAP/*.BIN ("BATL"): the battle script VM (interpreter at 0x128DA8) and the map's text strings.
 
-Header u32s: [7] script start (0 = none), [9]..[14] title and win/lose strings, [23] end of that block (16-aligned).
+Header u32s: [5] table of [6] phases, 0x40 bytes each, +8 = offset of the phase's event script (0 = none), at the end
+of the file; [7] opening script (0 = none), [9]..[14] title and win/lose strings, [23] end of that block (16-aligned).
 Script commands are `ff op u16 length ...` (length counts itself), except the flow ops below and ff 72 (newline).
 """
 import struct
 
 import scr
 
-STRINGS = range(9, 15)  # header words pointing at the NUL-terminated strings
+EVENTS = 5
+STRINGS = range(9, 15) # header words pointing at the NUL-terminated strings
 END = 23                # header word: first byte after the string block
 
 
@@ -49,16 +51,30 @@ def step(data, at):
     return scr.Ins(at, r.pos, "cmd", op, tuple(r.jumps), tuple(r.strings))
 
 
+def events(data):
+    """(place of the pointer, start) of each event script, played in the middle or at the end of the battle."""
+    records = range(header(data, EVENTS) + 8, header(data, EVENTS) + 8 + 0x40 * header(data, EVENTS + 1), 0x40)
+    found = [(at, struct.unpack_from("<I", data, at)[0]) for at in records]
+    return [(at, start) for at, start in found if start]
+
+
+def scripts(data):
+    """(start, stop) of the opening script and the event scripts, which are the last thing in the file."""
+    out = [(header(data, 7), header(data, STRINGS[0]))] if header(data, 7) else []
+    starts = sorted({start for _, start in events(data)})
+    return out + list(zip(starts, [*starts[1:], len(data)]))
+
+
 def parse(data):
-    """The script's instructions; [] for a map without one."""
-    at, stop = header(data, 7), header(data, STRINGS[0])
+    """The instructions of all the map's scripts; [] for a map without one."""
     out = []
-    while at and at < stop:
-        try:
-            out.append(step(data, at))
-        except scr.ParseError as e:
-            raise scr.ParseError(f"{e} at {at:#x}") from None
-        at = out[-1].end
+    for at, stop in scripts(data):
+        while at < stop and any(data[at:stop]):  # zeros fill up the last bytes
+            try:
+                out.append(step(data, at))
+            except scr.ParseError as e:
+                raise scr.ParseError(f"{e} at {at:#x}") from None
+            at = out[-1].end
     return out
 
 

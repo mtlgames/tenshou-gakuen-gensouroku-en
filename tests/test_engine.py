@@ -1,0 +1,97 @@
+"""The English engine: font widths, fields that grow, the assembled patch."""
+import struct
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT / "tools"))
+import arc  # noqa: E402
+import build  # noqa: E402
+import exe  # noqa: E402
+import extract  # noqa: E402
+import fields  # noqa: E402
+import font  # noqa: E402
+
+needs_disc = pytest.mark.skipif(not Path(arc.ISO).exists(), reason="no dump in rom/")
+needs_armips = pytest.mark.skipif(not exe.ARMIPS.exists(), reason="no tools/armips")
+
+
+@pytest.fixture(scope="module")
+def originals():
+    return {stem: data for _, _, stem, data in extract.sources() if stem in ("system", "exe")}
+
+
+def test_font_measures_like_the_engine():
+    widths = font.widths()
+    assert len(widths) == 128 and max(widths) <= font.CELL
+    assert {widths[ord(c)] for c in "0123456789"} == {13}, "number columns need half-cell digits"
+    assert font.measure("iW漢", 24) == font.advance(ord("i")) + font.advance(ord("W")) + 24
+
+
+def follow(raw, system):
+    """What long_text of asm/vwf.asm reads for a field."""
+    if raw[0] != 1:
+        return raw
+    at = fields.LONG_BASE + 4 * ((raw[1] & 0x7F) | (raw[2] & 0x7F) << 7)
+    return system[at:system.index(b"\0", at)]
+
+
+@needs_disc
+def test_fields_grow(originals):
+    data = originals["system"]
+    spans = extract.system(data)[0]
+    texts = {extract.ident(s): f"{extract.ident(s)} a name far too long for its field" for s in spans}
+    longs = fields.LongTexts()
+    # the long texts go last, as build.english does it
+    elf_spans = extract.executable(originals["exe"])[0]
+    elf_texts = {extract.ident(s): f"{extract.ident(s)} longer than the Japanese it replaces was" for s in elf_spans}
+    elf = fields.executable(originals["exe"], elf_spans, elf_texts, longs)
+    new = fields.system(data, spans, texts, longs)
+    assert len(elf) == len(originals["exe"])
+    for s in elf_spans:
+        raw = elf[s.start:elf.index(b"\0", s.start)]
+        assert follow(raw, new).decode() == elf_texts[extract.ident(s)]
+    pointed = {}
+    for table, step, count, field in fields.POINTERS:
+        for at in range(table + field, table + step * count, step):
+            pointed[struct.unpack_from("<I", data, at)[0]] = struct.unpack_from("<I", new, at)[0]
+    for s in spans:
+        at = pointed[s.start] if s.start >= fields.POOL else s.start
+        raw = new[at:new.index(b"\0", at)]
+        assert follow(raw, new).decode() == texts[extract.ident(s)]
+    # nothing but the names and pointers changed in the records
+    names = {i for s in spans for i in range(s.start, s.start + fields.system_room(s.start, s.end - s.start) + 1)}
+    pointers = {i for t, step, n, f in fields.POINTERS for at in range(t + f, t + step * n, step) for i in range(at, at + 4)}
+    assert not [i for i in range(fields.POOL) if new[i] != data[i] and i not in names and i not in pointers]
+
+
+@needs_disc
+def test_comma_is_refused_in_a_csv_title():
+    name, layout, _, data = next(s for s in extract.sources() if s[2] == "omake/bgm")
+    first = extract.csv(data)[0][0]
+    with pytest.raises(ValueError):
+        extract.rebuild(layout, data, {extract.ident(first): "One, two"})
+
+
+@needs_disc
+@needs_armips
+def test_patch_assembles_inside_its_ranges(originals, tmp_path):
+    old = originals["exe"]
+    new = exe.assemble(old, tmp_path)
+    changed = [i for i in range(len(old)) if old[i] != new[i]]
+    code = [i + extract.EXE_BASE for i in changed]
+    cave = [a for a in code if 0x1C1CE0 <= a < 0x1C2800]
+    rows = [a for a in code if 0x1AB6F0 <= a < 0x1AB6F0 + 40]
+    assert cave and rows
+    assert all(0x100000 <= a < 0x1A6000 for a in set(code) - set(cave) - set(rows))
+
+
+@needs_disc
+@needs_armips
+def test_english_build_replaces_only_what_it_names(tmp_path):
+    replace, elf = build.english({"omake/bgm": {"00000f": "Kikumiya-do Store"}}, tmp_path)
+    assert sorted(n.upper().replace("\\", "/") for n in replace) == \
+        ["RES/FONT/SCE24I26.GF", "RES/OMAKE/BGM.CSV", "RES/SYSTEM.DAT"]
+    assert len(elf) == extract.ELF_SIZE

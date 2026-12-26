@@ -41,6 +41,7 @@
    "id": "000cb1",
    "kind": "dlg",
    "speaker": "若林",
+   "joined": "after",
    "jp": "恨みっこナシってことで！",
    "en": ""
   },
@@ -48,6 +49,7 @@
    "id": "000cdd",
    "kind": "dlg",
    "speaker": "若林",
+   "joined": "before",
    "jp": "もいいね、いざっ！",
    "en": ""
   },
@@ -55,6 +57,7 @@
    "id": "000d56",
    "kind": "dlg",
    "speaker": "伽月",
+   "joined": "after",
    "jp": "よく勝ち残ってきたな",
    "en": ""
   },
@@ -62,6 +65,7 @@
    "id": "000d7e",
    "kind": "dlg",
    "speaker": "伽月",
+   "joined": "before",
    "jp": "琴音もなかなか見事だ",
    "en": ""
   },
@@ -83,6 +87,7 @@
    "id": "000e6f",
    "kind": "dlg",
    "speaker": "宝蔵院",
+   "joined": "after",
    "jp": "あーや、かくごじゃ！",
    "en": ""
   },
@@ -90,6 +95,7 @@
    "id": "000e97",
    "kind": "dlg",
    "speaker": "宝蔵院",
+   "joined": "before",
    "jp": "も、ぢこくいきなのだー",
    "en": ""
   },
@@ -116,6 +122,71 @@
    "id": "000f6e",
    "kind": "condition",
    "jp": "%1の戦闘不能",
+   "en": ""
+  },
+  {
+   "id": "15dbbd",
+   "kind": "dlg",
+   "speaker": "若林",
+   "jp": "マジかよ……",
+   "en": ""
+  },
+  {
+   "id": "15dc08",
+   "kind": "dlg",
+   "speaker": "九条",
+   "jp": "お見事です[n]その力、日々の精進の賜でしょう",
+   "en": ""
+  },
+  {
+   "id": "15dc71",
+   "kind": "dlg",
+   "speaker": "若林",
+   "jp": "く、くやしぃ～[n]う、恨んでやる……",
+   "en": ""
+  },
+  {
+   "id": "15dd11",
+   "kind": "dlg",
+   "speaker": "伽月",
+   "jp": "油断？[n]いや、それがお前の実力……",
+   "en": ""
+  },
+  {
+   "id": "15dd72",
+   "kind": "dlg",
+   "speaker": "宝蔵院",
+   "jp": "ぶぅううう[n]琴、まけちゃった……",
+   "en": ""
+  },
+  {
+   "id": "15dda1",
+   "kind": "dlg",
+   "speaker": "宝蔵院",
+   "jp": "つよいぞぉ！！",
+   "en": ""
+  },
+  {
+   "id": "15ddee",
+   "kind": "dlg",
+   "speaker": "伽月",
+   "joined": "after",
+   "jp": "ふぅ……素直に負けを認めるか",
+   "en": ""
+  },
+  {
+   "id": "15de1e",
+   "kind": "dlg",
+   "speaker": "伽月",
+   "joined": "before",
+   "jp": "、おめでとう",
+   "en": ""
+  },
+  {
+   "id": "15de69",
+   "kind": "dlg",
+   "speaker": "宝蔵院",
+   "jp": "おめでとぉ～！！",
    "en": ""
   }
  ]

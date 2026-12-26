@@ -5,14 +5,17 @@
 --   ops:<hex>            run script command bytes (op first, without its leading FF)
 --   str:<NAME>:<hex off> string viewer: run RES/SCRIPT/<NAME>.BIN from that byte offset (start at the FF that opens
 --                        the message, so the game draws its own box)
--- --var "AFTER={{'-',300},{'circle',8}}" presses after the raw scene is up (frames 0 = New Game confirmed, ~3040).
+--   mode:<hex>           switch to a mode struct from the title menu (1ac2a8 = the extras, normally locked)
+-- --var "AFTER='300 circle down*3/60'" presses after the scene is up (frame 0 = New Game confirmed, ~3040): a number
+--   waits, a button is pressed, button*N/GAP is pressed N times. A raw list {{'-',300},{'circle',8}} works too.
 -- SCENE_FLAG/SCENE_VAL (scene_states.py): logs SCENE_OK/SCENE_FAIL; OK also needs the warp to have happened.
 
 local LOAD = 0x13f3b0        -- script load, a0 = path
-local SCRATCH = 0x1c1ce0     -- the name-entry kanji table: unused once New Game is confirmed
+local SCRATCH = 0x1c3e00     -- end of the name-entry kanji table: unused once New Game is confirmed
 local INTERP = 0x1407e0      -- command handler; script pointer at gp-0x6008, one past the FF
 local STEP = 0x1405f4        -- reads the next script byte
 local MODE = 0x1da278        -- game mode word
+local MODE_FRAME = 2000      -- mode:<struct>: the title menu is up
 
 -- New Game from the title: name entry is confirmed with its defaults.
 local TITLE = { { "-", 900 }, { "start", 8 }, { "-", 150 }, { "start", 8 } }
@@ -76,8 +79,9 @@ local SCENES = {
 local spec = tostring(SCENE or "")
 local after = AFTER
 if SCENES[spec] then
-  spec, after = SCENES[spec][1], SCENES[spec][2] and seq(SCENES[spec][2])
+  spec, after = SCENES[spec][1], SCENES[spec][2] or AFTER
 end
+if type(after) == "string" then after = seq(after) end
 -- file-safe names for scenes.tsv: sc_<SCRIPT>, str_<SCRIPT>_<hex>, map_<NN> (battle map: command byte is NN - 1)
 spec = spec:gsub("^str_(.+)_(%x+)$", "str:%1:%2"):gsub("^sc_(.+)$", "script:%1"):gsub("^map_(%d+)$", function(n) return string.format("ops:20%02x", n - 1) end)
 local kind, arg = spec:match("^([^:]*):?(.*)$")
@@ -88,7 +92,7 @@ end
 local SKIP = { { "-", 700 }, { "start", 8 } } -- past the logos and opening movie
 local NEEDS = { title = { SKIP },titlemenu = { TITLE, MENU }, name = { TITLE, MENU, NAME },
   script = { TITLE, MENU, NAME, CONFIRM }, ops = { TITLE, MENU, NAME, CONFIRM },
-  str = { TITLE, MENU, NAME, CONFIRM } }
+  str = { TITLE, MENU, NAME, CONFIRM }, mode = { TITLE, MENU } }
 if kind ~= "" then
   if not NEEDS[kind] then error("warp.lua: no scene " .. spec) end
   for _, steps in ipairs(NEEDS[kind]) do press(steps) end
@@ -132,6 +136,16 @@ elseif kind == "ops" then
     local p = pcsx2.read32(script_ptr()) & 0xffffffff
     if p == 0 then return end
     pcsx2.write_bytes(p, bytes)
+    done()
+  end)
+elseif kind == "mode" then
+  L.on_frame(function(n)
+    if warped or n < MODE_FRAME then return end
+    for _, get_flag in ipairs({0x1011c0, 0x1012e0}) do   -- every flag reads as set: all extras are open
+      pcsx2.write32(get_flag, 0x03e00008)                -- jr ra
+      pcsx2.write32(get_flag + 4, 0x24020001)  -- addiu v0, zero, 1
+    end
+    pcsx2.write32((pcsx2.get_reg("gp") - 0x62ec) & 0xffffffff, tonumber(arg, 16))
     done()
   end)
 end

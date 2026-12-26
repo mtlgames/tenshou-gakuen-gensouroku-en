@@ -30,7 +30,8 @@ class Span(NamedTuple):
     kind: str            # dlg, choice, place, name, menu, system, text, condition
     speaker: str = ""
     form: str = "scn"    # textfmt kind
-    wrap: str = ""       # how the bytes are stored: "" as is, "len8" / "len32" length-prefixed, "fixed" zero-padded
+    wrap: str = ""       # how the bytes are stored: "" as is, "len8" / "len32" length-prefixed, "fixed" zero-padded, "csv" no commas
+    joined: str = ""     # "before" / "after" / "both": other text or a line break of the script shares its window
 
 
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
@@ -47,11 +48,12 @@ SPEAKERS = {1: "紫上", 2: "九条", 3: "伽月", 4: "若林", 5: "那須野", 
 # Commands that sit inside a sentence; any other command ends the string.
 INLINE = {0x32, 0x33, 0x34, 0x49, 0x4B, 0x4C, 0x58, 0x69, 0x6A, 0x78, 0x79}
 
-# Executable text (file offsets). Left out: the name-entry keyboard grid at 0xC2700-0xC5120 (kana rows and the kanji
-# table, replaced by engine work) and the voice-file paths mixed into the later ranges.
-EXE_TEXT = ((0xA8A80, 0xA8AA0), (0xAD000, 0xAD200), (0xBEB18, 0xBEB28), (0xBF5C0, 0xC2700), (0xC5120, 0xD4280),
-            (0xD9750, 0xDB690))
-EXE_KEYBOARD = (0xC2700, 0xC5120)
+# Executable text (file offsets). Left out: the name-entry keyboard grid at 0xC2700-0xC50B0 (kana rows and the kanji
+# table, replaced by engine work) and the names of voice files and their folders.
+EXE_TEXT = ((0xA8A80, 0xA8AA0), (0xAD000, 0xAD200), (0xBEB18, 0xBEB28), (0xBF5C0, 0xC2700), (0xC50B0, 0xC9800),
+            (0xD9750, 0xD9CB0), (0xDA470, 0xDB690))
+EXE_LEFT_OUT = ((0xC2700, 0xC50B0),                        # keyboard
+                (0xC9800, 0xD4280), (0xD9CB0, 0xDA470))   # voice files; folders of the battle voices
 EXE_BASE = 0xFF000  # address = file offset + this
 PATH = re.compile(r".*/[0-9A-Za-z_.%]+$")
 KANA = re.compile(r"[぀-ヿ]")
@@ -63,7 +65,7 @@ def script_units(data, instructions, form, inline):
     unit = []
 
     def ruby(i):
-        return i.op == 0x4B and data[i.at + 2] == 3 and form == "scn"
+        return i.op == 0x76 if form == "btl" else i.op == 0x4B and data[i.at + 2] == 3
 
     def close():
         last = max((k for k, i in enumerate(unit) if i.kind == "char"), default=None)
@@ -84,6 +86,22 @@ def script_units(data, instructions, form, inline):
     yield from close()
 
 
+def joined_at(instructions, line, page):
+    """{(start, end) of a unit: Span.joined}. line, page: does this instruction break the line / start a fresh window?"""
+    marks = [(i.at, i.end, "text" if i.kind == "char" or line(i) else "page") for i in instructions
+             if i.kind == "char" or line(i) or page(i)]
+    first = {at: k for k, (at, _, _) in enumerate(marks)}
+    last = {end: k for k, (_, end, _) in enumerate(marks)}
+
+    def joined(start, end):
+        # a unit may start with a command (a reading): the first mark inside it
+        k = next(first[at] for at in range(start, end) if at in first)
+        before = k > 0 and marks[k - 1][2] == "text"
+        after = last[end] + 1 < len(marks) and marks[last[end] + 1][2] == "text"
+        return {(0, 0): "", (1, 0): "before", (0, 1): "after", (1, 1): "both"}[before, after]
+    return joined
+
+
 def unit_text(data, unit, form):
     out, run = [], bytearray()
     for i in unit:
@@ -93,9 +111,9 @@ def unit_text(data, unit, form):
         out.append(textfmt.chars(bytes(run)))
         run.clear()
         if i.kind == "nl":
-            out.append("[n]")
+            out.append("[w]" if form == "scn" else "[n]")
         elif i.kind == "end":
-            out.append("[c:0a]")
+            out.append("[w]")
         else:
             out.append(textfmt.command(data[i.at:i.end]))
     return "".join(out) + textfmt.chars(bytes(run))
@@ -121,8 +139,11 @@ def scenario(data):
                 kind = "place" if i.op == 0x59 else "choice"
                 spans.append(Span(at, end, textfmt.plain(data[start:end], "exe"), kind, "", "exe", "len8"))
     speaker_at = dict(speaker_at)
+    joined = joined_at(ins, lambda i: i.op == 0x4C and i.kind == "cmd",
+                       lambda i: i.kind != "cmd" or i.op in (0x14, 0x16, 0x18, 0x50, 0x53, 0x56))
     for start, end, unit in script_units(data, ins, "scn", INLINE):
-        spans.append(Span(start, end, unit_text(data, unit, "scn"), "dlg", speaker_at[unit[0].at]))
+        spans.append(Span(start, end, unit_text(data, unit, "scn"), "dlg", speaker_at[unit[0].at],
+                          joined=joined(start, end)))
     return sorted(spans), refs
 
 
@@ -137,14 +158,15 @@ def battle(data):
         speaker_at[i.at] = speaker
         for at, start, end in i.strings:
             spans.append(Span(at, end, textfmt.plain(data[start:end], "exe"), "choice", "", "exe", "len8"))
-    for start, end, unit in script_units(data, ins, "btl", set()):
-        while unit[-1].kind != "char":
-            unit = unit[:-1]
-        spans.append(Span(start, unit[-1].end, unit_text(data, unit, "btl"), "dlg", speaker_at[unit[0].at], "btl"))
+    joined = joined_at(ins, lambda i: i.kind == "nl", lambda i: i.kind == "end" or i.op in (0x14, 0x84))
+    for start, end, unit in script_units(data, ins, "btl", {0x75, 0x76}):  # colour, reading
+        spans.append(Span(start, end, unit_text(data, unit, "btl"), "dlg", speaker_at[unit[0].at], "btl",
+                          joined=joined(start, end)))
     for _, start, end in batl.strings(data):
         if end > start:
             spans.append(Span(start, end, textfmt.plain(data[start:end], "exe"), "condition", "", "exe"))
     refs += [(4 * i, 0, batl.header(data, i)) for i in (*batl.STRINGS, batl.END)]
+    refs += [(at, 0, target) for at, target in batl.events(data)]
     return sorted(spans), refs
 
 
@@ -192,6 +214,10 @@ def executable(data):
     spans, pointed = [], pointers(data)
     for low, high in EXE_TEXT:
         for a, b in nul_strings(data, low, high, pointed):
+            if low >= 0xBE000:  # strings are 8-aligned here; bytes before that are a float
+                a = -(-a // 8) * 8
+            if a >= b:
+                continue
             jp = textfmt.plain(data[a:b], "exe")
             if not PATH.match(jp) and "[x:" not in jp:  # [x:: float data that happens to decode
                 spans.append(Span(a, b, jp, "menu", "", "exe", "fixed"))
@@ -214,7 +240,7 @@ def csv(data):
     for line in data[at:].split(b"\n"):
         field = line.split(b",")[0].rstrip(b"\r")
         if JAPANESE.search(field.decode("cp932")):
-            spans.append(Span(at, at + len(field), textfmt.plain(field, "exe"), "name", "", "exe"))
+            spans.append(Span(at, at + len(field), textfmt.plain(field, "exe"), "name", "", "exe", "csv"))
         at += len(line) + 1
     return spans, []
 
@@ -271,6 +297,8 @@ def stored(span, text):
         return bytes([len(raw)]) + raw
     if span.wrap == "len32":
         return struct.pack("<I", len(raw)) + raw
+    if span.wrap == "csv" and b"," in raw:
+        raise ValueError(f"{ident(span)}: a comma ends the column")
     if span.wrap == "fixed":
         room = span.end - span.start
         if len(raw) > room:
@@ -286,10 +314,11 @@ def rebuild(layout, data, texts):
     if unknown:
         raise ValueError(f"no such string: {sorted(unknown)[:5]}")
     edits = [(s.start, s.end, stored(s, texts[ident(s)])) for s in spans if ident(s) in texts]
-    if layout == "battle":  # the sections after the strings stay 16-aligned
-        end = batl.header(data, batl.END)
-        grown = sum(len(new) - (b - a) for a, b, new in edits)
-        edits.append((end, end, bytes(-grown % 16)))
+    if layout == "battle":  # the map data and each event script keep their alignment
+        for start in sorted({batl.header(data, batl.END), *(target for _, target in batl.events(data))}):
+            grown = sum(len(new) - (b - a) for a, b, new in edits if b <= start)
+            edits.append((start, start, bytes(-grown % 64)))
+        edits.sort(key=lambda e: e[:2])
     out, at = bytearray(), 0
     for start, end, new in edits:
         assert start >= at, f"overlap at {start:#x}"
@@ -311,6 +340,8 @@ def entry(span):
     out = {"id": ident(span), "kind": span.kind}
     if span.speaker:
         out["speaker"] = span.speaker
+    if span.joined:
+        out["joined"] = span.joined
     out.update(jp=span.jp, en="")
     return out
 

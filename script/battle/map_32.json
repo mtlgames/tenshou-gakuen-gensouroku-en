@@ -20,6 +20,7 @@
    "id": "0028c1",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "after",
    "jp": "ね、",
    "en": ""
   },
@@ -27,6 +28,7 @@
    "id": "0028d7",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "before",
    "jp": "くん",
    "en": ""
   },
@@ -48,6 +50,7 @@
    "id": "0029b4",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "after",
    "jp": "ね、",
    "en": ""
   },
@@ -55,6 +58,7 @@
    "id": "0029ca",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "before",
    "jp": "くん",
    "en": ""
   },
@@ -76,6 +80,7 @@
    "id": "002a95",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "after",
    "jp": "ね、",
    "en": ""
   },
@@ -83,6 +88,7 @@
    "id": "002aab",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "before",
    "jp": "くん",
    "en": ""
   },
@@ -104,6 +110,7 @@
    "id": "002b80",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "after",
    "jp": "ね、",
    "en": ""
   },
@@ -111,6 +118,7 @@
    "id": "002b96",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "before",
    "jp": "くん",
    "en": ""
   },
@@ -132,6 +140,7 @@
    "id": "002c71",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "after",
    "jp": "ね、",
    "en": ""
   },
@@ -139,6 +148,7 @@
    "id": "002c87",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "before",
    "jp": "くん",
    "en": ""
   },
@@ -160,6 +170,7 @@
    "id": "002d68",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "after",
    "jp": "ね、",
    "en": ""
   },
@@ -167,6 +178,7 @@
    "id": "002d7e",
    "kind": "dlg",
    "speaker": "大津",
+   "joined": "before",
    "jp": "くん",
    "en": ""
   },
@@ -186,6 +198,13 @@
    "id": "002df2",
    "kind": "condition",
    "jp": "%1の戦闘不能",
+   "en": ""
+  },
+  {
+   "id": "1a26ac",
+   "kind": "dlg",
+   "speaker": "大津",
+   "jp": "ま、まさか……[n]すごいよ……キミたち……",
    "en": ""
   }
  ]

@@ -1,5 +1,6 @@
 """Extraction: every string round-trips to the original bytes, pointers survive longer text, script/ matches the
 disc, and no Japanese text is left outside what tools/extract.py takes."""
+import bisect
 import json
 import os
 import re
@@ -57,8 +58,7 @@ def shape(layout, data):
     ins = scr.parse(data) if layout == "scenario" else batl.parse(data)
     ins = [i for i in ins if i.kind == "cmd" or i.kind == "end"]
     starts = sorted(i.at for i in ins)
-    nth = lambda target: next((n for n, at in enumerate(starts) if at >= target), len(starts))  # noqa: E731
-    return [(i.kind, i.op, [nth(target) for _, target in i.jumps]) for i in ins]
+    return [(i.kind, i.op, [bisect.bisect_left(starts, target) for _, target in i.jumps]) for i in ins]
 
 
 @needs_disc
@@ -85,7 +85,7 @@ def test_scripts_are_fully_covered(sources):
         if layout not in ("scenario", "battle"):
             continue
         ins = scr.parse(data) if layout == "scenario" else batl.parse(data)
-        starts = {i.at for i in ins} | {len(data) if layout == "scenario" else batl.header(data, 9)}
+        starts = {i.at for i in ins} | ({len(data)} if layout == "scenario" else {s for _, s in batl.scripts(data)})
         assert all(target in starts for i in ins for _, target in i.jumps), f"{name}: jump into a command"
         inside = set()
         for s in spans:
@@ -114,11 +114,11 @@ def test_tables_and_executable_are_fully_covered(sources):
         inside = set()
         for s in spans:
             inside.update(range(s.start, s.end))
-        low, high = extract.EXE_KEYBOARD if layout == "exe" else (0, 0)
+        left_out = extract.EXE_LEFT_OUT if layout == "exe" else ()
         for m in KANA.finditer(data, 0xA0000 if layout == "exe" else 0):
             whole = data[data.rfind(b"\0", 0, m.start()) + 1:data.find(b"\0", m.start())]
             voice_path = layout == "exe" and extract.PATH.match(whole.decode("cp932", "replace"))
-            if not (low <= m.start() < high or voice_path):
+            if not (any(low <= m.start() < high for low, high in left_out) or voice_path):
                 assert m.start() in inside, (name, hex(m.start()), data[m.start():m.end()].decode("cp932"))
 
 
@@ -150,6 +150,27 @@ def looks_japanese(raw):
     return bool(wide >= 0.7 * len(s.strip()) and re.search(r"[ぁ-ん]{3}|[一-鿿][ぁ-ん][一-鿿]|[一-鿿]{2}[のをにがは]", s))
 
 
+def without_pictures(data):
+    out = bytearray(data)
+    for _, _, o in tim2.pictures(data):
+        n = int.from_bytes(out[o:o + 4], "little")
+        out[o:o + n] = bytes(len(out[o:o + n]))
+    return out
+
+
+@needs_disc
+def test_battle_maps_hold_no_other_text(sources):
+    """The map data around the scripts too: event scripts at the end of the file were missed once."""
+    found = []
+    for name, layout, _, data, spans in sources:
+        if layout == "battle":
+            rest = without_pictures(data)
+            for s in spans:
+                rest[s.start:s.end] = bytes(s.end - s.start)
+            found += [(name, hex(m.start())) for m in RUN.finditer(bytes(rest)) if looks_japanese(m.group())]
+    assert not found
+
+
 @needs_disc
 def test_no_other_file_holds_text():
     """Every other IMAGE.BIN file (pictures blanked, media and developer files skipped) has no Japanese sentence."""
@@ -160,10 +181,7 @@ def test_no_other_file_holds_text():
             name = entry[0]
             if skip.search(name) or extract.classify(name):
                 continue
-            data = bytearray(arc.read(f, entry))
-            for _, _, o in tim2.pictures(bytes(data)):
-                n = int.from_bytes(data[o:o + 4], "little")
-                data[o:o + n] = bytes(len(data[o:o + n]))
+            data = without_pictures(arc.read(f, entry))
             if any(looks_japanese(m.group()) for m in RUN.finditer(bytes(data))):
                 found.append(name)
     assert not found
