@@ -35,7 +35,7 @@ ONE_LINE = DIALOGUE._replace(lines=1)  # another string follows on the second li
 
 # Width of each other box: at least its widest Japanese line.
 WIDTH = {
-    "choice": 468, "place name": 236, "battle condition": 572, "speaker name": 136,
+    "choice": 468, "place name": 290, "battle condition": 572, "speaker name": 136,
     "character name": 146, "item name": 182, "skill name": 182,
     "album title": 468, "extras sound title": 468, "extras character name": 220, "extras text": 520,
     "ranking name": 260, "hero name": 104, "hero nickname": 130, "save slot": 130, "save chapter": 160, "save place": 208, "save time": 140,
@@ -49,6 +49,7 @@ WIDTH = {
     "shop count": 52, "extras help": 286, "extras locked": 208,"extras sound menu": 78,
     "config help": 468,
 }
+SMALL = {"skill name": 234}  # a wider one, up to this, is drawn at three quarters of the size (tools/fields.py)
 BANNER = 800  # a description is also shown whole in battle, on one line across the screen
 CHARS = {"choice": 39,           # the game stops at a longer one
          "form of address": 15,  # copied to 16 bytes on the stack
@@ -154,7 +155,8 @@ EXE = (
 )
 SYSTEM = ((0, 0x7D00, "character name"), (0x7D00, 0xC800, "item name"), (0xC800, 0x1B260, "skill name"),
           (0x1B260, 0x1BA00, "item name"), (0x1BA00, 0x20449, None),  # enemy AI types, only in the debug viewer
-          (0x20449, 0x30000, Box("description", 208, 4, wraps=True)))
+          (0x20449, 0x21211, Box("description", 208, 4, wraps=True)),   # items: the shop's box holds four lines
+          (0x21211, 0x30000, Box("description", 208, 5, wraps=True)))   # skills: only in the party setup
 FILES = {"advlist_advmode": "speaker name", "advlist_bg": None, "omake/album": "album title",
          "omake/character": "extras character name", "omake/bgm": "extras sound title",
          "omake/se": "extras sound title", "omake/voice": "extras sound title"}

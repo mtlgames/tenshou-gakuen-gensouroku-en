@@ -89,6 +89,6 @@ console's browser on screen. The long texts hold 64 KB, each different text once
 Text the game copies or overwrites, found with the marker build (all linted by `tools/width_gate.py`):
 - Forms of address (君, さん.. for `[c:ff340300]`) are copied to 16 bytes on the stack: `copy_long_text`, 15 characters.
 - `１位` (0xDB3F8): the ranking writes the digit into its second byte, so it keeps a full-width `１` first, 6 characters.
-- Item and skill descriptions show twice: wrapped in 208 units x 4 lines, and whole on one line across the battle
+- Item and skill descriptions show twice: wrapped in 208 units x 4 lines (skills: 5), and whole on one line across the battle
   screen (drawn at size 20 by the patch): 800 units in all.
 - Four questions are drawn at a fixed x that centres the Japanese: `centred_general` / `centred_clipped` centre them.

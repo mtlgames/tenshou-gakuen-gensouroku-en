@@ -66,12 +66,12 @@ number	file	offset	picture	width	height	group	keep
 0169	RES/BATTLE/STATUS.BIN	0x91380	0	32	56	battle	
 0198	RES/BATTLE/TITLE.BIN	0x46480	0	256	392	title	
 0199	RES/BATTLE/TITLE.BIN	0x5f0c0	0	648	160	title	
-1100	RES/BG/ABG050.TM2	0x0	0	800	560	scenery	motto plaque in brush calligraphy, part of the scenery
-1101	RES/BG/ABG051.TM2	0x0	0	800	560	scenery	motto plaque in brush calligraphy, part of the scenery
+1100	RES/BG/ABG050.TM2	0x0	0	800	560	scenery	
+1101	RES/BG/ABG051.TM2	0x0	0	800	560	scenery	
 1159	RES/BG/ABG310.TM2	0x0	0	800	560	scenery	
 1160	RES/BG/ABG311.TM2	0x0	0	800	560	scenery	
 1161	RES/BG/ABG312.TM2	0x0	0	800	560	scenery	
-1162	RES/BG/ABG320.TM2	0x0	0	800	560	scenery	calligraphy mottoes, part of the scenery
+1162	RES/BG/ABG320.TM2	0x0	0	800	560	scenery	
 1227	RES/BG/ABG590.TM2	0x0	0	800	560	scenery	
 1229	RES/BG/ABG600A.TM2	0x0	0	800	560	scenery	
 1270	RES/BG/ABG820.TM2	0x0	0	800	560	scenery	

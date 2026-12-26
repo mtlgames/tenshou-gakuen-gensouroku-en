@@ -1908,19 +1908,19 @@
    "id": "00ed80",
    "kind": "system",
    "jp": "印契降三世印",
-   "en": "Trailokya Seal"
+   "en": "Trailokyavijaya Seal"
   },
   {
    "id": "00edbc",
    "kind": "system",
    "jp": "真降三世印　",
-   "en": "True Trailokya"
+   "en": "True Trailokyavijaya"
   },
   {
    "id": "00edf8",
    "kind": "system",
    "jp": "真降三世印　弐",
-   "en": "True Trailokya II"
+   "en": "True Trailokyavijaya II"
   },
   {
    "id": "00ee34",
@@ -5304,19 +5304,19 @@
    "id": "0215cb",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が他の魂神力を呼び出す",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on other tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses other tamagami power."
   },
   {
    "id": "0215fc",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が他の魂神力を呼び出す",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on other tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses other tamagami power."
   },
   {
    "id": "02162d",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が他の魂神力を呼び出す",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on other tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses other tamagami power."
   },
   {
    "id": "02165e",
@@ -5550,19 +5550,19 @@
    "id": "021d38",
    "kind": "system",
    "jp": "【魂・手】神犬・風天丸の牙が四方の敵を即死させる",
-   "en": "Manual Tamagami: Divine dog Fuutenmaru's fangs kill foes on all sides."
+   "en": "Manual Tamagami: Divine dog Fuutenmaru's fangs: instant death on all sides."
   },
   {
    "id": "021d69",
    "kind": "system",
    "jp": "【魂・手】神犬・風天丸の牙が四方の敵を即死させる",
-   "en": "Manual Tamagami: Divine dog Fuutenmaru's fangs kill foes on all sides."
+   "en": "Manual Tamagami: Divine dog Fuutenmaru's fangs: instant death on all sides."
   },
   {
    "id": "021d9a",
    "kind": "system",
    "jp": "【魂・手】神犬・風天丸の牙が四方の敵を即死させる",
-   "en": "Manual Tamagami: Divine dog Fuutenmaru's fangs kill foes on all sides."
+   "en": "Manual Tamagami: Divine dog Fuutenmaru's fangs: instant death on all sides."
   },
   {
    "id": "021dcb",
@@ -6144,13 +6144,13 @@
    "id": "022f27",
    "kind": "system",
    "jp": "【術・補】印契降三世を強化。効果範囲拡大",
-   "en": "Support Art: Improved Trailokya Seal. Wider area."
+   "en": "Support Art: Improved Trailokyavijaya Seal. Wider area."
   },
   {
    "id": "022f50",
    "kind": "system",
    "jp": "【術・補】印契降三世を強化。効果範囲拡大",
-   "en": "Support Art: Improved Trailokya Seal. Wider area."
+   "en": "Support Art: Improved Trailokyavijaya Seal. Wider area."
   },
   {
    "id": "022f79",
@@ -7482,19 +7482,19 @@
    "id": "025802",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が火の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on fire tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses fire tamagami power."
   },
   {
    "id": "02582f",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が火の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on fire tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses fire tamagami power."
   },
   {
    "id": "02585c",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が火の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on fire tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses fire tamagami power."
   },
   {
    "id": "025889",
@@ -7614,19 +7614,19 @@
    "id": "025c20",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が水の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on water tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses water tamagami power."
   },
   {
    "id": "025c4d",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が水の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on water tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses water tamagami power."
   },
   {
    "id": "025c7a",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が水の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on water tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses water tamagami power."
   },
   {
    "id": "025ca7",
@@ -7746,19 +7746,19 @@
    "id": "02603e",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が土の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on earth tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses earth tamagami power."
   },
   {
    "id": "02606b",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が土の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on earth tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses earth tamagami power."
   },
   {
    "id": "026098",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が土の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on earth tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses earth tamagami power."
   },
   {
    "id": "0260c5",
@@ -7878,19 +7878,19 @@
    "id": "02645c",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が木の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on wood tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses wood tamagami power."
   },
   {
    "id": "026489",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が木の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on wood tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses wood tamagami power."
   },
   {
    "id": "0264b6",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が木の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on wood tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses wood tamagami power."
   },
   {
    "id": "0264e3",
@@ -8010,19 +8010,19 @@
    "id": "02687a",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が金の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on metal tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses metal tamagami power."
   },
   {
    "id": "0268a7",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が金の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on metal tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses metal tamagami power."
   },
   {
    "id": "0268d4",
    "kind": "system",
    "jp": "【魂・手】山主・鹿跳の一声が金の魂神力を使う",
-   "en": "Manual Tamagami: Mountain lord Shishitobi's cry calls on metal tamagami."
+   "en": "Manual Tamagami: Mountain lord Shishitobi's cry uses metal tamagami power."
   },
   {
    "id": "026901",

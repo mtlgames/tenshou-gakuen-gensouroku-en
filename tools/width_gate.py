@@ -20,7 +20,7 @@ COMMAND = re.compile(r"\[[^\]]*\]")
 def widest(m):
     """What the game can put in place of a printf conversion, or of %1 (who can use the item)."""
     if m[0].endswith("s"):
-        return "m" * (182 // font.widths()[ord("m")])  # an item or skill name
+        return "m" * (182 // font.widths()[ord("m")])  # an item or skill name (a SMALL one only in "Learned %s": room enough)
     if m[0].endswith("d"):
         return "0" * {"%.2d": 2, "%.5d": 7}.get(m[0], 3)
     return "m" * 6
@@ -83,8 +83,8 @@ def problems(stem, e):
         for line in map(shown, lines):
             if box.group == "extras text":
                 line = line.removesuffix("/")
-            if (units := font.measure(line, font.CELL)) > box.units:
-                yield f"{where}: {units} units wide, {box.group} holds {box.units}: {line}"
+            if (units := font.measure(line, font.CELL)) > (most_units := boxes_px.SMALL.get(box.group, box.units)):
+                yield f"{where}: {units} units wide, {box.group} holds {most_units}: {line}"
             if len(line) > box.chars:
                 yield f"{where}: {len(line)} characters, {box.group} holds {box.chars}: {line}"
 

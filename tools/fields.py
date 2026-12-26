@@ -3,11 +3,14 @@
 English that fits stays in its field. Longer English goes to a list of long texts in SYSTEM.DAT, which the game keeps
 in memory, and the field gets a three-byte code for it: 01, then a quarter of its offset in the list as two 7-bit numbers
 (high bits set, so neither byte is 0). asm/vwf.asm puts the long text back where strings are drawn, measured, wrapped
-or used as a format (long_text).
+or used as a format (long_text). A long text that starts with 02 is a skill name wider than its field: drawn at three
+quarters of the size when it stands alone (begin_general), in full size within a sentence.
 
 SYSTEM.DAT's descriptions are pointed to, so they are simply written again after the list."""
 import struct
 
+import boxes_px
+import font
 import textfmt
 
 POOL = 0x20449        # SYSTEM.DAT: first description; the descriptions are the last thing in the file
@@ -49,9 +52,11 @@ def exe_room(data, start, length):
     return length
 
 
-def put(out, start, room, text, longs):
+def put(out, start, room, text, longs, small=False):
     raw = textfmt.encode(text, "exe")
-    if len(raw) > room:
+    if small:
+        raw = b"\x02" + raw
+    if small or len(raw) > room:
         raw = longs.code(raw)
         assert len(raw) <= room, f"{start:#x}: no room for a long text"
     out[start:start + room + 1] = raw.ljust(room + 1, b"\0")
@@ -87,7 +92,9 @@ def system(data, spans, texts, longs):
         if s.start >= POOL:
             pool[s.start] = textfmt.encode(text, "exe") if text else data[s.start:s.end]
         elif text:
-            put(out, s.start, system_room(s.start, s.end - s.start), text, longs)
+            box = boxes_px.box("system", {"id": f"{s.start:06x}", "kind": "system", "jp": ""})
+            small = box is not None and box.group in boxes_px.SMALL and font.measure(text, font.CELL) > box.units
+            put(out, s.start, system_room(s.start, s.end - s.start), text, longs, small)
     out = out.ljust(LONG_BASE, b"\0") + longs.data
     moved = {}
     for start, raw in pool.items():

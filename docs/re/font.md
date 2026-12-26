@@ -38,7 +38,10 @@ The screen is 640x448.
 - **Centred text:** `vwf_cells` replaces strlen; questions at a fixed x go through `centred_general`/`centred_clipped`.
   A line wider than its box wraps the unsigned centring math and lands off screen: an "empty" window means too wide.
 - **Boxes changed:** place name plate and battle description banner at size 20, shop description 4 lines at size 22,
-  shop exchange page's item name box 48 pixels wider.
+  party setup description 5 lines at size 22, shop exchange page's item name box 48 pixels wider.
+- **Wide skill names** (over 182 units, up to 234): `fields.py` puts a byte 02 before the long text; the two text routines
+  then draw it at three quarters of the size (`begin_general`, `begin_clipped`), `vwf_cells` measures it so. Inside a
+  sentence ("Learned %s") the byte is dropped and the name has full size.
 - **Long texts:** `text.md`, "Text that grows".
 - **Name entry:** one page of Latin letters; 6 letters for the family and the given name, 10 for the nickname,
   20 for the ranking. L1/R1 and the page tabs are off.

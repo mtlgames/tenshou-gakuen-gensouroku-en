@@ -18,7 +18,7 @@ character name	px	146	work/qa/shots/boxes/character name.png	-
 choice	px	468	work/qa/shots/boxes/choice.png	39 characters
 config help	px	468	work/qa/shots/boxes/config help.png	starts with a full-width space for the picture of the button
 confirm	px	468	work/qa/shots/boxes/confirm.png	-
-description	px	208	work/qa/shots/boxes/description.png	4 lines, the engine wraps at spaces; whole on one line in battle: 800 units (skill name.png)
+description	px	208	work/qa/shots/boxes/description.png	4 lines (skills 5), the engine wraps at spaces; whole on one line in battle: 800 units (skill name.png)
 dialogue	px	520	work/qa/shots/boxes/dialogue.png	2 lines a page, 64 characters a line
 error message	px	494	work/qa/shots/boxes/error message.png	only when the disc or a file fails
 extras character name	px	220	work/qa/shots/boxes/extras character name.png	-
@@ -42,7 +42,7 @@ memory card message	px	650	work/qa/shots/boxes/memory card message.png	-
 name label	px	62	work/qa/shots/boxes/name label.png	-
 nickname label	px	104	work/qa/shots/boxes/nickname label.png	-
 party count	px	160	work/qa/shots/boxes/party count.png	top right of the party setup before a battle
-place name	px	236	work/qa/shots/boxes/place name.png	-
+place name	px	290	work/qa/shots/boxes/place name wide.png	-
 rank	px	104	work/qa/shots/boxes/rank.png	-
 ranking name	px	260	work/qa/shots/boxes/ranking name.png	-
 ranking unit	px	34	work/qa/shots/boxes/ranking unit.png	m, cm, points, pieces: the narrowest column (m)
@@ -55,7 +55,7 @@ save yes or no	px	78	work/qa/shots/boxes/save yes or no.png	-
 shop count	px	52	work/qa/shots/boxes/shop count.png	the id is wider than the box, a count is not
 shop menu	px	108	work/qa/shots/boxes/shop menu.png	-
 shop number	px	26	work/qa/shots/boxes/shop number.png	page number of the sell page; the id is wider than the box
-skill name	px	182	work/qa/shots/boxes/skill name.png	-
+skill name	px	234	work/qa/shots/boxes/skill name wide.png	182; wider ones are drawn at three quarters of the size
 speaker name	px	136	work/qa/shots/boxes/speaker name.png	-
 training ranking	px	76	work/qa/shots/boxes/training ranking.png	first character stays a full-width 1: the game writes the rank over it; 6 characters
 training result	px	468	work/qa/shots/boxes/training result.png	-

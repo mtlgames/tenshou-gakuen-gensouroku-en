@@ -32,3 +32,5 @@ D13-D17 were made by the agent under D6 (nobody to ask); the owner may overrule 
 | D17 | 2026-12-26 | Form of speaker and character names | shorter names, smaller letters | Names in full; the name plate at 18 px, battle 20, shop 20, party menu 17 (`asm/vwf.asm`) |
 | D18 | 2026-12-26 | Accents of Mikami and Houzouin | as each episode's translator had it, one form | Mikami drops his g's ("goin'"); Houzouin keeps them and says "ye", but "my", never "me own" (four story reviewers heard a pirate) |
 | D19 | 2026-12-26 | Credits whose reading isn't certain | leave Japanese, most likely reading | Most likely reading, marked `?` in `docs/credits.md`; the user can correct them there and in `gfx/movies/credits.json` |
+| D20 | 2026-12-26 | Mottoes on the walls (classroom, dojo) | scenery stays, redraw | Redrawn in English (D5 keeps the logo only): 進取果敢 "Initiative and Daring", 光風霽月 "Clear Wind, Bright Moon", 剛毅果断 "Firm and Decisive", 意気自如 "Calm and Composed" |
+| D21 | 2026-12-26 | Skill names wider than their field | short form, narrower type | Full name at three quarters of the size (D4); the place name plate has room for the full names at the usual size |

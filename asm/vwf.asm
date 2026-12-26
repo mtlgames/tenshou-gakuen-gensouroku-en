@@ -20,14 +20,14 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
 
 ; ---- the general text routine 0x109A18(x, y, z, size, string, colour) ----------------------------------------------
 .org 0x109ACC
-    jal     vwf_begin           ; was jal 0x179B80 with a0 = 1
+    jal     begin_general       ; was jal 0x179B80 with a0 = 1
 .org 0x109F2C                   ; one-byte character, not a newline: a0 = it, t7 = ' ', v0 = 0
     j       general_char
     nop
 
 ; ---- the clipped text routine 0x139520, same arguments ---------------------------------------------------------
 .org 0x139594
-    jal     vwf_begin
+    jal     begin_clipped
 .org 0x13996C                   ; one-byte character drawn: t5 = glyph
     j       clipped_char
     nop
@@ -94,6 +94,10 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
     move    a2, s6
     b       0x132D64
     move    s1, v0
+.org 0x132D74                   ; five lines of size 22 instead of four of 24
+    addiu   a3, zero, 22
+.org 0x132D8C
+    addiu   s3, s3, 24
 
 ; ---- message window: reader ------------------------------------------------------------------------------------
 .org 0x140694
@@ -392,9 +396,11 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
 .org 0x1598F0
     jal     centred_clipped
 
-; ---- place name plate: size 20 instead of 26 in its 182 pixels --------------------------------------------------
+; ---- place name plate: size 20 instead of 26; the plate is wider than the 182 pixels the name is centred in ------
 .org 0x147294
     addiu   t7, zero, 20
+.org 0x1472B8
+    sra     t7, t7, 1               ; was srl: half of the room left, below 0 for a wider name
 .org 0x1472D8
     addiu   a1, a1, 0x22
 .org 0x1472E8
@@ -469,8 +475,37 @@ half_cell:
     jr      ra
     sra     v1, a1, 1
 
-; s1 = string about to be drawn; goes on to the routine whose call it replaces.
-vwf_begin:                      ; with long texts in it, s1 becomes a copy that has them filled in
+; The two text routines start here, then go on to the routine whose call this replaces. A name too wide for its field
+; (vwf_begin's t9) is drawn at three quarters of the size, in the middle of the line.
+begin_general:                  ; 0x30(sp) = size, s4 = y
+    move    v1, ra
+    jal     vwf_begin
+    move    t9, zero
+    beqz    t9, begin_end
+    lw      a3, 0x30(sp)
+    sra     t6, a3, 2
+    subu    a3, a3, t6
+    sw      a3, 0x30(sp)
+    sra     t6, t6, 1
+    addu    s4, s4, t6
+begin_end:
+    move    ra, v1
+    j       0x179B80
+    addiu   a0, zero, 1
+begin_clipped:                  ; s5 = size, s3 = y
+    move    v1, ra
+    jal     vwf_begin
+    move    t9, zero
+    beqz    t9, begin_end
+    sra     t6, s5, 2
+    subu    s5, s5, t6
+    sra     t6, t6, 1
+    b       begin_end
+    addu    s3, s3, t6
+
+; s1 = string about to be drawn; with long texts in it, s1 becomes a copy that has them filled in. t9 = 1 when the
+; whole string is one long text that starts with the byte 02 (tools/fields.py). Leaves v1 and a3 alone.
+vwf_begin:
     move    t0, ra
     move    a2, s1              ; the string to draw
     move    a1, s1
@@ -483,6 +518,8 @@ vwf_begin:                      ; with long texts in it, s1 becomes a copy that 
     beqz    t7, @@end
     addiu   t5, zero, 1
     beq     t7, t5, @@long
+    addiu   t5, zero, 2
+    beq     t7, t5, @@small
     sltu    t5, t6, t4
     beqz    t5, @@done
     sb      t7, 0(t6)
@@ -514,6 +551,15 @@ vwf_begin:                      ; with long texts in it, s1 becomes a copy that 
     la      a2, expanded
     b       @@next
     nop
+@@small:                        ; dropped when other text stands before or after the name
+    la      t5, expanded
+    bne     t6, t5, @@next
+    addiu   a1, a1, 1
+    beqz    t3, @@next
+    nop
+    lbu     t5, 0(t3)
+    b       @@next
+    sltiu   t9, t5, 1
 @@end:
     move    a1, t3
     bnez    a1, @@next
@@ -522,10 +568,8 @@ vwf_begin:                      ; with long texts in it, s1 becomes a copy that 
     sb      zero, 0(t6)
     la      t5, proportional
     sw      t2, 0(t5)
+    jr      t0
     move    s1, a2
-    move    ra, t0
-    j       0x179B80
-    addiu   a0, zero, 1
 
 ; a1 = string -> a1 = the text it stands for: 01 xx yy in a field too short for the English is an offset into the
 ; long texts tools/build.py adds to SYSTEM.DAT (gp-0x62E4 = where that file is loaded). Changes only at, t8.
@@ -589,7 +633,9 @@ message_begin:                  ; so may a text the game puts in the message win
 @@next:
     lbu     t7, 0(a1)
     beq     t7, t2, @@long
-    nop
+    addiu   t8, zero, 2         ; the mark of a wide name: a message has room for it
+    beql    t7, t8, @@next
+    addiu   a1, a1, 1
     beqz    t7, @@end
     sltu    t8, t0, t1
     beqz    t8, @@stop
@@ -754,11 +800,14 @@ vwf_cells:
     move    t2, zero            ; Latin letter seen
     la      t3, widths
     move    t4, zero            ; rest of the string after a long text
+    move    t5, zero            ; drawn at three quarters of the size (vwf_begin's t9)
     move    t9, ra
 @@next:
     lbu     t7, 0(a0)
     beqz    t7, @@end
     addiu   a0, a0, 1
+    addiu   t6, zero, 2
+    beq     t7, t6, @@small
     addiu   t6, zero, 1
     beq     t7, t6, @@long
     sltiu   t6, t7, 0x80
@@ -791,12 +840,23 @@ vwf_cells:
     addiu   a1, a0, -1
     b       @@next
     move    a0, a1
+@@small:
+    bnez    t0, @@next
+    nop
+    beqz    t4, @@next
+    nop
+    lbu     t6, 0(t4)
+    b       @@next
+    sltiu   t5, t6, 1
 @@end:
     move    a0, t4
     bnez    a0, @@next
     move    t4, zero
     move    ra, t9
     movn    t0, t1, t2
+    sra     t6, t0, 2
+    movz    t6, zero, t5
+    subu    t0, t0, t6
     addiu   t0, t0, 12
     addiu   t7, zero, 13
     divu    t0, t7

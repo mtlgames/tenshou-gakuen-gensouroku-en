@@ -34,7 +34,11 @@ wins: result screen), `SOUL=<frame>` gives everyone a soul god, `POKE={{frame,ad
 - battle popup / reward: `POKE={{7000,0x1E54E8,0x1BF1B8,4}}` copies a string to the banner while a command is chosen;
 - bonus effect: `{3000,0x12F048,0x240F0001}`; battle bonus: `SOUL=3500`, `{3000,0x12F12C,0x240F0004}` and
   `{3800,0x12E9E0,0x24100008}`, then open equipment in the formation menu (shows the soul god page instead);
-- formation count: `{3000,0x1310A4,0}`, item page.
+- formation count: `{3000,0x1310A4,0}`, item page;
+- any skill in a list: copy its record over one the character has, `{3200,0xd430,0xedf8,4}` (name, Kujou's first skill in
+  `ops:2010`) and `{3200,0xd468,0xcd24,1}` (description, record + 0x38); the hero's come from the set of his element (fire: 0x16c4c).
+
+`AFFINITY=10` / `90` shows a line with a form of address in both its states (Hikawa: "you" / "Inami-kun").
 Triangle on the map opens the party menu, Start the map menu, L2 the list of places.
 
 ## RAM (v2.01)

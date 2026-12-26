@@ -25,6 +25,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 from collections import Counter
 from pathlib import Path
 
@@ -42,7 +43,7 @@ TOKEN = re.compile(r"\[[^\]\n]*\]|\{[^}\n]*\}")
 FREE = {"[n]", "[w]", "{FAMILY}", "{GIVEN}", "{NICK}", "{p:", "[r:"}  # may be placed freely; one ending in ":" frees every argument
 SYMBOLS = set("♪★☆○×△□→←↑↓％１")  # ％: a plain % would start a conversion; １: the game writes the rank over it
 HONORIFICS = {"さん": "-san", "君": "-kun", "くん": "-kun", "ちゃん": "-chan", "様": "-sama", "さま": "-sama",
-              "先輩": "-senpai", "先生": "-sensei"}
+              "先輩": "-senpai", "先生": "-sensei", "どの": "-dono", "殿": "-dono"}
 
 # ---- this game's script ----
 
@@ -310,10 +311,22 @@ def lint(entries, terms):
     return 1 if bad else 0
 
 
+def unreviewed(manifest, synopsis=ROOT / "docs/synopsis.md"):
+    """The chapters whose text in script/ now isn't the text in the story manifest; lines in no chapter count too."""
+    with tempfile.TemporaryDirectory() as tmp:
+        lost = chapters(synopsis, Path(tmp))
+        now = {p.stem: hashlib.sha1(p.read_bytes()).hexdigest() for p in Path(tmp).glob("*.txt")}
+    seen = {r[0]: r[2] for r in read_tsv(manifest)} if manifest.exists() else {}
+    return ["lines in no chapter"] * bool(lost) + sorted(c for c in now.keys() | seen.keys() if now.get(c) != seen.get(c))
+
+
 def phase_check(entries, terms):
-    """Phase 6 is done: lint, a current ok/fixed story verdict for every chapter, every graphics row redrawn."""
+    """Phase 6 is done: lint, an ok/fixed story verdict on every chapter as the script is now, every graphics row redrawn."""
     failed = lint(entries, terms)
     manifest = ROOT / "work/qa/story/manifest.tsv"
+    if changed := unreviewed(manifest):
+        print(f"story pass out of date, run `python -X utf8 tools/review.py story`: {', '.join(changed)}")
+        failed = 1
     steps = [["tools/run_skill.py", "qa_gate.py", "check", str(manifest), str(ROOT / "work/qa/story/verdicts")],
              ["tools/gfx.py", "check"], ["tools/movies.py", "check"]]
     for step in steps:

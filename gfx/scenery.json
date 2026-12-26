@@ -1,6 +1,9 @@
 {
   "styles": {},
   "pictures": {
+    "1100": [{"inpaint": [485, 122, 146, 27], "within": [[485, 130], [628, 123], [631, 141], [492, 147]], "ink": [[30, 28, 26], [66, 62, 60]], "near": 30, "grow": 1},{"text": "Initiative and Daring", "box": [488, 122, 138, 28], "font": "KaushanScript-Regular.ttf", "size": 17, "rotate": 2.8, "color": [34, 32, 31]}],
+    "1101": [{"inpaint": [485, 122, 146, 27], "within": [[485, 130], [628, 123], [631, 141], [492, 147]], "ink": [[26, 18, 12], [60, 45, 30]], "near": 24, "grow": 1},{"text": "Initiative and Daring", "box": [488, 122, 138, 28], "font": "KaushanScript-Regular.ttf", "size": 17, "rotate": 2.8, "color": [38, 28, 19]}],
+    "1162": [{"inpaint": [298, 42, 230, 49], "ink": [90, 90, 90], "near": 36, "grow": 2}, {"text": "Clear Wind, Bright Moon", "box": [297, 41, 232, 50], "font": "KaushanScript-Regular.ttf", "size": 30, "color": [74, 72, 73]}, {"inpaint": [102, 232, 33, 160], "ink": [92, 92, 91], "near": 24, "grow": 2}, {"text": "Firm and Decisive", "box": [101, 226, 35, 170], "rotate": -90, "font": "KaushanScript-Regular.ttf", "size": 24, "color": [89, 89, 88]}, {"inpaint": [691, 232, 33, 162], "ink": [92, 92, 91], "near": 24, "grow": 2}, {"text": "Calm and Composed", "box": [690, 226, 35, 172], "rotate": -90, "font": "KaushanScript-Regular.ttf", "size": 24, "color": [89, 89, 88]}],
     "1159": [{"stretch": [315, 236, 178, 34], "column": 310}, {"text": "Houzouin Dojo", "box": [312, 236, 184, 34], "size": 25, "color": [165, 170, 160], "shadow": [20, 18, 16, 2, 2]}],
     "1160": [{"stretch": [315, 236, 178, 34], "column": 310}, {"text": "Houzouin Dojo", "box": [312, 236, 184, 34], "size": 25, "color": [225, 185, 140], "shadow": [70, 35, 15, 2, 2]}],
     "1161": [{"stretch": [315, 236, 178, 34], "column": 310}, {"text": "Houzouin Dojo", "box": [312, 236, 184, 34], "size": 25, "color": [92, 94, 88], "shadow": [12, 10, 10, 2, 2]}],

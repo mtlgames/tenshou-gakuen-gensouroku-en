@@ -8,6 +8,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import arc  # noqa: E402
+import boxes_px  # noqa: E402
 import build  # noqa: E402
 import exe  # noqa: E402
 import extract  # noqa: E402
@@ -61,7 +62,8 @@ def test_fields_grow(originals):
     for s in spans:
         at = pointed[s.start] if s.start >= fields.POOL else s.start
         raw = new[at:new.index(b"\0", at)]
-        assert follow(raw, new).decode() == texts[extract.ident(s)]
+        wide = "\x02" if 0xC800 <= s.start < 0x1B260 else ""     # a skill name wider than its field is drawn smaller
+        assert follow(raw, new).decode() == wide + texts[extract.ident(s)]
     # nothing but the names and pointers changed in the records
     names = {i for s in spans for i in range(s.start, s.start + fields.system_room(s.start, s.end - s.start) + 1)}
     pointers = {i for t, step, n, f in fields.POINTERS for at in range(t + f, t + step * n, step) for i in range(at, at + 4)}
@@ -91,12 +93,20 @@ def test_long_place_names_become_long_texts():
     ("scenario/A", "dlg", "[c:ff32030003000000][c:ff340300]！", "", "Hey, [c:ff340300]!", "codes differ"),
     ("system", "system", "あ", "", "A wooden sword that deals steady damage. For Asuka only.", None),
     ("system", "system", "あ", "", "A wooden sword that deals steady damage. " * 3, "lines"),
+    ("scenario/A", "place", "あ", "", "Tsukuyomi Memorial Tower", None),
     ("omake/bu01", "text", "あ/[n]い[n]", "", "A[n]b[n]", "line ends"),
     ("omake/bu01", "text", "あ/[n]い[n]", "", "A/[n]b[n]", None),
 ))
 def test_width_gate(stem, kind, jp, joined, en, wrong):
     found = list(width_gate.problems(stem, {"id": "020449", "kind": kind, "jp": jp, "joined": joined, "en": en}))
     assert not found if wrong is None else any(wrong in f for f in found)
+
+
+def test_wide_skill_name_fits_at_three_quarters():
+    e = {"id": "00edf8", "kind": "system", "jp": "真降三世印　弐", "en": "True Trailokyavijaya II"}
+    assert not list(width_gate.problems("system", e))
+    assert "units wide" in next(width_gate.problems("system", {**e, "en": e["en"] + "I"}))
+    assert boxes_px.SMALL["skill name"] * 17 <= boxes_px.WIDTH["skill name"] * 22      # drawn at 17 pixels instead of 22
 
 
 def test_lookup_keys_stay_japanese():

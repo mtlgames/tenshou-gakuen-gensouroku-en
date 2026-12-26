@@ -10,6 +10,8 @@
 --   waits, a button is pressed, button*N/GAP is pressed N times. A raw list {{'-',300},{'circle',8}} works too.
 -- --var VIEWER=<frame>: in a battle, open the game's own unused battle debug viewer; circle then wins the battle.
 -- --var "POKE={{<frame>,<address>,<word>},..}": writes memory, to force a rare text; {frame,to,from,words} copies.
+--   An address below 0x40000 is an offset in SYSTEM.DAT: a skill record (docs/re/text.md) copied over another.
+-- --var AFFINITY=<0-99>: how much everyone likes the hero, for both forms of address (70 and more: the familiar one).
 -- --var SOUL=<frame>: gives the first characters a soul god (its menus and bonus texts are late in the game).
 -- SCENE_FLAG/SCENE_VAL (scene_states.py): logs SCENE_OK/SCENE_FAIL; OK also needs the warp to have happened.
 
@@ -157,8 +159,14 @@ local last
 L.on_frame(function(n)
   for _, p in ipairs(POKE or {}) do
     if p[1] == n then
-      for i = 0, 4 * (p[4] or 1) - 4, 4 do pcsx2.write32(p[2] + i, p[4] and pcsx2.read32(p[3] + i) or p[3]) end
+      local sys = pcsx2.read32((pcsx2.get_reg("gp") - 0x62e4) & 0xffffffff)
+      local function at(a) return a < 0x40000 and a + sys or a end
+      for i = 0, 4 * (p[4] or 1) - 4, 4 do pcsx2.write32(at(p[2]) + i, p[4] and pcsx2.read32(at(p[3]) + i) or p[3]) end
     end
+  end
+  if AFFINITY and warped then -- of characters 1-13 for the hero: from 70 on they use their familiar form of address
+    local party = pcsx2.read32((pcsx2.get_reg("gp") - 0x5f8c) & 0xffffffff)
+    for i = 1, 13 do pcsx2.write8(party + 0xa25 + i, AFFINITY) end
   end
   if SOUL == n then -- +0x114 of a character: -1 = no soul god
     local actors = pcsx2.read32((pcsx2.get_reg("gp") - 0x7f7c) & 0xffffffff)

@@ -11,7 +11,8 @@ only. Steps, in order; a box is [x, y, w, h]:
     {"fill": box, "color": [r, g, b, a]}          one colour
     {"patch": box, "from": [x, y]}                copy the same-sized box at from over it (tiles it if "tile": [w, h])
     {"inpaint": box, "ink": [r, g, b], "near": 60, "grow": 2}   rub out pixels within `near` of a colour of ink (or a list of
-                                                  colours), widened by grow; without ink: the whole box
+                                                  colours), widened by grow; without ink: the whole box; "within": [[x, y], ..]:
+                                                  only inside these corners (a slanted sign)
     {"erase_alpha": box, "below": 255}            pixels as opaque as the lettering become transparent
     {"stretch": box, "column": x}                 fill the box with the picture column x (for bars with a vertical shading)
     {"text": "..", "box": box, "style": name, ..}  one line, shrunk to fit; options: font, size, color [r, g, b(, a)], color2 (gradient
@@ -203,6 +204,8 @@ def draw(picture, steps, styles):
             around = a[y0:y + h + m, x0:x + w + m]
             mask = np.zeros(around.shape[:2], np.uint8)
             mask[y - y0:y - y0 + h, x - x0:x - x0 + w] = ink_mask(area, step)
+            if "within" in step:
+                mask &= cv2.fillPoly(np.zeros_like(mask), [np.array(step["within"]) - (x0, y0)], 1)
             fixed = cv2.inpaint(around[:, :, :3].copy(), mask, 4, cv2.INPAINT_TELEA)
             alpha = cv2.inpaint(around[:, :, 3].copy(), mask, 4, cv2.INPAINT_TELEA)
             around[mask > 0] = np.dstack([fixed, alpha])[mask > 0]

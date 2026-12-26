@@ -8,7 +8,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Minor was fixed at once.
 - **Phase 6 passed (2026-12-26):** every line is English (12678 unique), reviewed per batch and per chapter by codex (reports and
   verdicts in `work/qa/story/`, gitignored; findings turned down, with reasons: `reports/*.settled.txt`). A changed line re-opens its
-  chapter: `tools/review.py story`. 211 pictures and every movie with Japanese text redrawn, 39 pictures kept (`gfx/rows.tsv`).
+  chapter: `batches.py check` compares the script as it is now with the reviewed chapters and says when to run
+  `tools/review.py story`. 214 pictures and every movie with Japanese text redrawn, 36 pictures kept (`gfx/rows.tsv`).
+  The harness's second review of the phase (8 findings) is fixed, the changed screens checked from cold boots.
   Seen in the game: title, extras, album, dialogue, training menu, party setup, a combination movie (507) from the disc.
 - **For phase 8 to look at:** lines the game puts the hero's name into (battle maps 03, 10, 15, 19, 23, 25-27, 30, 32, 33: they start
   or end with `,` `'s` `--` on purpose); names of 9+ letters on plates and in the backlog; summon movies 024, 046, 147, 166, 213, 302
@@ -35,7 +37,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `[n]` breaks a line, `[w]` starts a page; more pages may be added to a dialogue. `joined` in the JSON marks a text
     that shares its window with the one before or after it.
   - Short limits for the glossary: hero's default names 5 letters, nickname 8, forms of address 15 characters,
-    item and skill names 182 units (~16 letters), speaker and character names 78 (~6-7 letters), descriptions 800 in all.
+    item and skill names 182 units (~16 letters; a skill up to 234 is drawn smaller), place names 290, speaker and character names 78 (~6-7 letters), descriptions 800 in all.
   - Translate unique (speaker, jp) once: ~13k strings / 270k characters instead of 57k / 1.2M (phase 6 adapter).
   - Six copies of a developer's note are in the scripts (`※飛河のres-r`.. in `S11_*`): "..." in English.
   - Title is up by frame 600 with no input; it waits for Start (circle alone does nothing).
