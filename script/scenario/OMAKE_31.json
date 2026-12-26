@@ -8,28 +8,28 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "あっ、そおだ！",
-   "en": ""
+   "en": "Oh, Koto knows!"
   },
   {
-   "id": "0000c5",
+   "id": "0000b9",
    "kind": "dlg",
    "speaker": "琴音",
-   "jp": "、きいてきいて！",
-   "en": ""
+   "jp": "[c:ff32030006000000][c:ff340300]、きいてきいて！",
+   "en": "[c:ff32030006000000][c:ff340300], listen, listen!"
   },
   {
    "id": "0000e1",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あのねあのね、琴ね、[n]このまえ、あ～やにほめられたの！",
-   "en": ""
+   "en": "You know what, you know what?[n]Aaya told Koto she did really good!"
   },
   {
    "id": "000123",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "でね、琴もね、てんまがでるとこに、[n]ついてっていいんだって！[w]だからね、これからは[n]ずっとず～っと、いっしょなの！[w]ねっ、ねっ、[c:ff32030006000000][c:ff340300]、[n]うれしい？　うれしい？",
-   "en": ""
+   "en": "And, and, Koto's allowed to come along now, too,[n]to the places where tenma come out![w]So from now on, we're gonna be together, forever[n]and eeever![w]Hey, hey, [c:ff32030006000000][c:ff340300], are you happy? Are[n]you happy?"
   },
   {
    "id": "00023d",
@@ -37,7 +37,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "わーい！[p:40]　",
-   "en": ""
+   "en": "Yaaay![p:40]"
   },
   {
    "id": "00025d",
@@ -45,7 +45,7 @@
    "speaker": "琴音",
    "joined": "both",
    "jp": "わーい！[p:40]　",
-   "en": ""
+   "en": "Yaaay![p:40]"
   },
   {
    "id": "00027d",
@@ -53,7 +53,7 @@
    "speaker": "琴音",
    "joined": "before",
    "jp": "やっほー！！",
-   "en": ""
+   "en": "Yahooo!!"
   }
  ]
 }

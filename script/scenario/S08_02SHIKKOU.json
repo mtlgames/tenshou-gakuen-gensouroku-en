@@ -6,27 +6,27 @@
    "id": "00007d",
    "kind": "place",
    "jp": "執行部室　前",
-   "en": ""
+   "en": "Committee Room Door"
   },
   {
    "id": "0000c1",
    "kind": "dlg",
    "speaker": "？(九条)",
    "jp": "はっはっはっは！",
-   "en": ""
+   "en": "Hahahaha!"
   },
   {
    "id": "00014d",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
-   "id": "000179",
+   "id": "00016d",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "……",
-   "en": "......"
+   "jp": "[c:ff32030003000000][c:ff340300]……",
+   "en": "[c:ff32030003000000][c:ff340300]......"
   },
   {
    "id": "00018b",
@@ -47,63 +47,63 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そっか……[p:20]あんたも……[n]あたしも、今そこで二人と会ってさ……[w]気がついたら、[n]ここに向かってたんだよね……",
-   "en": ""
+   "en": "So...[p:20] you, too, huh...[n]I just ran into these two here myself...[w]Before I knew it, I was headed here..."
   },
   {
    "id": "0002bc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010203]今にも総代の[n]笑い声が聞こえてきそうで……",
-   "en": ""
+   "en": "...[p:20][c:ff6a010203]It feels as if we might hear the President laughing[n]at any moment..."
   },
   {
    "id": "000318",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050200]どうせ御前のことですから、[n]こちらの迷惑も考えず、[w]超然と戻って参られますわ",
-   "en": ""
+   "en": "...[p:20][c:ff6a050200]Knowing His Excellency, he will give no thought[n]to the trouble he has caused us,[w]and come strolling back as serene as you please."
   },
   {
    "id": "00038a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしも、美沙紀の意見に賛成だな……[w][c:ff69030103]片手をポケットに入れて、[n]髪の毛をいじりながら……[w][c:ff69030203]ばつの悪そうな顔してね",
-   "en": ""
+   "en": "Yeah, I'm with Misaki on that one...[w][c:ff69030103]One hand in his pocket, fiddling with his hair...[w][c:ff69030203]and looking all sheepish."
   },
   {
    "id": "000421",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]早速、本日から鎮守人の方々による[n]捜索が開始されています",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]The shizumori have already begun their search,[n]as of today."
   },
   {
    "id": "000480",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしら執行部は、全員完全謹慎……[w][c:ff69030103]この、猫の手も借りたいだろう時に[n]お偉方は、何を考えてるんだか……",
-   "en": ""
+   "en": "And us on the Committee, every last one of us is[n]confined, no exceptions...[w][c:ff69030103]They gotta need every pair of hands they can get[n]right now.[w]What the heck are the bigwigs thinking...?"
   },
   {
    "id": "000520",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "何を……[p:20]何を今さら！[n]謹慎なんて、関係ありませんわ！[w]紫上！　私たちも捜索隊として[n]出立するべきではなくて！？",
-   "en": ""
+   "en": "What...[p:20] What does it matter now![n]Confinement is of no consequence whatsoever![w]Shinokami! Ought we not to set out as a search[n]party ourselves!?"
   },
   {
    "id": "0005b6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、それとまったく同じこと、[n]あたしも結奈に言った……[w][c:ff69030103]でもね……",
-   "en": ""
+   "en": "Yeah, I said the exact same thing to Yuina...[w][c:ff69030103]But, see..."
   },
   {
    "id": "00060d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "お偉いさんたちは、今、[n]裏執行部の存続を協議してるんだ……[w][c:ff69030103]総代が、それこそ体を張って[n]ここまで築き上げてきた執行部を……[w][c:ff69030203]あたしらの軽率な行動で[n]消滅させるわけにはいかないっしょ……",
-   "en": ""
+   "en": "Right now, the bigwigs are debating whether to[n]keep the shadow Committee going at all...[w][c:ff69030103]The President built up this Committee, literally put[n]his body on the line for it...[w][c:ff69030203]We can't let it get wiped out just 'cause we did[n]something reckless, right...?"
   },
   {
    "id": "0006e0",
@@ -117,49 +117,49 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "しゃらくさい！！　こうなったら[n]この那須乃と若林だけでも！",
-   "en": ""
+   "en": "What impudence!! Then I, a Nasuno, shall go, if[n]only with Wakabayashi!"
   },
   {
    "id": "000760",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よせって！[w][c:ff6a030100][c:ff69030103]……[p:20][c:ff6a030203]それ以上、[n]結奈を責めるようなこと言うと……[w][c:ff69030203]あたしが相手になるよ！[w][c:ff6a030100]……[p:20]……",
-   "en": ""
+   "en": "Knock it off![w][c:ff6a030100][c:ff69030103]...[p:20][c:ff6a030203]If you say one more thing to put this on Yuina...[w][c:ff69030203]you're gonna have to deal with me![w][c:ff6a030100]...[p:20]..."
   },
   {
    "id": "0007ed",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "美沙紀だって……[p:20]解ってんだろ？[p:20][n][c:ff69030103]それ以上……[p:20]言うなよ……",
-   "en": ""
+   "en": "You know it, too, Misaki...[p:20] don't you?[p:20][n][c:ff69030103]So don't...[p:20] don't say any more..."
   },
   {
    "id": "00085a",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050203]那須乃家も総力を挙げて[n]九条家をバックアップするよう、[w]お父様に進言してまいりますわ……失礼",
-   "en": ""
+   "en": "...[p:20][c:ff6a050203]I shall go[w]and advise my father that the Nasuno family must[n]throw its full weight behind the Kujou family...[w]Good day."
   },
   {
-   "id": "0008fc",
+   "id": "0008f0",
    "kind": "dlg",
    "speaker": "紫上",
-   "jp": "、[n]まだ、お疲れでしょう？[w]寮でゆっくり休まれた方が[n]よろしいのではないのですか？",
-   "en": ""
+   "jp": "[c:ff32030001000000][c:ff340300]、[n]まだ、お疲れでしょう？[w]寮でゆっくり休まれた方が[n]よろしいのではないのですか？",
+   "en": "[c:ff32030001000000][c:ff340300], you must still be tired.[w]Would it not be better for you to go back to the[n]dorm and get some rest?"
   },
   {
    "id": "0009b1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ありがとう……[n]でも私は、大丈夫ですから",
-   "en": ""
+   "en": "Thank you...[n]But I am all right, truly."
   },
   {
    "id": "0009fc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ありがとう……でも……[n]私はやることが山積みなんです",
-   "en": ""
+   "en": "Thank you... But...[n]I have a mountain of things to do."
   },
   {
    "id": "000a68",
@@ -180,14 +180,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お気遣いすいません……[n]でも私は、体を動かしていないと……",
-   "en": ""
+   "en": "I am sorry to make you worry...[n]But unless I keep moving, I..."
   },
   {
    "id": "000b42",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "心配していただいてすいません[n]でも私は、何かやっていないと……",
-   "en": ""
+   "en": "I am sorry to have worried you.[n]But unless I am doing something, I..."
   },
   {
    "id": "000bb8",
@@ -222,14 +222,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……[p:20][c:ff6a010200]大丈夫ですか？[n]今日はもうお休みになってください",
-   "en": ""
+   "en": "Um...[p:20] [c:ff6a010200]Are you all right?[n]Please, get some rest for today."
   },
   {
    "id": "000d3f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……[p:20][c:ff6a010200]大丈夫ですか？[n]今日はもうお休みになってください",
-   "en": ""
+   "en": "Um...[p:20] [c:ff6a010200]Are you all right?[n]Please, get some rest for today."
   },
   {
    "id": "000db8",
@@ -250,55 +250,55 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]大丈夫ですか？",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Are you all right?"
   },
   {
    "id": "000e67",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]大丈夫ですか？",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Are you all right?"
   },
   {
    "id": "000eaf",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……[p:20][c:ff6a010200]大丈夫ですか？[n]今日はもうお休みになってください",
-   "en": ""
+   "en": "Um...[p:20] [c:ff6a010200]Are you all right?[n]Please, get some rest for today."
   },
   {
    "id": "000ef9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "結奈、コイツにそれが出来てれば、[n]こんなところにいないよ……[w]あたしらだって……",
-   "en": ""
+   "en": "Yuina, if he could do that, he wouldn't be here in[n]the first place...[w]And neither would we..."
   },
   {
    "id": "000f5c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうでしたね……",
-   "en": ""
+   "en": "You are right, of course..."
   },
   {
    "id": "000f78",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私は、執行部の残務がありますので、[n]これで失礼します",
-   "en": ""
+   "en": "I still have Committee work to finish, so if you will[n]excuse me."
   },
   {
    "id": "000fdd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あっ、待って！　あたしも手伝うって！",
-   "en": ""
+   "en": "Hey, wait up! I told you, I'm helping, too!"
   },
   {
    "id": "001079",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "00118f",
@@ -314,105 +314,105 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "そして、[p:60]九条総代は[p:30]常に光輝き[p:80][n]　全校生徒の天として、",
-   "en": ""
+   "en": "And[p:60] President Kujou[p:30] was ever radiant,[p:80][n]like the heavens above every student here."
   },
   {
    "id": "0011fa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　また、[p:40]絶え間ない精進は[p:45]月として[n]　我が校を照らし、[p:55]支えていました",
-   "en": ""
+   "en": " And[p:40] in his ceaseless devotion[p:45] he was as the moon,[n]       shining upon our school[p:55] and sustaining it."
   },
   {
    "id": "00125b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　その中で、[p:55]使命を全うすることにより[p:55][n]　最高の責務を…………』",
-   "en": ""
+   "en": "           Amid all this,[p:55] in fulfilling his mission,[p:55][n]          he took upon himself the highest of......'"
   },
   {
    "id": "0012ee",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "郷を代表するお歴々……[p:55][n]鎮守人の先輩方……",
-   "en": ""
+   "en": "The dignitaries of the village...[p:55][n]Our elders among the shizumori..."
   },
   {
    "id": "001361",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そして、[p:50]執行部員たちで行われた[p:60][n]追悼式第二幕……",
-   "en": ""
+   "en": "And[p:50] the members of the Committee. Together[p:60][n]we held the second part of the memorial..."
   },
   {
    "id": "0013ac",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "泣き崩れる部員もいる中、[p:70][n]私は[p:35]お[r:ざ]座なりな[r:ちょう]弔[r:じ]辞を読むことで、",
-   "en": ""
+   "en": "While some of our members broke down in tears,[p:70][n]I[p:35] read out an empty eulogy."
   },
   {
    "id": "001417",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "参事としての責任を[p:60][n]果たそうとだけしていました",
-   "en": ""
+   "en": "All I was trying to do[p:60][n]was discharge my duty as Councilor."
   },
   {
    "id": "00148e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "口先だけの[r:セリ]言[r:フ]葉を述べることが、[p:60][n]いったい、[p:30]何になるのでしょうか？",
-   "en": ""
+   "en": "To recite words that come only from the lips...[p:60][n]What good[p:30] could that possibly do?"
   },
   {
    "id": "00153d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "誰かの満足感を充足させるだけで、[p:70][n]何の意味があるのでしょうか…？",
-   "en": ""
+   "en": "If it does no more than leave somebody satisfied,[p:70][n]what meaning can it have...?"
   },
   {
    "id": "001594",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "特に……[p:90][n]あの方の命を奪ってまで、",
-   "en": ""
+   "en": "And above all...[p:90][n]for the one who had to protect the peace,"
   },
   {
    "id": "0015cd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安寧を護らねばならなかった彼にとって[p:85][n]何の慰めになるのでしょう……",
-   "en": ""
+   "en": "even if it meant taking that man's life,[p:85][n]what comfort could it be...?"
   },
   {
    "id": "00172c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "『顧みますれば……[p:50][n]　総代が健在であった日々が",
-   "en": ""
+   "en": "'When I look back...[p:50][n]the days when our President was with us"
   },
   {
    "id": "0017b7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　　昨日のことのように……』",
-   "en": ""
+   "en": "       seem as though they were only yesterday...'"
   },
   {
    "id": "0018a7",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "悲嘆にくれる間もなく、天照の連中には[n]謹慎の沙汰が下りようとしている[w]２日後の追悼式は、[n]その決定打にもなるのだろう……[w]執行部がなくなっちゃうんだったら、[n]あたしらも行き場がないしな～[w][c:ff3203000b000000][c:ff340300]、どうしたらいい？",
-   "en": ""
+   "en": "There's not even time to grieve. The Tenshou guys[n]are about to be officially confined to quarters.[w]And the memorial in two days will probably settle it[n]for good...[w]If the Committee goes poof, then, like, we've got[n]nowhere to go either...[w][c:ff3203000b000000][c:ff340300], what are we supposed to do?"
   },
   {
    "id": "001a15",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "法眼という謎の人物の追跡に失敗し、[n]天照執行部の張った転位陣で、[w]まさに這々の体で“逃げ帰ってきた”[n]我らＢＩＴ室退魔班メンバーは、[w]状況を考慮され、天照館高校に[n]留め置かれている[w]命を張り、私たちを脱出させた[n]九条　綾人[r:ロ]失[r:スト]踪の現実は、[w]日を追うごとに、この郷に[n]我々でさえ、かつて感じたことのない[w]重苦しい空気を充満させていく……",
-   "en": ""
+   "en": "We of the BIT Room's exorcism squad failed in our[n]pursuit of the mysterious man called Hougen.[w]Through the transfer circle that the Tenshou[n]Committee had set up,[w]we \"turned tail and ran,\" with barely our lives.[w]In view of the situation, we are being kept at[n]Tenshoukan High School.[w]Ayahito Kujou staked his life to let us escape. The[n]reality of his loss[w]fills this village, more with each passing day, with a[n]heavy air such as even we have never felt before..."
   }
  ]
 }

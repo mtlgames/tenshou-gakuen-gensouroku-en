@@ -6,7 +6,7 @@
    "id": "000047",
    "kind": "place",
    "jp": "研究室",
-   "en": ""
+   "en": "Laboratory"
   },
   {
    "id": "00007c",
@@ -20,90 +20,90 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "よくぞ、戻って参られたな",
-   "en": ""
+   "en": "You have done well to return to us."
   },
   {
    "id": "0000c8",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "黄泉國への入り口で[n]あの小僧に逃げられてしまったがな",
-   "en": ""
+   "en": "Though that whelp slipped away from me at the[n]very gates of Yomi."
   },
   {
    "id": "000129",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ははははっ、[p:20]鬼王殿の慌てる姿[n]私も見とうございましたな",
-   "en": ""
+   "en": "Hahahaha![p:20] I, too, should have liked to see you[n]flustered, Demon King-dono."
   },
   {
    "id": "00017d",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "同胞のガキに、自分ごと[n]俺を撃ち抜かせたどころか[w]身体と魂が切り離される瞬間[p:20][n]あの九条は、自らの魂を抜き[w]この俺を黄泉へ鎮めようとしおった[w]この鬼王をだぞ！[p:20][n]まったくデタラメな男だった",
-   "en": ""
+   "en": "He had one of his own brats shoot clean through[n]the both of us.[w]And that was not all. In the instant when body and[n]soul are cut apart,[p:20] that Kujou drew out his own soul[w]and dared to try to quell me, down in Yomi.[w]Me, the Demon King![p:20][n]The man was utterly preposterous."
   },
   {
    "id": "000254",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "さすが、我が愛弟子・綾人、[p:20][n]神子と呼ばれた男ですなあ[w]まあ、心配はいりますまい[w]あやつめの魂、迷っております故、[p:20][n]容易に甦生はいたしますまい",
-   "en": ""
+   "en": "That is my beloved pupil Ayahito for you.[p:20][n]They did not call him a Divine Child for nothing.[w]Still, there is no cause for concern.[w]His soul has lost its way.[p:20] He will not easily return to[n]life."
   },
   {
    "id": "0002ef",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ときに、この肉体は？",
-   "en": ""
+   "en": "And what of this body?"
   },
   {
    "id": "00030c",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "身体など、学院長殿が[n]いくらでも用意してくださる",
-   "en": ""
+   "en": "As for bodies, Headmaster-dono will provide as[n]many as you please."
   },
   {
    "id": "00035c",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "そうであったか……[n]あやつの、あやかしの術なのか",
-   "en": ""
+   "en": "So that is how it was... Some uncanny art of his,[n]then?"
   },
   {
    "id": "0003a0",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "それよりも気になるのは[n]綾人が遺したその生徒……[w]法眼さんを貫くとは[n]なかなかの験力を身に着けていますな",
-   "en": ""
+   "en": "What troubles me more is that student, the one[n]Ayahito left behind...[w]To have pierced you, Hougen-san, he must have[n]acquired no small measure of gen power."
   },
   {
    "id": "000421",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ただの験力の暴発に過ぎんだろ？",
-   "en": ""
+   "en": "Merely a burst of gen power run wild, was it not?"
   },
   {
    "id": "00046c",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ならば、よいのですが……",
-   "en": ""
+   "en": "If that is all it was, well and good..."
   },
   {
    "id": "000495",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "（榊原　拓実以外に、存在するのか）[w][c:ff690f0103]（卦の示すより、天も早く[n]　動いているのかもしれんな）",
-   "en": ""
+   "en": "(Could there be another, besides Takumi[n]Sakakibara?)[w][c:ff690f0103](Heaven, too, may be moving sooner than the[n]divination shows.)"
   },
   {
    "id": "00067c",
    "kind": "dlg",
    "jp": "　　　　第八話　陽はまた昇る[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                  Episode 8: The Sun Also Rises[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   }
  ]
 }

@@ -6,70 +6,70 @@
    "id": "00005b",
    "kind": "place",
    "jp": "興和苑",
-   "en": ""
+   "en": "Kouwaen Garden"
   },
   {
    "id": "00008a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ほっほっほっほ……[p:20][n]ほら～、遅いぞ～、[c:ff340100]～！！",
-   "en": ""
+   "en": "Huff, huff, huff, huff...[p:20][n]C'mooon, you're so slooow, [c:ff340100]!!"
   },
   {
    "id": "0000ca",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっと！！[p:20][n]アンタ、まさか、もうバテたの？",
-   "en": ""
+   "en": "Hey, c'mon!![p:20][n]Don't tell me you're pooped already!"
   },
   {
    "id": "00014d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふ～ん……[p:20][n]そんじゃ、容赦しないからね",
-   "en": ""
+   "en": "Hmmm...[p:20][n]Then no more going easy on you."
   },
   {
    "id": "000189",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よ～し……[p:20][n]そんじゃ、ペース上げるか！",
-   "en": ""
+   "en": "Okaaay...[p:20][n]Then let's pick up the pace!"
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "また甘える！[p:20][n][c:ff69030103]泣き言は、受け付けないからね！",
-   "en": ""
+   "en": "There you go again, being a baby![p:20][n][c:ff69030103]No whining allowed!"
   },
   {
    "id": "00020c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "甘えたって、泣き言は[n]受け付けないからね！",
-   "en": ""
+   "en": "Act like a baby all you want, I'm still not listening[n]to you whine!"
   },
   {
    "id": "000248",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしの心配はいらないって！",
-   "en": ""
+   "en": "Don't you worry about me!"
   },
   {
    "id": "000270",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あのね、自分の心配をしなさいよ！",
-   "en": ""
+   "en": "Look, worry about yourself, will ya!"
   },
   {
    "id": "0002c2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おお？！　さすがだね[n]まだ余裕あんじゃんか！！",
-   "en": ""
+   "en": "Ooh!? That's my boy![n]You still got gas left in the tank!!"
   },
   {
    "id": "000322",
@@ -77,49 +77,49 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "おお！？　嬉しいねえ",
-   "en": ""
+   "en": "Ooh!? Aren't you sweet."
   },
   {
    "id": "000347",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もっと、行っちゃう？",
-   "en": ""
+   "en": "Wanna go even harder?"
   },
   {
    "id": "00038d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おおっ！！　それそれ！[n]燃えてるね～！！",
-   "en": ""
+   "en": "Ooh!! That's it, that's it![n]You're on fiiire!!"
   },
   {
    "id": "0003e7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おおっ！！　そのガッツ！[n]パワーに溢れてるじゃん！！",
-   "en": ""
+   "en": "Ooh!! Now that's guts![n]You're bursting with power!!"
   },
   {
    "id": "000442",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっと、ホントにバテてたの！？[p:20][n][c:ff69030103]情けないぞ、[c:ff32030003000000][c:ff340300]！！！",
-   "en": ""
+   "en": "Wait, you really WERE pooped!?[p:20][n][c:ff69030103]That's just sad, [c:ff32030003000000][c:ff340300]!!!"
   },
   {
    "id": "0004b2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "マジで？　ホントにバテてたの！？[p:20][n]修行が足りんぞ、[c:ff32030003000000][c:ff340300]！！！",
-   "en": ""
+   "en": "For real? You really WERE pooped!?[p:20][n]You need more training, [c:ff32030003000000][c:ff340300]!!!"
   },
   {
    "id": "00050c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふ～ん……[p:20][n]それなら、エンリョしないよ！",
-   "en": ""
+   "en": "Hmmm...[p:20][n]In that case, I won't hold back!"
   },
   {
    "id": "00054a",
@@ -127,21 +127,21 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ふ～ん……[p:20]嬉しいねぇ",
-   "en": ""
+   "en": "Hmmm...[p:20] That's what I like to hear."
   },
   {
    "id": "000573",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "レベル上げちゃうよ！",
-   "en": ""
+   "en": "I'm taking it up a level!"
   },
   {
    "id": "0005ae",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "泣きたいのは、こっちだよ！？[p:20][n][c:ff69030103]情けないぞ、[c:ff32030003000000][c:ff340300]！！！",
-   "en": ""
+   "en": "I'm the one who should be crying here![p:20][n][c:ff69030103]That's just sad, [c:ff32030003000000][c:ff340300]!!!"
   },
   {
    "id": "000625",
@@ -149,55 +149,55 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "悲惨だね～、お母さんは悲しいぞ！？",
-   "en": ""
+   "en": "What a disaster! Your mama is SO disappointed!"
   },
   {
    "id": "000658",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "頑張ってくれ、[c:ff32030003000000][c:ff340300]！！！",
-   "en": ""
+   "en": "Hang in there, [c:ff32030003000000][c:ff340300]!!!"
   },
   {
    "id": "00067f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっと！　話す余裕もないわけ？",
-   "en": ""
+   "en": "Hey! Are you too wiped to even talk?"
   },
   {
    "id": "0006c3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そういえば……[w]あたしら、いつまで模範稽古[n]なんだろう……[w][c:ff69030103]天魔を討魔する……[p:20]鎮守人か[w][c:ff69030203]我々の先輩方は、[n]一体どんな生活してんだろうね",
-   "en": ""
+   "en": "Come to think of it...[w]I wonder how long we're gonna be stuck with[n]practice drills...[w][c:ff69030103]Quelling tenma...[p:20] Shizumori, huh?[w][c:ff69030203]What kinda lives d'you think those seniors of ours[n]lead, anyway?"
   },
   {
    "id": "000760",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ま、いいか……あんまり深く考えると[n]頭、痛くなっちゃうからね",
-   "en": ""
+   "en": "Eh, whatever... If I think about it too hard, my[n]head's gonna hurt."
   },
   {
    "id": "0007ba",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁ！[p:40]　気合い入れていくよ～！！",
-   "en": ""
+   "en": "All right![p:40] Get fired up and let's gooo!!"
   },
   {
    "id": "000871",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっと、[c:ff32030003000000][c:ff340300]！[n]そこはさっき行ったでしょ？",
-   "en": ""
+   "en": "C'mon, [c:ff32030003000000][c:ff340300]![n]We just went there, remember?"
   },
   {
    "id": "000928",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "00094b",
@@ -205,7 +205,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ほっほっほ……",
-   "en": ""
+   "en": "Huff, huff, huff..."
   },
   {
    "id": "00096c",
@@ -213,14 +213,14 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "おわっ！？",
-   "en": ""
+   "en": "Whoa!?"
   },
   {
    "id": "00097f",
    "kind": "dlg",
    "speaker": "？",
    "jp": "い、[p:20]痛～……[c:ff78ffff780080][n]なんなんですの！！",
-   "en": ""
+   "en": "O-[p:20]owww...[c:ff78ffff780080][n]What is the meaning of this!!"
   },
   {
    "id": "0009b3",
@@ -228,62 +228,62 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ごっ、ごめんなさい！！",
-   "en": ""
+   "en": "S-sorry!!"
   },
   {
    "id": "0009da",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、あれ？　[p:20]あなた、確か壱組の……",
-   "en": ""
+   "en": "H-huh?[p:20] Hey, aren't you from Class One...?"
   },
   {
    "id": "000a5c",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ああ、“落”伍組のお猿……[p:20][n]某だったかしら[w][c:ff69050103]いずれにしても[n]わたくしに対するこの所行[w][c:ff78ffff780080][c:ff69050203]礼節をわきまえないあたりは、[n]俗人らしい立ち振る舞いですこと",
-   "en": ""
+   "en": "Ah, the monkey from \"fifth-rate\" Class Five...[p:20][n]Something-or-other, was it?[w][c:ff69050103]Be that as it may, such conduct toward my person...[w][c:ff78ffff780080][c:ff69050203]and such ignorance of the proprieties. How[n]perfectly befitting a commoner."
   },
   {
    "id": "000b11",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なっ！？[p:20][n]お前、何時代の何様のつもり！！",
-   "en": ""
+   "en": "Wha--!?[p:20] What century are you from, and who do[n]you think you are!!"
   },
   {
    "id": "000b4b",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "“俗”の方が、わたくしに[n]軽々しく話しかけないでくださいな！",
-   "en": ""
+   "en": "I will thank you \"commoners\" not to address me so[n]casually!"
   },
   {
    "id": "000bcc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "か～！　なっ、何よ、あいつ！[w]良家の娘だかなんだか知らないけど[p:20][n][c:ff69030103]なんって、感じ悪いヤツなんだ！",
-   "en": ""
+   "en": "Grrr! Wh-what is WITH her!?[w]I don't care if she's from some fancy family or[n]whatever,[p:20] [c:ff69030103]she's just plain nasty!"
   },
   {
    "id": "000ce0",
    "kind": "place",
    "jp": "小道",
-   "en": ""
+   "en": "Path"
   },
   {
    "id": "000d05",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ほっほっほ……[p:20]はぁぁぁぁ……",
-   "en": ""
+   "en": "Huff, huff, huff...[p:20] Haaaaah..."
   },
   {
    "id": "000d31",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よーし！　ランニング終了～！[n]そろそろ上がるか～！",
-   "en": ""
+   "en": "Okaaay! Run complete![n]Let's call it a day!"
   },
   {
    "id": "000d6c",
@@ -291,50 +291,50 @@
    "speaker": "？",
    "joined": "after",
    "jp": "ん？　",
-   "en": ""
+   "en": "Hm?"
   },
   {
-   "id": "000d96",
+   "id": "000d8a",
    "kind": "dlg",
    "speaker": "？(九条)",
    "joined": "before",
-   "jp": "と伽月じゃないか",
-   "en": ""
+   "jp": "[c:ff32030002000000][c:ff340300]と伽月じゃないか",
+   "en": "Well, if it isn't [c:ff32030002000000][c:ff340300] and Kazuki."
   },
   {
    "id": "000de7",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ほう……[p:20]なるほど、なるほど……",
-   "en": ""
+   "en": "Oho...[p:20] I see, I see..."
   },
   {
    "id": "000e12",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なに？[p:20][n]なにひとりで納得してんの？[w]それより、総代こそ[n]こんなところで何してんの？",
-   "en": ""
+   "en": "What?[p:20][n]What are you nodding to yourself about?[w]Anyway, what are YOU doing out here, President?"
   },
   {
    "id": "000e7b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺か？[w]俺はこれから神社で、次の作戦の[n][r:ぼく]卜[r:せん]占をしてもらいに行くところだ",
-   "en": ""
+   "en": "Me?[w]I'm on my way to the shrine, to have our next[n]operation divined."
   },
   {
    "id": "000eea",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "神社って……[p:20]七瀬神宮だよね？[n]卜占って……[p:20]なに？",
-   "en": ""
+   "en": "The shrine...[p:20] You mean Nanase Shrine?[n]And divi-whatsit...[p:20] What's that?"
   },
   {
    "id": "000f2b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ああ、占いのことさ[n]玉依さんは良く当たるのでな",
-   "en": ""
+   "en": "Oh, it means fortune-telling.[n]Tamayori-san is seldom wrong."
   },
   {
    "id": "000f62",
@@ -342,28 +342,28 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "玉依さんって……[p:20]あの巫女さんのこと？",
-   "en": ""
+   "en": "Tamayori-san...[p:20] You mean that shrine priestess?"
   },
   {
    "id": "000f9b",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "へぇ～、[p:20]あの人、占いなんかやるんだ[w]あたしら、全然知らなかったよ[n]な、",
-   "en": ""
+   "jp": "へぇ～、[p:20]あの人、占いなんかやるんだ[w]あたしら、全然知らなかったよ[n]な、[c:ff32030002000000][c:ff340300]",
+   "en": "Huuuh.[p:20] So she tells fortunes and stuff?[w]We had no clue.[n]Right, [c:ff32030002000000][c:ff340300]?"
   },
   {
    "id": "00100a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "おまえたちが知らないのも無理はない[w]鎮守人や長老衆、執行部の面々しか[n]知らされていない事実だからな",
-   "en": ""
+   "en": "It's no wonder you two didn't know.[w]Only the shizumori, the Elders and the members of[n]the Executive Committee are told."
   },
   {
    "id": "001085",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まったく……[p:20][n]あきれるくらい秘密主義だね、この郷は[w][c:ff69030103]待てよ……[p:20]ってことは……",
-   "en": ""
+   "en": "Jeez...[p:20][n]This village is so secretive, it's unreal.[w][c:ff69030103]Hang on...[p:20] So that means..."
   },
   {
    "id": "0010ee",
@@ -371,28 +371,28 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "あたしら、執行部だよね？",
-   "en": ""
+   "en": "We're on the Committee, right?"
   },
   {
    "id": "001117",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ひょっとして、同行ＯＫってこと？",
-   "en": ""
+   "en": "So does that mean we can come along?"
   },
   {
    "id": "001151",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ん？　[p:20]まぁ、そういうことになるな",
-   "en": ""
+   "en": "Hm?[p:20] Well, I suppose it does."
   },
   {
    "id": "001181",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "（[c:ff32030002000000][c:ff340300]、なんか邪魔する形に[n]　なってしまって……[p:20]スマンな）",
-   "en": ""
+   "en": "([c:ff32030002000000][c:ff340300], I seem to have gotten in your[n]way...[p:20] Sorry about that.)"
   },
   {
    "id": "0011d0",
@@ -400,14 +400,14 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "なにゴチャゴチャやってんの？",
-   "en": ""
+   "en": "What are you two mumbling about?"
   },
   {
    "id": "001202",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁ、さっさと歩く！！",
-   "en": ""
+   "en": "C'mon, get those legs moving!!"
   }
  ]
 }

@@ -6,90 +6,90 @@
    "id": "0000a0",
    "kind": "place",
    "jp": "東京・六本木",
-   "en": ""
+   "en": "Roppongi, Tokyo"
   },
   {
    "id": "0000e3",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まったく、[p:20]せっかくオレっちが[n]帰ってきたってのに[w]やけに[r:かん]閑[r:さん]散として寂しいね～[w]まあ、[p:20]街に染みついた[n]ホコリと排ガスの匂いは健在だけど",
-   "en": ""
+   "en": "Man,[p:20] here I am, making my big comeback,[w]and the place is dead, baby. So lonely...[w]Well,[p:20] at least the smell of dust and exhaust soaked[n]into this town is alive and kicking."
   },
   {
    "id": "000197",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おー、[p:20]六本木やな～[w]ホンマ、[p:20]息吸い込んだ時、ノドに[n]まとわりつく異物感がたまらんわ",
-   "en": ""
+   "en": "Ooh,[p:20] it's Roppongi![w]Man,[p:20] ya breathe in, and that gunk stickin' to your[n]throat... Ya just can't beat it."
   },
   {
    "id": "00020a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もー、キミらの感覚には[n]ついていけんわー",
-   "en": ""
+   "en": "Jeez, I just don't get what goes on in your heads!"
   },
   {
    "id": "00024c",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "カヅたんの、[n]そういうカントリーガールなトコ、[w]嫌いじゃないぜ",
-   "en": ""
+   "en": "That country girl side of you, Kazu-tan...[w]I kinda dig it, baby."
   },
   {
    "id": "00029e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "またイナカ者扱いする～",
-   "en": ""
+   "en": "There you go, calling me a hick again!"
   },
   {
    "id": "0002cf",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "しっ！　[p:20]早速パーティが[n]おっ始まりそうだぜ！",
-   "en": ""
+   "en": "Shh![p:20] Looks like the party's about to start already,[n]baby!"
   },
   {
    "id": "000319",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "来ましたね……[p:20]邪気、十体前後！[w]ここでは人目につきます[n]路地裏に追い込みましょう！",
-   "en": ""
+   "en": "Here they come...[p:20] Evil auras! About ten of them![w]We would be seen here. Let us drive them into the[n]back alleys!"
   },
   {
    "id": "000388",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おー、[p:20]六本木やな～[w]ホンマ、[p:20]息吸い込んだ時、ノドに[n][c:ff58020440][c:ff78ffff780080]まとわりつく異物感がたまらんわ",
-   "en": ""
+   "en": "Ooh,[p:20] it's Roppongi![w]Man,[p:20] ya breathe in, and [c:ff58020440][c:ff78ffff780080]that gunk stickin' to your[n]throat... Ya just can't beat it."
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "この気配……[p:20]来ましたね……[p:20][n][c:ff69010103]邪気、十体前後！",
-   "en": ""
+   "en": "This presence...[p:20] They are here...[p:20] [c:ff69010103]Evil auras! About[n]ten of them!"
   },
   {
    "id": "000458",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ここでは人目につきます[n]路地裏に追い込みましょう！",
-   "en": ""
+   "en": "We would be seen here. Let us drive them into the[n]back alleys!"
   },
   {
    "id": "0005af",
    "kind": "place",
    "jp": "路地裏",
-   "en": ""
+   "en": "Back Alley"
   },
   {
    "id": "0005df",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "コラァ、起きんかい！[n]この夜叉モドキがぁ！[w]学院長にたぶらかされたんか？[n]おー！",
-   "en": ""
+   "en": "Hey, wake up, ya phony yaksha![w]Did the Headmaster sweet-talk ya into this? Huh!?"
   },
   {
    "id": "00065c",
@@ -97,194 +97,194 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "こらこら、無理したらイカン",
-   "en": ""
+   "en": "Now, now, lad, don't be forcing it."
   },
   {
    "id": "00067e",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "気合いを入れ……[p:20]フンッ！",
-   "en": ""
+   "en": "A bit of fighting spirit, and...[p:20] HNGH!"
   },
   {
    "id": "0006aa",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "悪いが頭巾をはがさせてもらうぞ",
-   "en": ""
+   "en": "Sorry, but I'll be having that hood off ye."
   },
   {
    "id": "000719",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんた、確か……[p:20]橘やったな？",
-   "en": ""
+   "en": "Hang on, you're...[p:20] Tachibana, ain't ya?"
   },
   {
    "id": "000752",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "コ……[p:20]コウくん……？",
-   "en": ""
+   "en": "K...[p:20] Kou-kun...?"
   },
   {
    "id": "000773",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "大丈夫や、ワイらは味方や！[n]一体どないしたんや！",
-   "en": ""
+   "en": "It's okay, we're on your side! What in the world[n]happened to ya!?"
   },
   {
    "id": "0007b7",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "！！　[p:20]呉先生と飛河君が！[w]飛河君、腕にひどいケガして、[n]それで……",
-   "en": ""
+   "en": "!![p:20] It's Kure-sensei and Hikawa-kun![w]Hikawa-kun's arm is hurt really badly, and then..."
   },
   {
    "id": "000805",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "落ち着け！",
-   "en": ""
+   "en": "Calm down!"
   },
   {
    "id": "000823",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "薬、かがされて…[n]着物を着た不気味な女……",
-   "en": ""
+   "en": "They made me breathe in some drug... A creepy[n]woman in a kimono..."
   },
   {
    "id": "000856",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "イズナか！",
-   "en": ""
+   "en": "Izuna!"
   },
   {
    "id": "000869",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "飛河君がやられて……[n]呉先生が捕まってしまった……[w]私、隠れてたんだけど見つかって……",
-   "en": ""
+   "en": "She beat Hikawa-kun... and Kure-sensei got[n]caught...[w]I was hiding, but they found me..."
   },
   {
    "id": "0008d8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "んなろ、くそキモノ女ぁ！[w]待ってろや！[n]帯解いてグルグル回したる！！",
-   "en": ""
+   "en": "Why, that rotten kimono hag![w]You just wait! I'm gonna yank off that sash and[n]spin ya like a top!!"
   },
   {
    "id": "00093a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "御神君、待って！[n]いけない、一人じゃ……",
-   "en": ""
+   "en": "Mikami-kun, wait! You must not go alone..."
   },
   {
    "id": "000992",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "あー、えっと……",
-   "en": ""
+   "en": "Err, well now..."
   },
   {
    "id": "0009cf",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あ～、糸の切れたバカが飛んでいく～[n]しょうがないなー",
-   "en": ""
+   "en": "Ohhh, there goes our idiot, like a kite with its string[n]cut! He's, like, totally hopeless."
   },
   {
    "id": "000a24",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "急ぎましょう！",
-   "en": ""
+   "en": "Let us hurry!"
   },
   {
    "id": "000b69",
    "kind": "place",
    "jp": "東京・月詠学院",
-   "en": ""
+   "en": "Tsukuyomi Academy"
   },
   {
    "id": "000b9a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "うおぉおおおお！[n]待っとれよぉ～、飛河！！[w]ワイが助けたるからな！",
-   "en": ""
+   "en": "RAAAAAAAGH! Hang in there, Hikawaaa!![w]I'm comin' to save ya!"
   },
   {
    "id": "000c4e",
    "kind": "place",
    "jp": "エントランス",
-   "en": ""
+   "en": "Entrance"
   },
   {
    "id": "000c7d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "学院内におるのは確実や[n]しかし、どこ探したらいいんやろ？[w][c:ff6a0a0100]……",
-   "en": ""
+   "en": "He's gotta be somewhere in the Academy. But where[n]the heck do I look?[w][c:ff6a0a0100]..."
   },
   {
    "id": "000cd3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ヤメや！　悩むのは性分やない、[n]片っ端から行ったらぁ！！",
-   "en": ""
+   "en": "Forget it! Frettin' ain't my style. I'll just hit every[n]room there is!!"
   },
   {
    "id": "000d22",
    "kind": "choice",
    "jp": "教室へ",
-   "en": ""
+   "en": "To the classroom"
   },
   {
    "id": "000d36",
    "kind": "choice",
    "jp": "廊下へ",
-   "en": ""
+   "en": "To the hallway"
   },
   {
    "id": "000d4a",
    "kind": "choice",
    "jp": "ＢＩＴルームへ",
-   "en": ""
+   "en": "To the BIT Room"
   },
   {
    "id": "000d68",
    "kind": "choice",
    "jp": "教室へ",
-   "en": ""
+   "en": "To the classroom"
   },
   {
    "id": "000d7c",
    "kind": "choice",
    "jp": "廊下へ",
-   "en": ""
+   "en": "To the hallway"
   },
   {
    "id": "000d90",
    "kind": "choice",
    "jp": "ＢＩＴルームへ",
-   "en": ""
+   "en": "To the BIT Room"
   },
   {
    "id": "000e16",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "000e68",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おお、懐かしなぁ！　ワイの教室やぁ！[w]そういや机の落書き、途中やったなぁ[n]続き、書いたろか……[w][c:ff6a0a0100][c:ff78ffff780080]……",
-   "en": ""
+   "en": "Ohhh, does this take me back! It's my classroom![w]Come to think of it, I never finished that doodle on[n]my desk. Maybe I oughta do the rest...[w][c:ff6a0a0100][c:ff78ffff780080]..."
   },
   {
    "id": "000eea",
@@ -292,161 +292,161 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "って、違うやろ、ワイ！",
-   "en": ""
+   "en": "Wait, what the heck am I doin'!"
   },
   {
    "id": "000f1c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "飛河～、どこやぁ！！",
-   "en": ""
+   "en": "Hikawaaa, where are ya!!"
   },
   {
    "id": "000f9d",
    "kind": "place",
    "jp": "エントランス",
-   "en": ""
+   "en": "Entrance"
   },
   {
    "id": "000fcc",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "飛河、どこや？[n]どこにおるんやー！？",
-   "en": ""
+   "en": "Hikawa, where are ya? Where'd ya gooo!?"
   },
   {
    "id": "00105c",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0010a0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "飛河！",
-   "en": ""
+   "en": "Hikawa!"
   },
   {
    "id": "0010b7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]……[p:20][c:ff6a0a0200]おらんか……[n]くそっ！　どこいったんや！！[w]それなら……",
-   "en": ""
+   "en": "...[p:20] ...[p:20] [c:ff6a0a0200]Not here... Dammit! Where'd he go!![w]In that case..."
   },
   {
    "id": "00110e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "次や次！！",
-   "en": ""
+   "en": "Next! On to the next one!!"
   },
   {
    "id": "001179",
    "kind": "place",
    "jp": "エントランス",
-   "en": ""
+   "en": "Entrance"
   },
   {
    "id": "0011a8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "飛河の奴、いったいどこにおるんや？",
-   "en": ""
+   "en": "Where the heck's that guy Hikawa got to?"
   },
   {
    "id": "001242",
    "kind": "place",
    "jp": "ＢＩＴルーム",
-   "en": ""
+   "en": "BIT Room"
   },
   {
    "id": "00128e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ここが一番、怪しいなぁ……[n]ワイらのミーティングルームやったし[w][c:ff6a0a0100]……[p:20][c:ff6a0a0200]しかし、誰もおらん[n]どないなっとんねん、月詠は？",
-   "en": ""
+   "en": "This is the fishiest place of all... It was our meetin'[n]room, after all.[w][c:ff6a0a0100]...[p:20][c:ff6a0a0200]But there ain't nobody here. What the heck's goin'[n]on with Tsukuyomi?"
   },
   {
    "id": "001382",
    "kind": "place",
    "jp": "エントランス",
-   "en": ""
+   "en": "Entrance"
   },
   {
    "id": "0013b1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "飛河……オノレ、どこにおるんや？",
-   "en": ""
+   "en": "Hikawa... Where are ya, ya lug?"
   },
   {
    "id": "0013f9",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そういやぁ、ワイ、[n]三年の教室に入るの初めてやな[c:ff78ffff780080][w][c:ff6a0a0100]……",
-   "en": ""
+   "en": "Come to think of it, I ain't never set foot in a[n]third-year classroom before.[c:ff78ffff780080][w][c:ff6a0a0100]..."
   },
   {
    "id": "00144e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "来年、ワイらみんなで[n]この教室で遊べるんやろか……",
-   "en": ""
+   "en": "Next year, will we all get to goof off together in this[n]classroom...?"
   },
   {
    "id": "00148c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや、絶対、遊んだる！[n]飛河やラギー、ヒメや凛となぁ！",
-   "en": ""
+   "en": "Nah, we WILL goof off, no matter what! Me and[n]Hikawa and Raggy, and Hime and Rin!"
   },
   {
    "id": "00153c",
    "kind": "place",
    "jp": "エントランス",
-   "en": ""
+   "en": "Entrance"
   },
   {
    "id": "001570",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]にしても飛河の奴、[n]ホンマ、どこにおんねん！？",
-   "en": ""
+   "en": "...[p:20][c:ff6a0a0200]Seriously, though, where the heck is that guy[n]Hikawa!?"
   },
   {
    "id": "0015cc",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん……どこにもおらん……",
-   "en": ""
+   "en": "No good... He ain't anywhere..."
   },
   {
    "id": "0015f4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "今、気ぃついたわ、ワイ……[n][c:ff3203000a000000][c:ff340300]達もおらんやんけ",
-   "en": ""
+   "en": "It just hit me... [c:ff3203000a000000][c:ff340300] and the others[n]ain't here, either."
   },
   {
    "id": "001638",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "どっかで置いてきてもうたんやな……[n]と、とにかく、はよ飛河を捜さんと！",
-   "en": ""
+   "en": "Musta left 'em behind someplace... A-anyway, I[n]gotta find Hikawa, and quick!"
   },
   {
    "id": "0016e5",
    "kind": "place",
    "jp": "エントランス",
-   "en": ""
+   "en": "Entrance"
   },
   {
    "id": "001714",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "次……どこ捜してみるか……",
-   "en": ""
+   "en": "Next... Where do I look next...?"
   },
   {
    "id": "001767",
@@ -454,138 +454,138 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "やっぱ、ここやろな[n]呉はんが何か残しとるはずや[w]こういうときこそ、落ち着かな！",
-   "en": ""
+   "en": "It's gotta be here. Kure-han musta left somethin'[n]behind.[w]Times like this, ya gotta keep a cool head!"
   },
   {
    "id": "0017bc",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まずは電気をつけて、と……",
-   "en": ""
+   "en": "First, I turn on the lights, and..."
   },
   {
    "id": "001855",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "よっしゃ！　ここを徹底的に[n]あらったるで！",
-   "en": ""
+   "en": "All riiight! I'm gonna turn this place inside out!"
   },
   {
    "id": "001906",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "確か、これやったな[n]呉はんの使っとったマシン……",
-   "en": ""
+   "en": "Pretty sure this was it. The machine Kure-han[n]always used..."
   },
   {
    "id": "001944",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "スイッチを入れまして……と……[n]お、何か表示されよったで……[w]月詠学院の……[p:20]青焼き[c:ff6a0a0100]……[p:20]……",
-   "en": ""
+   "en": "Now we flip the switch... and... ooh, there's[n]somethin' on the screen...[w]Tsukuyomi Academy...[p:20] blueprints[c:ff6a0a0100]...[p:20] ..."
   },
   {
    "id": "0019c2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何やこの学院、地下室があるんか！",
-   "en": ""
+   "en": "Whaddya know, this Academy's got a basement!"
   },
   {
    "id": "0019ee",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "地下室かぁ……[w]めっちゃ怪しいニオイがするで！[w]よっしゃ、鬼が出るか、蛇が出るか？[n]行ったろうやないか！",
-   "en": ""
+   "en": "A basement, huh...[w]Now that smells real fishy![w]All right! Ogre or serpent, I don't care what comes[n]out! I'm goin' in!"
   },
   {
    "id": "001ac3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "真っ暗やな……[n]しかし、かなり強い霊気が残っとるで[w]こりゃ、本格的に怪しいで……",
-   "en": ""
+   "en": "It's pitch black... But there's some pretty strong[n]spirit energy left in here.[w]Now this is seriously fishy..."
   },
   {
    "id": "001b7b",
    "kind": "place",
    "jp": "研究室",
-   "en": ""
+   "en": "Laboratory"
   },
   {
    "id": "001ba9",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]けったいなとこやなぁ[n]霊気はあるが、もぬけの殻か……[p:20]あれ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a0a0200]Ain't this a weird place. There's spirit energy, but[n]nobody's home...[p:20] Huh?"
   },
   {
    "id": "001bfb",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "！　血！！　まさか……[n]飛河……梨華ちゃん？……",
-   "en": ""
+   "en": "!! Blood!! Don't tell me... Hikawa... Rika-chan...?"
   },
   {
    "id": "001c4a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんたらが残した痕跡、[w]ようやくみつけたでぇ！[n]待っとけよ、もう少しの辛抱や！",
-   "en": ""
+   "en": "I finally found the trail ya left behind![w]Hang in there, ya hear? Just a little longer!"
   },
   {
    "id": "001d74",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "001d97",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ひ、飛河！",
-   "en": ""
+   "en": "H-Hikawa!"
   },
   {
    "id": "001dc7",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "コウ……[p:20]久しぶりだな",
-   "en": ""
+   "en": "Kou...[p:20] It's been a while."
   },
   {
    "id": "001df9",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "この先におるんやな？[n][r:タ]ワ[r:ー]イ[r:ゲ]ら[r:ッ]の[r:ト]獲物は……",
-   "en": ""
+   "en": "They're up ahead, huh? Our targets..."
   },
   {
    "id": "001e4b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんや一人で……[n]ホンマ、水くさいで！",
-   "en": ""
+   "en": "All by your lonesome... Man, that's a cold way to[n]treat a pal!"
   },
   {
    "id": "001e7a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ほっといてくれ[n]これは……[p:20]これこそ僕の闘いだ",
-   "en": ""
+   "en": "Leave me alone. This...[p:20] This is my fight."
   },
   {
    "id": "001ebe",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そう言うなって！　ワイも久々に[n]腸が煮えくりかえってんのや",
-   "en": ""
+   "en": "Don't be like that! It's been ages since I was this[n]boilin' mad myself."
   },
   {
    "id": "001f04",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "それにや、こういう[r:シー]場[r:ン]面って、[n]萌え萌えやん？",
-   "en": ""
+   "en": "'Sides, a scene like this? Don't it just make your[n]heart go pitter-pat?"
   },
   {
    "id": "001f5d",
@@ -599,48 +599,48 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "勝手にしろ",
-   "en": ""
+   "en": "Do as you like."
   },
   {
    "id": "002039",
    "kind": "place",
    "jp": "屋上",
-   "en": ""
+   "en": "Rooftop"
   },
   {
    "id": "002067",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "待ちや、キモノ女！[n]センセを置いていけや！！",
-   "en": ""
+   "en": "Hold it, kimono lady! Hand over our teacher!!"
   },
   {
    "id": "00209f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おっと、学院長様もご一緒かい！",
-   "en": ""
+   "en": "Whoa, and if it ain't Headmaster-sama in person!"
   },
   {
    "id": "0020e7",
    "kind": "dlg",
    "speaker": "森",
    "jp": "任務はどうした、ペンタファング？[n]天照はつぶしたのか？",
-   "en": ""
+   "en": "What of your mission, Penta Fang? Have you[n]crushed Tenshou?"
   },
   {
    "id": "00214e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]ふん、どこまで欲深い……",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]Hmph. Is there no end to your greed...?"
   },
   {
    "id": "0021a1",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "せっかく、お目こぼししてやったのに…[n]クドいボーヤは嫌いだね！",
-   "en": ""
+   "en": "And here I went to the trouble of letting you go... I[n]don't care for persistent little boys!"
   },
   {
    "id": "0021e8",
@@ -648,7 +648,7 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "いいトシして好き嫌いはアカンで！[w]今、食べさせたる！",
-   "en": ""
+   "en": "Bein' picky at your age ain't healthy, lady![w]Here, lemme feed ya a mouthful!"
   },
   {
    "id": "00222f",
@@ -656,21 +656,21 @@
    "speaker": "御神",
    "joined": "before",
    "jp": "かかってこいや！！",
-   "en": ""
+   "en": "Come and get it!!"
   },
   {
    "id": "002269",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "そうかい、それは面白い……[n]おいでよ",
-   "en": ""
+   "en": "Is that so? How amusing... Come on, then."
   },
   {
    "id": "00229e",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "……[c:ff6a110200][r:あ]学[r:ん]院[r:た]長は早く脱出しな",
-   "en": ""
+   "en": "...[c:ff6a110200]Get yourself out of here, Headmaster."
   },
   {
    "id": "0022dd",
@@ -684,42 +684,42 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "う……[p:20]ううっ、くくくくっ……[n]こんなところで……[p:20]こどもらに……",
-   "en": ""
+   "en": "Ugh...[p:20] Ghh, heh heh heh heh... In a place like this...[p:20][n]by mere children..."
   },
   {
    "id": "0024c1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "教えて、[p:20]風間師範はどこへ？",
-   "en": ""
+   "en": "Tell me,[p:20] where has Master Kazama gone?"
   },
   {
    "id": "0024fc",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "知らないね……[p:20]知っていても……[n]あの方の……[p:20]ことは……[w][c:ff69110103]しゃべるワケ……[p:20]ないでしょ……[w]わたし……の魂は、[n]解き放たれたがっている[w]……[p:20]大地の縛……から",
-   "en": ""
+   "en": "I don't know...[p:20] And even if I did...[p:20] anything about[n]that gentleman...[w][c:ff69110103]do you really think...[p:20] I'd tell you...?[w]My... soul is longing to be set free...[w][p:20]from the bonds... of the earth..."
   },
   {
    "id": "0025b6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなた……[p:20]転生ならば、なぜその力を[n]天のために使わなかったのですか！？",
-   "en": ""
+   "en": "If you...[p:20] have been reincarnated, then why did you[n]not use that power for the sake of heaven!?"
   },
   {
    "id": "00260e",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "アンタには……[p:20]アンタには解らない[n]真の転生が、[p:20]持つ苦しみなど……[w][r:かご]篭[r:め]目は……[p:20]それを解放……",
-   "en": ""
+   "en": "You'd...[p:20] you'd never understand. The suffering[p:20] a[n]true reincarnation has to bear...[w]The Kagome...[p:20] can free us from..."
   },
   {
    "id": "00269b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "かごめ？　[p:20]それは一体……何？[p:20][n]答えなさい！！",
-   "en": ""
+   "en": "Kagome?[p:20] What... what is that?[p:20] Answer me!!"
   },
   {
    "id": "00272c",
@@ -733,14 +733,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]魂が見える……[w]でも、この世界の……[p:20]者では、ない…？[w][c:ff69010103]深い眠りから…[p:20][n]起こされた……[p:20][c:ff69010203]そうなんですね！？",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]I can see her soul...[w]But she is not...[p:20] a person of this world...?[w][c:ff69010103]You were roused...[p:20] from a deep sleep...[p:20] [c:ff69010203]Is that not[n]so!?"
   },
   {
    "id": "0027fd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はっ！？　[p:20]風間師範……！？[n]どうして……[p:20]そんな……",
-   "en": ""
+   "en": "Ah!?[p:20] Master Kazama...!? Why...[p:20] How can this be..."
   },
   {
    "id": "002854",
@@ -748,7 +748,7 @@
    "speaker": "イズナ",
    "joined": "after",
    "jp": "あっはっは……アンタ……",
-   "en": ""
+   "en": "Ahaha... You..."
   },
   {
    "id": "00287d",
@@ -756,77 +756,77 @@
    "speaker": "イズナ",
    "joined": "after",
    "jp": "ずいぶんと真っ直ぐな子だねぇ……[w]そうさ…[p:20]あんたの言うとおり、わたし…[p:20][n][r:わらわ]妾は黄泉路を迷う者……[w]遠い記憶に縛られる転生……[n]天照郷の柱として、この世を去った……[w]八鬼王が一人の魂を封ずるために……",
-   "en": ""
+   "en": "What an awfully straightforward girl you are, my[n]dear...[w]Indeed...[p:20] It's just as you say. I...[p:20] I am a soul gone[n]astray upon the road to Yomi...[w]Reborn, and bound by distant memories...[w]I left this world as a human pillar for Tenshou[n]Village...[w]To seal the soul of one of the Eight Demon Kings..."
   },
   {
    "id": "002961",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "シズナ……[p:20]わたしの名は………",
-   "en": ""
+   "en": "Shizuna...[p:20] My name is..."
   },
   {
    "id": "00298a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "鬼王…？[p:20]　シズナ…とは？",
-   "en": ""
+   "en": "Demon King...?[p:20] Who is... Shizuna?"
   },
   {
    "id": "0029af",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "くっくっく…奴め……[n]つまらん駄話を！[w]…くっ[p:20]……[p:20]さぁて、そろそろ[n]あっちの世界に帰る時間だね…[w]なかなか楽しかったよ…[w]これから始まる祭りを[n]見られないのが口惜しいけどねぇ",
-   "en": ""
+   "en": "Heh heh heh... That wretch... Running on with such[n]idle chatter![w]...Ngh[p:20]...[p:20] Now then, it's about time I went home to[n]the other side...[w]It was quite a bit of fun...[w]Though it does gall me that I won't get to see the[n]festival that's about to begin."
   },
   {
    "id": "002aa7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "待って！　まだ話が…",
-   "en": ""
+   "en": "Wait! We are not finished..."
   },
   {
    "id": "002af5",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん、もう[r:しま]終いや……",
-   "en": ""
+   "en": "It's no use, she's done for..."
   },
   {
    "id": "002b27",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "消えよった、無駄やて、結奈はん",
-   "en": ""
+   "en": "She's gone. It ain't no use, Yuina-han."
   },
   {
    "id": "002b6e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]……[p:20][c:ff6a010203]魂の記憶？[n]あの人は誰だったの……",
-   "en": ""
+   "en": "...[p:20] ...[p:20] [c:ff6a010203]The memory of a soul? Who was that[n]woman...?"
   },
   {
    "id": "002bce",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]総員、[p:30]帰還します……",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Everyone,[p:30] we are returning home..."
   },
   {
    "id": "002cf2",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "呉　梨華が拉致された……[p:20][n][c:ff69090103]奪還に……[p:20]任務に失敗するとは……",
-   "en": ""
+   "en": "Rika Kure has been abducted...[p:20] [c:ff69090103]I failed to recover[n]her...[p:20] I failed my mission..."
   },
   {
    "id": "002d53",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "仕方ないやろ、[r:オ]飛[r:ノレ]河がよく言う、[n]「それが結果」なんやから",
-   "en": ""
+   "en": "Can't do nothin' about it. \"That is the result,\" like[n]you're always sayin', Hikawa."
   },
   {
    "id": "002db4",
@@ -840,63 +840,63 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しかしまぁ……飛河だけでも[n]無事でよかったわ",
-   "en": ""
+   "en": "But hey... at least you made it out okay, Hikawa. I'm[n]glad."
   },
   {
    "id": "002e09",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20]すまん……[p:20]何もかも……",
-   "en": ""
+   "en": "...[p:20]Sorry...[p:20] For everything..."
   },
   {
    "id": "002e3f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そない頭下げると、気色悪いで！",
-   "en": ""
+   "en": "Bowin' your head like that... It's downright creepy!"
   },
   {
    "id": "002e69",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ほら……[p:20]まだ血ィ出とるやないかい[w]結奈はん、ちょっとコイツの[r:き]霊[r:ず]傷、[n]診たって",
-   "en": ""
+   "en": "See...?[p:20] You're still bleedin', ya dope.[w]Yuina-han, take a look at this guy's spiritual[n]wound, will ya?"
   },
   {
    "id": "002ede",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes..."
   },
   {
    "id": "002f46",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "…[p:20][c:ff6a090200]コウ…[p:20][n]ボクたちの身体の中には……",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]Kou...[p:20] Inside our bodies, there is..."
   },
   {
    "id": "002f89",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ん？　何か言うたか？",
-   "en": ""
+   "en": "Hm? Ya say somethin'?"
   },
   {
    "id": "002fb6",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや……後にしておこう",
-   "en": ""
+   "en": "No... It can wait."
   },
   {
    "id": "002fd8",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "戦術的和解……[p:20]できるか？[n]天照の……",
-   "en": ""
+   "en": "A tactical truce...[p:20] Is it possible? You of Tenshou..."
   },
   {
    "id": "003009",
@@ -910,21 +910,21 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "無理か……[n]やはり、これまでのコトが……",
-   "en": ""
+   "en": "Impossible, then... Because of everything up to[n]now..."
   },
   {
    "id": "0030a3",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "0030c4",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……すまない",
-   "en": ""
+   "en": "I see... Sorry."
   },
   {
    "id": "0030ed",
@@ -932,14 +932,14 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "馴れ合いは望まない",
-   "en": ""
+   "en": "I'm not here to fraternize."
   },
   {
    "id": "00310c",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "だが……気持ちはありがたい",
-   "en": ""
+   "en": "But... I appreciate the thought."
   },
   {
    "id": "00313d",
@@ -947,147 +947,147 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "友情ゴッコまでは望んでいない",
-   "en": ""
+   "en": "I have no interest in playing at friendship."
   },
   {
    "id": "003166",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "だが……気持ちはありがたい",
-   "en": ""
+   "en": "But... I appreciate the thought."
   },
   {
    "id": "00319f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情はいらない[n]ボクは戦術的に……",
-   "en": ""
+   "en": "I don't need sympathy. Tactically, I..."
   },
   {
    "id": "0031d0",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": ""
+   "en": "No. I'm sorry."
   },
   {
    "id": "0031fd",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情はいらない[n]ボクは戦術的に……",
-   "en": ""
+   "en": "I don't need sympathy. Tactically, I..."
   },
   {
    "id": "00322e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": ""
+   "en": "No. I'm sorry."
   },
   {
    "id": "003253",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……すまない",
-   "en": ""
+   "en": "I see... Sorry."
   },
   {
    "id": "00327c",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……すまない",
-   "en": ""
+   "en": "I see... Sorry."
   },
   {
    "id": "0032a5",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "無理もない……",
-   "en": ""
+   "en": "Understandable..."
   },
   {
    "id": "0032ca",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……反論はない",
-   "en": ""
+   "en": "...No objection."
   },
   {
    "id": "0032f7",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "言葉を選ぶな……[n]ボクは戦術的に……",
-   "en": ""
+   "en": "Don't mince words... Tactically, I..."
   },
   {
    "id": "00332a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": ""
+   "en": "No. I'm sorry."
   },
   {
    "id": "003357",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ヘタな題目はいい……[n]ボクは戦術的に……",
-   "en": ""
+   "en": "Spare me the clumsy slogans... Tactically, I..."
   },
   {
    "id": "00338e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": ""
+   "en": "No. I'm sorry."
   },
   {
    "id": "0033bb",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……それが、正しい反応だ",
-   "en": ""
+   "en": "...That is the correct reaction."
   },
   {
    "id": "0033f2",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……その方が、気が楽だ",
-   "en": ""
+   "en": "...It's easier on me that way."
   },
   {
    "id": "003427",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情など……[n]ボクは……",
-   "en": ""
+   "en": "Sympathy... I don't..."
   },
   {
    "id": "00344e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、何でもない",
-   "en": ""
+   "en": "No. It's nothing."
   },
   {
    "id": "00347d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情か……[n]それも仕方ない……",
-   "en": ""
+   "en": "Sympathy... Inevitable, I suppose..."
   },
   {
    "id": "0034c4",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……その反応で、結構だ",
-   "en": ""
+   "en": "...That reaction will do."
   },
   {
    "id": "0034e0",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いずれにしても、僕の力は……",
-   "en": ""
+   "en": "In any case, my strength is..."
   },
   {
    "id": "00350c",
@@ -1095,42 +1095,42 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "何を言ってるのです？",
-   "en": ""
+   "en": "What are you saying?"
   },
   {
    "id": "00353a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……解らないんですか？",
-   "en": ""
+   "en": "...Do you not understand?"
   },
   {
    "id": "00355c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たち全員……[n]あなたを迎えに来たんです",
-   "en": ""
+   "en": "All of us... came here to bring you home."
   },
   {
    "id": "0035b5",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]ふふっ…[n][c:ff32030009000000][c:ff340300]、紫上　結奈……",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]Heh... [c:ff32030009000000][c:ff340300], Yuina Shinokami..."
   },
   {
    "id": "0035f4",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照の……[p:20]感謝する……",
-   "en": ""
+   "en": "You of Tenshou...[p:20] You have my thanks..."
   },
   {
    "id": "00363a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お前にしては、上出来や[n]５５点つーとこやな",
-   "en": ""
+   "en": "Pretty good, comin' from you. I'd give it 55 points."
   },
   {
    "id": "00367f",
@@ -1143,69 +1143,69 @@
    "id": "003904",
    "kind": "dlg",
    "jp": "　　　　第九話　真世紀の行方[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "        Episode 9: Where the True Century Leads[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   },
   {
    "id": "00398c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]これやない……[n]別のマシン、いじってみるか",
-   "en": ""
+   "en": "...[p:20]This ain't it... Let's mess with another machine."
   },
   {
    "id": "0039e9",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]これやないなぁ……[n]他のマシン、調べたろ！",
-   "en": ""
+   "en": "...[p:20]Nah, this ain't it... Let's check the other machines!"
   },
   {
    "id": "003a46",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何か、メモでも残っとらんかのう……[w]まあ、こんなとこにあっても[n]処分されてまうわな",
-   "en": ""
+   "en": "Wonder if there's a note or somethin' left around[n]here...[w]Well, even if there was, it'd be trashed by now."
   },
   {
    "id": "003ac2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "うーん……この辺のＰＣにゃ[n]それらしいもんはないなぁ……",
-   "en": ""
+   "en": "Hmmm... Nothin' that looks right on these[n]computers..."
   },
   {
    "id": "003b25",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]何もあらへんなあ……[n]やっぱＰＣや！　ＰＣが怪しいでぇ！",
-   "en": ""
+   "en": "...[p:20]Nothin' at all... It's gotta be the computers![n]There's somethin' fishy about those computers!"
   },
   {
    "id": "003b83",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ん？　何や、これ……",
-   "en": ""
+   "en": "Hm? What's this...?"
   },
   {
    "id": "003ba3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "たはー！　ゴミかいな……",
-   "en": ""
+   "en": "Gaaah! It's just trash..."
   },
   {
    "id": "003bc7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ま、でも、拾えるもんは拾っとくか[n]いつか何かに使えるかもしれんしな",
-   "en": ""
+   "en": "Well, if ya can pick it up, pick it up, I say. Might[n]come in handy someday."
   },
   {
    "id": "003c28",
    "kind": "dlg",
    "jp": "　　　朱砂の欠片を　手に入れた",
-   "en": ""
+   "en": "                     Obtained Cinnabar Shard."
   }
  ]
 }

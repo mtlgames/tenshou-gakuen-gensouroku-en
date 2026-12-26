@@ -7,84 +7,84 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "うっ……！？[p:10][n]美沙紀にガキんこ！",
-   "en": ""
+   "en": "Wha--!?[p:10][n]Misaki! And the brat!"
   },
   {
    "id": "0000c9",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "おっと、[p:10]コウちゃん……[p:55][n]動いたら、ＮＧだぜ",
-   "en": ""
+   "en": "Whoa there,[p:10] Kou-chan...[p:55][n]One move and it's game over, baby."
   },
   {
    "id": "000116",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……オ[p:5]ノ[p:5]レ[p:5]ら……",
-   "en": ""
+   "en": "...You[p:5] dirty[p:5] rotten[p:5]..."
   },
   {
    "id": "00014d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "[r:きん]禁[r:こ]錮[r:ほう]包[r:い]囲[r:けっ]結[r:かい]界……[p:60][n]晃……[p:30]奴ら本気だ！",
-   "en": ""
+   "en": "A Prison Ring barrier...[p:60][n]Kou...[p:30] They're serious!"
   },
   {
    "id": "0001b8",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "動くと誰かの思念で[p:50][n]美沙紀と琴音が潰される！",
-   "en": ""
+   "en": "If we move, one of them will crush Misaki and[n]Kotone[p:50] with a thought!"
   },
   {
    "id": "000203",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なぁ、何しとるんや？[p:55][n]そない[p:10]汚いマネせんでも……",
-   "en": ""
+   "en": "H-hey, what are ya doin'?[p:55][n]Ya don't need to stoop to[p:10] a dirty trick like that..."
   },
   {
    "id": "000258",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "コウちゃん……[p:60][n]おまえさん、[p:5]天照に[r:ひ]日[r:よ]和ったのかい？",
-   "en": ""
+   "en": "Kou-chan...[p:60][n]Have you[p:5] gone over to Tenshou?"
   },
   {
    "id": "0002b3",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……残念だよ",
-   "en": ""
+   "en": "...That's too bad, man."
   },
   {
    "id": "0002da",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……なんやて！？[p:55][n]そんなんとちゃうやろ！",
-   "en": ""
+   "en": "...What was that!?[p:55][n]That ain't it, and ya know it!"
   },
   {
    "id": "000319",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "テンゴ言うたらあかんで",
-   "en": ""
+   "en": "Don't gimme that garbage."
   },
   {
    "id": "000342",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "天照と決着つけたいんやったら[p:40][n]正面切ってやれ言うとんのんや！！",
-   "en": ""
+   "en": "If ya wanna settle things with Tenshou,[p:40] I'm tellin'[n]ya to do it fair and square!!"
   },
   {
    "id": "00039f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……僕たちといたころより[n]甘くなった……",
-   "en": ""
+   "en": "...You've gone soft[n]since you were with us..."
   },
   {
    "id": "0003da",
@@ -92,7 +92,7 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "フン……",
-   "en": ""
+   "en": "Hmph..."
   },
   {
    "id": "0003f6",
@@ -100,7 +100,7 @@
    "speaker": "飛河",
    "joined": "before",
    "jp": "ちょっと相手してあげよう",
-   "en": ""
+   "en": "I'll play with you a little."
   },
   {
    "id": "000421",
@@ -114,7 +114,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ははははっ！",
-   "en": ""
+   "en": "Hahahaha!"
   }
  ]
 }

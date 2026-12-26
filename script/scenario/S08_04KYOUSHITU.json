@@ -6,7 +6,7 @@
    "id": "000067",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "0000a8",
@@ -14,96 +14,96 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "おっす！　なーにボーッとしてんの？",
-   "en": ""
+   "en": "Yo! What're you spacing out for?"
   },
   {
    "id": "0000db",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうだ、これから街に繰り出そうか？[w][c:ff6a030100]……",
-   "en": ""
+   "en": "I know, wanna go hit the town?[w][c:ff6a030100]..."
   },
   {
    "id": "00011b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ノリ悪いな……",
-   "en": ""
+   "en": "You're no fun..."
   },
   {
    "id": "00014c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あーあ……[p:20]ここんとこ、学校が[n]つまんないんだよね[w]あんたも含めて、みんな、[n]シンミリしちゃってるし……[w][c:ff6a030100]……",
-   "en": ""
+   "en": "Haaah...[p:20] School's been such a drag lately.[w]Everybody's all down in the dumps, you included...[w][c:ff6a030100]..."
   },
   {
    "id": "0001d8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いつまでそんな風にしてるつもり？[n]結奈が今……[p:20]何してるか知ってる？",
-   "en": ""
+   "en": "How long are you gonna keep that up? Do you[n]know what Yuina's...[p:20] what she's doing right now?"
   },
   {
    "id": "00022a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "裏執行部を今までどおり[n]存続させるために、奔走してるんだよ！[w][c:ff69030103]あの子、たった一人で……[p:20][n][c:ff69030203]郷の上役と戦ってんだ！！[w][c:ff69030103]あたしも手伝うって言ったんだけど……[p:20][n]実際は、何もできやしない！！",
-   "en": ""
+   "en": "She's running herself ragged to keep the shadow[n]Committee going, just like it's always been![w][c:ff69030103]All on her own...[p:20][n][c:ff69030203]she's fighting the village bigwigs!![w][c:ff69030103]I told her I'd help, too, but...[p:20] when it comes down to[n]it, I can't do a damn thing!!"
   },
   {
    "id": "0002ff",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしの立場じゃ、何も……[w][c:ff69030203]でもさ、あの子、「ありがとう」って[n]笑うんだよ[w]みんなのこと心配して、[n]気にかけてくれてるんだよ[w][c:ff69030103]だから……[p:20]せめてあたし達だけでも[n]元気出さなきゃ……",
-   "en": ""
+   "en": "Somebody like me can't do anything...[w][c:ff69030203]But, you know, she just says \"thank you,\" and she[n]smiles.[w]She's worrying about everybody, looking out for all[n]of us.[w][c:ff69030103]So...[p:20] so you and me, at least, we gotta cheer up..."
   },
   {
    "id": "0003cd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "結奈、壊れちゃうよ！！[w][c:ff6a030100]……[p:20]……",
-   "en": ""
+   "en": "Or Yuina's gonna break!![w][c:ff6a030100]...[p:20]..."
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ごめん[n]あんたの気持ちも考えないで……[w][c:ff69030203]あたし、今日は帰る！　じゃね！！",
-   "en": ""
+   "en": "Sorry.[n]I didn't even think about how you feel...[w][c:ff69030203]I'm going home for today! See ya!!"
   },
   {
    "id": "0004d2",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "0005b0",
    "kind": "place",
    "jp": "菊宮堂",
-   "en": ""
+   "en": "Kikumiya-dou"
   },
   {
    "id": "0005e3",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "……[p:20][c:ff6a190200]来たね",
-   "en": ""
+   "en": "...[p:20][c:ff6a190200]So ya came."
   },
   {
    "id": "000610",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "000621",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "なあ、隼人……[p:20]止められなかったのか？",
-   "en": ""
+   "en": "Say, Hayato...[p:20] Couldn't ya have stopped it?"
   },
   {
    "id": "000652",
@@ -111,42 +111,42 @@
    "speaker": "石見",
    "joined": "after",
    "jp": "大層なバケモノだったらしい",
-   "en": ""
+   "en": "I hear it was one hell of a monster."
   },
   {
    "id": "000682",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ははは……あの時と同じだ",
-   "en": ""
+   "en": "Hahaha... It's the same as back then."
   },
   {
    "id": "0006b4",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "笑わせるな！[n]お前は、なぜ教官になった？[w][c:ff69190103]あのような……[p:20]あのような悲劇から[n][r:アイ]学[r:ツら]生を守るために……",
-   "en": ""
+   "en": "Don't make me laugh![n]What'd ya become a teacher for?[w][c:ff69190103]Wasn't it to protect these kids...[p:20] from a tragedy[n]like... like that one...?"
   },
   {
    "id": "000746",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "そうだったな……[w][c:ff69170103]俺も、もう老いたかな……[n]あいつらのようには“験”を発露できん",
-   "en": ""
+   "en": "Yeah, it was...[w][c:ff69170103]Maybe I've gotten old, too...[n]I can't bring out my gen the way they do."
   },
   {
    "id": "0007a3",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "フン、[p:20]そうやって爺さんたちと[n]コソコソ[r:たわむ]戯れて、枯れていけばいいさね",
-   "en": ""
+   "en": "Hmph.[p:20] Then go on sneakin' around, playin' games[n]with those old geezers, till ya wither up."
   },
   {
    "id": "000801",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "今、再び神子に関われというのか？[n]オマエのその目はどうだ？[w]最強の術者とまで[r:うた]謳われた風間は[n]どうなった？",
-   "en": ""
+   "en": "You're telling me to get involved with a Divine[n]Child again, now? What about that eye of yours?[w]And Kazama? They hailed him as the strongest[n]master of the arts there was. What became of him?"
   },
   {
    "id": "000879",
@@ -160,147 +160,147 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "わかっていたろ、彩女……[n]いつかこんな日が来ることは……[w][c:ff69170203]そして、それに[n]関わってはいけないこともな…",
-   "en": ""
+   "en": "You knew it, Ayame...[n]You knew a day like this would come...[w][c:ff69170203]And that we mustn't get involved when it did..."
   },
   {
    "id": "000916",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "でも……",
-   "en": ""
+   "en": "But still..."
   },
   {
    "id": "000932",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "まぁ、解っちゃいるが、[n]ケリはつけねば……ってな[w]だから、ここに来た",
-   "en": ""
+   "en": "Well, I know all that. But it's got to be settled, one[n]way or another...[w]That's why I came here."
   },
   {
    "id": "00098f",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ふっ……[p:20][c:ff69190103]……待ってな",
-   "en": ""
+   "en": "Heh...[p:20] [c:ff69190103]...Wait there."
   },
   {
    "id": "0009ec",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "よく手入れしてくれている…",
-   "en": ""
+   "en": "You've taken good care of it..."
   },
   {
    "id": "000a0f",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "で、状況は？",
-   "en": ""
+   "en": "So, how do things stand?"
   },
   {
    "id": "000a2f",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "やはり風間の様子が、おかしい……[n]法眼なる[r:ばけ]怪[r:もの]人とも繋がりがありそうだ",
-   "en": ""
+   "en": "There's something wrong with Kazama, all right...[w]And it looks like he's got ties to that monster[n]Hougen."
   },
   {
    "id": "000a9d",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まさか……[p:20]降臨したのか…？[w]ならば、なぜ邪心を討つべき九条は[n]逝った？",
-   "en": ""
+   "en": "It can't be...[p:20] Has it descended...?[w]Then why's Kujou gone? He's the one who was[n]meant to strike down that wicked heart."
   },
   {
    "id": "000b00",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "九条　綾人は、天が遣わし神子では[n]なかったのかもしれない……[w][c:ff69170103]風間の元へ、あの子を送っては[n]いけなかったのかもなぁ",
-   "en": ""
+   "en": "Ayahito Kujou may not have been the Divine Child[n]sent by heaven...[w][c:ff69170103]Maybe we should never have sent that boy to[n]Kazama."
   },
   {
    "id": "000b90",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "あの時と同じ……[p:20]陽の道を？",
-   "en": ""
+   "en": "Same as back then...[p:20] The yang path?"
   },
   {
    "id": "000bc8",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "さぁな……[p:20]だが……[n][c:ff6a170100]……[p:20][c:ff6a170200][c:ff69170103]月詠が揺れ出している[w][c:ff69170203]ウチにもやがて、その波は[n]押し寄せるだろうよ",
-   "en": ""
+   "en": "Who knows...[p:20] But...[n][c:ff6a170100]...[p:20][c:ff6a170200][c:ff69170103]Tsukuyomi's starting to shake.[w][c:ff69170203]Sooner or later, that wave will come crashing in on[n]us, too."
   },
   {
    "id": "000c46",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "……[p:20]忙しくなりそうだな",
-   "en": ""
+   "en": "...[p:20]Looks like we're gonna be busy."
   },
   {
    "id": "000c74",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "イキがったところで、残念ながら、[n]験を錆付かせてる今の俺達の実力は、[w]推して知るべしだ……",
-   "en": ""
+   "en": "We can talk as big as we like, but sad to say, we've[n]let our gen get rusty.[w]You can guess what we're good for now..."
   },
   {
    "id": "000ce7",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "気は短いが、その位の現実は[n]心得ているつもりさ",
-   "en": ""
+   "en": "I got a short temper, but I know that much about[n]how things are."
   },
   {
    "id": "000d1e",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "だが、一太刀なら……[n]一撃必殺の仕事なら、まだやれる……",
-   "en": ""
+   "en": "But a single stroke...[n]If it's one blow, one kill, I can still do the job..."
   },
   {
    "id": "000d6a",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まったく……[n]人のこと言えた義理じゃないね[w][c:ff6a190100]……",
-   "en": ""
+   "en": "Good grief...[n]You're a fine one to talk about other people.[w][c:ff6a190100]..."
   },
   {
    "id": "000db2",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "しかし、康胤とは、今、一度[n]話は出来ないんだろうか……[w][c:ff69170103]あいつは何を考えているんだ…",
-   "en": ""
+   "en": "But I wonder, couldn't we talk to Yasutane, just[n]once more...?[w][c:ff69170103]What's goin' on in that head of his...?"
   },
   {
    "id": "000e29",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20][c:ff6a170200][c:ff69170103]…アイツの思考を[n]俺達、常人が考えるだけ無駄さ[w]天のみぞ知る、ってやつだ",
-   "en": ""
+   "en": "...[p:20][c:ff6a170200][c:ff69170103]...No use ordinary people like us trying to work[n]out how he thinks.[w]Heaven only knows, as they say."
   },
   {
    "id": "000ea6",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "……[p:20][c:ff6a190200][c:ff69190103]そうだな",
-   "en": ""
+   "en": "...[p:20][c:ff6a190200][c:ff69190103]Yeah, true enough."
   },
   {
    "id": "000fac",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "総代不在のまま、明日の追悼式を[n]迎えようとしている[w]これが、事実上の執行部の[n]葬式にもなるのか……[w]うんにゃ、そうではあるまい？[n]のう、[c:ff32030007000000][c:ff340300]……",
-   "en": ""
+   "en": "Still no President, and tomorrow the memorial's[n]upon us.[w]Is it to be the Committee's own funeral, too, when[n]all's said and done...?[w]Nay, that it'll not be, will it?[n]Eh, [c:ff32030007000000][c:ff340300]...?"
   },
   {
    "id": "0010ec",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "前を向いて歩くしかない……[w]そんなことは、[n]月詠の連中だって知ってる[w]だけど、執行部の謹慎騒ぎは[n]相当なショックとして残っている[w]でもさ、[c:ff32030003000000][c:ff340300][n]総代の気持ちは解ってるだろ？[w]ケジメつけるまでは２日あるよ、[n]お互い、よく考えような……",
-   "en": ""
+   "en": "All we can do is look ahead and keep walking...[w]Even the Tsukuyomi guys know that much.[w]But this whole mess with the Committee being[n]confined was a real shock, and it's not going away.[w]Still, [c:ff32030003000000][c:ff340300], you know how the[n]President felt, right?[w]We've got two days till we have to settle this. Let's[n]both think it over good and hard, okay...?"
   }
  ]
 }

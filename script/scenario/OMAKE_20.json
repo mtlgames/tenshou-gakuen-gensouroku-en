@@ -7,63 +7,63 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "おめでとう！",
-   "en": ""
+   "en": "Congratulations!"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "第一期昇段検定において、[p:40][n]あなたは、[p:30]見事優勝となりました！",
-   "en": ""
+   "en": "In the first-term promotion trials,[p:40][n]you[p:30] are our glorious champion!"
   },
   {
    "id": "00015f",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "執行部顧問としても、[p:30]鼻が高いわ～！",
-   "en": ""
+   "en": "As the Committee's adviser,[p:30] Teacher's so prouuud!"
   },
   {
    "id": "0001a0",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "すごい、[p:10]すご～いっ！[p:30][n]かっこい～い！",
-   "en": ""
+   "en": "Wow,[p:10] wooow![p:30][n]You're so cooool!"
   },
   {
    "id": "0001df",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴、[p:10]まけちゃったね！[p:60][n]てへっ！　[p:30]ざんね～ん！",
-   "en": ""
+   "en": "Koto[p:10] lost, didn't she![p:60][n]Teehee![p:30] Too baaad!"
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "今日の俺は、[p:25]いいとこナシだったな",
-   "en": ""
+   "en": "I didn't have[p:25] one good moment today, did I?"
   },
   {
    "id": "000269",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それにしても、[p:50]お前の技の切れには[p:10]……[n]脱帽だよ",
-   "en": ""
+   "en": "Still,[p:50] those moves of yours were razor-sharp[p:10]...[n]I take my hat off to you."
   },
   {
    "id": "0002b2",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "これからも、[p:30]執行部のために[p:50][n]おまえの力を貸してくれ",
-   "en": ""
+   "en": "I'm counting on you[p:30] to keep lending the Committee[p:50][n]your strength."
   },
   {
    "id": "000307",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それでは、[p:30]記念品の贈呈で～す！[p:80][n]はい、[p:30]どうぞ～！",
-   "en": ""
+   "en": "And now,[p:30] for the presentation of the priiize![p:80][n]Here you go,[p:30] it's all yours!"
   }
  ]
 }

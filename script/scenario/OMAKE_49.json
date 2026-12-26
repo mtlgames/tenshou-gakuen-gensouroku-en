@@ -7,140 +7,140 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっーす！　[c:ff32030003000000][c:ff340300]！！",
-   "en": ""
+   "en": "Heeey! [c:ff32030003000000][c:ff340300]!!"
   },
   {
    "id": "0000c7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何だ何だ、[p:10]年の初めだっていうのに[p:15][n]暗いぞ、[p:5]少年！",
-   "en": ""
+   "en": "What's this, what's this?[p:10] It's the start of the year[p:15][n]and you're all gloomy,[p:5] kiddo!"
   },
   {
    "id": "000116",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へぇ～、[p:15]でも、ちゃんと来たんだね[p:30][n]てっきり先約があると思ってた！",
-   "en": ""
+   "en": "Huuuh,[p:15] so you came after all![p:30][n]I was sure you had other plans!"
   },
   {
    "id": "000179",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "明けましておめでとうございます[p:40][n]本年も[p:25]よろしくお願いいたします",
-   "en": ""
+   "en": "Happy New Year to you.[p:40][n]I look forward[p:25] to another year in your company."
   },
   {
    "id": "0001da",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！[p:40][n]おしょうがつ、[p:30]おしょうがつ～！",
-   "en": ""
+   "en": "Yaaay![p:40][n]It's New Year's![p:30] New Yeeear's!"
   },
   {
    "id": "000227",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "さっさと、初詣を済ませませんこと？[p:50][n]私、[p:20]そんなに[p:20]ヒマ人じゃないんですのよ",
-   "en": ""
+   "en": "Shall we not get this shrine visit over with?[p:50][n]I am not[p:20] a woman[p:20] with time on her hands."
   },
   {
    "id": "000296",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "な～に言ってんだか……[p:50][n]ちゃっかり、おめかししてるクセにさ",
-   "en": ""
+   "en": "Oh, puh-leeease...[p:50][n]Look at you, all dolled up for it."
   },
   {
    "id": "0002ef",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "くせにさ～！",
-   "en": ""
+   "en": "All dolled uuup!"
   },
   {
    "id": "00031f",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "なっ……[p:30]何ですって！？",
-   "en": ""
+   "en": "Wha--[p:30] What did you say!?"
   },
   {
    "id": "00035f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何よ、[p:30]やる気！？",
-   "en": ""
+   "en": "What,[p:30] you wanna go!?"
   },
   {
    "id": "000390",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "やらいでか！！",
-   "en": ""
+   "en": "You bet I do!!"
   },
   {
    "id": "0003b9",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "やれやれ～！！",
-   "en": ""
+   "en": "Fight, fiiight!!"
   },
   {
    "id": "0003e2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お正月なんですから……[p:80][n]皆さん、[p:40]落ち着いて[p:30]仲良く……",
-   "en": ""
+   "en": "It is New Year's, after all...[p:80][n]Everyone, please[p:40] calm down[p:30] and be friends..."
   },
   {
    "id": "00044a",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……そうでしたわね[p:60][n]私としたことが……",
-   "en": ""
+   "en": "...Yes, quite so.[p:60][n]How very unlike me..."
   },
   {
    "id": "000494",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "今日は、[p:5]結に免じて、[p:20][n]許してさし上げますわ",
-   "en": ""
+   "en": "For today,[p:5] for Yui's sake,[p:20][n]I shall forgive you."
   },
   {
    "id": "0004db",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ただし、[p:30]このような寛大な処置は、[p:40][n]今日限りですわよ！！",
-   "en": ""
+   "en": "However,[p:30] such generous treatment[p:40][n]is for today only!!"
   },
   {
    "id": "000534",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それは、こっちのセリフだよ！",
-   "en": ""
+   "en": "Hey, that's MY line!"
   },
   {
    "id": "00056b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そっ、[p:20]それでは失礼いたします",
-   "en": ""
+   "en": "W-[p:20]well then, please excuse us."
   },
   {
    "id": "0005a6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……っと、改めて、[p:40]今年もヨロシク！",
-   "en": ""
+   "en": "...Oh, and let me say it properly.[p:40] Here's to another[n]good year!"
   },
   {
    "id": "0005e7",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "よろぴく～！",
-   "en": ""
+   "en": "Another good yeeear, pretty pleeease!"
   }
  ]
 }

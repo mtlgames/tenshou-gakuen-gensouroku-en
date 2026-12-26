@@ -7,14 +7,14 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "呉　梨華が拉致された……[p:20][n][c:ff69090103]奪還に……[p:20]任務に失敗するとは……",
-   "en": ""
+   "en": "Rika Kure has been abducted...[p:20] [c:ff69090103]I failed to recover[n]her...[p:20] I failed my mission..."
   },
   {
    "id": "0000e2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "仕方ないやろ、[r:オ]飛[r:ノレ]河がよく言う、[n]「それが結果」なんやから",
-   "en": ""
+   "en": "Can't do nothin' about it. \"That is the result,\" like[n]you're always sayin', Hikawa."
   },
   {
    "id": "000143",
@@ -28,63 +28,63 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しかしまぁ……飛河だけでも[n]無事でよかったわ",
-   "en": ""
+   "en": "But hey... at least you made it out okay, Hikawa. I'm[n]glad."
   },
   {
    "id": "000198",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20]すまん……[p:20]何もかも……",
-   "en": ""
+   "en": "...[p:20]Sorry...[p:20] For everything..."
   },
   {
    "id": "0001ce",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そない頭下げると、気色悪いで！",
-   "en": ""
+   "en": "Bowin' your head like that... It's downright creepy!"
   },
   {
    "id": "0001f8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ほら……[p:20]まだ血ィ出とるやないかい[w]結奈はん、ちょっとコイツの[r:き]霊[r:ず]傷、[n]診たって",
-   "en": ""
+   "en": "See...?[p:20] You're still bleedin', ya dope.[w]Yuina-han, take a look at this guy's spiritual[n]wound, will ya?"
   },
   {
    "id": "00026d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes..."
   },
   {
    "id": "0002d5",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "…[p:20][c:ff6a090200]コウ…[p:20][n]ボクたちの身体の中には……",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]Kou...[p:20] Inside our bodies, there is..."
   },
   {
    "id": "000318",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ん？　何か言うたか？",
-   "en": ""
+   "en": "Hm? Ya say somethin'?"
   },
   {
    "id": "000345",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや……後にしておこう",
-   "en": ""
+   "en": "No... It can wait."
   },
   {
    "id": "000367",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "戦術的和解……[p:20]できるか？[n]天照の……",
-   "en": ""
+   "en": "A tactical truce...[p:20] Is it possible? You of Tenshou..."
   },
   {
    "id": "000398",
@@ -98,21 +98,21 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "無理か……[n]やはり、これまでのコトが……",
-   "en": ""
+   "en": "Impossible, then... Because of everything up to[n]now..."
   },
   {
    "id": "000432",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "000453",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……すまない",
-   "en": ""
+   "en": "I see... Sorry."
   },
   {
    "id": "00047c",
@@ -120,14 +120,14 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "馴れ合いは望まない",
-   "en": ""
+   "en": "I'm not here to fraternize."
   },
   {
    "id": "00049b",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "だが……気持ちはありがたい",
-   "en": ""
+   "en": "But... I appreciate the thought."
   },
   {
    "id": "0004cc",
@@ -135,147 +135,147 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "友情ゴッコまでは望んでいない",
-   "en": ""
+   "en": "I have no interest in playing at friendship."
   },
   {
    "id": "0004f5",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "だが……気持ちはありがたい",
-   "en": ""
+   "en": "But... I appreciate the thought."
   },
   {
    "id": "00052e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情はいらない[n]ボクは戦術的に……",
-   "en": ""
+   "en": "I don't need sympathy. Tactically, I..."
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": ""
+   "en": "No. I'm sorry."
   },
   {
    "id": "00058c",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情はいらない[n]ボクは戦術的に……",
-   "en": ""
+   "en": "I don't need sympathy. Tactically, I..."
   },
   {
    "id": "0005bd",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": ""
+   "en": "No. I'm sorry."
   },
   {
    "id": "0005e2",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……すまない",
-   "en": ""
+   "en": "I see... Sorry."
   },
   {
    "id": "00060b",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……すまない",
-   "en": ""
+   "en": "I see... Sorry."
   },
   {
    "id": "000634",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "無理もない……",
-   "en": ""
+   "en": "Understandable..."
   },
   {
    "id": "000659",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……反論はない",
-   "en": ""
+   "en": "...No objection."
   },
   {
    "id": "000686",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "言葉を選ぶな……[n]ボクは戦術的に……",
-   "en": ""
+   "en": "Don't mince words... Tactically, I..."
   },
   {
    "id": "0006b9",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": ""
+   "en": "No. I'm sorry."
   },
   {
    "id": "0006e6",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ヘタな題目はいい……[n]ボクは戦術的に……",
-   "en": ""
+   "en": "Spare me the clumsy slogans... Tactically, I..."
   },
   {
    "id": "00071d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": ""
+   "en": "No. I'm sorry."
   },
   {
    "id": "00074a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……それが、正しい反応だ",
-   "en": ""
+   "en": "...That is the correct reaction."
   },
   {
    "id": "000781",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……その方が、気が楽だ",
-   "en": ""
+   "en": "...It's easier on me that way."
   },
   {
    "id": "0007b6",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情など……[n]ボクは……",
-   "en": ""
+   "en": "Sympathy... I don't..."
   },
   {
    "id": "0007dd",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、何でもない",
-   "en": ""
+   "en": "No. It's nothing."
   },
   {
    "id": "00080c",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情か……[n]それも仕方ない……",
-   "en": ""
+   "en": "Sympathy... Inevitable, I suppose..."
   },
   {
    "id": "000853",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……その反応で、結構だ",
-   "en": ""
+   "en": "...That reaction will do."
   },
   {
    "id": "00086f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いずれにしても、僕の力は……",
-   "en": ""
+   "en": "In any case, my strength is..."
   },
   {
    "id": "00089b",
@@ -283,42 +283,42 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "何を言ってるのです？",
-   "en": ""
+   "en": "What are you saying?"
   },
   {
    "id": "0008c9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……解らないんですか？",
-   "en": ""
+   "en": "...Do you not understand?"
   },
   {
    "id": "0008eb",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たち全員……[n]あなたを迎えに来たんです",
-   "en": ""
+   "en": "All of us... came here to bring you home."
   },
   {
    "id": "000944",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]ふふっ…[n][c:ff32030009000000][c:ff340300]、紫上　結奈……",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]Heh... [c:ff32030009000000][c:ff340300], Yuina Shinokami..."
   },
   {
    "id": "000983",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照の……[p:20]感謝する……",
-   "en": ""
+   "en": "You of Tenshou...[p:20] You have my thanks..."
   },
   {
    "id": "0009c9",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お前にしては、上出来や[n]５５点つーとこやな",
-   "en": ""
+   "en": "Pretty good, comin' from you. I'd give it 55 points."
   },
   {
    "id": "000a0e",
@@ -331,7 +331,7 @@
    "id": "000c93",
    "kind": "dlg",
    "jp": "　　　　第九話　真世紀の行方[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "        Episode 9: Where the True Century Leads[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   }
  ]
 }

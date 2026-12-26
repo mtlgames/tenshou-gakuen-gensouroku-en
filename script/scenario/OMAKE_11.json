@@ -7,70 +7,70 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あっ、[p:10]あれ？　[c:ff32030004000000][c:ff340300][p:50][n]どうしたんですか？",
-   "en": ""
+   "en": "Oh...[p:10] Huh? [c:ff32030004000000][c:ff340300]?[p:50] Wh-what is it?"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "えっ？[p:20]　手伝ってくれるんですか？[p:50][n]すいません",
-   "en": ""
+   "en": "Huh?[p:20] You'll help me?[p:50] Th-thank you, I'm sorry to[n]trouble you."
   },
   {
    "id": "000138",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あの……[p:30]うれしいです……",
-   "en": ""
+   "en": "Um...[p:30] That makes me really happy..."
   },
   {
    "id": "0001ef",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "梅雨時は高温多湿なので[p:30][n]よく[p:10]灰色カビ病とかにかかるんです",
-   "en": ""
+   "en": "The rainy season is so hot and humid[p:30] that they[n]often[p:10] come down with gray mold and the like."
   },
   {
    "id": "000242",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ほとんどの場合、[p:30][n]根本の花がらや[p:30]枯葉が原因ですから、",
-   "en": ""
+   "en": "In most cases,[p:30] it comes from the spent blooms[p:30] and[n]dead leaves around the roots,"
   },
   {
    "id": "000291",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "土の上は、[p:40]いつも綺麗にしておかないと[n]ダメなんですよ",
-   "en": ""
+   "en": "so you always have to[p:40] keep the top of the soil nice[n]and clean!"
   },
   {
    "id": "0002dc",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ちなみにこの花……[p:40][n]なんだかわかります？",
-   "en": ""
+   "en": "By the way, this flower...[p:40] Do you know what it is?"
   },
   {
    "id": "00031b",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "和名は、[r:さん　]三[r:　しき　]色[r:　すみれ]菫……[p:60][n]パンジーの方が、わかりやすいですね",
-   "en": ""
+   "en": "Its Japanese name is sanshiki-sumire, the[n]three-colored violet...[p:60][w]Though \"pansy\" is easier, isn't it?"
   },
   {
    "id": "00038a",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "原産国は[p:30]北ヨーロッパなんです",
-   "en": ""
+   "en": "It's originally[p:30] from northern Europe!"
   },
   {
    "id": "0003bd",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "花言葉は[p:30]「思慮深い」……[p:80][n]１月９日の誕生花で……",
-   "en": ""
+   "en": "In the language of flowers,[p:30] it means \"thoughtful\"...[p:80][n]It's the birth flower for January 9th, and..."
   }
  ]
 }

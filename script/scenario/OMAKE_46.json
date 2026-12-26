@@ -7,42 +7,42 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そう……",
-   "en": ""
+   "en": "Yes..."
   },
   {
    "id": "0000e1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "丁度そこで寄り添ってる、[p:60]凛ちゃんと[n][c:ff32030003000000][c:ff340300]みたいな２人を見かけると",
-   "en": ""
+   "en": "When it sees a couple cuddled up together,[p:60] just like[n]Rin-chan and [c:ff32030003000000][c:ff340300] right there..."
   },
   {
    "id": "000145",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "森をかき分けるような音とともに[p:100][n]背後から透き[p:15]通るような[p:15]白い[p:20]手が[p:15]現れ…",
-   "en": ""
+   "en": "there's a sound like something pushing through the[n]forest,[p:100][w]and from behind,[p:15] a see-through[p:15] white[p:20] hand[p:15][n]appears..."
   },
   {
    "id": "0001b0",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……滝へ……[c:ff4b0107][p:35]がばーーっ！",
-   "en": ""
+   "en": "...and into the falls you go...[c:ff4b0107][p:35] GOTCHAAA!"
   },
   {
    "id": "000225",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "きゃぁああああああ！！",
-   "en": ""
+   "en": "EEEEEEEEEEEEK!!"
   },
   {
    "id": "0002c1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うわぁ！[n]こっちがビックリしちゃったよ！",
-   "en": ""
+   "en": "Whoa! Now you scared ME!"
   },
   {
    "id": "0002fc",
@@ -56,28 +56,28 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おほーっ！[p:70][n]凛が男の胸に飛び込んどる！",
-   "en": ""
+   "en": "Woo-hoo![p:70] Rin jumped right into a guy's arms!"
   },
   {
    "id": "000366",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ええで、ええで！　その[r:カ]表[r:オ]情！[p:50][n]お前もやればできるやないかい！！",
-   "en": ""
+   "en": "Nice, nice! That face is perfect![p:50] See, ya can do it[n]when ya try!!"
   },
   {
    "id": "00043f",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……[c:ff3203000d000000][c:ff340300]、はっ、離れろ！！",
-   "en": ""
+   "en": "...[c:ff3203000d000000][c:ff340300], g-get away from me!!"
   },
   {
    "id": "000487",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へ～、[p:40]凛ちゃんにも[n]苦手なモノがあったとはねぇ",
-   "en": ""
+   "en": "Wooow,[p:40] so even Rin-chan's got something she can't[n]handle, huh?"
   }
  ]
 }

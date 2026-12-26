@@ -6,41 +6,41 @@
    "id": "000058",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "000104",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "00012d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うわあ、もうすっかり夜だあ……",
-   "en": ""
+   "en": "Whoa, it's already pitch-dark out..."
   },
   {
    "id": "000165",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "遅くまでつき合わせてしまって……[n]ごめんなさい……[c:ff32030001000000][c:ff340300]も……",
-   "en": ""
+   "en": "I am sorry to have kept you so late...[n]You too, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいよいいよ！[n]でもさ、結奈、さっきの話じゃないけど[w]ホント、ひとりで抱えてないでさ、[n]早いとこ言った方がいいよ",
-   "en": ""
+   "en": "No problem, no problem![n]But hey, Yuina, about what we said before...[w]Seriously, don't carry it all by yourself. You oughta[n]tell them, and soon."
   },
   {
    "id": "00023e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あのじいちゃん、アレでも一応、[n]「郷司」やってんだしさ",
-   "en": ""
+   "en": "That old guy's technically our \"Village Chief,\"[n]believe it or not."
   },
   {
    "id": "00028e",
@@ -48,28 +48,28 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "ふふっ、もう伽月さんたら……",
-   "en": ""
+   "en": "Hehe, oh, Kazuki-san, really..."
   },
   {
    "id": "0002b7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "0003ad",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だめっ！！[n]！　あっ…………",
-   "en": ""
+   "en": "No!![n]! Ah......"
   },
   {
    "id": "00050c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何！？　今の……[w]あっ！？　す、朱雀大門が燃えて……[n]邪気で覆われてる！？[w][c:ff69030103]このザラついた気……ヒトの験力？[p:20][n][c:ff69030203]まさか……ウワサの来訪者なの！？[w][c:ff32030003000000][c:ff340300]、くい止めるよ[n]手分けして侵入者を捜そう！[w]早く！　あんたは向こうへ、急いで！！",
-   "en": ""
+   "en": "What!? What was that...?[w]Ah!? S-Suzaku Gate's on fire...[n]and there's malice covering the whole thing!?[w][c:ff69030103]This prickly presence...[w]Is it human gen power?[p:20] [c:ff69030203]Don't tell me... it's that[n]visitor everybody's talking about!?[w][c:ff32030003000000][c:ff340300], we gotta stop them![n]Let's split up and find the intruder![w]Quick! You go that way, hurry!!"
   },
   {
    "id": "000687",
@@ -83,69 +83,69 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "どうしたんだよ、結奈！[w]郷が危ないんだ！　動け！[n]験力酔いしてる場合か？",
-   "en": ""
+   "en": "Yuina, what's wrong with you!?[w]The village is in danger! Move! You think this is[n]any time to be reeling from gen power?"
   },
   {
    "id": "0006f7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はっ、はい！",
-   "en": ""
+   "en": "Y-yes!"
   },
   {
    "id": "000715",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっと？　[c:ff32030001000000][c:ff340300]は？",
-   "en": ""
+   "en": "Um... Where is [c:ff32030001000000][c:ff340300]?"
   },
   {
    "id": "00074a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もう！　そんなにボッとしてたの？[n]アイツはもう行っちゃったよ",
-   "en": ""
+   "en": "Jeez! Were you that out of it?[n]He's already gone!"
   },
   {
    "id": "00079f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]まずい……[n][c:ff32030001000000][c:ff340300]ひとりでは……",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Oh, no... [c:ff32030001000000][c:ff340300], all alone..."
   },
   {
    "id": "0007db",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "とにかく急ごう[n]頭痛めるのは、その後にして！",
-   "en": ""
+   "en": "Let's just hurry![n]You can worry about it later!"
   },
   {
    "id": "00081b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "00096f",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "0009af",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、[c:ff32030003000000][c:ff340300]、いいところに……",
-   "en": ""
+   "en": "Oh, [c:ff32030003000000][c:ff340300], just the guy I needed..."
   },
   {
    "id": "0009dd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あんたさ、何か聞いてない？[n]結奈、ちょっとヘンでしょ？[w]ワケ聞いても話してくれないんだよね[w][c:ff69030103]ねぇ、結奈……どしたの？[n]あんたらしくないじゃん[w]グチの聞き役くらいだったら[n]いつでも相手するよ",
-   "en": ""
+   "en": "Hey, have you heard anything?[n]Yuina's acting kinda weird, right?[w]I ask her why, but she won't tell me.[w][c:ff69030103]Hey, Yuina... What's up?[n]This isn't like you.[w]If you just need somebody to gripe to, I'm here for[n]you anytime, y'know."
   },
   {
    "id": "000aa9",
@@ -159,7 +159,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（……ずいぶん経つけど……[n]　まだ言わない……か）[w]（おまけに、[c:ff32030003000000][c:ff340300]まで[n]　だんまり決め込んでるし……）[w]（いったい何があったんだろ……）[p:20][n][c:ff6a030200]あ、あのさぁ……",
-   "en": ""
+   "en": "(...It's been a pretty long time now...[n]and she's still not talking...)[w](And on top of that, even [c:ff32030003000000][c:ff340300]'s[n]keeping his mouth shut...)[w](What the heck happened...?)[p:20][n][c:ff6a030200]S-so, listen..."
   },
   {
    "id": "000c82",
@@ -167,84 +167,84 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "……[p:20]……[p:20][c:ff6a010200]ごめんなさい……",
-   "en": ""
+   "en": "...[p:20] ...[p:20][c:ff6a010200]I am so sorry..."
   },
   {
    "id": "000cca",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……実は、冬休みの間に……[w]私と……[c:ff32030001000000][c:ff340300]が[n]玉依どのに呼ばれて……",
-   "en": ""
+   "en": "Um... To tell the truth, during winter break...[w]Tamayori-dono summoned me... and[n][c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "000d23",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それ以来……胸騒ぎが止まらなくて……",
-   "en": ""
+   "en": "Ever since then... I cannot shake this feeling of[n]dread..."
   },
   {
    "id": "000d73",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "玉依さんに！？　それ、初耳！[w]彼女の呼び出しってことは……[n]ひょっとして、例のご託宣？[w]何？　何て言われたの！？",
-   "en": ""
+   "en": "Tamayori-san did!? First I've heard of it![w]If she's the one who called you...[n]was it one of her oracles?[w]What? What did she say to you!?"
   },
   {
    "id": "000dfb",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "悪しき意志を持つ来訪者……[p:20][n][c:ff69010103]外敵が、この郷を訪れる……と……",
-   "en": ""
+   "en": "A visitor bearing evil intent...[p:20] [c:ff69010103]An enemy from[n]outside will come to this village... she said..."
   },
   {
    "id": "000e5b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]まっさかー！[w]だって、邪念に対しての郷の守護は[n]完璧でしょ！？",
-   "en": ""
+   "en": "...[p:20]No waaay![w]I mean, the village's protection against wicked[n]thoughts is perfect, isn't it!?"
   },
   {
    "id": "000eb3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200][r:さき]前の事件以降、結界は脆弱化し、[n]鎮守人の方々も、各地に配置されました",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Since the last incident,[w]the barrier has grown fragile, and the shizumori[n]have been posted all over the country as well."
   },
   {
    "id": "000f26",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "封処や御封地が[n]荒らされてるみたいだもんね～[w][c:ff69030103]そっかー、手薄な今なら、郷を襲撃する[n]絶好の機会……ってワケか……",
-   "en": ""
+   "en": "Yeah, I hear the seal sites and Sealed Grounds are[n]getting torn up left and right...[w][c:ff69030103]I seeee.[w]So now, with hardly anybody left to defend it, is the[n]perfect chance to attack the village... is that it...?"
   },
   {
    "id": "000fa3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そんな……伽月さん……[w]かような失態あらば、[n]郷史上以来の一大事ですよ",
-   "en": ""
+   "en": "Surely not... Kazuki-san...[w]Such a failure would be the gravest crisis in the[n]history of the village."
   },
   {
    "id": "000ffb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]上のお歴々には、相談したの？[w]もう、[c:ff32030003000000][c:ff340300]やウチらだけで[n]解決できるレベルじゃないかも",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Did you talk to the bigwigs about it?[w]This might not be something [c:ff32030003000000][c:ff340300][n]and the rest of us can solve by ourselves anymore."
   },
   {
    "id": "00107d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いえ……[p:20][c:ff69010103]ですが、様々な状況を[n]想定しても、破天荒すぎて……",
-   "en": ""
+   "en": "No...[p:20][c:ff69010103]But however many possibilities I consider, the[n]very idea seems too extraordinary..."
   },
   {
    "id": "0010e1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんな悠長なこと、[n]言ってる場合じゃないじゃん！[w]万が一ってこともあるわけだからさ！",
-   "en": ""
+   "en": "This is no time to be taking it easy like that![w]I mean, what if it really does happen!?"
   },
   {
    "id": "00115a",
@@ -252,56 +252,56 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "……[p:20][c:ff6a010200]そうですね、相談してみます",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Yes, you are right. I shall consult them."
   },
   {
    "id": "001192",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "伽月さん……ありがとう",
-   "en": ""
+   "en": "Kazuki-san... Thank you."
   },
   {
    "id": "0011c2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ……結界防衛都市、「天照郷」が、[n]天魔に襲われるなんて……[w][c:ff69030103]玉依さんの易じゃなきゃ、[n]誰も信じられないよね……",
-   "en": ""
+   "en": "Phew... Tenshou Village, the fortress behind its[n]barrier, attacked by tenma...[w][c:ff69030103]If it wasn't Tamayori-san's divination,[n]nobody would ever believe it..."
   },
   {
    "id": "001249",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しっかし、結奈も[c:ff32030003000000][c:ff340300]も[n]そんな大事なことを隠してるとは……",
-   "en": ""
+   "en": "Still, Yuina, and [c:ff32030003000000][c:ff340300], too...[n]You were hiding something that big from me...?"
   },
   {
    "id": "00129c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はあ、情けない……",
-   "en": ""
+   "en": "Haaah, that's just sad..."
   },
   {
    "id": "0012c2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "てゆーか水臭い！[n]紫陽花のアメリカンより薄いぞぉ！",
-   "en": ""
+   "en": "I mean, what are we, strangers!? Our friendship's[n]weaker than the American coffee at Ajisai!"
   },
   {
    "id": "001300",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "む～、許さん！　そこへ直れ！[n]成敗してくれる！",
-   "en": ""
+   "en": "Grrr, unforgivable! On your knees, both of you![n]I shall smite you where you kneel!"
   },
   {
    "id": "001337",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "うふふ……伽月さんったら……",
-   "en": ""
+   "en": "Hehehe... Oh, Kazuki-san, honestly..."
   }
  ]
 }

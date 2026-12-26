@@ -7,126 +7,126 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おらぁ～、[p:20][n]もっと気合い入れんかぁ！！",
-   "en": ""
+   "en": "Oraaah![p:20][n]Put more spirit into it, lads!!"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……何あれ？[p:40][n]あれも執行部の仕事？",
-   "en": ""
+   "en": "...What is that?[p:40][n]Is that Committee work, too?"
   },
   {
    "id": "000151",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "鼎様は、[p:40]応援団のＯＢなんです",
-   "en": ""
+   "en": "Kanae-sama[p:40] is a former member of the cheering[n]squad."
   },
   {
    "id": "00018c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ＯＢ？　[p:70]何でＯＢが一番[n]張り切ってるわけ？",
-   "en": ""
+   "en": "Former?[p:70] Then how come HE'S the most fired up of[n]the bunch?"
   },
   {
    "id": "0001d5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……さぁ",
-   "en": ""
+   "en": "...I could not say."
   },
   {
    "id": "00028c",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おお、[p:30]お主らも来たのか！",
-   "en": ""
+   "en": "Oh ho![p:30] So ye came, too!"
   },
   {
    "id": "0002c8",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい、[c:ff32030007000000][c:ff340300]！[p:40][n]今日は特別に[p:30]団員にしてやるわ！！",
-   "en": ""
+   "en": "Here, [c:ff32030007000000][c:ff340300]![p:40] Today,[p:30] as a special favor,[n]I'll make ye one of the squad!!"
   },
   {
    "id": "000397",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "さぁ、いくぞ！！[p:60][n]声出せー！！！！",
-   "en": ""
+   "en": "Right, here we go!![p:60][n]Let me hear yer VOICES!!!!"
   },
   {
    "id": "0003dd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……連れて行かれた",
-   "en": ""
+   "en": "...Annnd there he goes."
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "災難ですね……",
-   "en": ""
+   "en": "How very unfortunate for him..."
   },
   {
    "id": "000437",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へー、[p:20]結奈もそんな皮肉が言えるんだ[p:25][n]意外だなー",
-   "en": ""
+   "en": "Huuuh,[p:20] so even you can be sarcastic, Yuina.[p:25][n]Didn't expect that."
   },
   {
    "id": "000488",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ、[p:10]いえ……[p:50]失言でした",
-   "en": ""
+   "en": "Oh,[p:10] no...[p:50] That was a slip of the tongue."
   },
   {
    "id": "0004c3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さてと、[p:40]試合内容も[n]しょっぱいし……",
-   "en": ""
+   "en": "Well,[p:40] the matches[n]are pretty lame, too, so..."
   },
   {
    "id": "0004fe",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしら、[n]そろそろ退散しようか",
-   "en": ""
+   "en": "what say we[n]get outta here, too?"
   },
   {
    "id": "000531",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "じゃあ、[p:10]がんばれよ～！！",
-   "en": ""
+   "en": "Okay, then,[p:10] you hang in theeere!!"
   },
   {
    "id": "000575",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "こらー！！[p:30][n]もっと腹から声出さんかぁ！",
-   "en": ""
+   "en": "Hey, you there!![p:30][n]Louder, from the belly!"
   },
   {
    "id": "0005b4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "試合が終わるまで！！[p:65][n]喉が枯れるまで！！",
-   "en": ""
+   "en": "Till the match is over!![p:65][n]Till ye've shouted yerselves hoarse!!"
   },
   {
    "id": "0005f5",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "声、出し続けるんじゃい！！！[p:60][n]次、[p:40]校歌、[p:10]行くぞぉ！！！！",
-   "en": ""
+   "en": "Ye'll keep on shouting!!![p:60][n]Next,[p:40] the school song![p:10] Here we go!!!!"
   }
  ]
 }

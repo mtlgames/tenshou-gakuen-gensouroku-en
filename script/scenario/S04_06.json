@@ -6,98 +6,98 @@
    "id": "0000cb",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "0000f9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ……[n]ばらっちがいなくなって十日か……[w][c:ff69030103]最近、執行部のお役目のせいか[n]月日が経つのが早く感じるよ……",
-   "en": ""
+   "en": "Phew...[n]Ten days since Baracchi left, huh...[w][c:ff69030103]Maybe it's all the Committee work, but time's just[n]been flying by lately..."
   },
   {
    "id": "00017f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ここ最近、ずっとその調子ですね……[n]大丈夫ですか？",
-   "en": ""
+   "en": "You have been like this for days now...[n]Are you all right?"
   },
   {
    "id": "0001ba",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]なにが？",
-   "en": ""
+   "en": "...[p:20]Huh? About what?"
   },
   {
    "id": "0001e4",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "いつもの[n]一之瀬さんの調子じゃないから……[w]みんな心配してるんですよ",
-   "en": ""
+   "en": "It's just, um... you're not your usual self,[n]Ichinose-san...[w]Everybody's been worried about you."
   },
   {
    "id": "000241",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "う～ん……[p:20]あたしも[n]こんな調子は苦手なんだけどさ[w][c:ff69030103]きっかけがねぇ……",
-   "en": ""
+   "en": "Hmmm...[p:20] It's not like I enjoy moping around,[n]either.[w][c:ff69030103]I just need a kick to get me going, and..."
   },
   {
    "id": "0002eb",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "おはようございます[w]さて、早速ですが、今朝は[n]皆さんのお楽しみ、月詠からの……",
-   "en": ""
+   "en": "Good morning, everyone.[w]Now, without further ado, this morning we have[n]what you've all been waiting for, from Tsukuyomi..."
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]……！！[n]よっ、石見センセッ！",
-   "en": ""
+   "en": "...[p:20]...!![n]Yo, Iwami-sensei!"
   },
   {
    "id": "000370",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……[p:20]きっかけ……ですか",
-   "en": ""
+   "en": "...[p:20]So, um... that was the kick...?"
   },
   {
    "id": "000393",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]きっかけ……ですね",
-   "en": ""
+   "en": "...[p:20]Yes... That was the kick, it seems."
   },
   {
    "id": "0003c6",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "なんか春先に聞いたような[n]掛け声ですが……",
-   "en": ""
+   "en": "I have the feeling I heard a cheer like that back in[n]the spring..."
   },
   {
    "id": "00040a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まあ、我が落“伍”組に[r:は]転[r:い]入るんだから[n]マトモな奴じゃないよな",
-   "en": ""
+   "en": "Well, they're joining our very own \"fifth-rate\" Class[n]Five, so no way it's gonna be anybody normal."
   },
   {
    "id": "00045e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ばらっちみたいな、かわいい子だったら[n]いいんだけど",
-   "en": ""
+   "en": "Hope it's a cutie like Baracchi, though."
   },
   {
    "id": "0004aa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "外見で好き嫌いをおっしゃっては[n]心眼を曇らせますよ",
-   "en": ""
+   "en": "If you like or dislike people for their looks, you will[n]cloud your mind's eye."
   },
   {
    "id": "0004f6",
@@ -105,28 +105,28 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "さーすが、はきだめに鶴のゆーちゃん！",
-   "en": ""
+   "en": "That's Yuu-chan for you, a diamond in the dump!"
   },
   {
    "id": "00052b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっと[r:あ]落[r:た]伍[r:しら]組と一緒にしたら悪いか……",
-   "en": ""
+   "en": "Oops, guess it's not fair to lump her in with us[n]fifth-raters..."
   },
   {
    "id": "00056c",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20]あー、一之瀬さん[n]宴もたけなわのようですが……[w]そろそろ私も発言してよろしいですか？",
-   "en": ""
+   "en": "...[p:20]Ahem, Ichinose-san. I can see the party is in full[n]swing, but...[w]Might I be allowed to speak now?"
   },
   {
    "id": "0005db",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へ？　",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "0005f0",
@@ -134,299 +134,299 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ははははは……",
-   "en": ""
+   "en": "Ahahahaha..."
   },
   {
    "id": "000614",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "すいません……どうぞ",
-   "en": ""
+   "en": "Sorry... Go ahead."
   },
   {
    "id": "000642",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それで、月詠からの[n]交歓学生なんですが……",
-   "en": ""
+   "en": "Now, about the exchange student from[n]Tsukuyomi..."
   },
   {
    "id": "000678",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "実は……[p:20]まだ登校してきて[n]いないのですよ",
-   "en": ""
+   "en": "The fact is...[p:20] he hasn't turned up at school yet."
   },
   {
    "id": "0006ad",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やるねぇー！　初登校から遅刻とは！[n]仲良くなれそう！",
-   "en": ""
+   "en": "Way to go! Late on his very first day![n]We're gonna get along great!"
   },
   {
    "id": "0006ea",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "何か事故かも……[n]郷の場所が解らないですとか……",
-   "en": ""
+   "en": "Perhaps he has had an accident... or he cannot find[n]the village..."
   },
   {
    "id": "000723",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "もし、彼が直接、教室に来ましたら[n]私に知らせて下さい",
-   "en": ""
+   "en": "If he should come straight to the classroom, please[n]let me know."
   },
   {
    "id": "000763",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "では、ＨＲ終わります",
-   "en": ""
+   "en": "That concludes homeroom, then."
   },
   {
    "id": "00085e",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "000891",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕は、演武に向けて[n]先輩の指導が待っているので……[w]すいません、お先に失礼します",
-   "en": ""
+   "en": "Um, I've got Houzouin-senpai waiting to coach me[n]for the bouts...[w]I'm sorry, but I'd better be going."
   },
   {
    "id": "00090e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "若林くん……[n]最近、とてもがんばっていますね",
-   "en": ""
+   "en": "Wakabayashi-kun...[n]He has been working so hard lately."
   },
   {
    "id": "000954",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "宝蔵院先輩とマンツーマンかぁ……[n]あたしも経験者だけど、きっついよ～",
-   "en": ""
+   "en": "One-on-one with Houzouin-senpai, huh...[n]I've been there, and it's bruuutal."
   },
   {
    "id": "0009a4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "こりゃ、今年の演武……[n]オチオチしてられないぞ！！",
-   "en": ""
+   "en": "Man, the bouts this year...[n]We can't afford to slack off!!"
   },
   {
    "id": "0009e2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しかし……[n]結局、来なかったねえ、交歓学生",
-   "en": ""
+   "en": "Still...[n]That exchange student never did show, huh?"
   },
   {
    "id": "000a26",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "やはり、何かあったんでしょうか？",
-   "en": ""
+   "en": "Has something happened to him after all?"
   },
   {
    "id": "000a4f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それ、心配しすぎだって！[n]ガキじゃないんだから、いつか来るよ",
-   "en": ""
+   "en": "You worry way too much! He's not a little kid, he'll[n]turn up sometime."
   },
   {
    "id": "000a99",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だといいのですが……[n]この郷はとても[r:へん]辺[r:ぴ]鄙なところなので……",
-   "en": ""
+   "en": "I do hope so...[n]This village is terribly out of the way, after all..."
   },
   {
    "id": "000af2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "心配ですよね？",
-   "en": ""
+   "en": "You are worried too, are you not?"
   },
   {
    "id": "000b64",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "どんな方かさえ解れば、[n]捜しにも行けるのでしょうが……",
-   "en": ""
+   "en": "If only we knew what he looks like, we could go and[n]look for him..."
   },
   {
    "id": "000bbd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "どんな方かさえ解れば、[n]一緒に捜しにも行けるのですけど……",
-   "en": ""
+   "en": "If only we knew what he looks like, we could go and[n]look for him together..."
   },
   {
    "id": "000c1a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あちこち行くより教室で待つのも、[n]よいのでしょうが……",
-   "en": ""
+   "en": "Rather than going here and there, it may be best to[n]wait in the classroom..."
   },
   {
    "id": "000c73",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "教室でお待ちすれば、[n]いらっしゃるかもしれませんね……",
-   "en": ""
+   "en": "If we wait in the classroom, he may yet come to us..."
   },
   {
    "id": "000cdc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね[n]やっぱり、心配ですよね",
-   "en": ""
+   "en": "Yes, indeed.[n]You are worried after all."
   },
   {
    "id": "000d33",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね[n]やはり、心が痛みますね",
-   "en": ""
+   "en": "Yes, indeed.[n]It does weigh on the heart."
   },
   {
    "id": "000d8a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私の取り越し苦労であれば[n]良いのですが……",
-   "en": ""
+   "en": "I only hope I am worrying over nothing..."
   },
   {
    "id": "000ddc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "おもしろがってしまうのは、[n]まずいのでは……",
-   "en": ""
+   "en": "I do not think we should be finding this amusing..."
   },
   {
    "id": "000e2b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "どんな方かさえ解れば、[n]捜しにも行けるのでしょうが……",
-   "en": ""
+   "en": "If only we knew what he looks like, we could go and[n]look for him..."
   },
   {
    "id": "000e84",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "どんな方かさえ解れば、[n]捜しにも行けるのでしょうが……",
-   "en": ""
+   "en": "If only we knew what he looks like, we could go and[n]look for him..."
   },
   {
    "id": "000edd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "仕方ありませんよ……[n]初めての天照郷なんですから……",
-   "en": ""
+   "en": "One can hardly blame him...[n]It is his first time in Tenshou Village, after all..."
   },
   {
    "id": "000f34",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "仕方ありませんよ……[n]初めての天照郷なんですから……",
-   "en": ""
+   "en": "One can hardly blame him...[n]It is his first time in Tenshou Village, after all..."
   },
   {
    "id": "000f9b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私達の取り越し苦労であれば[n]良いのですが……",
-   "en": ""
+   "en": "I only hope we are worrying over nothing..."
   },
   {
    "id": "000ffa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "何かの手違いがあったのでしょうか……",
-   "en": ""
+   "en": "I wonder if there has been some mix-up..."
   },
   {
    "id": "001041",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "仕方ありませんよ……[n]初めての天照郷なんですから……",
-   "en": ""
+   "en": "One can hardly blame him...[n]It is his first time in Tenshou Village, after all..."
   },
   {
    "id": "001098",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "心配は当然ですよ……[n]初めての天照郷なんですから……",
-   "en": ""
+   "en": "Of course you are worried...[n]It is his first time in Tenshou Village, after all..."
   },
   {
    "id": "0010ef",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "どんな方かさえ解れば、[n]捜しにも行けるのでしょうが……",
-   "en": ""
+   "en": "If only we knew what he looks like, we could go and[n]look for him..."
   },
   {
    "id": "00113f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いずれにしても、[n]ネタを引っ張る奴だなー！",
-   "en": ""
+   "en": "Either way, this guy sure knows how to build up the[n]suspense!"
   },
   {
    "id": "00117c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "クセ者だね、きっと……",
-   "en": ""
+   "en": "He's a sly one, I bet..."
   },
   {
    "id": "0011c5",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはは～！[w]み～ちゃった、み～ちゃった！[n]つくよみのひと、み～ちゃった！",
-   "en": ""
+   "en": "Nyahahaaa![w]Koto saaaw, Koto saaaw![n]Koto saw the guy from Tsukuyomiii!"
   },
   {
    "id": "001228",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "マジ！？　やっと来たか！",
-   "en": ""
+   "en": "For real!? Finally!"
   },
   {
    "id": "001249",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "よかった……[n]迷わず到着したようですね",
-   "en": ""
+   "en": "Thank goodness...[n]It seems he arrived without losing his way."
   },
   {
    "id": "001283",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よっしゃ！[n]どんな奴か確かめてやる！",
-   "en": ""
+   "en": "All right![n]I'm gonna go see what this guy's like!"
   },
   {
    "id": "0012c6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あ、ちょっと……[p:20]伽月さん！？[n]まっ、待ってください！",
-   "en": ""
+   "en": "Oh, just a moment...[p:20] Kazuki-san!?[n]P-please wait!"
   },
   {
    "id": "0013e0",
    "kind": "place",
    "jp": "渡り廊下",
-   "en": ""
+   "en": "Covered Walkway"
   },
   {
    "id": "001400",
@@ -434,7 +434,7 @@
    "speaker": "？",
    "joined": "after",
    "jp": "二年伍組……[p:20]ここかいな",
-   "en": ""
+   "en": "Class 2-5...[p:20] This the place?"
   },
   {
    "id": "00142e",
@@ -442,232 +442,232 @@
    "speaker": "？(御神)",
    "joined": "before",
    "jp": "おいーっす！",
-   "en": ""
+   "en": "Howdy-dooo!"
   },
   {
    "id": "00145c",
    "kind": "dlg",
    "speaker": "？",
    "jp": "……[p:20]何ボケとんのや、[c:ff3203000a000000][c:ff340300]！[n]こっちや、こっち！",
-   "en": ""
+   "en": "...[p:20]What're ya gawkin' at, [c:ff3203000a000000][c:ff340300]!?[n]Over here, pal, over here!"
   },
   {
    "id": "0014cd",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "この教室から出てきたっちゅうことは[n]オノレと同じクラスかいな",
-   "en": ""
+   "en": "Ya came outta this classroom, so I guess that makes[n]us classmates, huh?"
   },
   {
    "id": "001515",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ワイや、ワイ！[n]まさか忘れたわけやないやろな？",
-   "en": ""
+   "en": "It's me, pal! Me![n]Don't tell me ya went and forgot!"
   },
   {
    "id": "00159e",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ホンマかー？　そのワリには[n]鳩が豆鉄砲喰らったみたいやったで",
-   "en": ""
+   "en": "That so? 'Cause ya sure looked like a pigeon that[n]got popped with a peashooter."
   },
   {
    "id": "0015fa",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ホンマかー？　そのワリには[n]なんか驚いてたやんか？",
-   "en": ""
+   "en": "That so? 'Cause ya sure looked surprised to me."
   },
   {
    "id": "00164c",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "白々しいなぁー……[n]お愛想なら、お断りやで！",
-   "en": ""
+   "en": "Aw, who're ya kiddin', pal...[n]If ya just wanna butter me up, no thanks!"
   },
   {
    "id": "001695",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "なんや、[n]エラい陽気なニイちゃんやな！",
-   "en": ""
+   "en": "Well, well,[n]ain't you a cheerful fella!"
   },
   {
    "id": "0016e3",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "カルシウム足りんとちゃうか？",
-   "en": ""
+   "en": "Ya sure you're gettin' enough calcium?"
   },
   {
    "id": "001717",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "おいおい、たのむで、ニイさん！",
-   "en": ""
+   "en": "Hey, hey, gimme a break here, pal!"
   },
   {
    "id": "00175d",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ハァ……[p:20]知らぬ存ぜぬとは……[n]やっぱ冷たいトコやね、天照館",
-   "en": ""
+   "en": "Haaah...[p:20] Never saw me before in your life, huh...[n]Tenshoukan's a chilly place, just like I figured."
   },
   {
    "id": "0017b3",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "なんや、記憶喪失かいな……[n]そんなら、そう言うてや",
-   "en": ""
+   "en": "What, ya got amnesia?[n]Well, why didn't ya say so?"
   },
   {
    "id": "0017fd",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "あかん……リアクションできな[n]立派な芸人にはなれへんでぇ",
-   "en": ""
+   "en": "Nope, nope, nope... Ya gotta gimme a reaction, or[n]you'll never make it in comedy!"
   },
   {
    "id": "00184e",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ほなら、ワイの名前、覚えとるか？",
-   "en": ""
+   "en": "All right then, ya remember my name?"
   },
   {
    "id": "001870",
    "kind": "choice",
    "jp": "三神　令",
-   "en": ""
+   "en": "Rei Mikami"
   },
   {
    "id": "00187e",
    "kind": "choice",
    "jp": "御神　晃",
-   "en": ""
+   "en": "Kou Mikami"
   },
   {
    "id": "00188c",
    "kind": "choice",
    "jp": "御船　仁",
-   "en": ""
+   "en": "Jin Mifune"
   },
   {
    "id": "0018a5",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "なんや……[n]人の名前も、よう覚えとらんのか？",
-   "en": ""
+   "en": "Aw, man...[n]Can't even keep a fella's name straight?"
   },
   {
    "id": "0018dd",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ペンタファングの赤い一番星！[n][r:み]御[r:かみ]神　[r:こう]晃や！！",
-   "en": ""
+   "en": "The Penta Fang's Number One Red Star![n]Kou Mikami, that's who!!"
   },
   {
    "id": "001939",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "もう名乗らんで！　覚えときや！",
-   "en": ""
+   "en": "I ain't gonna say it again! So don't ya forget it!"
   },
   {
    "id": "001977",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おお！　そのとおりや！！[n]なんやエエ感じやね",
-   "en": ""
+   "en": "Ooh! Right on the money!![n]Now we're cookin'!"
   },
   {
    "id": "0019af",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ほなら、ワイとどこで[r:お]会うたんか[n]思い出せるか？",
-   "en": ""
+   "en": "Then can ya remember where it was you and me[n]met?"
   },
   {
    "id": "0019e5",
    "kind": "choice",
    "jp": "動物園",
-   "en": ""
+   "en": "The zoo"
   },
   {
    "id": "0019f1",
    "kind": "choice",
    "jp": "博物館",
-   "en": ""
+   "en": "The museum"
   },
   {
    "id": "0019fd",
    "kind": "choice",
    "jp": "美術館",
-   "en": ""
+   "en": "The art gallery"
   },
   {
    "id": "001a14",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "かー！　冷たいやっちゃな",
-   "en": ""
+   "en": "Yeesh! You're one cold fish, ya know that?"
   },
   {
    "id": "001a46",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんや覚えててくれたんかー！[n]オノレは今日からマブダチや！",
-   "en": ""
+   "en": "Aw, ya did remember![n]From today on, you and me are best buds!"
   },
   {
    "id": "001a97",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しゃあない……[n]忘れとるようやから教えちゃろ",
-   "en": ""
+   "en": "No help for it...[n]Looks like ya forgot, so lemme tell ya."
   },
   {
    "id": "001ad4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ペンタファングの赤い一番星！[n][r:み]御[r:かみ]神　[r:こう]晃くんやで！",
-   "en": ""
+   "en": "The Penta Fang's Number One Red Star![n]It's lil' ol' Kou Mikami-kun!"
   },
   {
    "id": "001b3f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "とまあ、お遊びはココまでや[n]早速、案内してんかー",
-   "en": ""
+   "en": "Well, that's enough foolin' around.[n]How's about ya show me the place?"
   },
   {
    "id": "001b7b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイとオノレの仲や！[n]よろしゅう頼むで！！",
-   "en": ""
+   "en": "You and me, we go way back![n]I'm countin' on ya, pal!!"
   },
   {
    "id": "001bb1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんでこない時間に来たかやて？[w][c:ff690a0103]そら、海よりも深～い[r:わ]理[r:け]由が[n]あんねん[w][c:ff690a0203]話せば長くなるんやが…",
-   "en": ""
+   "en": "Why'd I turn up at a time like this, ya ask?[w][c:ff690a0103]Well, there's a reason, and it's deeper than the[n]deep blue seeea.[w][c:ff690a0203]It's a long story, but..."
   },
   {
    "id": "001c2d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、早い話が[n]今朝から迷っとったんや、ナハハ！[w]おかげで、ええ観光になったで～[w]ええかげん、くたびれて[n]木陰で、うたた寝しとったらな…[w]こない時間になっとったんや！",
-   "en": ""
+   "en": "Aw, long story short, I been lost since this mornin',[n]nahaha![w]Got some real nice sightseein' outta it, though![w]Then I got good and pooped, so I grabbed me a[n]little snooze under a tree...[w]and whaddya know, it was already this late!"
   },
   {
    "id": "001cdc",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、さすがに初日から休みは[n]シャレにならん思ってなぁ[w]とりあえず来たっちゅうわけや",
-   "en": ""
+   "en": "Well, I figured skippin' my very first day would be[n]pushin' the joke too far.[w]So here I am, better late than never."
   },
   {
    "id": "001d3b",
@@ -675,14 +675,14 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "ささ、こまっちい話はおいといて",
-   "en": ""
+   "en": "Anyhow, enough about the little stuff..."
   },
   {
    "id": "001d66",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "レッツラ・ゴーや！",
-   "en": ""
+   "en": "Let's-a gooo!"
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+  "styles": {
+    "disc": {"font": "KaushanScript-Regular.ttf", "size": 38, "color": [255, 255, 255], "shadow": [0, 0, 0, 2, 3], "glow": [0, 0, 0, 2]},
+    "title": {"font": "KaushanScript-Regular.ttf", "size": 40, "color": [255, 255, 255], "shadow": [0, 0, 0, 3, 4], "glow": [0, 0, 0, 2], "rotate": -90}
+  },
+  "pictures": {
+    "1994": [{"replace": "I", "style": "disc"}],
+    "1995": [{"replace": "II", "style": "disc"}],
+    "1996": [{"replace": "III", "style": "disc"}],
+    "1997": [{"replace": "IV", "style": "disc"}],
+    "1998": [{"replace": "V", "style": "disc"}],
+    "1999": [{"replace": "VI", "style": "disc"}],
+    "2000": [{"replace": "VII", "style": "disc"}],
+    "2001": [{"replace": "VIII", "style": "disc"}],
+    "2002": [{"replace": "IX", "style": "disc"}],
+    "2003": [{"replace": "X", "style": "disc"}],
+    "2004": [{"replace": "Episode", "style": "disc", "size": 22}],
+    "2005": [{"replace": "~", "style": "disc", "size": 110}],
+    "2006": [{"clear": [14, 13, 54, 120]}, {"clear": [66, 46, 22, 90]}, {"text": "Stirrings", "box": [14, 16, 54, 118], "style": "title"}],
+    "2008": [{"clear": [14, 13, 54, 264]}, {"clear": [66, 46, 22, 234]}, {"text": "The Committee Goes West", "box": [14, 16, 54, 260], "style": "title"}],
+    "2009": [{"clear": [14, 13, 54, 232]}, {"clear": [66, 46, 22, 202]}, {"text": "The Academy Arrives", "box": [14, 16, 54, 228], "style": "title"}],
+    "2010": [{"clear": [14, 13, 54, 232]}, {"clear": [66, 46, 22, 202]}, {"text": "A Disaster of a Man", "box": [14, 16, 54, 228], "style": "title"}],
+    "2011": [{"clear": [14, 13, 54, 120]}, {"clear": [66, 46, 22, 90]}, {"text": "A Glimpse", "box": [14, 16, 54, 118], "style": "title"}],
+    "2012": [{"clear": [14, 13, 54, 320]}, {"clear": [66, 46, 22, 290]}, {"text": "Dark Side", "box": [14, 16, 54, 316], "style": "title"}],
+    "2013": [{"clear": [14, 13, 54, 120]}, {"clear": [66, 46, 22, 90]}, {"text": "Dark\nClouds", "box": [14, 16, 54, 118], "style": "title", "leading": 26}],
+    "2014": [{"clear": [14, 13, 54, 320]}, {"clear": [66, 46, 22, 290]}, {"text": "The Sun Also Rises", "box": [14, 16, 54, 316], "style": "title"}],
+    "2015": [{"clear": [14, 13, 54, 320]}, {"clear": [66, 46, 22, 290]}, {"text": "Where the True Century Leads", "box": [14, 16, 54, 316], "style": "title"}],
+    "2016": [{"clear": [14, 13, 54, 232]}, {"clear": [66, 46, 22, 202]}, {"text": "The Chosen One Strikes", "box": [14, 16, 54, 228], "style": "title"}],
+    "2017": [{"clear": [14, 13, 54, 232]}, {"clear": [66, 46, 22, 202]}, {"text": "The Capital Burns", "box": [14, 16, 54, 228], "style": "title"}],
+    "2018": [{"clear": [14, 13, 54, 232]}, {"clear": [66, 46, 22, 202]}, {"text": "Flame-Burst Chain", "box": [14, 16, 54, 228], "style": "title"}]
+  }
+}

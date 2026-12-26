@@ -6,56 +6,56 @@
    "id": "0000b5",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "0000e3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ～……[p:20][n][c:ff69030103]あ～あ、なんか気が重いなぁ……[w]明日は学校休みだけど、[n]今日はおとなしく……",
-   "en": ""
+   "en": "Phewww...[p:20][n][c:ff69030103]Maaan, this is really weighing on me...[w]No school tomorrow, but I guess today I'll just take[n]it easy and..."
   },
   {
-   "id": "000173",
+   "id": "00016f",
    "kind": "dlg",
    "speaker": "榊原",
-   "jp": "さん、一之瀬さん、[n]これから街にでも行きませんか？",
-   "en": ""
+   "jp": "[c:ff340000]さん、一之瀬さん、[n]これから街にでも行きませんか？",
+   "en": "[c:ff340000]-san, Ichinose-san, would you like to go[n]into town with me?"
   },
   {
    "id": "0001bf",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ん？　[p:20]いや、別にいいけど……",
-   "en": ""
+   "en": "Hm?[p:20] Well, sure, I don't mind..."
   },
   {
    "id": "0001eb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しかし、ばらっちからのお誘いとは[n]めずらしいね",
-   "en": ""
+   "en": "But an invite from you, Baracchi? That's a rare one."
   },
   {
    "id": "000238",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]そうでしたっけ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Oh... Is it really?"
   },
   {
    "id": "00026f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁ、いっか！",
-   "en": ""
+   "en": "Eh, who cares!"
   },
   {
    "id": "000289",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よし、気持ち切り替えて[n]街に繰り出そう！！",
-   "en": ""
+   "en": "All right, shake it off, and let's hit the town!!"
   }
  ]
 }

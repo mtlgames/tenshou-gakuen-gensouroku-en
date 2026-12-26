@@ -7,42 +7,42 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "このー！[p:20]　まだ言うか！！[p:10][n]あたしのどこが女らしくないってー！？",
-   "en": ""
+   "en": "Why, you![p:20] Still going on about that!![p:10] What part of[n]me isn't ladylike, huh!?"
   },
   {
    "id": "0000fb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "くらえ！[p:30][n]一之瀬流正義キーック！[p:30]　弐ノ撃！！",
-   "en": ""
+   "en": "Take this![p:30] Ichinose-Style Justice KIIICK![p:30] Strike[n]Two!!"
   },
   {
    "id": "000236",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ヤバッ！　スパッツ、破れちゃった！",
-   "en": ""
+   "en": "Oh, crap! I ripped my bike shorts!"
   },
   {
    "id": "000272",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お、おい！　[c:ff3203000a000000][c:ff340300]、[n]見たんとちゃうか？[w]ワイは後ろにおったから見逃したけど[n][c:ff3203000a000000][c:ff340300]は見たやろ？",
-   "en": ""
+   "en": "H-Hey! [c:ff3203000a000000][c:ff340300], ya saw it, didn't ya?[w]I was standin' behind her, so I missed it, but[n][c:ff3203000a000000][c:ff340300], YOU saw it, right?"
   },
   {
    "id": "0002e9",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "その２つのまなこで！　[p:20]しっかと！！[p:20][n]カヅはんのパ…！",
-   "en": ""
+   "en": "With your own two peepers![p:20] Clear as day!![p:20][n]Kazu-han's pan--!"
   },
   {
    "id": "00032e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "は、はぁ、はぁ……",
-   "en": ""
+   "en": "Hah, hahh, hahh..."
   },
   {
    "id": "000352",
@@ -56,21 +56,21 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "一之瀬流正義キーック！！",
-   "en": ""
+   "en": "Ichinose-Style Justice KIIICK!!"
   },
   {
    "id": "0003d5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふん！　コーちゃん、行こ！！",
-   "en": ""
+   "en": "Hmph! C'mon, Kou-chan, we're leaving!!"
   },
   {
    "id": "00040b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "は！　はい！！",
-   "en": ""
+   "en": "Yes! Yes, ma'am!!"
   },
   {
    "id": "00043b",
@@ -84,35 +84,35 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　おい、[c:ff32030007000000][c:ff340300]！[n]しっかりせい！！",
-   "en": ""
+   "en": "Oi! Oi, [c:ff32030007000000][c:ff340300]! Pull yourself together,[n]lad!!"
   },
   {
    "id": "0005b7",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "大丈夫か？[w][c:ff6a070100]……",
-   "en": ""
+   "en": "Are ye all right?[w][c:ff6a070100]..."
   },
   {
    "id": "0005df",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まったく、[n]伽月には困ったものよ",
-   "en": ""
+   "en": "Honestly, that Kazuki's a handful."
   },
   {
    "id": "00060b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "しかし、奴の蹴りはすごいのう[n]サルマタを破るとは……しかも……",
-   "en": ""
+   "en": "Still, what a kick that lass has! To split her own[n]bloomers... and on top of that..."
   },
   {
    "id": "000655",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "このワシを吹き飛ばすとはな！！[n]わはははは！",
-   "en": ""
+   "en": "to send the likes of ME flying!! Gahahaha!"
   }
  ]
 }

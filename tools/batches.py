@@ -39,8 +39,8 @@ GLOSSARY = ROOT / "glossary.md"
 MAX_ENTRIES = 220
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 TOKEN = re.compile(r"\[[^\]\n]*\]|\{[^}\n]*\}")
-FREE = {"[n]", "[w]", "{FAMILY}", "{GIVEN}", "{NICK}", "{p:"}  # may be placed freely; one ending in ":" frees every argument
-SYMBOLS = set("♪★☆○×△□→←↑↓")
+FREE = {"[n]", "[w]", "{FAMILY}", "{GIVEN}", "{NICK}", "{p:", "[r:"}  # may be placed freely; one ending in ":" frees every argument
+SYMBOLS = set("♪★☆○×△□→←↑↓％１")  # ％: a plain % would start a conversion; １: the game writes the rank over it
 HONORIFICS = {"さん": "-san", "君": "-kun", "くん": "-kun", "ちゃん": "-chan", "様": "-sama", "さま": "-sama",
               "先輩": "-senpai", "先生": "-sensei"}
 
@@ -170,8 +170,8 @@ def free(token):
 
 
 def bare(text):
-    """Without line breaks, pauses and markers that draw nothing."""
-    return " ".join(TOKEN.sub(lambda m: " " if m[0] in ("[n]", "[w]") else "", text).split())
+    """Without line breaks, pauses and markers that draw nothing; the hero's names stay."""
+    return " ".join(TOKEN.sub(lambda m: " " if m[0] in ("[n]", "[w]") else m[0] if m[0][1].isupper() else "", text).split())
 
 
 def problems(u, en, terms):
@@ -197,15 +197,16 @@ def problems(u, en, terms):
     if re.search(r"%\.?\d*[ds](st|nd|rd|th)\b", en):
         out.append("ordinal suffix after a number the game fills in")
     jp_text, en_text = TOKEN.sub("", jp), bare(en).lower()
+    jp_text = re.sub(r"【(・[^】]*|[^】]*・)】|￥￥.*", "", jp_text)    # the writers' placeholders for the hero's name, and notes
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_text, j) for j in jps)
         if hit and not ens[0].endswith("*") and not any(e.lower() in en_text for e in ens):
             out.append(f"glossary: {jps[0]} -> {' / '.join(ens)}")
         if hit:
             out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", bare(en))]
-    names = {j for jps, _, _ in terms for j in jps} | {"}"}
+    names = {j for jps, _, _ in terms for j in jps} | {"{FAMILY}", "{GIVEN}", "{NICK}"}
     for jp_form, en_form in HONORIFICS.items():
-        for m in re.finditer(re.escape(jp_form), jp):
+        for m in re.finditer(re.escape(jp_form) + "(?!か[しすせ])", jp):    # さんかする: to take part
             before = jp[:m.start()]
             if any(before.endswith(n) for n in names) and not any(n.endswith(jp_form) and jp[:m.end()].endswith(n) for n in names):
                 if en_form not in en.lower():

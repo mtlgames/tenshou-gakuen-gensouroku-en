@@ -6,122 +6,122 @@
    "id": "00006c",
    "kind": "place",
    "jp": "興和苑",
-   "en": ""
+   "en": "Kouwaen Garden"
   },
   {
    "id": "000092",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "トボトボ……[p:20]トボトボ……",
-   "en": ""
+   "en": "Trudge, trudge...[p:20] Trudge, trudge..."
   },
   {
    "id": "0000cd",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴はアルをさがすひとなのです……[w]きのう、おっきいのにおどかされて[n]どっかにいっちゃったまんまです……[w][c:ff69060103]アルぅ……",
-   "en": ""
+   "en": "Koto's a little Al-finder now...[w]The big meanie scared him yesterday, and he went[n]away and didn't come back...[w][c:ff69060103]Aaaal..."
   },
   {
    "id": "000153",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あの、おっきいのめ～！[w]こんどあったら、ぜったいぜったい、[n]ゆるさないぞぉ～！",
-   "en": ""
+   "en": "That big meanieee![w]Next time Koto sees him, Koto's never, ever, EVER[n]gonna let him off!"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "アルぅ～？[p:20]　アルぅ～？[p:20]　どこぉ～？[p:20][n]トボトボ……[p:20]トボトボ……",
-   "en": ""
+   "en": "Aaaal?[p:20] Aaaal?[p:20] Where are youuu?[p:20][n]Trudge, trudge...[p:20] Trudge, trudge..."
   },
   {
    "id": "000265",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "00039f",
    "kind": "place",
    "jp": "渡り廊下",
-   "en": ""
+   "en": "Covered Walkway"
   },
   {
    "id": "0003c6",
    "kind": "dlg",
    "speaker": "？",
    "jp": "おーい！　[c:ff32030003000000][c:ff340300]！",
-   "en": ""
+   "en": "Heeey! [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "000415",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "今日も宝蔵院先輩のとこ、行くだろ？[n]楽しみだなぁ",
-   "en": ""
+   "en": "You're going to Houzouin-senpai's place again[n]today, right? Man, I can't wait!"
   },
   {
    "id": "000451",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おろ、噂をすればなんとやら……",
-   "en": ""
+   "en": "Oh ho, speak of the devil and whatever..."
   },
   {
    "id": "000489",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "！！　[p:20]お、[p:20]お主たち……",
-   "en": ""
+   "en": "!![p:20] Y-[p:20]ye two..."
   },
   {
    "id": "0004b0",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょうど道場に行こうと[n]思ってたとこなんです[w]さ、さ、行きましょう",
-   "en": ""
+   "en": "We were just on our way to the dojo![w]C'mon, c'mon, let's go!"
   },
   {
    "id": "0004ff",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ふぅ……[n]あきらめるとするか……",
-   "en": ""
+   "en": "Phew... Suppose I'd best resign meself to it..."
   },
   {
    "id": "000587",
    "kind": "place",
    "jp": "宝蔵院道場",
-   "en": ""
+   "en": "Houzouin Dojo"
   },
   {
    "id": "000615",
    "kind": "place",
    "jp": "宝蔵院道場　内",
-   "en": ""
+   "en": "Inside Houzouin Dojo"
   },
   {
    "id": "00064d",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "あ～、[p:20]今日の稽古はぁ～[n]その～[p:20]、なんだ～……",
-   "en": ""
+   "en": "Errr,[p:20] today's training, it's, uhhh...[p:20] how do I say[n]this..."
   },
   {
    "id": "00068a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "先輩、どうしたの？[n]歯切れ悪いよ？",
-   "en": ""
+   "en": "Senpai, what's up? What's with all the hemming[n]and hawing?"
   },
   {
    "id": "0006c0",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "今日の稽古は頭を使うんだ！[n]頭脳だ、頭脳！",
-   "en": ""
+   "en": "Today we train with our heads! Brains, I tell ye,[n]brains!"
   },
   {
    "id": "000709",
@@ -135,158 +135,158 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、用事思い出した！[n]すいませんが失礼しま～す！",
-   "en": ""
+   "en": "Oh, I just remembered I got a thing! Sorry, gotta[n]ruuun!"
   },
   {
    "id": "000770",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい、こら待てい！[n]お主が言ったのだぞ！！　お主が！",
-   "en": ""
+   "en": "Hey, hold it right there! It was your idea, lass!![n]Yours!"
   },
   {
    "id": "0007ad",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "えー、[p:20]だって先輩……",
-   "en": ""
+   "en": "Awww,[p:20] but senpai..."
   },
   {
    "id": "0007d3",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "だからワシは昨日……[p:20]……[c:ff6a070103][w][c:ff6a070203][c:ff69070203]ただ、これも定めぞ！[n]ワシは腹をくくった！[w]久々にやる！[n]やるといったらやるぞい！！",
-   "en": ""
+   "en": "That's why yesterday I...[p:20] ...[c:ff6a070103][w][c:ff6a070203][c:ff69070203]But this, too, is fate! I've steeled meself for it![w]It's been a long while, but I'll do it! When I say I'll[n]do it, by thunder, I'll do it!!"
   },
   {
    "id": "00086c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はぁ……[p:20]ねぇ、[c:ff32030003000000][c:ff340300]……[n]あんたからやってよ",
-   "en": ""
+   "en": "Haaah...[p:20] Hey, [c:ff32030003000000][c:ff340300]... You go first."
   },
   {
    "id": "0008bc",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おお！　それはよい考えだ！[n][c:ff32030007000000][c:ff340300]のお手並み、拝見といこう",
-   "en": ""
+   "en": "Ooh! Now there's a fine idea! Let's see what[n][c:ff32030007000000][c:ff340300] is made of!"
   },
   {
    "id": "0009a0",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "joined": "after",
-   "jp": "よし、終わりだ、",
-   "en": ""
+   "jp": "よし、終わりだ、[c:ff32030007000000][c:ff340300]",
+   "en": "Right, that's it, [c:ff32030007000000][c:ff340300]!"
   },
   {
    "id": "0009cd",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "次は伽月、お主だ！",
-   "en": ""
+   "en": "Kazuki, ye're next!"
   },
   {
    "id": "0009e8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はぁーい……",
-   "en": ""
+   "en": "Yeees, sir..."
   },
   {
-   "id": "000a14",
+   "id": "000a08",
    "kind": "dlg",
    "speaker": "宝蔵院",
-   "jp": "よ、[n]お主に我が道場を開放しよう[w]これからは、いつでも[n]遠慮なく稽古しに来るがよい[w]ワシも、時間があれば[n]付き合ってやるでな",
-   "en": ""
+   "jp": "[c:ff32030007000000][c:ff340300]よ、[n]お主に我が道場を開放しよう[w]これからは、いつでも[n]遠慮なく稽古しに来るがよい[w]ワシも、時間があれば[n]付き合ってやるでな",
+   "en": "[c:ff32030007000000][c:ff340300], I hereby open my dojo to ye![w]From now on, come and train whenever ye like,[n]and don't be shy about it![w]When I've time to spare, I'll train along with ye."
   },
   {
    "id": "000a9a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ただし、一度、鍛錬した後は、[n]しばらくは道場の敷居を跨がせんぞ",
-   "en": ""
+   "en": "Mind ye, once ye've had a session, I'll not let ye[n]over the dojo's threshold again for a good while!"
   },
   {
    "id": "000ae4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "あまり根を詰めるのも体に毒だからの[n]がっはっはっは！",
-   "en": ""
+   "en": "Work yourself too hard, and ye'll only do yourself[n]harm! Gahahaha!"
   },
   {
    "id": "000b41",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんだよ、[c:ff32030003000000][c:ff340300]！　帰るのか？[n]待っててくれないのかよ～！！",
-   "en": ""
+   "en": "What the heck, [c:ff32030003000000][c:ff340300]! You're leaving?[n]You're not even gonna wait for me!?"
   },
   {
    "id": "000c41",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "000c6a",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "あれ～？　[c:ff340000]クン、[n]今日もこんな時間？",
-   "en": ""
+   "en": "Oh myyy! [c:ff340000]-kun, this late again today?"
   },
   {
    "id": "000c9e",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "はい、寮までダッシュ～！！",
-   "en": ""
+   "en": "Okaaay, dash all the way to the dooorm!!"
   },
   {
    "id": "000d70",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
-   "id": "000dac",
+   "id": "000da0",
    "kind": "dlg",
    "speaker": "宝蔵院",
-   "jp": "よ、ようやく見つけたぞ！[w][c:ff69070103]ったく、うろちょろしおって……[p:20][n][c:ff69070203]いい加減に観念せい！！",
-   "en": ""
+   "jp": "[c:ff32030007000000][c:ff340300]よ、ようやく見つけたぞ！[w][c:ff69070103]ったく、うろちょろしおって……[p:20][n][c:ff69070203]いい加減に観念せい！！",
+   "en": "[c:ff32030007000000][c:ff340300], I've found ye at last![w][c:ff69070103]Good grief, gadding about all over the place...[p:20][n][c:ff69070203]It's high time ye gave in, lad!!"
   },
   {
    "id": "000e70",
    "kind": "place",
    "jp": "宝蔵院道場",
-   "en": ""
+   "en": "Houzouin Dojo"
   },
   {
    "id": "000ef0",
    "kind": "place",
    "jp": "宝蔵院道場　内",
-   "en": ""
+   "en": "Inside Houzouin Dojo"
   },
   {
    "id": "000f21",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "今日は技の修練だ！[n]とりあえずはランニングからだの！[w]修行場のある森まで[n]ワシについてこい！",
-   "en": ""
+   "en": "Today we work on techniques! We'll start with a[n]run, for now![w]Follow me to the training ground in the forest!"
   },
   {
    "id": "001026",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "これで、本日の修行は終了だ[n]明日も必ず……",
-   "en": ""
+   "en": "That concludes today's training! Tomorrow, too, be[n]sure to..."
   },
   {
    "id": "00105c",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "いや、明日は道場にくる必要はない[n]いいな！　絶対にだ！！",
-   "en": ""
+   "en": "No, ye needn't come to the dojo tomorrow. Hear[n]me, lad!? Whatever ye do, don't come!!"
   }
  ]
 }

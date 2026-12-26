@@ -1,0 +1,50 @@
+{
+  "styles": {
+    "plate": {"size": 22, "color": [255, 255, 255], "outline": [0, 0, 0, 1], "shadow": [0, 0, 0, 2, 2]},
+    "banner": {"size": 34, "color": [255, 255, 255], "outline": [30, 10, 0, 2], "shadow": [30, 10, 0, 2, 3]},
+    "lit": {"size": 22, "color": [255, 255, 255], "shadow": [0, 0, 0, 2, 2], "glow": [0, 0, 0, 2]},
+    "dim": {"size": 22, "color": [118, 185, 240], "shadow": [0, 0, 0, 2, 2], "glow": [0, 0, 0, 2]}
+  },
+  "pictures": {
+    "2179": [{"inpaint": [19, 11, 113, 28], "ink": [255, 255, 255], "near": 90, "grow": 4}, {"text": "Album", "box": [20, 9, 110, 32], "style": "plate"}],
+    "2184": [{"inpaint": [19, 11, 113, 28], "ink": [255, 255, 255], "near": 90, "grow": 4}, {"text": "Characters", "box": [23, 9, 104, 32], "style": "plate"}],
+    "2188": [{"inpaint": [19, 11, 113, 28], "ink": [255, 255, 255], "near": 90, "grow": 4}, {"text": "Dojo", "box": [20, 9, 110, 32], "style": "plate"}],
+    "2191": [{"inpaint": [19, 11, 113, 28], "ink": [255, 255, 255], "near": 90, "grow": 4}, {"text": "Sound", "box": [20, 9, 110, 32], "style": "plate"}],
+    "2189": [
+      {"inpaint": [170, 18, 224, 56], "ink": [[255, 255, 255], [40, 20, 10]], "near": 70, "grow": 2},
+      {"inpaint": [170, 114, 224, 56], "ink": [[255, 255, 255], [40, 20, 10]], "near": 70, "grow": 2},
+      {"inpaint": [170, 209, 224, 56], "ink": [[255, 255, 255], [40, 20, 10]], "near": 70, "grow": 2},
+      {"text": "HP Training", "box": [156, 20, 250, 52], "style": "banner"},
+      {"text": "Stat Training", "box": [156, 116, 250, 52], "style": "banner"},
+      {"text": "Skill Training", "box": [156, 210, 250, 52], "style": "banner"}
+    ],
+    "2193": [
+      {"inpaint": [344, 46, 236, 92], "ink": [[8, 16, 225], [24, 70, 245], [50, 120, 252], [70, 170, 255], [215, 215, 235]], "near": 45, "grow": 3},
+      {"text": "Extras", "box": [344, 44, 236, 92], "font": "KaushanScript-Regular.ttf", "size": 84, "color": [8, 16, 225], "color2": [75, 175, 255], "outline": [225, 228, 240, 2], "shadow": [0, 0, 40, 3, 4]}
+    ],
+    "2194": [
+      {"clear": [144, 0, 144, 128]},
+      {"clear": [0, 0, 144, 16]},
+      {"clear": [0, 32, 144, 16]},
+      {"clear": [0, 64, 144, 16]},
+      {"clear": [0, 96, 144, 16]},
+      {"inpaint": [20, 16, 96, 16], "ink": [255, 255, 255], "near": 130, "grow": 2},
+      {"inpaint": [20, 48, 96, 16], "ink": [255, 255, 255], "near": 130, "grow": 2},
+      {"inpaint": [20, 80, 96, 16], "ink": [255, 255, 255], "near": 130, "grow": 2},
+      {"inpaint": [20, 112, 96, 16], "ink": [255, 255, 255], "near": 130, "grow": 2},
+      {"text": "Album", "box": [0, 0, 126, 30], "style": "lit"},
+      {"text": "Characters", "box": [0, 32, 126, 30], "style": "lit"},
+      {"text": "Sound", "box": [0, 64, 126, 30], "style": "lit"},
+      {"text": "Dojo", "box": [0, 96, 126, 30], "style": "lit"},
+      {"text": "Album", "box": [144, 0, 126, 30], "style": "dim"},
+      {"text": "Characters", "box": [144, 32, 126, 30], "style": "dim"},
+      {"text": "Sound", "box": [144, 64, 126, 30], "style": "dim"},
+      {"text": "Dojo", "box": [144, 96, 126, 30], "style": "dim"}
+    ],
+    "2196": [
+      {"inpaint": [34, 41, 64, 20], "ink": [255, 255, 255], "near": 110, "grow": 1},
+      {"text": "Project:", "box": [30, 39, 70, 10], "font": "BarlowCondensed-Bold.ttf", "size": 11, "color": [190, 190, 190], "shadow": [0, 0, 0, 1, 1]},
+      {"text": "Resshi Meijun", "box": [28, 49, 74, 13], "font": "BarlowCondensed-Bold.ttf", "size": 15, "color": [255, 255, 255], "shadow": [0, 0, 0, 1, 1]}
+    ]
+  }
+}

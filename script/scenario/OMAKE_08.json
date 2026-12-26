@@ -7,91 +7,91 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "放課後の校庭なんて……[p:50][n]ずいぶん大胆な選択じゃない",
-   "en": ""
+   "en": "The schoolyard after class...[p:50][n]That's a pretty bold choice."
   },
   {
    "id": "000135",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "古典的なあんたのことだから[p:50][n]体育館裏とかピッタリだったのに",
-   "en": ""
+   "en": "For a girl as old-school as you,[p:50][n]behind the gym would've been perfect."
   },
   {
    "id": "0001b4",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "お黙りなさい！",
-   "en": ""
+   "en": "Be silent!"
   },
   {
    "id": "0001d7",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あなたがどう言おうと[p:50][n]この勝負、[p:20]受けてもらいますわ",
-   "en": ""
+   "en": "Say what you will,[p:50][n]you shall accept[p:20] my challenge."
   },
   {
    "id": "000250",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はぁ？[p:60][n]誰が逃げるって言った！？",
-   "en": ""
+   "en": "Huh?[p:60][n]Who said I was running away!?"
   },
   {
    "id": "00028f",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……はぁ……はぁ……[p:60][n]あ、いたっ！　[p:30]一之瀬さん！！",
-   "en": ""
+   "en": "...Haah... haah...[p:60][n]Oh, there you are![p:30] Ichinose-san!!"
   },
   {
    "id": "000305",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ん？　[p:50]あ、ばらっち！",
-   "en": ""
+   "en": "Hm?[p:50] Ah, Baracchi!"
   },
   {
    "id": "00033b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やばっ！　[p:10]あんたたち、[n]来ちゃったの？",
-   "en": ""
+   "en": "Uh-oh![p:10] What are you guys doing here?"
   },
   {
    "id": "0003b9",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あら……[p:50][n]お仲間のご登場ですの？",
-   "en": ""
+   "en": "Oh my...[p:50][n]Your little friends have arrived?"
   },
   {
    "id": "0003f2",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "情けないわね……[p:60][n]一人では何も出来ませんのね",
-   "en": ""
+   "en": "How pitiful...[p:60][n]You can do nothing on your own."
   },
   {
    "id": "000442",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "よろしいですわよ、[p:60]なんでしたら[p:50][n]三人まとめてお相手いたしますわ",
-   "en": ""
+   "en": "Very well.[p:60] If you like,[p:50][n]I shall take on all three of you at once."
   },
   {
    "id": "0004d6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "勘違いすんな！[p:60][n]あんたごとき、あたし一人で十分だ！",
-   "en": ""
+   "en": "Don't get the wrong idea![p:60][n]I'm more than enough for the likes of you!"
   },
   {
    "id": "00054d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほっほっほっほ",
-   "en": ""
+   "en": "Ohohoho!"
   },
   {
    "id": "000574",
@@ -99,28 +99,28 @@
    "speaker": "那須乃",
    "joined": "after",
    "jp": "面白いことを言いますわね",
-   "en": ""
+   "en": "You do say the most amusing things."
   },
   {
    "id": "00059d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それでは、[p:30]気を取り直しまして……",
-   "en": ""
+   "en": "Now then,[p:30] let us begin anew..."
   },
   {
    "id": "0005f2",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……いざ、[p:30]勝負！！",
-   "en": ""
+   "en": "...Come,[p:30] have at you!!"
   },
   {
    "id": "000623",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "のぞむところだ！",
-   "en": ""
+   "en": "Bring it on!"
   }
  ]
 }

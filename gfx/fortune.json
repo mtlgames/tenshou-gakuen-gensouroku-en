@@ -1,0 +1,37 @@
+{
+  "styles": {"banner": {"size": 19, "color": [255, 255, 243], "outline": [0, 0, 0, 2], "narrow": 0.75}, "brush": {"font": "KaushanScript-Regular.ttf", "size": 66, "outline": [33, 33, 33, 5], "narrow": 0.75}},
+  "pictures": {
+    "0014": [
+      {"stretch": [22, 10, 154, 28], "column": 20},
+      {"text": "Affinity Reading", "box": [22, 10, 154, 28], "style": "banner"}
+    ],
+    "0015": [
+      {"stretch": [22, 10, 154, 28], "column": 20},
+      {"text": "Draw a Fortune", "box": [22, 10, 154, 28], "style": "banner"}
+    ],
+    "0021": [
+      {"clear": [0, 0, 256, 128]},
+      {"text": "Great\nMisfortune", "box": [2, 2, 252, 124], "style": "brush", "color": [4, 20, 142], "leading": 52}
+    ],
+    "0022": [
+      {"clear": [0, 0, 256, 128]},
+      {"text": "Great\nFortune", "box": [2, 2, 252, 124], "style": "brush", "color": [236, 28, 36], "leading": 52}
+    ],
+    "0023": [
+      {"clear": [0, 0, 256, 128]},
+      {"text": "Misfortune", "box": [2, 2, 252, 124], "style": "brush", "color": [131, 147, 201]}
+    ],
+    "0024": [
+      {"clear": [0, 0, 256, 128]},
+      {"text": "Middling\nFortune", "box": [2, 2, 252, 124], "style": "brush", "color": [241, 108, 124], "leading": 52}
+    ],
+    "0025": [
+      {"clear": [0, 0, 256, 128]},
+      {"text": "Fortune", "box": [2, 2, 252, 124], "style": "brush", "color": [131, 147, 201]}
+    ],
+    "0026": [
+      {"clear": [0, 0, 256, 128]},
+      {"text": "Small\nFortune", "box": [2, 2, 252, 124], "style": "brush", "color": [161, 214, 180]}
+    ]
+  }
+}

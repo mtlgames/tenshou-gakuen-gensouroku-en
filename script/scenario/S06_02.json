@@ -6,48 +6,48 @@
    "id": "000122",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "00014d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや～、終わった終わった！[w]これでしばらく、退屈な授業とも[n]おさらばや！",
-   "en": ""
+   "en": "Maaan, that's that! All done![w]So long, borin' classes![n]Won't be seein' ya for a good long while!"
   },
   {
-   "id": "0001ac",
+   "id": "0001a0",
    "kind": "dlg",
    "speaker": "御神",
-   "jp": "、一緒に帰ろうで！",
-   "en": ""
+   "jp": "[c:ff3203000a000000][c:ff340300]、一緒に帰ろうで！",
+   "en": "[c:ff3203000a000000][c:ff340300], let's head back together, pal!"
   },
   {
    "id": "00022a",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
-   "id": "000259",
+   "id": "00024d",
    "kind": "dlg",
    "speaker": "？",
-   "jp": "～、[c:ff32030003000000][c:ff340300]ってば！[p:20][n]待ってよー！",
-   "en": ""
+   "jp": "[c:ff32030003000000][c:ff340300]～、[c:ff32030003000000][c:ff340300]ってば！[p:20][n]待ってよー！",
+   "en": "[c:ff32030003000000][c:ff340300]! Hey, [c:ff32030003000000][c:ff340300]![p:20][n]Wait uuup!"
   },
   {
    "id": "0002d8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "とうとう明日からだね、[n]烈[r:　　た]士[r:　　い]曲[r:　　い]水四[r:く　　]龍[r:さ　　]聖[r:い　　]ノ宴！",
-   "en": ""
+   "en": "It finally kicks off tomorrow![w]The Banquet of the Four Dragon Saints! In other[n]words, the Sports Festival!"
   },
   {
    "id": "00034c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ねえねえ、[c:ff32030003000000][c:ff340300]は何組？[p:20][n]白鳳だっけ、紅麒だっけ？",
-   "en": ""
+   "en": "Hey, hey, which team are you on,[n][c:ff32030003000000][c:ff340300]?[p:20][w]White Phoenix? Or was it Crimson Kirin?"
   },
   {
    "id": "0003a2",
@@ -55,77 +55,77 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "確か、[c:ff3203000a000000][c:ff340300]は、紅やったで",
-   "en": ""
+   "en": "Pretty sure [c:ff3203000a000000][c:ff340300]'s with Red."
   },
   {
    "id": "0003d3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイとは味方同士っちゅうことやな！",
-   "en": ""
+   "en": "Which puts him on the same side as me!"
   },
   {
    "id": "00040f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "とすると、執行部は……[w][c:ff69030103][r:てき]紅がコーちゃん、結奈、琴音ちゃん、[n]マコっちゃん、[p:20]それに、[c:ff32030003000000][c:ff340300]…[w]あたしの白には、[n]総代、美沙紀、宝蔵院先輩か……",
-   "en": ""
+   "en": "So that means the Committee splits up like...[w][c:ff69030103]Red,[w]the enemy, gets Kou-chan, Yuina, Kotone-chan,[n]Makocchan,[p:20] plus [c:ff32030003000000][c:ff340300]...[w]And on my side, White, there's the President,[n]Misaki and Houzouin-senpai..."
   },
   {
    "id": "0004bc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ん～、[p:20]燃えて来るねえ！",
-   "en": ""
+   "en": "Ooh,[p:20] now I'm getting all fired up!"
   },
   {
    "id": "00053f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしらも負けないよ！",
-   "en": ""
+   "en": "We're not gonna lose, either!"
   },
   {
    "id": "00057d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "こっちも手を抜かないからね！",
-   "en": ""
+   "en": "We won't be going easy on you guys, either!"
   },
   {
    "id": "0005c1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しばらくは敵味方だかんねっ！",
-   "en": ""
+   "en": "For now, we're enemies, got it!?"
   },
   {
    "id": "000605",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "こういう時は、妥協しないよっ[n]キミ達とは、敵同士だ！",
-   "en": ""
+   "en": "When it comes to stuff like this, I don't do halfway.[n]You guys and me, we're enemies!"
   },
   {
    "id": "000661",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんなヌルい対応でどうする！",
-   "en": ""
+   "en": "What kinda lukewarm answer is that!?"
   },
   {
    "id": "0006a5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "勝負ともなれば、義理も人情もナシだよ",
-   "en": ""
+   "en": "Once it's a contest, duty and friendship go right out[n]the window!"
   },
   {
    "id": "0006f1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もう、ヘラヘラと！[n]なめてたらケガすんぞ！",
-   "en": ""
+   "en": "Jeez, quit grinning like that![n]Take us lightly and you're gonna get hurt!"
   },
   {
    "id": "000743",
@@ -133,14 +133,14 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "もう、ヘラヘラと！",
-   "en": ""
+   "en": "Jeez, quit grinning like that!"
   },
   {
    "id": "000766",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まあ、油断しててもいいよ！",
-   "en": ""
+   "en": "Well, hey, let your guard down all you like!"
   },
   {
    "id": "0007bd",
@@ -148,14 +148,14 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "上等！　でも……",
-   "en": ""
+   "en": "Bring it on! But..."
   },
   {
    "id": "0007de",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしら相手にどこまでやれるかな？",
-   "en": ""
+   "en": "how far d'you think you'll get against us?"
   },
   {
    "id": "00083d",
@@ -163,28 +163,28 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ケンカ上等だ！",
-   "en": ""
+   "en": "You want a fight? You got one!"
   },
   {
    "id": "00085c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "でも、あたしら相手なの、忘れるなよ！",
-   "en": ""
+   "en": "But don't forget it's US you're up against!"
   },
   {
    "id": "0008b8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっとー、聞いてる？[n]こっちは、勝ちにいくからね！",
-   "en": ""
+   "en": "Hellooo, are you listening?[n]We're playing to win here!"
   },
   {
    "id": "000924",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっとー、聞いてる？[n]ボーッとしてるヒマはないぞっ！",
-   "en": ""
+   "en": "Hellooo, are you listening?[n]This is no time to be spacing out!"
   },
   {
    "id": "000997",
@@ -192,14 +192,14 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "いい根性だねっ！",
-   "en": ""
+   "en": "Now that's what I call guts!"
   },
   {
    "id": "0009b8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "セメント勝負は楽しみだね？",
-   "en": ""
+   "en": "A real showdown, no pulling punches! Can't wait,[n]huh?"
   },
   {
    "id": "000a0f",
@@ -207,119 +207,119 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ほぉぉぉぉぉぉー……",
-   "en": ""
+   "en": "Ohhhhhhh...?"
   },
   {
    "id": "000a34",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ずいぶんとヤル気出してくれてんじゃん",
-   "en": ""
+   "en": "Somebody's sure raring to go."
   },
   {
    "id": "000a90",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もしもーーーし！[n]どしたの、お腹でも痛いの？",
-   "en": ""
+   "en": "Hellooooo! Anybody home?[n]What's wrong, you got a stomachache?"
   },
   {
    "id": "000af4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "コラーーーー！[n]気合い入れないと、力抜けるじゃん！",
-   "en": ""
+   "en": "Heeeeey! Put some fight into it! You're taking the[n]wind outta my sails!"
   },
   {
    "id": "000b5e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっとー、聞いてる？[n]こっちは、勝ちにいくからね！",
-   "en": ""
+   "en": "Hellooo, are you listening?[n]We're playing to win here!"
   },
   {
    "id": "000bb3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そら、シンドイなー……[w]敵主力は、天下の九条　綾人と[n]ゴリラのおっさんか……[w][c:ff690a0103]もし、マトモにぶつかったら[n]勝ち目ないで……",
-   "en": ""
+   "en": "Hoo boy, this is gonna be rough...[w]The enemy's big guns are the one and only Ayahito[n]Kujou and that ol' gorilla...[w][c:ff690a0103]If we go at 'em head-on, we ain't got a prayer..."
   },
   {
    "id": "000c56",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]ちょっと、おにーさん",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Hey there, mister."
   },
   {
    "id": "000c83",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしの存在を忘れてない？[n]ナメてると、痛い目あうよー？",
-   "en": ""
+   "en": "Aren't you forgetting somebody? Like me?[n]Keep underestimating me and you'll be sorryyy."
   },
   {
    "id": "000ccc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（とにかく、この２人はいいとして[n]　問題は結奈だな）",
-   "en": ""
+   "en": "(Anyway, these two I can handle.[n]Yuina's the problem.)"
   },
   {
    "id": "000d0c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（よし、こうなったら[n]　今から[r:す]呪[r:そ]詛をいくつか使って……）",
-   "en": ""
+   "en": "(All right, then I'll just have to[n]start casting a few curses right now...)"
   },
   {
    "id": "000d59",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]ちょっと、ねーさん？[n]独り言……キッチリ聞こえてまっせ！",
-   "en": ""
+   "en": "...[p:20]Uh, hey, sister? Ya might be talkin' to yourself,[n]but I'm hearin' every word!"
   },
   {
    "id": "000dad",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（風間師範がいたらなあ[n]　なんかいい[r:しゅ]呪を習うんだけどなあ）",
-   "en": ""
+   "en": "(If only Master Kazama was here.[n]I could get him to teach me a good hex or two...)"
   },
   {
    "id": "000dfb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（美沙紀、煽って、闇討ちさせるか！）",
-   "en": ""
+   "en": "(Maybe I could egg Misaki on and have her jump[n]'em in the dark!)"
   },
   {
    "id": "000e2b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（……あとは、えーっと……）",
-   "en": ""
+   "en": "(...And then, uhhh...)"
   },
   {
    "id": "000e61",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "人の話も耳に入っとらん……[p:20][n][c:ff6a0a0100]……[p:20][c:ff6a0a0200]こら処置なしやな[w]結果っちゅう邪気にとり憑かれた[n]オニになっとるわ",
-   "en": ""
+   "en": "She ain't hearin' a word anybody says...[p:20][n][c:ff6a0a0100]...[p:20][c:ff6a0a0200]This one's beyond help.[w]She's possessed by the malice they call \"Results.\"[n]Gone and turned into a regular ogre."
   },
   {
-   "id": "000eec",
+   "id": "000ee0",
    "kind": "dlg",
    "speaker": "御神",
-   "jp": "、放っといて行こうで",
-   "en": ""
+   "jp": "[c:ff3203000a000000][c:ff340300]、放っといて行こうで",
+   "en": "[c:ff3203000a000000][c:ff340300], let's leave her to it and go."
   },
   {
    "id": "000f2e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（……見えないように結界張って[n]　魂神を封印してやれば……）",
-   "en": ""
+   "en": "(...So I put up a barrier where nobody can see it,[n]seal up their tamagami, and then...)"
   }
  ]
 }

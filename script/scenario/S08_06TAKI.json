@@ -6,91 +6,91 @@
    "id": "00006c",
    "kind": "place",
    "jp": "昇竜の滝",
-   "en": ""
+   "en": "Rising Dragon Falls"
   },
   {
-   "id": "0000a0",
+   "id": "000094",
    "kind": "dlg",
    "speaker": "？",
-   "jp": "……",
-   "en": "......"
+   "jp": "[c:ff3203000d000000][c:ff340300]……",
+   "en": "[c:ff3203000d000000][c:ff340300]......"
   },
   {
    "id": "0000db",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "追悼式典……[p:20]明日らしいな……[w][c:ff690d0103]総代とは一度、じっくり言葉を[n]交わしてみたかった……[w]実に惜しい男を失ったよ……",
-   "en": ""
+   "en": "The memorial ceremony...[p:20] I hear it is tomorrow...[w][c:ff690d0103]I would have liked to speak with your President at[n]length, just once...[w]We have lost a truly fine man..."
   },
   {
    "id": "000169",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "執行部の解散、何とか免れたらしいな[n]紫上が必死に説得したと聞いている[w]並々ならぬ義を受けた[c:ff3203000d000000][c:ff340300]らに[n]今度は我らが応える番だ",
-   "en": ""
+   "en": "I hear the Committee has narrowly escaped being[n]disbanded.[w]They say Shinokami pleaded for it with all her[n]might.[w][c:ff3203000d000000][c:ff340300] and the others have treated us[n]with extraordinary honor.[w]Now it is our turn to repay it."
   },
   {
    "id": "0001f6",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "鳳翔　凛、天照館高校執行部に[n]尽力することをここに誓おう！！",
-   "en": ""
+   "en": "I, Rin Houshou, hereby swear to give my all for the[n]Executive Committee of Tenshoukan High School!!"
   },
   {
    "id": "000299",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "よろしく頼む",
-   "en": ""
+   "en": "I am in your hands."
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "よろしく頼む",
-   "en": ""
+   "en": "I am in your hands."
   },
   {
    "id": "00030d",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "よろしく頼む",
-   "en": ""
+   "en": "I am in your hands."
   },
   {
    "id": "000347",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "よろしく頼む",
-   "en": ""
+   "en": "I am in your hands."
   },
   {
    "id": "000391",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "こちらこそ、よろしく",
-   "en": ""
+   "en": "The honor is mine."
   },
   {
    "id": "0003d3",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "こちらこそ、よろしく",
-   "en": ""
+   "en": "The honor is mine."
   },
   {
    "id": "000406",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "人が真面目に話しているときに……[w]……執行部に、この身を預けても[n]貴様と共に闘うことはないだろう",
-   "en": ""
+   "en": "When a person is speaking in earnest, you...[w]...I may entrust myself to the Committee, but I shall[n]never fight at your side."
   },
   {
    "id": "00046c",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "人が真面目に話しているときに……[w]……執行部に、この身を預けても[n]貴様と共に闘うことはないだろう",
-   "en": ""
+   "en": "When a person is speaking in earnest, you...[w]...I may entrust myself to the Committee, but I shall[n]never fight at your side."
   },
   {
    "id": "0004e7",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "確かに、そちらからみれば[n]ムシのいい話だな……[w][c:ff690d0103]すまない……[p:20]今の言葉、忘れてくれ……",
-   "en": ""
+   "en": "Indeed, from where you stand, it must sound[n]terribly selfish...[w][c:ff690d0103]I am sorry...[p:20] Forget what I just said..."
   },
   {
    "id": "000567",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "確かに、そちらからみれば[n]都合のいい話だな……[w][c:ff690d0103]すまない……[p:20]今の言葉、忘れてくれ……",
-   "en": ""
+   "en": "Indeed, from where you stand, it must sound[n]terribly convenient...[w][c:ff690d0103]I am sorry...[p:20] Forget what I just said..."
   },
   {
    "id": "0005f7",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "確かに、そちらからみれば[n]一方的な話だな……[w][c:ff690d0103]すまない……[p:20]なかったことに……",
-   "en": ""
+   "en": "Indeed, from where you stand, it must sound[n]one-sided...[w][c:ff690d0103]I am sorry...[p:20] Consider it unsaid..."
   },
   {
    "id": "00066f",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "確かに、そちらからみれば[n]一方的すぎる話だな……[w][c:ff690d0103]すまない……[p:20]なかったことにしてくれ…",
-   "en": ""
+   "en": "Indeed, from where you stand, it must sound far[n]too one-sided...[w][c:ff690d0103]I am sorry...[p:20] Please consider it unsaid..."
   },
   {
    "id": "000701",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "確かに、そちらからみれば[n]ムシのいい話だな……あなたが正しい[w][c:ff690d0103]すまない……[p:20]忘れてくれ……",
-   "en": ""
+   "en": "Indeed, from where you stand, it must sound[n]terribly selfish... You are right.[w][c:ff690d0103]I am sorry...[p:20] Forget it..."
   },
   {
    "id": "000785",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "確かに、そちらからみれば[n]ムシのいい話だな……あなたが正しい[w][c:ff690d0103]すまない……[p:20]今の言葉、忘れてくれ……",
-   "en": ""
+   "en": "Indeed, from where you stand, it must sound[n]terribly selfish... You are right.[w][c:ff690d0103]I am sorry...[p:20] Forget what I just said..."
   },
   {
    "id": "000837",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "総代には及ばぬが、[n]粉骨砕身の決意で、臨もうと思う",
-   "en": ""
+   "en": "I am no match for your President, but I mean to[n]give this every ounce of my strength."
   },
   {
    "id": "0008b9",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "総代には及ばぬが、[n]粉骨砕身の決意で、臨もう",
-   "en": ""
+   "en": "I am no match for your President, but I shall give[n]this every ounce of my strength."
   },
   {
    "id": "000921",
@@ -216,238 +216,238 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "確かに、そちらからみれば[n]ムシの良すぎる話だな……[w][c:ff690d0103]すまない……[p:20]今の言葉、忘れてくれ……",
-   "en": ""
+   "en": "Indeed, from where you stand, it must sound much[n]too selfish...[w][c:ff690d0103]I am sorry...[p:20] Forget what I just said..."
   },
   {
    "id": "0009aa",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "私たちは式典に出席できないが、[n]心から追悼の意を表そう",
-   "en": ""
+   "en": "We cannot attend the ceremony, but we shall[n]mourn him with all our hearts."
   },
   {
    "id": "000a6e",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "You have already been there."
   },
   {
    "id": "000b45",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "『そして、[p:40]九条宗家の[n]　跡目としても、",
-   "en": ""
+   "en": "'And[p:40] as the heir[n]to the main house of Kujou,"
   },
   {
    "id": "000b82",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　我が校のみならず、[p:80]郷全体の[n]　未来を……』",
-   "en": ""
+   "en": "                       the future of our school[p:80][n]                     and of the entire village...'"
   },
   {
    "id": "000bfc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "この場をお借りして、[p:20]方々に物申します",
-   "en": ""
+   "en": "With your leave,[p:20] I have something to say to all of[n]you here."
   },
   {
    "id": "000c41",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "我らが愛した総代、[p:50]九条　綾人は、[p:55][n]時に[p:5]我々を導く光であり",
-   "en": ""
+   "en": "Our beloved President,[p:50] Ayahito Kujou,[p:55][n]was at times[p:5] the light that guided us,"
   },
   {
    "id": "000c9e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "時に[p:50][r:ま]鎮[r:も]守る力でした",
-   "en": ""
+   "en": "and at times[p:50] the strength that protected us."
   },
   {
    "id": "000cd9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、[p:40]今やその大いなる輝きは、[p:55][n]私達の前から[p:30]永遠に去ってしまいました",
-   "en": ""
+   "en": "But[p:40] that great radiance[p:55][n]has now left us[p:30] forever."
   },
   {
    "id": "000d44",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そして、[p:45]その亡骸さえも[p:35][n]まみえる事叶わないのです",
-   "en": ""
+   "en": "And[p:45] we are not granted so much as[p:35][n]a last look at his remains."
   },
   {
    "id": "000d95",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、[p:45]その事で[p:20]九条　綾人の魂、[p:60][n][c:ff4b0106]意志までも消えてしまったのでしょうか",
-   "en": ""
+   "en": "But[p:45] does that mean[p:20] Ayahito Kujou's soul,[p:60][n][c:ff4b0106]and even his will, have vanished as well?"
   },
   {
    "id": "000e14",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうではありません！",
-   "en": ""
+   "en": "It does not!"
   },
   {
    "id": "000e74",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "九条　綾人の討魔はまだ続いています",
-   "en": ""
+   "en": "Ayahito Kujou's quelling is not over yet."
   },
   {
    "id": "000eb4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "総代は、[p:40]自らの魂に[p:30]平穏を求めるほどの[p:60][n][r:ぼん]凡[r:よう]庸な才覚は持ち合わせておりません",
-   "en": ""
+   "en": "Our President[p:40] is not so ordinary a man[p:30][n]as to seek peace[p:60] for his own soul."
   },
   {
    "id": "000f36",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あらぬ事態の度重なる隆起により、[p:50][n]新たなる未来が創られようとしています",
-   "en": ""
+   "en": "One unforeseen upheaval has followed another,[p:50][n]and a new future is about to be made."
   },
   {
    "id": "000f9e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それは[p:30]今を平安と呼ぶ[r:ひと]人[r:びと]間にとっては[p:60][n]危機と呼ぶものなのかもしれません",
-   "en": ""
+   "en": "To those[p:30] who believe we live in peace,[p:60][n]this may well seem a crisis."
   },
   {
    "id": "001013",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "天照であるか[p:30]月詠であるか……",
-   "en": ""
+   "en": "Whether one is of Tenshou[p:30] or of Tsukuyomi..."
   },
   {
    "id": "00104c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "転生であるか[p:30]血統氏族であるか",
-   "en": ""
+   "en": "Whether one is reborn,[p:30] or of an old bloodline..."
   },
   {
    "id": "00108a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[r:か]彼のごとき古き[r:あく]悪[r:へい]弊、[p:30][r:いん　]因[r:しゅう]習は、[p:50][n]我々の可能性すら狭めるものでしょう",
-   "en": ""
+   "en": "Such deep-rooted ills[p:30] and outworn customs[p:50][n]can only narrow what we might become."
   },
   {
    "id": "001125",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "折に触れ、[p:30]総代は、[n]そう[r:ゆう]憂[r:りょ]慮されておりました……",
-   "en": ""
+   "en": "Time and again,[p:30] our President[n]voiced his deep concern over this..."
   },
   {
    "id": "00118c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "狭量にして、[p:55]傍若無人な心持ちは、[p:40]今、[n][p:20]そこにあるうねりをも[p:20]見落としがちです",
-   "en": ""
+   "en": "A narrow and arrogant mind[p:55] is apt to miss[p:40][n][p:20]even the tide of change[p:20] rising before it."
   },
   {
    "id": "00120a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "寛容にして、[p:40]慈悲の精神こそ、[p:50][n]我ら天照館の士道に通ずる心",
-   "en": ""
+   "en": "A generous[p:40] and merciful spirit:[p:50] that is the heart[n]of the warrior's way of Tenshoukan."
   },
   {
    "id": "001268",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……総代の意思は、[p:20]執行部に[p:45][n]いや、[p:50]天照館に[p:40]脈々と[p:35]息づいています",
-   "en": ""
+   "en": "...Our President's will[p:20] lives on in the Committee.[p:45][n]No,[p:50] it lives and breathes[p:40] in all[p:35] of Tenshoukan."
   },
   {
    "id": "0012d8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その我らは、[p:50]郷の安寧を図るだけでなく",
-   "en": ""
+   "en": "And we[p:50] must do more than keep the village at[n]peace."
   },
   {
    "id": "001319",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "真世紀の未来を迎えるための準備を[p:30][n]必要としているのかもしれません",
-   "en": ""
+   "en": "It may be that we must also make ready[p:30][n]to meet the future of the True Century."
   },
   {
    "id": "001376",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そのための導き手たることこそ[p:60][n]執行部が……",
-   "en": ""
+   "en": "To be the ones who lead the way there:[p:60][n]that is the mission of the Committee..."
   },
   {
    "id": "0013c2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "この、[p:25]紫上　結奈が受け継いだ[p:20][n]使命だからです",
-   "en": ""
+   "en": "and the mission[p:25] that I, Yuina Shinokami,[p:20][n]have inherited."
   },
   {
    "id": "001414",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "されば……",
-   "en": ""
+   "en": "Therefore..."
   },
   {
    "id": "001437",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その時に至っては、[p:40][n]執行部のみならず、[p:40]皆様の心の片隅にも",
-   "en": ""
+   "en": "when that time comes,[p:40][w]may not only the Committee, but every one of you,[p:40][n]in a corner of your hearts,"
   },
   {
    "id": "001490",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "九条を感じる事で、",
-   "en": ""
+   "en": "feel that Kujou is with you,"
   },
   {
    "id": "0014bb",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そのうねりに備えて戴きたい…[p:40]と[p:40][n]切に[p:40]切に願うものであります",
-   "en": ""
+   "en": "and prepare for that rising tide...[p:40] This[p:40][n]I earnestly,[p:40] most earnestly ask of you."
   },
   {
    "id": "001525",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "決意こそ、[p:40]今日の追悼に相応しいと考え[p:40][n]皆様にもお聞き願った次第です",
-   "en": ""
+   "en": "Resolve[p:40] is what befits this day of remembrance.[p:40][n]In that belief, I have asked you to hear me."
   },
   {
    "id": "00158d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お耳汚し、[p:40]ご無礼いたしました……",
-   "en": ""
+   "en": "Forgive me[p:40] for imposing on you with my words..."
   },
   {
    "id": "0016ab",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私はもう一度、彼に決意を尋ねた",
-   "en": ""
+   "en": "Once more, I asked him about his resolve."
   },
   {
    "id": "0016f8",
@@ -455,182 +455,182 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "私たちは進まねばならない",
-   "en": ""
+   "en": "We must go forward."
   },
   {
    "id": "00171d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね、[c:ff32030001000000][c:ff340300]……？[w]天の意思を守るお役目を[n]果たさなければなりませんよね？",
-   "en": ""
+   "en": "Is that not so, [c:ff32030001000000][c:ff340300]...?[w]We must fulfill our duty to protect the will of[n]heaven, must we not?"
   },
   {
    "id": "0017dd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安心しました……[w][c:ff69010203]及ばずながら私も、総代の代行を[n]務めあげてみせます！",
-   "en": ""
+   "en": "That is a relief...[w][c:ff69010203]Modest as my abilities are, I, too, will see it through[n]as Acting President!"
   },
   {
    "id": "00184f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安心しました……[w][c:ff69010203]及ばずながら私も、総代の代行を[n]務めあげてみせます！",
-   "en": ""
+   "en": "That is a relief...[w][c:ff69010203]Modest as my abilities are, I, too, will see it through[n]as Acting President!"
   },
   {
    "id": "0018c1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安心しました……[w][c:ff69010203]及ばずながら私も、総代の代行を[n]務めあげてみせます！",
-   "en": ""
+   "en": "That is a relief...[w][c:ff69010203]Modest as my abilities are, I, too, will see it through[n]as Acting President!"
   },
   {
    "id": "001933",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安心しました……[w][c:ff69010203]及ばずながら私も、総代の代行を[n]務めあげてみせます！",
-   "en": ""
+   "en": "That is a relief...[w][c:ff69010203]Modest as my abilities are, I, too, will see it through[n]as Acting President!"
   },
   {
    "id": "0019a5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安心しました……[w][c:ff69010203]及ばずながら私も、総代の代行を[n]務めあげてみせます！",
-   "en": ""
+   "en": "That is a relief...[w][c:ff69010203]Modest as my abilities are, I, too, will see it through[n]as Acting President!"
   },
   {
    "id": "001a17",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安心しました……[w][c:ff69010203]及ばずながら私も、総代の代行を[n]務めあげてみせます！",
-   "en": ""
+   "en": "That is a relief...[w][c:ff69010203]Modest as my abilities are, I, too, will see it through[n]as Acting President!"
   },
   {
    "id": "001a89",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安心しました……[w][c:ff69010203]及ばずながら私も、総代の代行を[n]務めあげてみせます！",
-   "en": ""
+   "en": "That is a relief...[w][c:ff69010203]Modest as my abilities are, I, too, will see it through[n]as Acting President!"
   },
   {
    "id": "001afb",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安心しました……[w][c:ff69010203]及ばずながら私も、総代の代行を[n]務めあげてみせます！",
-   "en": ""
+   "en": "That is a relief...[w][c:ff69010203]Modest as my abilities are, I, too, will see it through[n]as Acting President!"
   },
   {
    "id": "001b72",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そこまで言っていただければ[n]私も本望です",
-   "en": ""
+   "en": "To hear you say as much is all I could wish for."
   },
   {
    "id": "001bc7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そこまで言っていただければ[n]私も本望です",
-   "en": ""
+   "en": "To hear you say as much is all I could wish for."
   },
   {
    "id": "001c0c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたの力は、すでに[n]あなただけのものではないのです",
-   "en": ""
+   "en": "Your power is no longer yours alone."
   },
   {
    "id": "001c4c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……お覚悟を",
-   "en": ""
+   "en": "...Prepare yourself."
   },
   {
    "id": "001c75",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたの力は、すでに[n]あなただけのものではないのです",
-   "en": ""
+   "en": "Your power is no longer yours alone."
   },
   {
    "id": "001cb5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……お覚悟を",
-   "en": ""
+   "en": "...Prepare yourself."
   },
   {
    "id": "001cf4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "001d0e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも、あなたには、[n]それをつらぬく義務があります！",
-   "en": ""
+   "en": "But you have a duty to see it through!"
   },
   {
    "id": "001d73",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "001d8d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも、あなたには、[n]それをつらぬく義務があります！",
-   "en": ""
+   "en": "But you have a duty to see it through!"
   },
   {
    "id": "001ddc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたの力は、すでに[n]あなただけのものではないのです",
-   "en": ""
+   "en": "Your power is no longer yours alone."
   },
   {
    "id": "001e1c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……お覚悟を",
-   "en": ""
+   "en": "...Prepare yourself."
   },
   {
    "id": "001e45",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたの力は、すでに[n]あなただけのものではないのです",
-   "en": ""
+   "en": "Your power is no longer yours alone."
   },
   {
    "id": "001e85",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……お覚悟を",
-   "en": ""
+   "en": "...Prepare yourself."
   },
   {
    "id": "001eae",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたの力は、すでに[n]あなただけのものではないのです",
-   "en": ""
+   "en": "Your power is no longer yours alone."
   },
   {
    "id": "001eee",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……お覚悟を",
-   "en": ""
+   "en": "...Prepare yourself."
   },
   {
    "id": "001f0b",
@@ -638,258 +638,258 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "そして、もうひとつ……",
-   "en": ""
+   "en": "And there is one more thing..."
   },
   {
-   "id": "001f3e",
+   "id": "001f32",
    "kind": "dlg",
    "speaker": "紫上",
-   "jp": "、少し解った事があります",
-   "en": ""
+   "jp": "[c:ff32030001000000][c:ff340300]、少し解った事があります",
+   "en": "[c:ff32030001000000][c:ff340300], there is something I have come[n]to understand."
   },
   {
    "id": "001f69",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたはきっと、神子・九条　綾人の[n]“意思”を継ぐ者なのですね？",
-   "en": ""
+   "en": "Surely you are the one who carries on the \"will\" of[n]the Divine Child, Ayahito Kujou, are you not?"
   },
   {
    "id": "002007",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "信じてくださって、嬉しいです[w][c:ff69010203]これから、さらに苦境が続きますが……[n]頑張りましょう！",
-   "en": ""
+   "en": "I am so glad that you believe me.[w][c:ff69010203]Harder times still lie ahead of us...[n]Let us do our best!"
   },
   {
    "id": "00207c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "信じてくださって、嬉しいです[w][c:ff69010203]これから、さらに苦境が続きますが……[n]力を合わせて頑張りましょう！",
-   "en": ""
+   "en": "I am so glad that you believe me.[w][c:ff69010203]Harder times still lie ahead of us...[n]Let us join forces and do our best!"
   },
   {
    "id": "00210d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうです！　あなたこそが[n]天が授けし者なのかもしれませんよ",
-   "en": ""
+   "en": "Yes! You may be the very one whom heaven has[n]granted us."
   },
   {
    "id": "002174",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうです！　あなたこそが[n]天が授けし者なのかもしれませんよ",
-   "en": ""
+   "en": "Yes! You may be the very one whom heaven has[n]granted us."
   },
   {
    "id": "0021cb",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "信じてくださって、嬉しいです[w][c:ff69010203]これから、さらに苦境が続きますが……[n]頑張りましょう！",
-   "en": ""
+   "en": "I am so glad that you believe me.[w][c:ff69010203]Harder times still lie ahead of us...[n]Let us do our best!"
   },
   {
    "id": "002240",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "信じてくださって、嬉しいです[w][c:ff69010203]これから、さらに苦境が続きますが……[n]手を取り合い、頑張りましょう！",
-   "en": ""
+   "en": "I am so glad that you believe me.[w][c:ff69010203]Harder times still lie ahead of us...[n]Let us go hand in hand and do our best!"
   },
   {
    "id": "0022c3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "信じてくださって、嬉しいです[w][c:ff69010203]これから、さらに苦境が続きますが……[n]頑張りましょう！",
-   "en": ""
+   "en": "I am so glad that you believe me.[w][c:ff69010203]Harder times still lie ahead of us...[n]Let us do our best!"
   },
   {
    "id": "002338",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "信じてくださって、嬉しいです[w][c:ff69010203]これから、さらに苦境が続きますが……[n]力を合わせて、頑張りましょう！",
-   "en": ""
+   "en": "I am so glad that you believe me.[w][c:ff69010203]Harder times still lie ahead of us...[n]Let us do our best, all of us together!"
   },
   {
    "id": "0023bb",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もちろん、[c:ff32030001000000][c:ff340300]が[n]信じる道を歩けばいいのです",
-   "en": ""
+   "en": "Of course, [c:ff32030001000000][c:ff340300], you need only walk[n]the path you believe in."
   },
   {
    "id": "00240c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もちろん、[c:ff32030001000000][c:ff340300]が[n]信じる道を、探せばいいのです！",
-   "en": ""
+   "en": "Of course, [c:ff32030001000000][c:ff340300], you need only look[n]for a path you can believe in!"
   },
   {
    "id": "002461",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "大丈夫！　私も皆さんもついています",
-   "en": ""
+   "en": "It will be all right! I am with you, and so is[n]everyone else."
   },
   {
    "id": "0024a0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "大丈夫！　私も皆さんもついています[n][c:ff69010203]心配は無用です！",
-   "en": ""
+   "en": "It will be all right! I am with you, and so is[n]everyone else. [c:ff69010203]You have no need to worry!"
   },
   {
    "id": "002501",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……あまり、状況は良くありませんが[n]頑張りましょう",
-   "en": ""
+   "en": "...Things do not look very good, but let us do our[n]best."
   },
   {
    "id": "00255b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……確かに甘いかもしれませんが[n]明日を信じて、頑張りましょう",
-   "en": ""
+   "en": "...Perhaps I am being naive, but let us believe in[n]tomorrow and do our best."
   },
   {
    "id": "0025bf",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もう、総代のことは……[n][c:ff69010203]みんなでやっていきましょう！",
-   "en": ""
+   "en": "As for the President, we...[n][c:ff69010203]Let us carry on, all of us together!"
   },
   {
    "id": "002620",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もう、総代のことは……[n][c:ff69010203]みんなでやっていきましょう！",
-   "en": ""
+   "en": "As for the President, we...[n][c:ff69010203]Let us carry on, all of us together!"
   },
   {
    "id": "002676",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "大丈夫！　明日を信じて……[n]私も皆さんもついています",
-   "en": ""
+   "en": "It will be all right! Believe in tomorrow...[n]I am with you, and so is everyone else."
   },
   {
    "id": "0026ea",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ほいじゃ、また、[n]ぶわっと行こうかの！[w]頼むぜ、[c:ff32030007000000][c:ff340300]よ！[n]わはははっ、何も言うな！",
-   "en": ""
+   "en": "Right, then, let's go at it again with a bang![w]I'm counting on ye, [c:ff32030007000000][c:ff340300]![n]Wahahaha! Nay, not a word!"
   },
   {
    "id": "00277a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "てんは、なんでもしっているぅ～！",
-   "en": ""
+   "en": "Heaven knows eeeverything!"
   },
   {
    "id": "0027a6",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはは～！　琴もいくぞ～！[n]てんめいをみきわめるのじゃ～！[w][c:ff6a060100]……",
-   "en": ""
+   "en": "Nyahahaaa! Koto's coming tooo![n]Koto shall discern the will of heaven!![w][c:ff6a060100]..."
   },
   {
    "id": "002800",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "てんめいってなんだろね？[n]おいしいのかな？",
-   "en": ""
+   "en": "What's a will of heaven, anyway?[n]Is it yummy?"
   },
   {
    "id": "002844",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "落ち込んだって、総代はんは喜ばへん[n]ワイが景気つけたるよってにな！",
-   "en": ""
+   "en": "Mopin' around ain't gonna make President-han[n]happy. Lemme liven things up for ya!"
   },
   {
    "id": "002892",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "さーて、やるで、やるでぇ[n]涙を拭いて、新生執行部の始まりや！",
-   "en": ""
+   "en": "All righty, let's do this, let's do this! Dry those tears,[n]the brand-new Committee starts here!"
   },
   {
    "id": "0028e8",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まーったく、いつまでも[n]世話が焼けるったら、ありませんわね[w][c:ff69050103]仕方ありませんわ[n]私が血路を切り開いて差し上げますわ",
-   "en": ""
+   "en": "Honestly, will there never be an end to the trouble[n]you people give me?[w][c:ff69050103]Very well.[n]I shall carve open a path for you."
   },
   {
    "id": "002993",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "九条さんの“誠”……[p:20]そして僕の“誠”[w]これは皆さんと共にあらんことを[n]望んでいます",
-   "en": ""
+   "en": "Kujou-san's \"makoto,\" his true heart...[p:20] And my own[n]\"makoto,\" the one I'm named for...[w]I hope they'll both be with all of you."
   },
   {
    "id": "0029f4",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕にも、もっとやらせてください！",
-   "en": ""
+   "en": "Please, let me do more, too!"
   },
   {
    "id": "002a4b",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "やーね、[c:ff3203000b000000][c:ff340300]ったら！[w]ユイと２人で、ちょー入りにくい[n][r:バリ]結[r:ア]界、張りまくり？[w]あたしも、忘れちゃイヤだからね～！",
-   "en": ""
+   "en": "Oh, come ooon, [c:ff3203000b000000][c:ff340300]![w]You and Yui are, like, putting up this barrier for[n]two that nobody can get into![w]Don't you go forgetting about meee!"
   },
   {
    "id": "002b02",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "へイ、ブラザー！　オレっちも行くぜ！[w]九条　綾人の見た夢と[n]天照の正義ってヤツを[w]この眼に見せてもらえるんだろ？",
-   "en": ""
+   "en": "Hey, brother! Yours truly's coming, too![w]The dream Ayahito Kujou had, and that Tenshou[n]justice...[w]you're gonna show 'em to these eyes of mine, right?"
   },
   {
    "id": "002ba7",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "総代の決意……[p:20]我らも守るぞ！[n]それが、キミたちのへの私の心だ",
-   "en": ""
+   "en": "Your President's resolve...[p:20] We shall uphold it, too![n]That is my pledge to all of you."
   },
   {
    "id": "002c01",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっと、あたしも忘れないでよねっ！[n]このままじゃ、終われないぞ！",
-   "en": ""
+   "en": "Whoa, don't you guys forget about me![n]No way are we ending it like this!"
   },
   {
    "id": "002c60",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "（郷も執行部も、きっとうまくいく）[w]（だって、あなたは綾人様が[n]　命を預けた方なんですから……）",
-   "en": ""
+   "en": "(The village and the Committee will both be all[n]right. I am sure of it.)[w](After all, you are the one to whom Ayahito-sama[n]entrusted his life...)"
   },
   {
    "id": "002cf5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "こうして新生執行部は、天照館の体制に[n]逆らうかのように動き始めた……[w]まったく、未来など見えないのに[n]その時、私の心の曇天に[w]一条の光が差した気がしたのは[n]隣にいる彼の笑顔のせいだったのか[w]新たな執行部への決意の現れだったのか[n]解らなかった……[w]私たちは、ただ黙って[n]沈みゆく夕陽を見ながら[w]九条　綾人への惜別を[n]一旦、今日の夕陽に封じた[w]それが、私たちの鎮魂祭だった",
-   "en": ""
+   "en": "And so the new Committee set out, as if in defiance[n]of the order of things at Tenshoukan...[w]We could see nothing of the future. And yet, in that[n]moment, it seemed to me[w]that a single ray of light had pierced the clouded[n]sky of my heart.[w]Was it the smile of the one beside me?[w]Or was it a sign of our resolve for the new[n]Committee? I did not know...[w]We only watched, in silence, as the evening sun[n]went down.[w]For now, we sealed our farewell to Ayahito Kujou in[n]the setting sun of that day.[w]That was our requiem."
   },
   {
    "id": "002e73",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "陽は、また昇る……",
-   "en": ""
+   "en": "The sun also rises..."
   },
   {
    "id": "002f95",
    "kind": "place",
    "jp": "研究室",
-   "en": ""
+   "en": "Laboratory"
   },
   {
    "id": "002fca",
@@ -903,97 +903,97 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "よくぞ、戻って参られたな",
-   "en": ""
+   "en": "You have done well to return to us."
   },
   {
    "id": "003016",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "黄泉國への入り口で[n]あの小僧に逃げられてしまったがな",
-   "en": ""
+   "en": "Though that whelp slipped away from me at the[n]very gates of Yomi."
   },
   {
    "id": "003077",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ははははっ、[p:20]鬼王殿の慌てる姿[n]私も見とうございましたな",
-   "en": ""
+   "en": "Hahahaha![p:20] I, too, should have liked to see you[n]flustered, Demon King-dono."
   },
   {
    "id": "0030cb",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "同胞のガキに、自分ごと[n]俺を撃ち抜かせたどころか[w]身体と魂が切り離される瞬間[p:20][n]あの九条は、自らの魂を抜き[w]この俺を黄泉へ鎮めようとしおった[w]この鬼王をだぞ！[p:20][n]まったくデタラメな男だった",
-   "en": ""
+   "en": "He had one of his own brats shoot clean through[n]the both of us.[w]And that was not all. In the instant when body and[n]soul are cut apart,[p:20] that Kujou drew out his own soul[w]and dared to try to quell me, down in Yomi.[w]Me, the Demon King![p:20][n]The man was utterly preposterous."
   },
   {
    "id": "0031a2",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "さすが、我が愛弟子・綾人、[p:20][n]神子と呼ばれた男ですなあ[w]まあ、心配はいりますまい[w]あやつめの魂、迷っております故、[p:20][n]容易に甦生はいたしますまい",
-   "en": ""
+   "en": "That is my beloved pupil Ayahito for you.[p:20][n]They did not call him a Divine Child for nothing.[w]Still, there is no cause for concern.[w]His soul has lost its way.[p:20] He will not easily return to[n]life."
   },
   {
    "id": "00323d",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ときに、この肉体は？",
-   "en": ""
+   "en": "And what of this body?"
   },
   {
    "id": "00325a",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "身体など、学院長殿が[n]いくらでも用意してくださる",
-   "en": ""
+   "en": "As for bodies, Headmaster-dono will provide as[n]many as you please."
   },
   {
    "id": "0032aa",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "そうであったか……[n]あやつの、あやかしの術なのか",
-   "en": ""
+   "en": "So that is how it was... Some uncanny art of his,[n]then?"
   },
   {
    "id": "0032ee",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "それよりも気になるのは[n]綾人が遺したその生徒……[w]法眼さんを貫くとは[n]なかなかの験力を身に着けていますな",
-   "en": ""
+   "en": "What troubles me more is that student, the one[n]Ayahito left behind...[w]To have pierced you, Hougen-san, he must have[n]acquired no small measure of gen power."
   },
   {
    "id": "00336f",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ただの験力の暴発に過ぎんだろ？",
-   "en": ""
+   "en": "Merely a burst of gen power run wild, was it not?"
   },
   {
    "id": "0033ba",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ならば、よいのですが……",
-   "en": ""
+   "en": "If that is all it was, well and good..."
   },
   {
    "id": "0033e3",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "（榊原　拓実以外に、存在するのか）[w][c:ff690f0103]（卦の示すより、天も早く[n]　動いているのかもしれんな）",
-   "en": ""
+   "en": "(Could there be another, besides Takumi[n]Sakakibara?)[w][c:ff690f0103](Heaven, too, may be moving sooner than the[n]divination shows.)"
   },
   {
    "id": "0035ca",
    "kind": "dlg",
    "jp": "　　　　第八話　陽はまた昇る[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                  Episode 8: The Sun Also Rises[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   },
   {
    "id": "003677",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "敵ってーのは、誰が、いつなっても[n]おかしかない[w]じゃあ、その逆も真だよな？[w]明日になれば、全てが解る……[w]誰がどんな決断を下そうと[n]オレっちは驚かねぇよ[w]天照とやる奴、月詠の使命に[n]殉じようとする奴、やめちまう奴……[w]さて、オレっちは、どうすっかな……",
-   "en": ""
+   "en": "Anybody can turn into your enemy, baby, anytime.[w]So it works the other way around, too, right?[w]Come tomorrow, we'll know everything...[w]Whatever anybody decides, yours truly won't be[n]surprised.[w]Some'll team up with Tenshou, some'll give their[n]lives to Tsukuyomi's mission, some'll just quit...[w]So, what am I gonna do...?"
   }
  ]
 }

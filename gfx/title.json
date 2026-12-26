@@ -1,0 +1,26 @@
+{
+  "styles": {
+    "lit": {"size": 23, "align": "left", "color": [255, 255, 255], "outline": [38, 87, 233, 2], "glow": [14, 16, 228, 3]},
+    "dim": {"size": 23, "align": "left", "color": [98, 177, 252]}
+  },
+  "pictures": {
+    "0198": [
+      {"clear": [236, 98, 20, 186]},
+      {"text": "Tenshou Gakuen Gensouroku", "box": [234, 98, 22, 186], "rotate": -90, "size": 15, "color": [0, 0, 0], "glow": [255, 255, 255, 2]}
+    ],
+    "0199": [
+      {"inpaint": [42, 0, 132, 160], "ink": [[255, 255, 255], [38, 87, 233], [14, 16, 228]], "near": 45, "grow": 3},
+      {"inpaint": [394, 0, 136, 160], "ink": [98, 177, 252], "near": 80, "grow": 2},
+      {"text": "New Game", "box": [43, 0, 176, 32], "style": "lit"},
+      {"text": "Continue", "box": [43, 32, 176, 32], "style": "lit"},
+      {"text": "Resume Mission", "box": [43, 64, 176, 32], "style": "lit"},
+      {"text": "Extras", "box": [43, 96, 176, 32], "style": "lit"},
+      {"text": "Settings", "box": [43, 128, 176, 32], "style": "lit"},
+      {"text": "New Game", "box": [395, 0, 176, 32], "style": "dim"},
+      {"text": "Continue", "box": [395, 32, 176, 32], "style": "dim"},
+      {"text": "Resume Mission", "box": [395, 64, 176, 32], "style": "dim"},
+      {"text": "Extras", "box": [395, 96, 176, 32], "style": "dim"},
+      {"text": "Settings", "box": [395, 128, 176, 32], "style": "dim"}
+    ]
+  }
+}

@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "少し集合には早かったでしょうか……",
-   "en": ""
+   "en": "Perhaps we are a little early for the meeting time..."
   },
   {
    "id": "0000bf",
@@ -21,14 +21,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "彰義隊は幕藩体制の存続を[n]貫こうとした幕軍の兵で、[w]上野の山に陣を張っていたんですよね",
-   "en": ""
+   "en": "The Shougitai were soldiers of[w]the shogun's army who were determined to preserve[n]the rule of the shogunate and its feudal domains,[w]and they made their camp on Ueno Hill, did they[n]not?"
   },
   {
    "id": "0001ab",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "鬼門守護の地に立てこもったというのが[n]あまりにも皮肉ですよね……[w][c:ff69040103]官軍の圧倒的な戦力の前に、[p:30]半日で[c:ff78ffff780080][n]蹴散らされてしまったのですが……",
-   "en": ""
+   "en": "It's just too ironic that they made their stand on the[n]very ground that guarded the demon gate...[w][c:ff69040103]Against the overwhelming might of the Imperial[n]forces,[w]they lasted[p:30] just half a day[c:ff78ffff780080] before they were[n]scattered to the winds..."
   },
   {
    "id": "000258",
@@ -42,49 +42,49 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "それを考えると、[p:30]何だか…[p:60][n]とてももどかしい気分になります",
-   "en": ""
+   "en": "When I think about that,[p:30] I just...[p:60] I feel so helpless."
   },
   {
    "id": "000388",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "自分には何も出来なかった……[p:80][n]座してこのまま死を迎え……",
-   "en": ""
+   "en": "There was nothing I could do...[p:80] Only sit here, and[n]so meet my death..."
   },
   {
    "id": "0004aa",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "この地でこれ以上……[p:50][n]血を流させてはいけない……",
-   "en": ""
+   "en": "On this ground, no more...[p:50] no more blood must be[n]shed..."
   },
   {
    "id": "0004f1",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "死者を起こしてはならない！[p:20][n]だめだっ、[p:20]やめてくれ！！",
-   "en": ""
+   "en": "The dead must not be awakened![p:20][n]No![p:20] Please, stop!!"
   },
   {
    "id": "00066b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "わっ…[p:20]若林君？",
-   "en": ""
+   "en": "Wa...[p:20] Wakabayashi-kun?"
   },
   {
    "id": "0006e4",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "し…紫上さん！　[c:ff32030004000000][c:ff340300]！[p:20][n]美術館だっ！",
-   "en": ""
+   "en": "Sh... Shinokami-san! [c:ff32030004000000][c:ff340300]![p:20] It's the art[n]museum!"
   },
   {
    "id": "000732",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "東京美術館に邪気が溢れている……！[p:50][n]バケモノが見える…[p:50]急ぎましょう！",
-   "en": ""
+   "en": "The Tokyo Art Museum is overflowing with[n]malice...![p:50] I can see monsters...[p:50] We have to hurry!"
   }
  ]
 }

@@ -6,42 +6,42 @@
    "id": "0000c4",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "00010c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "宗家……",
-   "en": ""
+   "en": "My lord..."
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "結……[p:60]俺は恐ろしい夢を見た……[p:110][n]風間師範が[p:10]苦境に陥り……",
-   "en": ""
+   "en": "Yui...[p:60] I had a terrible dream...[p:110] Master Kazama[p:10] was[n]in dire straits, and..."
   },
   {
    "id": "00019c",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……いや、[p:50]やめておこう",
-   "en": ""
+   "en": "...No,[p:50] never mind."
   },
   {
    "id": "0001d9",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "夢で心を乱しているようでは[p:60][n]まだまだ修行が足りんな",
-   "en": ""
+   "en": "If a dream is enough to trouble my heart,[p:60] I still[n]have a long way to go in my training."
   },
   {
    "id": "00022a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "このところ[p:20]お疲れのご様子……[p:70][n]皆、気にかけております",
-   "en": ""
+   "en": "You have seemed so weary[p:20] of late...[p:70] Everyone is[n]concerned for you."
   },
   {
    "id": "000274",
@@ -55,63 +55,63 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "久しぶりに舞いたくなった[p:50][n]つきあってくれるか？",
-   "en": ""
+   "en": "It's been a while, but I feel like dancing.[p:50] Will you[n]play for me?"
   },
   {
    "id": "0002f9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい",
-   "en": ""
+   "en": "It has not."
   },
   {
    "id": "000389",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "結、[p:40]執行部はな……",
-   "en": ""
+   "en": "Yui,[p:40] the Executive Committee..."
   },
   {
    "id": "0003b2",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "執行部は……[p:60]最後の楯だ[p:85][n]それに……",
-   "en": ""
+   "en": "The Executive Committee...[p:60] is the last shield.[p:85] And[n]what's more..."
   },
   {
    "id": "0003ef",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "守るには[p:30]余りある能力者たちが[n]集っている",
-   "en": ""
+   "en": "its members[p:30] have power to spare when it comes to[n]protecting others."
   },
   {
    "id": "000436",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "心得ております[p:85][n]我らは、[p:20]宗家と共に……",
-   "en": ""
+   "en": "I understand.[p:85] We are[p:20] with you, my lord..."
   },
   {
    "id": "00047f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ただ、ひとつ……[p:60][n]気になることがある",
-   "en": ""
+   "en": "There is just one thing...[p:60] that troubles me."
   },
   {
    "id": "0004c2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……宗家が、[p:10]討魔の前に[p:30][n]そのようなことをおっしゃるとは……",
-   "en": ""
+   "en": "...For my lord[p:10] to say such a thing[p:30] before a[n]quelling..."
   },
   {
    "id": "000517",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……珍しいですね",
-   "en": ""
+   "en": "...is rare indeed."
   },
   {
    "id": "000542",
@@ -125,21 +125,21 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いかがなされました？[p:80][n]邪念は凶の[r:け]卦を呼びます……",
-   "en": ""
+   "en": "Whatever is the matter?[p:80] Dark thoughts call forth ill[n]omens..."
   },
   {
    "id": "0005b6",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "いや、[p:30]すまぬ……",
-   "en": ""
+   "en": "No,[p:30] forgive me..."
   },
   {
    "id": "0005dd",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "さぁ、結、[p:40]続けてくれ[p:75][n]お前の音は……[p:40]心が休まる……",
-   "en": ""
+   "en": "Come, Yui,[p:40] please go on.[p:75] The sound of your[n]playing...[p:40] sets my heart at rest..."
   },
   {
    "id": "000624",

@@ -6,67 +6,67 @@
    "id": "00005f",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "000088",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "あれ～？　[c:ff340000]クン、[n]今日もこんな時間？",
-   "en": ""
+   "en": "Oh myyy! [c:ff340000]-kun, this late again today?"
   },
   {
    "id": "0000bc",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "はい、寮までダッシュ～！！",
-   "en": ""
+   "en": "Okaaay, dash all the way to the dooorm!!"
   },
   {
    "id": "00018e",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
-   "id": "0001ca",
+   "id": "0001be",
    "kind": "dlg",
    "speaker": "宝蔵院",
-   "jp": "よ、ようやく見つけたぞ！[w][c:ff69070103]ったく、うろちょろしおって……[p:20][n][c:ff69070203]いい加減に観念せい！！",
-   "en": ""
+   "jp": "[c:ff32030007000000][c:ff340300]よ、ようやく見つけたぞ！[w][c:ff69070103]ったく、うろちょろしおって……[p:20][n][c:ff69070203]いい加減に観念せい！！",
+   "en": "[c:ff32030007000000][c:ff340300], I've found ye at last![w][c:ff69070103]Good grief, gadding about all over the place...[p:20][n][c:ff69070203]It's high time ye gave in, lad!!"
   },
   {
    "id": "00028e",
    "kind": "place",
    "jp": "宝蔵院道場",
-   "en": ""
+   "en": "Houzouin Dojo"
   },
   {
    "id": "00030e",
    "kind": "place",
    "jp": "宝蔵院道場　内",
-   "en": ""
+   "en": "Inside Houzouin Dojo"
   },
   {
    "id": "00033f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "今日は技の修練だ！[n]とりあえずはランニングからだの！[w]修行場のある森まで[n]ワシについてこい！",
-   "en": ""
+   "en": "Today we work on techniques! We'll start with a[n]run, for now![w]Follow me to the training ground in the forest!"
   },
   {
    "id": "000444",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "これで、本日の修行は終了だ[n]明日も必ず……",
-   "en": ""
+   "en": "That concludes today's training! Tomorrow, too, be[n]sure to..."
   },
   {
    "id": "00047a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "いや、明日は道場にくる必要はない[n]いいな！　絶対にだ！！",
-   "en": ""
+   "en": "No, ye needn't come to the dojo tomorrow. Hear[n]me, lad!? Whatever ye do, don't come!!"
   }
  ]
 }

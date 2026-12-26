@@ -1,0 +1,16 @@
+{
+  "styles": {
+    "big": {"size": 34, "valign": "top", "color": [253, 253, 253], "outline": [213, 122, 90, 2], "shadow": [112, 91, 85, 1, 2], "glow": [248, 244, 240, 4], "box": [0, 17, 64, 44]},
+    "small": {"size": 30, "valign": "top", "color": [253, 253, 253], "outline": [213, 122, 90, 2], "shadow": [112, 91, 85, 1, 2], "glow": [248, 244, 240, 4], "box": [0, 20, 64, 42], "narrow": 0.8}
+  },
+  "pictures": {
+    "2169": [{"replace": "Epi", "style": "big", "box": [0, 17, 64, 44], "spacing": 3}],
+    "2170": [{"replace": "sode", "style": "big", "box": [0, 17, 64, 44]}],
+    "2171": [{"replace": "0", "style": "big", "box": [0, 17, 64, 44]}],
+    "2172": [{"replace": "Wan", "style": "small", "box": [0, 20, 64, 42]}],
+    "2173": [{"replace": "der", "style": "small", "box": [0, 20, 64, 42], "spacing": 6}],
+    "2174": [{"replace": "ing", "style": "small", "box": [0, 20, 64, 42], "spacing": 6}],
+    "2175": [{"replace": "War", "style": "small", "box": [8, 20, 56, 42]}],
+    "2176": [{"replace": "riors", "style": "small", "box": [0, 20, 64, 42]}]
+  }
+}

@@ -7,42 +7,42 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あ～っ、あべ～！",
-   "en": ""
+   "en": "Aaah, it's Abeee!"
   },
   {
    "id": "00002c",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "琴音先輩、先輩も最後の決戦……[n]棒倒し合戦に参加するの？",
-   "en": ""
+   "en": "Kotone-senpai, are you gonna be in the final[n]showdown, too...? The pole-toppling battle?"
   },
   {
    "id": "00007e",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴、やんな～い！[w]でもねでもね、[c:ff32030006000000][c:ff340300]がでるぞ！[n]すごいんだぞ～っ！",
-   "en": ""
+   "en": "Koto's not in iiit![w]But, but, [c:ff32030006000000][c:ff340300] is![n]And he's sooo amazing!"
   },
   {
-   "id": "0000e6",
+   "id": "0000e2",
    "kind": "dlg",
    "speaker": "安倍",
-   "jp": "さん、代表選手なんだ！[n]すっげー！！",
-   "en": ""
+   "jp": "[c:ff340100]さん、代表選手なんだ！[n]すっげー！！",
+   "en": "They picked [c:ff340100]-san to represent the[n]team!? Awesooome!!"
   },
   {
    "id": "000124",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "さあ、武道館へ急ぎましょう",
-   "en": ""
+   "en": "Come, let us hurry to the Martial Arts Hall."
   },
   {
    "id": "000158",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "俺も行く行く！！",
-   "en": ""
+   "en": "I'm coming, I'm coming!!"
   }
  ]
 }

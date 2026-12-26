@@ -7,168 +7,168 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おう！　来たか！！",
-   "en": ""
+   "en": "Yo! Ya made it!!"
   },
   {
    "id": "0000d4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "今日はワカの提案で、[p:20][n]書き初めに挑戦や！！！",
-   "en": ""
+   "en": "Today, on Waka's suggestion,[p:20][n]we're tryin' our hand at New Year's calligraphy!!!"
   },
   {
    "id": "000132",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "一年の計は[p:20]元旦に[p:20]ありというからの",
-   "en": ""
+   "en": "As the old saying goes, lads,[p:20] plan yer year[p:20] on New[n]Year's Day!"
   },
   {
    "id": "00016f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "今年一年の抱負を[p:40]しかと[n]したためるのもよかろう！！",
-   "en": ""
+   "en": "'Tis no bad thing to set yer resolution for the year[p:40][n]down firmly in ink!!"
   },
   {
    "id": "0001d1",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "では、[p:40]皆さん、[p:50]始めましょう",
-   "en": ""
+   "en": "Then,[p:40] everyone,[p:50] let's begin."
   },
   {
    "id": "00027f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "うお……[p:30]くっ……[p:40]くうぅぅぅ！",
-   "en": ""
+   "en": "Urgh...[p:30] Ngh...[p:40] Nnnnngh!"
   },
   {
    "id": "0002b6",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "一年の目標、[p:20]言われても[p:40][n]何を書いていいのか解らへん！",
-   "en": ""
+   "en": "\"Goal for the year,\" he says,[p:20] but...[p:40][n]I ain't got a clue what to write!"
   },
   {
    "id": "00030d",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "こういうのは、[p:30]あんまり[n]難しく考えないことがコツですね",
-   "en": ""
+   "en": "With this sort of thing,[p:30] the trick is not to think too[n]hard about it."
   },
   {
    "id": "000362",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワカは、なんて書くん？",
-   "en": ""
+   "en": "What're ya gonna write, Waka?"
   },
   {
    "id": "000393",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "え？　[p:35]僕ですか？[p:60][n]「勇気」と書くつもりです",
-   "en": ""
+   "en": "Huh?[p:35] Me?[p:60][n]Um, I'm planning to write \"Courage.\""
   },
   {
    "id": "0003e0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんや、らしいのー！[p:50][n]もっとヒネらんかい！！",
-   "en": ""
+   "en": "Yep, that's you all over![p:50][n]Put a little twist on it, will ya!!"
   },
   {
    "id": "00042b",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "いっ……[p:35]いいじゃないですか[p:55][n]書き初めは、[p:30]年の始めに、",
-   "en": ""
+   "en": "Wh-[p:35]what's wrong with that?[p:55][n]New Year's calligraphy[p:30] is a sacred rite"
   },
   {
    "id": "00047e",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "自分の決意を文字として宣言する[p:30][n]神聖な儀式なんですよ？",
-   "en": ""
+   "en": "where you declare your resolve in writing at the[n]start of the year,[p:30] you know?"
   },
   {
    "id": "0004cb",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "なんでヒネる必要が……",
-   "en": ""
+   "en": "Why would it need a twist...?"
   },
   {
    "id": "0004f4",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "少しは[p:50]宝蔵院さんを[n]見習ってくださいよ",
-   "en": ""
+   "en": "You could stand to learn[p:50] a little from[n]Houzouin-san."
   },
   {
    "id": "000540",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "んん？　[p:50]そういや御大、[p:30][n]ずいぶん大人しいやんけ",
-   "en": ""
+   "en": "Hmm?[p:50] Come to think of it, the big boss[p:30][n]is bein' awful quiet."
   },
   {
    "id": "00059c",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……しっ！　[p:40]こういうのは、[p:30][n]精神集中も大事なんですよ",
-   "en": ""
+   "en": "...Shh![p:40] For something like this,[p:30][n]focusing your mind is important, too."
   },
   {
    "id": "0005f3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "言われてみれば……[p:80][n]すごい[p:20]気迫を感じるで！",
-   "en": ""
+   "en": "Now that ya mention it...[p:80][n]I can feel[p:20] one heck of a fightin' spirit!"
   },
   {
    "id": "000654",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "……ぐおおぉぉ……[p:30]くぅぅぅ……[p:70][n]……かぁぁぁぁ……[p:30]くぅぅぅ……",
-   "en": ""
+   "en": "...Grrrooonk...[p:30] Zzzzz...[p:70][n]...Khaaaaaah...[p:30] Zzzzz..."
   },
   {
    "id": "0006c8",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "！？　ほ……[p:40]宝蔵院さん……？",
-   "en": ""
+   "en": "!? H-[p:40]Houzouin-san...?"
   },
   {
    "id": "000703",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何や、このおっさん！",
-   "en": ""
+   "en": "What's with this old geezer!"
   },
   {
    "id": "00072a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "もったいぶっとる思たら[p:30][n]居眠りこいとるだけやん！！",
-   "en": ""
+   "en": "Here I thought he was buildin' up to somethin',[p:30][n]and he's just takin' a nap!!"
   },
   {
    "id": "00077d",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ぐお……[p:30]んあ？",
-   "en": ""
+   "en": "Grrronk...[p:30] Nngah?"
   },
   {
    "id": "0007a4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おお、[p:30]題材を考えておったら[p:35][n]寝てしもうたわい！　[p:20]が[p:10]はは[p:10]はは[p:10]は！！",
-   "en": ""
+   "en": "Oh,[p:30] I was pondering what to write[p:35][n]and dozed right off![p:20] Ga[p:10]haha[p:10]haha[p:10]ha!!"
   }
  ]
 }

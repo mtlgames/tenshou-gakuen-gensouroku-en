@@ -6,7 +6,7 @@
    "id": "00004a",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "000078",
@@ -14,14 +14,14 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "やっと見つけた～[w][c:ff340000]クン、榊原くん、[n]何やってるの？[w]朱雀大門に集合って言ったのに～",
-   "en": ""
+   "en": "Finally, I found youuu![w][c:ff340000]-kun, Sakakibara-kun, what are you two[n]doing?[w]I told you to meet at the Suzaku Gate!"
   },
   {
    "id": "0000dd",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "さぁ、行きましょ",
-   "en": ""
+   "en": "Come on, let's go!"
   }
  ]
 }

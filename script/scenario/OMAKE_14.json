@@ -7,49 +7,49 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いやー、おみごとおみごと",
-   "en": ""
+   "en": "Well, well! Nice work, folks, nice work!"
   },
   {
    "id": "000239",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "遠路はるばるご苦労さま[p:60][n]富士山から出てきたんでしょう？",
-   "en": ""
+   "en": "Thanks for coming such a looong way![p:60] You came[n]out here from, like, Mt. Fuji, right?"
   },
   {
    "id": "000286",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "もー、大変よねぇ、[p:40]田舎の鎮守人は！",
-   "en": ""
+   "en": "Gosh, it must be, like, sooo tough[p:40] being a shizumori[n]from the sticks!"
   },
   {
    "id": "0002e1",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……貴様ら、[p:30]月詠の……",
-   "en": ""
+   "en": "...You people...[p:30] You're Tsukuyomi's..."
   },
   {
    "id": "000316",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あら、[p:20]さすがですぅー！",
-   "en": ""
+   "en": "Oooh,[p:20] he's, like, totally sharp!"
   },
   {
    "id": "000343",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あなた天照館の……[p:60]九条さんでしょ？",
-   "en": ""
+   "en": "And you're Tenshoukan's...[p:60] You're Kujou-san,[n]right?"
   },
   {
    "id": "00037c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "稀代の天才総代って[n]言われてるんですってね",
-   "en": ""
+   "en": "They say you're, like, the genius President who[n]comes along once in a blue moon!"
   },
   {
    "id": "0003af",
@@ -65,217 +65,217 @@
    "speaker": "九条",
    "joined": "before",
    "jp": "ここで、何をしている？",
-   "en": ""
+   "en": "What are you doing here?"
   },
   {
    "id": "000438",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "おい、伊織……[p:60][n]あんまりイジめるなよ",
-   "en": ""
+   "en": "Hey, Iori...[p:60] don't tease 'em too much, baby."
   },
   {
    "id": "000475",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "今、クールな生徒会長様のオーラが、[n]微妙に怒りへと変わったぜ",
-   "en": ""
+   "en": "Mister Cool Student President's aura just turned a[n]delicate shade of angry."
   },
   {
    "id": "0004c6",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ヒュー、あぶねーあぶねー",
-   "en": ""
+   "en": "Whew, danger, danger!"
   },
   {
    "id": "000513",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "質問に答えてもらおう……[p:20]月詠の！！",
-   "en": ""
+   "en": "I'll have an answer to my question...[p:20] Tsukuyomi!!"
   },
   {
    "id": "000554",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まあまあ、[p:10]抑えてんか",
-   "en": ""
+   "en": "Now, now,[p:10] simmer down, pal!"
   },
   {
    "id": "00057f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "こっちもアンタらの言うトコロの[p:50]……[n]……あー……？",
-   "en": ""
+   "en": "We're out here doin' that thing, too, what you folks[n]call...[p:50] uh... uhhh...?"
   },
   {
    "id": "0005d0",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……あほミカミ……[p:30]討魔だろ！",
-   "en": ""
+   "en": "...Mikami, you moron...[p:30] It's QUELLING, dammit!"
   },
   {
    "id": "00060b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おー、そう、それ！",
-   "en": ""
+   "en": "Ohhh, right, that's the one!"
   },
   {
    "id": "000630",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイらも、その討魔っつーのに[n]励んどったわけや",
-   "en": ""
+   "en": "So we've been workin' our tails off at that there[n]quelling, too!"
   },
   {
    "id": "000671",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おっと、[p:60]ワイは御神　晃ゆうて[p:40][n]天才能力者ですわ",
-   "en": ""
+   "en": "Whoops,[p:60] the name's Kou Mikami,[p:40] and I'm a genius[n]with supernatural powers, lemme tell ya!"
   },
   {
    "id": "0006be",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "この無作法女は、姫宮　伊織やな",
-   "en": ""
+   "en": "This gal with no manners here is Iori Himemiya."
   },
   {
    "id": "0006f7",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "無作法だって、[p:40]ひっどーい[p:15][n]胡散臭い関西弁使ってさー、[p:45]ねー？",
-   "en": ""
+   "en": "No manners?[p:40][w]That's sooo mean![p:15] And from a guy with, like, that[n]totally phony Kansai accent![p:45] Riiight?"
   },
   {
    "id": "000750",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたし達、[p:30]キミ達のこと[p:20][n]ケッコー、チェキしてるのよ",
-   "en": ""
+   "en": "We've been,[p:30] like,[p:20] totally checking you guys out!"
   },
   {
    "id": "0007a7",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "リサーチしてっとさぁ……[p:60][n]あんたらもヘビーだよね",
-   "en": ""
+   "en": "Did my research on you, baby...[p:60] and man, you guys[n]carry a heavy load."
   },
   {
    "id": "0007f0",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "天魔討つにもコソコソとさぁ……[p:60][n]そんなんで、青春エンジョイしてんの？",
-   "en": ""
+   "en": "Sneaking around just to take down some tenma...[p:60][w]You guys even know how to live it up while you're[n]young?"
   },
   {
    "id": "000853",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "月詠のお歴々、[p:50]学院ご当地とはいえ、[n]我らの眼前でのこの振る舞い、",
-   "en": ""
+   "en": "Honored members of Tsukuyomi,[p:50][w]this may be your academy's own ground, but such[n]conduct before our very eyes"
   },
   {
    "id": "0008aa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "然るべき問題に致しますよ！[p:20][n]すぐに立ち去りなさい！！",
-   "en": ""
+   "en": "shall not go without consequence![p:20] Leave this place[n]at once!!"
   },
   {
    "id": "0008ff",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "やまとなでしこを[n]絵に描いたような淑女",
-   "en": ""
+   "en": "A real lady, the very picture of traditional Japanese[n]grace..."
   },
   {
    "id": "00093a",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "紫上　結奈ちゃんだよね？",
-   "en": ""
+   "en": "Yuina Shinokami... That's you, right, Yuina-chan?"
   },
   {
    "id": "000967",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ＰＣのモニターで見るより、[n]実物はさらにいいじゃない！！",
-   "en": ""
+   "en": "You look even better live than on my computer[n]screen, baby!!"
   },
   {
    "id": "0009b4",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "東京のレディーたちもいいけど、[p:20][n]名家のお嬢さんは、やっぱ違うねー",
-   "en": ""
+   "en": "Tokyo's ladies are fine, too,[p:20] but a girl from a grand[n]old family is something else!"
   },
   {
    "id": "000a13",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "無礼ですよ、[p:10]あなた！",
-   "en": ""
+   "en": "How dare you![p:10] You are being most rude!"
   },
   {
    "id": "000a48",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "きょうらぎ、た[p:5]・[p:5]か[p:5]・[p:5]しって言うんだ[p:30][n]結奈ちゃんは、[p:5]ケータイ持ってる？",
-   "en": ""
+   "en": "The name's Ta[p:5]-[p:5]ka[p:5]-[p:5]shi Kyouragi.[p:30] Yuina-chan,[p:5] you[n]got a cell phone?"
   },
   {
    "id": "000aff",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "京羅樹、[p:40]茶番はもういい……[p:50][n]帰還するぞ",
-   "en": ""
+   "en": "Kyouragi,[p:40] enough of this farce...[p:50] We are returning."
   },
   {
    "id": "000b62",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ちゃばんじゃなくて、[p:5]ナ[p:5]・[p:5]ン[p:5]・[p:5]パ！[p:30][n]タカの最優先事項！",
-   "en": ""
+   "en": "It's not a farce, it's F-[p:5]L-[p:5]I-[p:5]R-[p:5]T-[p:5]I-N-G![p:30] Taka's number[n]one priority!"
   },
   {
    "id": "000bc1",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "や～ね、リンちゃん！[p:40]　あははっ",
-   "en": ""
+   "en": "You're such a drag, Rin-chan![p:40] Ahaha!"
   },
   {
    "id": "000bfe",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "今、一度だけ問う",
-   "en": ""
+   "en": "I will ask you just once more."
   },
   {
    "id": "000c21",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "各地の封処を守護するお役目を賜る[n]月詠衆が、[p:40]この地で何をしていた",
-   "en": ""
+   "en": "You of Tsukuyomi are charged with guarding seal[n]sites throughout the land.[p:40][w]What were you doing here?"
   },
   {
    "id": "000c80",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "では、[p:30]たった今から、この地の封処は[p:40][n]我らが守護することとしよう",
-   "en": ""
+   "en": "Then[p:30] from this moment on, the seal site here[p:40] shall[n]be under our guard."
   },
   {
    "id": "000cd9",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "それで文句あるまい",
-   "en": ""
+   "en": "You can have no complaint about that."
   },
   {
    "id": "000cf4",
@@ -291,7 +291,7 @@
    "speaker": "九条",
    "joined": "before",
    "jp": "何を企んでいる？",
-   "en": ""
+   "en": "What are you plotting?"
   },
   {
    "id": "000d2d",
@@ -299,7 +299,7 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "ずいぶん、こちらのことも[n]調べているようだが……[w]……",
-   "en": ""
+   "en": "It seems you've been looking into us rather[n]thoroughly...[w]..."
   },
   {
    "id": "000d74",
@@ -307,14 +307,14 @@
    "speaker": "九条",
    "joined": "before",
    "jp": "何か恣意的なモノも感じるね",
-   "en": ""
+   "en": "I sense some private agenda at work, too."
   },
   {
    "id": "000de9",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "これ以上、貴様らと話すことはない[n]……[p:30]みな、退くぞ",
-   "en": ""
+   "en": "Nothing further to discuss...[p:30] All units, withdraw."
   }
  ]
 }

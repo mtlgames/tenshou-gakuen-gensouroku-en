@@ -8,7 +8,7 @@
    "speaker": "ナレーション女",
    "joined": "after",
    "jp": "　　彼の地、[p:50]最高峰の膝元に在り",
-   "en": ""
+   "en": "   There lies a land[p:50] at the foot of the highest peak."
   },
   {
    "id": "000154",
@@ -16,7 +16,7 @@
    "speaker": "ナレーション女",
    "joined": "both",
    "jp": "　　　　その名ぞ、[p:50]天照郷……",
-   "en": ""
+   "en": "                  Its name...[p:50] is Tenshou Village."
   },
   {
    "id": "00019a",
@@ -24,7 +24,7 @@
    "speaker": "ナレーション女",
    "joined": "both",
    "jp": "　　彼の学舎、[p:60]聖地天照郷に在り[p:80][n]文に長け武に秀でし処、[p:70]天照館……",
-   "en": ""
+   "en": "There stands a school[p:60] on Tenshou's sacred ground,[p:80][n]     famed for letters and for arms:[p:70] Tenshoukan..."
   },
   {
    "id": "00020c",
@@ -32,7 +32,7 @@
    "speaker": "ナレーション女",
    "joined": "both",
    "jp": "　彼の堅牢な学徒、[p:60]天照館に在り[p:60][n]　　武道を究む、[p:60]最後の勇士……",
-   "en": ""
+   "en": " There stand its steadfast students,[p:60] at Tenshoukan,[p:60][n]  masters of the martial way,[p:60] the last of the brave..."
   },
   {
    "id": "0002aa",
@@ -48,7 +48,7 @@
    "speaker": "ナレーション女",
    "joined": "both",
    "jp": "　　汝、[p:60]時なれば、[p:30][r:しん]進[r:しゅ]取[r:か]果[r:かん]敢足れ[p:70][n]　汝、[p:60][r:こう]光[r:ふう]風[r:せい]霽[r:げつ]月の心、[p:80][r:ごう]剛[r:き]毅[r:か]果[r:だん]断を宿す",
-   "en": ""
+   "en": "   When the hour comes,[p:30] be thou bold and daring.[p:70][n] Clear as the moon after rain,[p:80] be thy heart resolute."
   }
  ]
 }

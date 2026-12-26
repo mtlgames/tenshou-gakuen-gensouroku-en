@@ -12,391 +12,391 @@
    "id": "0ad004",
    "kind": "menu",
    "jp": "宝蔵院　鼎",
-   "en": ""
+   "en": "Kanae Houzouin"
   },
   {
    "id": "0ad020",
    "kind": "menu",
    "jp": "一之瀬　伽月",
-   "en": ""
+   "en": "Kazuki Ichinose"
   },
   {
    "id": "0ad03c",
    "kind": "menu",
    "jp": "九条　綾人",
-   "en": ""
+   "en": "Ayahito Kujou"
   },
   {
    "id": "0ad058",
    "kind": "menu",
    "jp": "若林　誠",
-   "en": ""
+   "en": "Makoto Wakabayashi"
   },
   {
    "id": "0ad074",
    "kind": "menu",
    "jp": "那須乃　美沙紀",
-   "en": ""
+   "en": "Misaki Nasuno"
   },
   {
    "id": "0ad090",
    "kind": "menu",
    "jp": "九条　綾人",
-   "en": ""
+   "en": "Ayahito Kujou"
   },
   {
    "id": "0ad0ac",
    "kind": "menu",
    "jp": "若林　誠",
-   "en": ""
+   "en": "Makoto Wakabayashi"
   },
   {
    "id": "0ad0c8",
    "kind": "menu",
    "jp": "宝蔵院　鼎",
-   "en": ""
+   "en": "Kanae Houzouin"
   },
   {
    "id": "0ad0e4",
    "kind": "menu",
    "jp": "紫上　結奈",
-   "en": ""
+   "en": "Yuina Shinokami"
   },
   {
    "id": "0ad100",
    "kind": "menu",
    "jp": "一之瀬　伽月",
-   "en": ""
+   "en": "Kazuki Ichinose"
   },
   {
    "id": "0ad11c",
    "kind": "menu",
    "jp": "九条　綾人",
-   "en": ""
+   "en": "Ayahito Kujou"
   },
   {
    "id": "0ad138",
    "kind": "menu",
    "jp": "紫上　結奈",
-   "en": ""
+   "en": "Yuina Shinokami"
   },
   {
    "id": "0ad154",
    "kind": "menu",
    "jp": "真田　琴音",
-   "en": ""
+   "en": "Kotone Sanada"
   },
   {
    "id": "0ad170",
    "kind": "menu",
    "jp": "那須乃　美沙紀",
-   "en": ""
+   "en": "Misaki Nasuno"
   },
   {
    "id": "0ad18c",
    "kind": "menu",
    "jp": "若林　誠",
-   "en": ""
+   "en": "Makoto Wakabayashi"
   },
   {
    "id": "0beb18",
    "kind": "menu",
    "jp": "イナミン",
-   "en": ""
+   "en": "Inamin"
   },
   {
    "id": "0bf5c8",
    "kind": "menu",
    "jp": "スロット１",
-   "en": ""
+   "en": "Slot 1"
   },
   {
    "id": "0bf5d8",
    "kind": "menu",
    "jp": "スロット２",
-   "en": ""
+   "en": "Slot 2"
   },
   {
    "id": "0bf5e8",
    "kind": "menu",
    "jp": "時間 %.2d:%.2d",
-   "en": ""
+   "en": "Time %.2d:%.2d"
   },
   {
    "id": "0bf5f8",
    "kind": "menu",
    "jp": "所持金 %.5d",
-   "en": ""
+   "en": "Money %.5d"
   },
   {
    "id": "0bf608",
    "kind": "menu",
    "jp": "データを書き込んでいます",
-   "en": ""
+   "en": "Writing data."
   },
   {
    "id": "0bf628",
    "kind": "menu",
    "jp": "メモリーカード(PS2)を抜かないで下さい",
-   "en": ""
+   "en": "Do not remove the memory card (PS2)."
   },
   {
    "id": "0bf650",
    "kind": "menu",
    "jp": "%sのメモリーカード(PS2)を抜かないで下さい",
-   "en": ""
+   "en": "Do not remove the memory card (PS2) in %s."
   },
   {
    "id": "0bf680",
    "kind": "menu",
    "jp": "フォーマットしています",
-   "en": ""
+   "en": "Formatting."
   },
   {
    "id": "0bf698",
    "kind": "menu",
    "jp": "データを読み込んでいます",
-   "en": ""
+   "en": "Loading data."
   },
   {
    "id": "0bf6b8",
    "kind": "menu",
    "jp": "チェックしています。スロット１及びスロット２の",
-   "en": ""
+   "en": "Checking. In Slot 1 and Slot 2,"
   },
   {
    "id": "0bf6e8",
    "kind": "menu",
    "jp": "%sにメモリーカード(PS2)が",
-   "en": ""
+   "en": "%s does not have a memory card"
   },
   {
    "id": "0bf708",
    "kind": "menu",
    "jp": "接続されていません",
-   "en": ""
+   "en": "(PS2) inserted."
   },
   {
    "id": "0bf720",
    "kind": "menu",
    "jp": "スロットを選択してください",
-   "en": ""
+   "en": "Please select a slot."
   },
   {
    "id": "0bf740",
    "kind": "menu",
    "jp": "%sに接続されているメモリーカード(PS2)が",
-   "en": ""
+   "en": "The memory card (PS2) in %s"
   },
   {
    "id": "0bf768",
    "kind": "menu",
    "jp": "フォーマットされていません。フォーマットしますか？",
-   "en": ""
+   "en": "is not formatted. Do you want to format it?"
   },
   {
    "id": "0bf7a0",
    "kind": "menu",
    "jp": "ゲームの途中経過を保存できない状態で",
-   "en": ""
+   "en": "Your game progress cannot be saved."
   },
   {
    "id": "0bf7c8",
    "kind": "menu",
    "jp": "ゲームを開始しますか？",
-   "en": ""
+   "en": "Start the game anyway?"
   },
   {
    "id": "0bf7e0",
    "kind": "menu",
    "jp": "%sに接続されているメモリーカード(PS2)に",
-   "en": ""
+   "en": "On the memory card (PS2) in %s,"
   },
   {
    "id": "0bf808",
    "kind": "menu",
    "jp": "システムデータが保存されていません。作成しますか？",
-   "en": ""
+   "en": "there is no system data. Do you want to create it?"
   },
   {
    "id": "0bf840",
    "kind": "menu",
    "jp": "これでよろしいですか？",
-   "en": ""
+   "en": "Is this all right?"
   },
   {
    "id": "0bf858",
    "kind": "menu",
    "jp": "記録しますか？",
-   "en": ""
+   "en": "Do you want to save?"
   },
   {
    "id": "0bf868",
    "kind": "menu",
    "jp": "このセーブデータに上書きしますか？",
-   "en": ""
+   "en": "Overwrite this saved data?"
   },
   {
    "id": "0bf890",
    "kind": "menu",
    "jp": "%sに接続されているメモリーカード(PS2)の",
-   "en": ""
+   "en": "On the memory card (PS2) in %s,"
   },
   {
    "id": "0bf8b8",
    "kind": "menu",
    "jp": "戦闘中のセーブデータを削除して戦闘を再開します",
-   "en": ""
+   "en": "the battle save will be deleted and the battle resumed."
   },
   {
    "id": "0bf8e8",
    "kind": "menu",
    "jp": "よろしいですか？",
-   "en": ""
+   "en": "Is this all right?"
   },
   {
    "id": "0bf900",
    "kind": "menu",
    "jp": "戦闘状況をセーブしてタイトル画面に戻ります",
-   "en": ""
+   "en": "the battle will be saved before returning to the title screen."
   },
   {
    "id": "0bf930",
    "kind": "menu",
    "jp": "%sにメモリーカード(PS2)の",
-   "en": ""
+   "en": "A memory card (PS2) was detected in %s."
   },
   {
    "id": "0bf950",
    "kind": "menu",
    "jp": "挿入を検出しました。このメモリーカード(PS2)に",
-   "en": ""
+   "en": "Do you want to save the system data"
   },
   {
    "id": "0bf980",
    "kind": "menu",
    "jp": "システムデータを保存しますか？",
-   "en": ""
+   "en": "on this memory card (PS2)?"
   },
   {
    "id": "0bf9a0",
    "kind": "menu",
    "jp": "システムデータを保存せずに",
-   "en": ""
+   "en": "The system data will not be saved."
   },
   {
    "id": "0bf9c0",
    "kind": "menu",
    "jp": "ゲームを続行しますか？",
-   "en": ""
+   "en": "Continue the game anyway?"
   },
   {
    "id": "0bf9d8",
    "kind": "menu",
    "jp": "空き容量が不足しています。ゲームの途中経過を",
-   "en": ""
+   "en": "there is not enough free space. To save your progress,"
   },
   {
    "id": "0bfa08",
    "kind": "menu",
    "jp": "保存するには%dKB以上必要です",
-   "en": ""
+   "en": "at least %dKB is required."
   },
   {
    "id": "0bfa28",
    "kind": "menu",
    "jp": "このゲームのシステムデータが破損しています",
-   "en": ""
+   "en": "the system data for this game is corrupted."
   },
   {
    "id": "0bfa58",
    "kind": "menu",
    "jp": "書き込みに失敗しました",
-   "en": ""
+   "en": "the data could not be written."
   },
   {
    "id": "0bfa70",
    "kind": "menu",
    "jp": "フォーマットに失敗しました",
-   "en": ""
+   "en": "formatting failed."
   },
   {
    "id": "0bfa90",
    "kind": "menu",
    "jp": "フォーマットに成功しました",
-   "en": ""
+   "en": "formatting was successful."
   },
   {
    "id": "0bfab0",
    "kind": "menu",
    "jp": "システムデータの作成に成功しました",
-   "en": ""
+   "en": "the system data was created successfully."
   },
   {
    "id": "0bfad8",
    "kind": "menu",
    "jp": "戦闘データをセーブしました",
-   "en": ""
+   "en": "the battle data was saved."
   },
   {
    "id": "0bfaf8",
    "kind": "menu",
    "jp": "戦闘データを削除しました",
-   "en": ""
+   "en": "the battle data was deleted."
   },
   {
    "id": "0bfb18",
    "kind": "menu",
    "jp": "スロット１及びスロット２に",
-   "en": ""
+   "en": "Neither Slot 1 nor Slot 2"
   },
   {
    "id": "0bfb38",
    "kind": "menu",
    "jp": "メモリーカード(PS2)が接続されていません",
-   "en": ""
+   "en": "has a memory card (PS2) inserted."
   },
   {
    "id": "0bfb60",
    "kind": "menu",
    "jp": "空き容量%dKB以上のメモリーカード(PS2)が必要です",
-   "en": ""
+   "en": "a memory card (PS2) with at least %dKB free is required."
   },
   {
    "id": "0bfb90",
    "kind": "menu",
    "jp": "ゲームの途中経過を保存するには",
-   "en": ""
+   "en": "To save your game progress,"
   },
   {
    "id": "0bfbb0",
    "kind": "menu",
    "jp": "このまま開始しますか？",
-   "en": ""
+   "en": "Start the game anyway?"
   },
   {
    "id": "0bfbc8",
    "kind": "menu",
    "jp": "スロット１及びスロット２に接続されている",
-   "en": ""
+   "en": "In Slot 1 and Slot 2,"
   },
   {
    "id": "0bfbf8",
    "kind": "menu",
    "jp": "メモリーカード(PS2)の空き容量が不足しています",
-   "en": ""
+   "en": "no memory card (PS2) has enough free space."
   },
   {
    "id": "0bfc28",
    "kind": "menu",
    "jp": "スロット２に接続されている",
-   "en": ""
+   "en": "In Slot 2,"
   },
   {
    "id": "0bfc48",
    "kind": "menu",
    "jp": "スロット１に接続されている",
-   "en": ""
+   "en": "In Slot 1,"
   },
   {
    "id": "0bfd78",
@@ -480,7 +480,7 @@
    "id": "0c01b8",
    "kind": "menu",
    "jp": "追い撃ち",
-   "en": ""
+   "en": "Follow-Up"
   },
   {
    "id": "0c04b8",
@@ -660,37 +660,37 @@
    "id": "0c0ad8",
    "kind": "menu",
    "jp": "%s に昇段した",
-   "en": ""
+   "en": "Promoted to %s"
   },
   {
    "id": "0c0ae8",
    "kind": "menu",
    "jp": "%s を修得した",
-   "en": ""
+   "en": "Learned %s"
   },
   {
    "id": "0c0af8",
    "kind": "menu",
    "jp": "%s を獲得した",
-   "en": ""
+   "en": "Obtained %s"
   },
   {
    "id": "0c0b08",
    "kind": "menu",
    "jp": "霊珠%d を獲得した",
-   "en": ""
+   "en": "Obtained %d spirit orbs"
   },
   {
    "id": "0c0b20",
    "kind": "menu",
    "jp": "金%d を獲得した",
-   "en": ""
+   "en": "Obtained %d yen"
   },
   {
    "id": "0c0f68",
    "kind": "menu",
    "jp": "感情特典",
-   "en": ""
+   "en": "Emotion"
   },
   {
    "id": "0c0f78",
@@ -702,49 +702,49 @@
    "id": "0c1018",
    "kind": "menu",
    "jp": "任務中断",
-   "en": ""
+   "en": "Suspend"
   },
   {
    "id": "0c1028",
    "kind": "menu",
    "jp": "戦闘条件",
-   "en": ""
+   "en": "Objective"
   },
   {
    "id": "0c1038",
    "kind": "menu",
    "jp": "環境設定",
-   "en": ""
+   "en": "Settings"
   },
   {
    "id": "0c1048",
    "kind": "menu",
    "jp": "%d ターン",
-   "en": ""
+   "en": "Turn %d"
   },
   {
    "id": "0c12d8",
    "kind": "menu",
    "jp": "ダーリン",
-   "en": ""
+   "en": "Darling"
   },
   {
    "id": "0c12e8",
    "kind": "menu",
    "jp": "gosub呼び出し回数の上限を超えました",
-   "en": ""
+   "en": "Too many nested gosub calls."
   },
   {
    "id": "0c1310",
    "kind": "menu",
    "jp": "未対応のオプションです",
-   "en": ""
+   "en": "Unsupported option."
   },
   {
    "id": "0c1388",
    "kind": "menu",
    "jp": "未対応のコマンドです",
-   "en": ""
+   "en": "Unsupported command."
   },
   {
    "id": "0c17a8",
@@ -888,631 +888,631 @@
    "id": "0c1af8",
    "kind": "menu",
    "jp": "特典　　修練度",
-   "en": ""
+   "en": "Bonus: Training"
   },
   {
    "id": "0c1b08",
    "kind": "menu",
    "jp": "　　　　技鍛錬",
-   "en": ""
+   "en": "Skill Training"
   },
   {
    "id": "0c1b68",
    "kind": "menu",
    "jp": "%s に昇段した",
-   "en": ""
+   "en": "Promoted to %s"
   },
   {
    "id": "0c1b78",
    "kind": "menu",
    "jp": "%s を修得した",
-   "en": ""
+   "en": "Learned %s"
   },
   {
    "id": "0c1c18",
    "kind": "menu",
    "jp": "体力復活",
-   "en": ""
+   "en": "HP Up"
   },
   {
    "id": "0c1c28",
    "kind": "menu",
    "jp": "体力低下",
-   "en": ""
+   "en": "HP Down"
   },
   {
    "id": "0c1c38",
    "kind": "menu",
    "jp": "験力消費減",
-   "en": ""
+   "en": "Gen Cost Down"
   },
   {
    "id": "0c1c48",
    "kind": "menu",
    "jp": "験力消費増",
-   "en": ""
+   "en": "Gen Cost Up"
   },
   {
    "id": "0c1c58",
    "kind": "menu",
    "jp": "能力上昇",
-   "en": ""
+   "en": "Stats Up"
   },
   {
    "id": "0c1c68",
    "kind": "menu",
    "jp": "能力下降",
-   "en": ""
+   "en": "Stats Down"
   },
   {
    "id": "0c1ca0",
    "kind": "menu",
    "jp": "二十一段",
-   "en": ""
+   "en": "21st Dan"
   },
   {
    "id": "0c1cb0",
    "kind": "menu",
    "jp": "二十二段",
-   "en": ""
+   "en": "22nd Dan"
   },
   {
    "id": "0c1cc0",
    "kind": "menu",
    "jp": "二十三段",
-   "en": ""
+   "en": "23rd Dan"
   },
   {
    "id": "0c1cd0",
    "kind": "menu",
    "jp": "二十四段",
-   "en": ""
+   "en": "24th Dan"
   },
   {
    "id": "0c1ce0",
    "kind": "menu",
    "jp": "二十五段",
-   "en": ""
+   "en": "25th Dan"
   },
   {
    "id": "0c1cf0",
    "kind": "menu",
    "jp": "二十六段",
-   "en": ""
+   "en": "26th Dan"
   },
   {
    "id": "0c1d00",
    "kind": "menu",
    "jp": "二十七段",
-   "en": ""
+   "en": "27th Dan"
   },
   {
    "id": "0c1d10",
    "kind": "menu",
    "jp": "二十八段",
-   "en": ""
+   "en": "28th Dan"
   },
   {
    "id": "0c1d20",
    "kind": "menu",
    "jp": "二十九段",
-   "en": ""
+   "en": "29th Dan"
   },
   {
    "id": "0c1d30",
    "kind": "menu",
    "jp": "三十一段",
-   "en": ""
+   "en": "31st Dan"
   },
   {
    "id": "0c1d40",
    "kind": "menu",
    "jp": "三十二段",
-   "en": ""
+   "en": "32nd Dan"
   },
   {
    "id": "0c1d50",
    "kind": "menu",
    "jp": "三十三段",
-   "en": ""
+   "en": "33rd Dan"
   },
   {
    "id": "0c1d60",
    "kind": "menu",
    "jp": "三十四段",
-   "en": ""
+   "en": "34th Dan"
   },
   {
    "id": "0c1d70",
    "kind": "menu",
    "jp": "三十五段",
-   "en": ""
+   "en": "35th Dan"
   },
   {
    "id": "0c1d80",
    "kind": "menu",
    "jp": "三十六段",
-   "en": ""
+   "en": "36th Dan"
   },
   {
    "id": "0c1d90",
    "kind": "menu",
    "jp": "三十七段",
-   "en": ""
+   "en": "37th Dan"
   },
   {
    "id": "0c1da0",
    "kind": "menu",
    "jp": "三十八段",
-   "en": ""
+   "en": "38th Dan"
   },
   {
    "id": "0c1db0",
    "kind": "menu",
    "jp": "三十九段",
-   "en": ""
+   "en": "39th Dan"
   },
   {
    "id": "0c1dc0",
    "kind": "menu",
    "jp": "四十一段",
-   "en": ""
+   "en": "41st Dan"
   },
   {
    "id": "0c1dd0",
    "kind": "menu",
    "jp": "四十二段",
-   "en": ""
+   "en": "42nd Dan"
   },
   {
    "id": "0c1de0",
    "kind": "menu",
    "jp": "四十三段",
-   "en": ""
+   "en": "43rd Dan"
   },
   {
    "id": "0c1df0",
    "kind": "menu",
    "jp": "四十四段",
-   "en": ""
+   "en": "44th Dan"
   },
   {
    "id": "0c1e00",
    "kind": "menu",
    "jp": "四十五段",
-   "en": ""
+   "en": "45th Dan"
   },
   {
    "id": "0c1e10",
    "kind": "menu",
    "jp": "四十六段",
-   "en": ""
+   "en": "46th Dan"
   },
   {
    "id": "0c1e20",
    "kind": "menu",
    "jp": "四十七段",
-   "en": ""
+   "en": "47th Dan"
   },
   {
    "id": "0c1e30",
    "kind": "menu",
    "jp": "四十八段",
-   "en": ""
+   "en": "48th Dan"
   },
   {
    "id": "0c1e40",
    "kind": "menu",
    "jp": "四十九段",
-   "en": ""
+   "en": "49th Dan"
   },
   {
    "id": "0c1e50",
    "kind": "menu",
    "jp": "五十一段",
-   "en": ""
+   "en": "51st Dan"
   },
   {
    "id": "0c1e60",
    "kind": "menu",
    "jp": "五十二段",
-   "en": ""
+   "en": "52nd Dan"
   },
   {
    "id": "0c1e70",
    "kind": "menu",
    "jp": "五十三段",
-   "en": ""
+   "en": "53rd Dan"
   },
   {
    "id": "0c1e80",
    "kind": "menu",
    "jp": "五十四段",
-   "en": ""
+   "en": "54th Dan"
   },
   {
    "id": "0c1e90",
    "kind": "menu",
    "jp": "五十五段",
-   "en": ""
+   "en": "55th Dan"
   },
   {
    "id": "0c1ea0",
    "kind": "menu",
    "jp": "五十六段",
-   "en": ""
+   "en": "56th Dan"
   },
   {
    "id": "0c1eb0",
    "kind": "menu",
    "jp": "五十七段",
-   "en": ""
+   "en": "57th Dan"
   },
   {
    "id": "0c1ec0",
    "kind": "menu",
    "jp": "五十八段",
-   "en": ""
+   "en": "58th Dan"
   },
   {
    "id": "0c1ed0",
    "kind": "menu",
    "jp": "五十九段",
-   "en": ""
+   "en": "59th Dan"
   },
   {
    "id": "0c1ee0",
    "kind": "menu",
    "jp": "六十一段",
-   "en": ""
+   "en": "61st Dan"
   },
   {
    "id": "0c1ef0",
    "kind": "menu",
    "jp": "六十二段",
-   "en": ""
+   "en": "62nd Dan"
   },
   {
    "id": "0c1f00",
    "kind": "menu",
    "jp": "六十三段",
-   "en": ""
+   "en": "63rd Dan"
   },
   {
    "id": "0c1f10",
    "kind": "menu",
    "jp": "六十四段",
-   "en": ""
+   "en": "64th Dan"
   },
   {
    "id": "0c1f20",
    "kind": "menu",
    "jp": "六十五段",
-   "en": ""
+   "en": "65th Dan"
   },
   {
    "id": "0c1f30",
    "kind": "menu",
    "jp": "六十六段",
-   "en": ""
+   "en": "66th Dan"
   },
   {
    "id": "0c1f40",
    "kind": "menu",
    "jp": "六十七段",
-   "en": ""
+   "en": "67th Dan"
   },
   {
    "id": "0c1f50",
    "kind": "menu",
    "jp": "六十八段",
-   "en": ""
+   "en": "68th Dan"
   },
   {
    "id": "0c1f60",
    "kind": "menu",
    "jp": "六十九段",
-   "en": ""
+   "en": "69th Dan"
   },
   {
    "id": "0c1f70",
    "kind": "menu",
    "jp": "七十一段",
-   "en": ""
+   "en": "71st Dan"
   },
   {
    "id": "0c1f80",
    "kind": "menu",
    "jp": "七十二段",
-   "en": ""
+   "en": "72nd Dan"
   },
   {
    "id": "0c1f90",
    "kind": "menu",
    "jp": "七十三段",
-   "en": ""
+   "en": "73rd Dan"
   },
   {
    "id": "0c1fa0",
    "kind": "menu",
    "jp": "七十四段",
-   "en": ""
+   "en": "74th Dan"
   },
   {
    "id": "0c1fb0",
    "kind": "menu",
    "jp": "七十五段",
-   "en": ""
+   "en": "75th Dan"
   },
   {
    "id": "0c1fc0",
    "kind": "menu",
    "jp": "七十六段",
-   "en": ""
+   "en": "76th Dan"
   },
   {
    "id": "0c1fd0",
    "kind": "menu",
    "jp": "七十七段",
-   "en": ""
+   "en": "77th Dan"
   },
   {
    "id": "0c1fe0",
    "kind": "menu",
    "jp": "七十八段",
-   "en": ""
+   "en": "78th Dan"
   },
   {
    "id": "0c1ff0",
    "kind": "menu",
    "jp": "七十九段",
-   "en": ""
+   "en": "79th Dan"
   },
   {
    "id": "0c2000",
    "kind": "menu",
    "jp": "八十一段",
-   "en": ""
+   "en": "81st Dan"
   },
   {
    "id": "0c2010",
    "kind": "menu",
    "jp": "八十二段",
-   "en": ""
+   "en": "82nd Dan"
   },
   {
    "id": "0c2020",
    "kind": "menu",
    "jp": "八十三段",
-   "en": ""
+   "en": "83rd Dan"
   },
   {
    "id": "0c2030",
    "kind": "menu",
    "jp": "八十四段",
-   "en": ""
+   "en": "84th Dan"
   },
   {
    "id": "0c2040",
    "kind": "menu",
    "jp": "八十五段",
-   "en": ""
+   "en": "85th Dan"
   },
   {
    "id": "0c2050",
    "kind": "menu",
    "jp": "八十六段",
-   "en": ""
+   "en": "86th Dan"
   },
   {
    "id": "0c2060",
    "kind": "menu",
    "jp": "八十七段",
-   "en": ""
+   "en": "87th Dan"
   },
   {
    "id": "0c2070",
    "kind": "menu",
    "jp": "八十八段",
-   "en": ""
+   "en": "88th Dan"
   },
   {
    "id": "0c2080",
    "kind": "menu",
    "jp": "八十九段",
-   "en": ""
+   "en": "89th Dan"
   },
   {
    "id": "0c2208",
    "kind": "menu",
    "jp": "%dターン",
-   "en": ""
+   "en": "Turn %d"
   },
   {
    "id": "0c2218",
    "kind": "menu",
    "jp": "%dターン以降",
-   "en": ""
+   "en": "From Turn %d"
   },
   {
    "id": "0c2228",
    "kind": "menu",
    "jp": "体力%d％以下",
-   "en": ""
+   "en": "HP <= %d％"
   },
   {
    "id": "0c2238",
    "kind": "menu",
    "jp": "味方戦闘不能",
-   "en": ""
+   "en": "Ally Down"
   },
   {
    "id": "0c2248",
    "kind": "menu",
    "jp": "相克属性",
-   "en": ""
+   "en": "Weak Element"
   },
   {
    "id": "0c2320",
    "kind": "menu",
    "jp": "出撃しますか？",
-   "en": ""
+   "en": "Head into battle?"
   },
   {
    "id": "0c50b0",
    "kind": "menu",
    "jp": "イナミン",
-   "en": ""
+   "en": "Inamin"
   },
   {
    "id": "0c5120",
    "kind": "menu",
    "jp": "これでいいですか？",
-   "en": ""
+   "en": "Is this all right?"
   },
   {
    "id": "0c5ec0",
    "kind": "menu",
    "jp": "ダーリン",
-   "en": ""
+   "en": "Darling"
   },
   {
    "id": "0c6090",
    "kind": "menu",
    "jp": "シナリオの開始に失敗しました。",
-   "en": ""
+   "en": "Failed to start the scenario."
   },
   {
    "id": "0c60f8",
    "kind": "menu",
    "jp": "名前登録数が多すぎます。",
-   "en": ""
+   "en": "Too many names registered."
   },
   {
    "id": "0c6118",
    "kind": "menu",
    "jp": "苗字が長すぎます。",
-   "en": ""
+   "en": "The surname is too long."
   },
   {
    "id": "0c6130",
    "kind": "menu",
    "jp": "名前が長すぎます。",
-   "en": ""
+   "en": "The given name is too long."
   },
   {
    "id": "0c6148",
    "kind": "menu",
    "jp": "人物データ登録数が多すぎます。",
-   "en": ""
+   "en": "Too many character entries registered."
   },
   {
    "id": "0c6168",
    "kind": "menu",
    "jp": "人物データ名が長すぎます。",
-   "en": ""
+   "en": "The character data name is too long."
   },
   {
    "id": "0c6188",
    "kind": "menu",
    "jp": "呼び出しスタックの容量を越えました。",
-   "en": ""
+   "en": "Call stack capacity exceeded."
   },
   {
    "id": "0c61b0",
    "kind": "menu",
    "jp": "探索範囲の数が多すぎます。",
-   "en": ""
+   "en": "Too many search areas."
   },
   {
    "id": "0c61d0",
    "kind": "menu",
    "jp": "選択肢の文字が長すぎます。",
-   "en": ""
+   "en": "The choice text is too long."
   },
   {
    "id": "0c6218",
    "kind": "menu",
    "jp": "戦闘設定の読み込みに失敗しました。",
-   "en": ""
+   "en": "Failed to load the battle settings."
   },
   {
    "id": "0c6240",
    "kind": "menu",
    "jp": "埋め込みスタックの容量を越えました。",
-   "en": ""
+   "en": "Embed stack capacity exceeded."
   },
   {
    "id": "0c6af8",
    "kind": "menu",
    "jp": "占運刻針盤の告示は「大凶」[n]よほど運気に見放されたご様子……",
-   "en": ""
+   "en": "The Dial of Fortune proclaims \"Great Misfortune.\"[n]It seemeth that luck hath quite forsaken thee..."
   },
   {
    "id": "0c6b38",
    "kind": "menu",
    "jp": "身の回りからくる災いに気をつけること[n]努々お忘れなきように……",
-   "en": ""
+   "en": "Beware of calamity that springs from close at hand.[n]Pray, forget this not..."
   },
   {
    "id": "0c6b78",
    "kind": "menu",
    "jp": "占運刻針盤の告示は「大吉」[n]その運気、まさに覇王の如く",
-   "en": ""
+   "en": "The Dial of Fortune proclaims \"Great Fortune.\" Thy[n]luck is as that of a conquering king."
   },
   {
    "id": "0c6bb0",
    "kind": "menu",
    "jp": "波長と地気が一体と化し、[n]何者も恐れることはありません",
-   "en": ""
+   "en": "Thy spirit and the breath of the earth are become[n]one. Thou hast nothing to fear."
   },
   {
    "id": "0c6be8",
    "kind": "menu",
    "jp": "占運刻針盤の告示は「凶」[n]運気の低いご様子……",
-   "en": ""
+   "en": "The Dial of Fortune proclaims \"Misfortune.\" Thy[n]luck, it seemeth, runneth low..."
   },
   {
    "id": "0c6c18",
    "kind": "menu",
    "jp": "五感を研ぎ澄まし、運気の流れを[n]掌握することに努めるがよいでしょう",
-   "en": ""
+   "en": "Hone thy five senses, and strive to grasp the[n]currents of fortune."
   },
   {
    "id": "0c6c60",
    "kind": "menu",
    "jp": "占運刻針盤の告示は「中吉」[n]運気昇竜の如く上向きの気配……",
-   "en": ""
+   "en": "The Dial of Fortune proclaims \"Middling Fortune.\"[n]Thy luck doth climb like a rising dragon..."
   },
   {
    "id": "0c6ca0",
    "kind": "menu",
    "jp": "其許の運気に身をまかせて、[n]事柄を成就するが良いでしょう",
-   "en": ""
+   "en": "Entrust thyself to thy fortune, and bring thine[n]endeavors to fruition."
   },
   {
    "id": "0c6cd8",
    "kind": "menu",
    "jp": "占運刻針盤の告示は「吉」[n]運気は海の凪ぎの如く平線……",
-   "en": ""
+   "en": "The Dial of Fortune proclaims \"Fortune.\" Thy luck[n]lieth level, like a sea becalmed..."
   },
   {
    "id": "0c6d10",
    "kind": "menu",
    "jp": "静かに機を窺い、冷静に見定めた上で[n]事を進められるが良いでしょう",
-   "en": ""
+   "en": "Watch quietly for thy moment, judge with a cool[n]head, and only then proceed."
   },
   {
    "id": "0c6d50",
    "kind": "menu",
    "jp": "占運刻針盤の告示は「小吉」[n]運気上昇の兆しあり……",
-   "en": ""
+   "en": "The Dial of Fortune proclaims \"Small Fortune.\"[n]There are signs that thy luck shall rise..."
   },
   {
    "id": "0c6d88",
    "kind": "menu",
    "jp": "幸運の波に乗り遅れなきよう[n]気を抜かぬことです",
-   "en": ""
+   "en": "Let not thy guard down, lest thou miss the wave of[n]good fortune."
   },
   {
    "id": "0c6db8",
@@ -1524,145 +1524,145 @@
    "id": "0c6de0",
    "kind": "menu",
    "jp": "暦明の練は、第一から第十まで[n]１０段階の試練が用意されています",
-   "en": ""
+   "en": "The Rekimei Trials are set out in ten stages, from[n]the First to the Tenth."
   },
   {
    "id": "0c6e20",
    "kind": "menu",
    "jp": "練の目的は至ってシンプル……[n]天魔を全て倒せば合格です",
-   "en": ""
+   "en": "The aim of a trial is simplicity itself... Defeat all the[n]tenma, and you pass."
   },
   {
    "id": "0c6e58",
    "kind": "menu",
    "jp": "各練には推定段位があります",
-   "en": ""
+   "en": "Each trial has a recommended rank."
   },
   {
    "id": "0c6e78",
    "kind": "menu",
    "jp": "実力と大きな差がある場合は[n]あまり無理をしないほうが良いですよ",
-   "en": ""
+   "en": "If it is far beyond your own ability, you'd do better[n]not to push yourself too hard."
   },
   {
    "id": "0c6eb8",
    "kind": "menu",
    "jp": "さて、前置きはこれくらいにして……",
-   "en": ""
+   "en": "Now then, that's quite enough preamble from me..."
   },
   {
    "id": "0c6ee0",
    "kind": "menu",
    "jp": "第一暦明練の推定段位は、７段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the First Rekimei Trial[n]is 7th Dan. Will you try it?"
   },
   {
    "id": "0c6f18",
    "kind": "menu",
    "jp": "現在、第一暦明練まで合格ですね",
-   "en": ""
+   "en": "So far, you have passed the First Rekimei Trial."
   },
   {
    "id": "0c6f38",
    "kind": "menu",
    "jp": "第二暦明練の推定段位は、１０段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the Second Rekimei[n]Trial is 10th Dan. Will you try it?"
   },
   {
    "id": "0c6f70",
    "kind": "menu",
    "jp": "現在、第二暦明練まで合格ですね",
-   "en": ""
+   "en": "So far, you have passed every Rekimei Trial[n]through the Second."
   },
   {
    "id": "0c6f90",
    "kind": "menu",
    "jp": "第三暦明練の推定段位は、１２段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the Third Rekimei Trial[n]is 12th Dan. Will you try it?"
   },
   {
    "id": "0c6fc8",
    "kind": "menu",
    "jp": "現在、第三暦明練まで合格ですね",
-   "en": ""
+   "en": "So far, you have passed every Rekimei Trial[n]through the Third."
   },
   {
    "id": "0c6fe8",
    "kind": "menu",
    "jp": "第四暦明練の推定段位は、１５段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the Fourth Rekimei[n]Trial is 15th Dan. Will you try it?"
   },
   {
    "id": "0c7020",
    "kind": "menu",
    "jp": "現在、第四暦明練まで合格ですね",
-   "en": ""
+   "en": "So far, you have passed every Rekimei Trial[n]through the Fourth."
   },
   {
    "id": "0c7040",
    "kind": "menu",
    "jp": "第五暦明練の推定段位は、１７段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the Fifth Rekimei Trial[n]is 17th Dan. Will you try it?"
   },
   {
    "id": "0c7078",
    "kind": "menu",
    "jp": "現在、第五暦明練まで合格ですね",
-   "en": ""
+   "en": "So far, you have passed every Rekimei Trial[n]through the Fifth."
   },
   {
    "id": "0c7098",
    "kind": "menu",
    "jp": "第六暦明練の推定段位は、２０段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the Sixth Rekimei Trial[n]is 20th Dan. Will you try it?"
   },
   {
    "id": "0c70d0",
    "kind": "menu",
    "jp": "現在、第六暦明練まで合格ですね",
-   "en": ""
+   "en": "So far, you have passed every Rekimei Trial[n]through the Sixth."
   },
   {
    "id": "0c70f0",
    "kind": "menu",
    "jp": "第七暦明練の推定段位は、２２段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the Seventh Rekimei[n]Trial is 22nd Dan. Will you try it?"
   },
   {
    "id": "0c7128",
    "kind": "menu",
    "jp": "現在、第七暦明練まで合格ですね",
-   "en": ""
+   "en": "So far, you have passed every Rekimei Trial[n]through the Seventh."
   },
   {
    "id": "0c7148",
    "kind": "menu",
    "jp": "第八暦明練の推定段位は、２４段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the Eighth Rekimei[n]Trial is 24th Dan. Will you try it?"
   },
   {
    "id": "0c7180",
    "kind": "menu",
    "jp": "現在、第八暦明練まで合格ですね",
-   "en": ""
+   "en": "So far, you have passed every Rekimei Trial[n]through the Eighth."
   },
   {
    "id": "0c71a0",
    "kind": "menu",
    "jp": "第九暦明練の推定段位は、２６段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the Ninth Rekimei Trial[n]is 26th Dan. Will you try it?"
   },
   {
    "id": "0c71d8",
    "kind": "menu",
    "jp": "現在、第九暦明練まで合格ですね",
-   "en": ""
+   "en": "So far, you have passed every Rekimei Trial[n]through the Ninth."
   },
   {
    "id": "0c71f8",
    "kind": "menu",
    "jp": "第十暦明練の推定段位は、３０段です[n]トライしますか？",
-   "en": ""
+   "en": "The recommended rank for the Tenth Rekimei[n]Trial is 30th Dan. Will you try it?"
   },
   {
    "id": "0c7230",
@@ -1674,679 +1674,679 @@
    "id": "0c7260",
    "kind": "menu",
    "jp": "一度終了した人は、第十暦明練のみ[n]トライ可能ですが……トライしますか？",
-   "en": ""
+   "en": "Those who have finished once may only try the[n]Tenth Rekimei Trial... Will you try it?"
   },
   {
    "id": "0c72d8",
    "kind": "menu",
    "jp": "第一暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the First Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c7308",
    "kind": "menu",
    "jp": "あまり無理をせず、気が向いたら[n]練を試みに来るんですよ",
-   "en": ""
+   "en": "Don't push yourself too hard, now. Come back for[n]another trial whenever you feel up to it."
   },
   {
    "id": "0c7340",
    "kind": "menu",
    "jp": "第二暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the Second Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c7370",
    "kind": "menu",
    "jp": "第三暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the Third Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c73a0",
    "kind": "menu",
    "jp": "第四暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the Fourth Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c73d0",
    "kind": "menu",
    "jp": "第五暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the Fifth Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c7400",
    "kind": "menu",
    "jp": "第六暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the Sixth Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c7430",
    "kind": "menu",
    "jp": "第七暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the Seventh Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c7460",
    "kind": "menu",
    "jp": "第八暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the Eighth Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c7490",
    "kind": "menu",
    "jp": "第九暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the Ninth Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c74c0",
    "kind": "menu",
    "jp": "第十暦明練の合格です[n]おめでとうございます",
-   "en": ""
+   "en": "You have passed the Tenth Rekimei Trial.[n]Congratulations."
   },
   {
    "id": "0c74f0",
    "kind": "menu",
    "jp": "これで暦明の練は全て完了となりました",
-   "en": ""
+   "en": "And with that, you have completed all of the[n]Rekimei Trials."
   },
   {
    "id": "0c7518",
    "kind": "menu",
    "jp": "暦明の練終了者には、[n]贈呈する記念品があるんですよ",
-   "en": ""
+   "en": "We have a little memento for those who complete[n]the Rekimei Trials, you know."
   },
   {
    "id": "0c7550",
    "kind": "menu",
    "jp": "？？？を手に入れた",
-   "en": ""
+   "en": "Obtained ???."
   },
   {
    "id": "0c7568",
    "kind": "menu",
    "jp": "お疲れさまでした",
-   "en": ""
+   "en": "Well done. Thank you for all your hard work."
   },
   {
    "id": "0c7580",
    "kind": "menu",
    "jp": "おやおや……大丈夫ですか？[n]チョット難しかったかもしれませんね",
-   "en": ""
+   "en": "Dear me... Are you all right? Perhaps that one was a[n]touch too difficult."
   },
   {
    "id": "0c75c0",
    "kind": "menu",
    "jp": "あまり無理をせず、気が向いたら[n]また試みてください",
-   "en": ""
+   "en": "Don't push yourself too hard. Do try again[n]whenever you feel up to it."
   },
   {
    "id": "0c7cd8",
    "kind": "menu",
    "jp": "さぁさぁ、菊宮堂自慢の一品だよ[n]品定めしていっとくれ",
-   "en": ""
+   "en": "C'mon, c'mon, this here's the pride of[n]Kikumiya-dou. Take a good look before ya go."
   },
   {
    "id": "0c7d10",
    "kind": "menu",
    "jp": "おや……[n]もうお帰りかい？",
-   "en": ""
+   "en": "Huh... Leavin' already?"
   },
   {
    "id": "0c7d30",
    "kind": "menu",
    "jp": "そうかい[n]またよろしく頼むよ",
-   "en": ""
+   "en": "That so? Well, come again."
   },
   {
    "id": "0c7d50",
    "kind": "menu",
    "jp": "%sでいいのかい？",
-   "en": ""
+   "en": "%s, that what ya want?"
   },
   {
    "id": "0c7d68",
    "kind": "menu",
    "jp": "%sを%d個でいいのかい？",
-   "en": ""
+   "en": "%s, %d of 'em. That right?"
   },
   {
    "id": "0c7d80",
    "kind": "menu",
    "jp": "ありがとさん",
-   "en": ""
+   "en": "Much obliged."
   },
   {
    "id": "0c7d90",
    "kind": "menu",
    "jp": "この品、[n]誰に渡しておけばいいんだい？",
-   "en": ""
+   "en": "So who'm I handin' this over to?"
   },
   {
    "id": "0c7db8",
    "kind": "menu",
    "jp": "投入数を教えてくれ。",
-   "en": ""
+   "en": "Tell me how many you're puttin' in."
   },
   {
    "id": "0c7dd0",
    "kind": "menu",
    "jp": "霊珠が%dと[n]手数料が%d必要だけどいいかい？",
-   "en": ""
+   "en": "Spirit orbs needed: %d. My fee: %d. Good with ya?"
   },
   {
    "id": "0c8040",
    "kind": "menu",
    "jp": "さて、何を占いまするか？",
-   "en": ""
+   "en": "Now then, what wouldst thou have me divine?"
   },
   {
    "id": "0c8060",
    "kind": "menu",
    "jp": "１００の金子を頂くことに[n]なりまするが、よろしいか？",
-   "en": ""
+   "en": "I must ask of thee a fee of 100 coins. Is this[n]agreeable?"
   },
   {
    "id": "0c8098",
    "kind": "menu",
    "jp": "本日は、これにてお開きということで[n]よろしゅうございますか？",
-   "en": ""
+   "en": "Shall we then draw to a close for this day?"
   },
   {
    "id": "0c80d8",
    "kind": "menu",
    "jp": "何を占いますか？",
-   "en": ""
+   "en": "What shall I divine?"
   },
   {
    "id": "0c80f0",
    "kind": "menu",
    "jp": "金子が足りないご様子……[n]改めて訪ねられるがよろしかろう",
-   "en": ""
+   "en": "Thy purse, it seemeth, is too light... Pray, call upon[n]me another time."
   },
   {
    "id": "0c8128",
    "kind": "menu",
    "jp": "では、お気をつけて",
-   "en": ""
+   "en": "Then fare thee well, and take care."
   },
   {
    "id": "0c8140",
    "kind": "menu",
    "jp": "誰との相性を占いますか？",
-   "en": ""
+   "en": "With whom shall I divine thine affinity?"
   },
   {
    "id": "0c8160",
    "kind": "menu",
    "jp": "さんでよろしいか？",
-   "en": ""
+   "en": "-san, is it?"
   },
   {
    "id": "0c8178",
    "kind": "menu",
    "jp": "まだ何方かとの相性を占いまするか？[n]されば、金１００頂戴いたしますが……",
-   "en": ""
+   "en": "Wouldst thou have me divine thine affinity with[n]another? Then I must ask 100 of thee once more..."
   },
   {
    "id": "0c81c0",
    "kind": "menu",
    "jp": "それでは、始めて下さい[n]其許の意志で、止めるがよろしかろう",
-   "en": ""
+   "en": "Now, pray begin. Stop it whenever thou wilt."
   },
   {
    "id": "0c8200",
    "kind": "menu",
    "jp": "おや？　星印がついておりまするか[n]景物を持ってゆくがよろしかろう",
-   "en": ""
+   "en": "Oh? Doth it bear the mark of a star? Then pray,[n]take thy prize with thee."
   },
   {
    "id": "0c8240",
    "kind": "menu",
    "jp": "%sを手に入れた",
-   "en": ""
+   "en": "Obtained %s."
   },
   {
    "id": "0c8408",
    "kind": "menu",
    "jp": "今日も修行日和だの！！[n]",
-   "en": ""
+   "en": "Another fine day for training, lad!![n]"
   },
   {
    "id": "0c8438",
    "kind": "menu",
    "jp": "よーし、何の鍛錬をするんだ？",
-   "en": ""
+   "en": "Right! What'll ye train today?"
   },
   {
    "id": "0c8458",
    "kind": "menu",
    "jp": "なんじゃ！？[n]今日は何も鍛錬せんのか？",
-   "en": ""
+   "en": "What's this!? No training at all today?"
   },
   {
    "id": "0c8480",
    "kind": "menu",
    "jp": "根性が足らんのぉ……[n]毎日鍛錬せんといかんぞ！！",
-   "en": ""
+   "en": "Ye've no grit, lad... Ye've got to train every single[n]day, I tell ye!!"
   },
   {
    "id": "0c84e8",
    "kind": "menu",
    "jp": "やぁやぁ、[n]暦明の練を受けにくるとは感心ですね",
-   "en": ""
+   "en": "Well, well. Here to take on the Rekimei Trials? How[n]admirable."
   },
   {
    "id": "0c8518",
    "kind": "menu",
    "jp": "%sくんは、今回が初めてですね",
-   "en": ""
+   "en": "This is your first time, isn't it,[n]%s-kun?"
   },
   {
    "id": "0c8538",
    "kind": "menu",
    "jp": "おや？　%sくんは[n]この練を終了してますよ？",
-   "en": ""
+   "en": "Oh? %s-kun, haven't you already[n]completed this trial?"
   },
   {
    "id": "0c8580",
    "kind": "menu",
    "jp": "戦闘設定の読み込みに失敗しました。",
-   "en": ""
+   "en": "Failed to load the battle settings."
   },
   {
    "id": "0c85a8",
    "kind": "menu",
    "jp": "あらら……[n]今日は、やめておきますか？",
-   "en": ""
+   "en": "Dear me... Shall we leave it for today, then?"
   },
   {
    "id": "0c85d0",
    "kind": "menu",
    "jp": "トライしますか？",
-   "en": ""
+   "en": "Will you try it?"
   },
   {
    "id": "0c85e8",
    "kind": "menu",
    "jp": "わかりました[n]それでは、またの機会に",
-   "en": ""
+   "en": "I understand. Another time, then."
   },
   {
    "id": "0c8670",
    "kind": "menu",
    "jp": "宝蔵院道場",
-   "en": ""
+   "en": "Houzouin Dojo"
   },
   {
    "id": "0c8680",
    "kind": "menu",
    "jp": "七瀬神宮",
-   "en": ""
+   "en": "Nanase Shrine"
   },
   {
    "id": "0c8690",
    "kind": "menu",
    "jp": "逢魔が池",
-   "en": ""
+   "en": "Ouma Pond"
   },
   {
    "id": "0c86a0",
    "kind": "menu",
    "jp": "一之瀬家",
-   "en": ""
+   "en": "Ichinose House"
   },
   {
    "id": "0c86b0",
    "kind": "menu",
    "jp": "奥津小路",
-   "en": ""
+   "en": "Okutsu Lane"
   },
   {
    "id": "0c86c0",
    "kind": "menu",
    "jp": "昇竜の滝",
-   "en": ""
+   "en": "Rising Dragon Falls"
   },
   {
    "id": "0c86d0",
    "kind": "menu",
    "jp": "朱雀大門",
-   "en": ""
+   "en": "Suzaku Gate"
   },
   {
    "id": "0c86e0",
    "kind": "menu",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "0c8898",
    "kind": "menu",
    "jp": "シナリオの開始に失敗しました。",
-   "en": ""
+   "en": "Failed to start the scenario."
   },
   {
    "id": "0c8928",
    "kind": "menu",
    "jp": "記　　録",
-   "en": ""
+   "en": "Save"
   },
   {
    "id": "0c8938",
    "kind": "menu",
    "jp": "環境設定",
-   "en": ""
+   "en": "Settings"
   },
   {
    "id": "0c8948",
    "kind": "menu",
    "jp": "終　　了",
-   "en": ""
+   "en": "Quit"
   },
   {
    "id": "0c8968",
    "kind": "menu",
    "jp": "移動可能個所",
-   "en": ""
+   "en": "Destinations"
   },
   {
    "id": "0c8978",
    "kind": "menu",
    "jp": "ゲームを終了してタイトル画面に戻ります",
-   "en": ""
+   "en": "Quit the game and return to the title screen."
   },
   {
    "id": "0c89a0",
    "kind": "menu",
    "jp": "よろしいですか？",
-   "en": ""
+   "en": "Is this all right?"
   },
   {
    "id": "0c8a00",
    "kind": "menu",
    "jp": "不正なマップ番号です",
-   "en": ""
+   "en": "Invalid map number."
   },
   {
    "id": "0c8a18",
    "kind": "menu",
    "jp": "不正な接続指定です",
-   "en": ""
+   "en": "Invalid connection setting."
   },
   {
    "id": "0c8a58",
    "kind": "menu",
    "jp": "天照郷　昼",
-   "en": ""
+   "en": "Village - Day"
   },
   {
    "id": "0c8a68",
    "kind": "menu",
    "jp": "天照郷　夕",
-   "en": ""
+   "en": "Village - Evening"
   },
   {
    "id": "0c8a78",
    "kind": "menu",
    "jp": "天照郷　夜",
-   "en": ""
+   "en": "Village - Night"
   },
   {
    "id": "0c8a88",
    "kind": "menu",
    "jp": "天照館　昼",
-   "en": ""
+   "en": "School - Day"
   },
   {
    "id": "0c8a98",
    "kind": "menu",
    "jp": "天照館　夕",
-   "en": ""
+   "en": "School - Evening"
   },
   {
    "id": "0c8aa8",
    "kind": "menu",
    "jp": "天照館　夜",
-   "en": ""
+   "en": "School - Night"
   },
   {
    "id": "0c8ab8",
    "kind": "menu",
    "jp": "話終了画面",
-   "en": ""
+   "en": "Episode End"
   },
   {
    "id": "0c8ac8",
    "kind": "menu",
    "jp": "部隊編成",
-   "en": ""
+   "en": "Party Setup"
   },
   {
    "id": "0c8af8",
    "kind": "menu",
    "jp": "第十一話",
-   "en": ""
+   "en": "Episode 11"
   },
   {
    "id": "0c8b08",
    "kind": "menu",
    "jp": "第十二話",
-   "en": ""
+   "en": "Episode 12"
   },
   {
    "id": "0c8b98",
    "kind": "menu",
    "jp": "○ボタンと×ボタンを交互に連打し、",
-   "en": ""
+   "en": "Rapidly alternate between the ○ and × buttons"
   },
   {
    "id": "0c8bc0",
    "kind": "menu",
    "jp": "大岩を動かします。",
-   "en": ""
+   "en": "to move the great boulder."
   },
   {
    "id": "0c8bd8",
    "kind": "menu",
    "jp": "時間ゲージがなくなるとゲーム終了。",
-   "en": ""
+   "en": "The game ends when the time gauge runs out."
   },
   {
    "id": "0c8c00",
    "kind": "menu",
    "jp": "移動した距離により、最大体力値が上がります。",
-   "en": ""
+   "en": "The distance moved raises your maximum HP."
   },
   {
    "id": "0c8c30",
    "kind": "menu",
    "jp": "移動した距離により、ランキングに反映されます。",
-   "en": ""
+   "en": "The distance moved counts toward the rankings."
   },
   {
    "id": "0c8c60",
    "kind": "menu",
    "jp": "上下左右に出現する玉を撃破します。",
-   "en": ""
+   "en": "Destroy the orbs that appear above, below, left and right."
   },
   {
    "id": "0c8c88",
    "kind": "menu",
    "jp": "玉は各方向に１２個ずつ、",
-   "en": ""
+   "en": "There are 12 orbs in each direction,"
   },
   {
    "id": "0c8ca8",
    "kind": "menu",
    "jp": "合計４８個がランダムで出現します。",
-   "en": ""
+   "en": "48 in all, appearing in random order."
   },
   {
    "id": "0c8cd0",
    "kind": "menu",
    "jp": "出現した方向に方向キー＋○ボタンで撃破。",
-   "en": ""
+   "en": "To destroy an orb, press its direction and ○ together."
   },
   {
    "id": "0c8d00",
    "kind": "menu",
    "jp": "各方向で一定数の撃破に成功すると、",
-   "en": ""
+   "en": "For each direction, destroying enough orbs"
   },
   {
    "id": "0c8d28",
    "kind": "menu",
    "jp": "特定の能力の最大値が上がります。",
-   "en": ""
+   "en": "raises the maximum of a certain stat."
   },
   {
    "id": "0c8d50",
    "kind": "menu",
    "jp": "各方向にランダムで、最大９９９個出現します。",
-   "en": ""
+   "en": "Up to 999 orbs appear in random directions."
   },
   {
    "id": "0c8d80",
    "kind": "menu",
    "jp": "出現した方向に方向キー＋○ボタンで撃破できます。",
-   "en": ""
+   "en": "You can destroy an orb by pressing its direction and ○."
   },
   {
    "id": "0c8db8",
    "kind": "menu",
    "jp": "出現していない方向を押したり、",
-   "en": ""
+   "en": "Pressing a direction with no orb in it,"
   },
   {
    "id": "0c8dd8",
    "kind": "menu",
    "jp": "出現しているのに撃破できないでいるとミスとなり、",
-   "en": ""
+   "en": "or failing to destroy an orb in time, is a miss,"
   },
   {
    "id": "0c8e10",
    "kind": "menu",
    "jp": "画面右下の挑戦回数がひとつ減ります。",
-   "en": ""
+   "en": "and costs one of the tries shown at the bottom right."
   },
   {
    "id": "0c8e38",
    "kind": "menu",
    "jp": "挑戦回数をすべて失うとゲーム終了。",
-   "en": ""
+   "en": "The game ends when you have no tries left."
   },
   {
    "id": "0c8e60",
    "kind": "menu",
    "jp": "玉の撃破数により、ランキングに反映されます。",
-   "en": ""
+   "en": "The number of orbs destroyed counts toward the rankings."
   },
   {
    "id": "0c8e90",
    "kind": "menu",
    "jp": "画面上部に表示される複数のマークを覚え、",
-   "en": ""
+   "en": "Memorize the symbols shown at the top of the screen,"
   },
   {
    "id": "0c8ec0",
    "kind": "menu",
    "jp": "その順番どおりに打ち込んでいきます。",
-   "en": ""
+   "en": "then enter them in the same order."
   },
   {
    "id": "0c8ee8",
    "kind": "menu",
    "jp": "出題数は１０問。",
-   "en": ""
+   "en": "There are 10 questions."
   },
   {
    "id": "0c8f00",
    "kind": "menu",
    "jp": "正解数により、技経験値のゲージが上がります。",
-   "en": ""
+   "en": "Correct answers fill the skill experience gauge."
   },
   {
    "id": "0c8f30",
    "kind": "menu",
    "jp": "出題数は最大９９９９問。",
-   "en": ""
+   "en": "There are up to 9,999 questions."
   },
   {
    "id": "0c8f50",
    "kind": "menu",
    "jp": "間違えたり、時間内に打ち込めないとミスとなり、",
-   "en": ""
+   "en": "A wrong answer, or failing to enter it in time, is a miss,"
   },
   {
    "id": "0c8f80",
    "kind": "menu",
    "jp": "正解数により、ランキングに反映されます。",
-   "en": ""
+   "en": "Correct answers count toward the rankings."
   },
   {
    "id": "0c9010",
    "kind": "menu",
    "jp": "大岩は%dｍ%d㎝動いた。",
-   "en": ""
+   "en": "The boulder moved %d m %d cm."
   },
   {
    "id": "0c9028",
    "kind": "menu",
    "jp": "「体力」が%d上昇した",
-   "en": ""
+   "en": "HP rose by %d"
   },
   {
    "id": "0c9040",
    "kind": "menu",
    "jp": "「体力」は上昇しなかった",
-   "en": ""
+   "en": "HP did not rise"
   },
   {
    "id": "0c90c0",
    "kind": "menu",
    "jp": "鍛錬終了",
-   "en": ""
+   "en": "Training Over"
   },
   {
    "id": "0c90d0",
    "kind": "menu",
    "jp": "「防御力」が%d上昇した",
-   "en": ""
+   "en": "Defense rose by %d"
   },
   {
    "id": "0c90e8",
    "kind": "menu",
    "jp": "「防御力」は上昇しなかった",
-   "en": ""
+   "en": "Defense did not rise"
   },
   {
    "id": "0c9108",
    "kind": "menu",
    "jp": "「%s」が%d上昇した",
-   "en": ""
+   "en": "%s rose by %d"
   },
   {
    "id": "0c9120",
    "kind": "menu",
    "jp": "「%s」は上昇しなかった",
-   "en": ""
+   "en": "%s did not rise"
   },
   {
    "id": "0c91c8",
    "kind": "menu",
    "jp": "修練度が%d上昇した",
-   "en": ""
+   "en": "Training proficiency rose by %d"
   },
   {
    "id": "0c91e0",
    "kind": "menu",
    "jp": "修練度は上昇しなかった",
-   "en": ""
+   "en": "Training proficiency did not rise"
   },
   {
    "id": "0c91f8",
    "kind": "menu",
    "jp": "%s を修得した",
-   "en": ""
+   "en": "Learned %s"
   },
   {
    "id": "0c9478",
@@ -2364,7 +2364,7 @@
    "id": "0c94b0",
    "kind": "menu",
    "jp": "L1／R1　ページ切り替え",
-   "en": ""
+   "en": "L1/R1: Change page"
   },
   {
    "id": "0c94c8",
@@ -2412,7 +2412,7 @@
    "id": "0c9670",
    "kind": "menu",
    "jp": "　ボタンを押すと初期設定に戻ります",
-   "en": ""
+   "en": "     button: Restore the default settings"
   },
   {
    "id": "0c96d8",
@@ -2442,13 +2442,13 @@
    "id": "0d9a20",
    "kind": "menu",
    "jp": "伊波",
-   "en": ""
+   "en": "Inami"
   },
   {
    "id": "0d9a28",
    "kind": "menu",
    "jp": "飛鳥",
-   "en": ""
+   "en": "Asuka"
   },
   {
    "id": "0d9c70",
@@ -2460,55 +2460,55 @@
    "id": "0d9c80",
    "kind": "menu",
    "jp": "はい",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "0d9c88",
    "kind": "menu",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "0da478",
    "kind": "menu",
    "jp": "反撃",
-   "en": ""
+   "en": "Counter"
   },
   {
    "id": "0da480",
    "kind": "menu",
    "jp": "かばう",
-   "en": ""
+   "en": "Cover"
   },
   {
    "id": "0da488",
    "kind": "menu",
    "jp": "救援",
-   "en": ""
+   "en": "Rescue"
   },
   {
    "id": "0da490",
    "kind": "menu",
    "jp": "名乗り",
-   "en": ""
+   "en": "Challenge"
   },
   {
    "id": "0da498",
    "kind": "menu",
    "jp": "かわす",
-   "en": ""
+   "en": "Dodge"
   },
   {
    "id": "0da4a0",
    "kind": "menu",
    "jp": "回復",
-   "en": ""
+   "en": "Healing"
   },
   {
    "id": "0da4a8",
    "kind": "menu",
    "jp": "応援",
-   "en": ""
+   "en": "Cheering"
   },
   {
    "id": "0da4b8",
@@ -2610,73 +2610,73 @@
    "id": "0da6e0",
    "kind": "menu",
    "jp": "移動",
-   "en": ""
+   "en": "Move"
   },
   {
    "id": "0da6e8",
    "kind": "menu",
    "jp": "攻撃",
-   "en": ""
+   "en": "Attack"
   },
   {
    "id": "0da6f0",
    "kind": "menu",
    "jp": "技",
-   "en": ""
+   "en": "Skill"
   },
   {
    "id": "0da6f8",
    "kind": "menu",
    "jp": "道具",
-   "en": ""
+   "en": "Item"
   },
   {
    "id": "0da700",
    "kind": "menu",
    "jp": "情報",
-   "en": ""
+   "en": "Info"
   },
   {
    "id": "0da708",
    "kind": "menu",
    "jp": "待機",
-   "en": ""
+   "en": "Wait"
   },
   {
    "id": "0da710",
    "kind": "menu",
    "jp": "能力",
-   "en": ""
+   "en": "Ability"
   },
   {
    "id": "0da718",
    "kind": "menu",
    "jp": "魂神",
-   "en": ""
+   "en": "Tamagami"
   },
   {
    "id": "0da7f0",
    "kind": "menu",
    "jp": "君",
-   "en": ""
+   "en": "-kun"
   },
   {
    "id": "0da800",
    "kind": "menu",
    "jp": "さん",
-   "en": ""
+   "en": "-san"
   },
   {
    "id": "0da808",
    "kind": "menu",
    "jp": "ちゃん",
-   "en": ""
+   "en": "-chan"
   },
   {
    "id": "0da810",
    "kind": "menu",
    "jp": "キミ",
-   "en": ""
+   "en": "you"
   },
   {
    "id": "0da870",
@@ -2904,313 +2904,313 @@
    "id": "0da9b0",
    "kind": "menu",
    "jp": "報奨金",
-   "en": ""
+   "en": "Reward"
   },
   {
    "id": "0da9b8",
    "kind": "menu",
    "jp": "霊珠",
-   "en": ""
+   "en": "Orbs"
   },
   {
    "id": "0da9c0",
    "kind": "menu",
    "jp": "道具",
-   "en": ""
+   "en": "Item"
   },
   {
    "id": "0da9d0",
    "kind": "menu",
    "jp": "功労者",
-   "en": ""
+   "en": "MVP"
   },
   {
    "id": "0da9d8",
    "kind": "menu",
    "jp": "功労値",
-   "en": ""
+   "en": "Merit"
   },
   {
    "id": "0daa40",
    "kind": "menu",
    "jp": "運上昇",
-   "en": ""
+   "en": "Luck Up"
   },
   {
    "id": "0daa48",
    "kind": "menu",
    "jp": "運下降",
-   "en": ""
+   "en": "Luck Down"
   },
   {
    "id": "0daa50",
    "kind": "menu",
    "jp": "初段",
-   "en": ""
+   "en": "1st Dan"
   },
   {
    "id": "0daa58",
    "kind": "menu",
    "jp": "二段",
-   "en": ""
+   "en": "2nd Dan"
   },
   {
    "id": "0daa60",
    "kind": "menu",
    "jp": "三段",
-   "en": ""
+   "en": "3rd Dan"
   },
   {
    "id": "0daa68",
    "kind": "menu",
    "jp": "四段",
-   "en": ""
+   "en": "4th Dan"
   },
   {
    "id": "0daa70",
    "kind": "menu",
    "jp": "五段",
-   "en": ""
+   "en": "5th Dan"
   },
   {
    "id": "0daa78",
    "kind": "menu",
    "jp": "六段",
-   "en": ""
+   "en": "6th Dan"
   },
   {
    "id": "0daa80",
    "kind": "menu",
    "jp": "七段",
-   "en": ""
+   "en": "7th Dan"
   },
   {
    "id": "0daa88",
    "kind": "menu",
    "jp": "八段",
-   "en": ""
+   "en": "8th Dan"
   },
   {
    "id": "0daa90",
    "kind": "menu",
    "jp": "九段",
-   "en": ""
+   "en": "9th Dan"
   },
   {
    "id": "0daa98",
    "kind": "menu",
    "jp": "十段",
-   "en": ""
+   "en": "10th Dan"
   },
   {
    "id": "0daaa0",
    "kind": "menu",
    "jp": "十一段",
-   "en": ""
+   "en": "11th Dan"
   },
   {
    "id": "0daaa8",
    "kind": "menu",
    "jp": "十二段",
-   "en": ""
+   "en": "12th Dan"
   },
   {
    "id": "0daab0",
    "kind": "menu",
    "jp": "十三段",
-   "en": ""
+   "en": "13th Dan"
   },
   {
    "id": "0daab8",
    "kind": "menu",
    "jp": "十四段",
-   "en": ""
+   "en": "14th Dan"
   },
   {
    "id": "0daac0",
    "kind": "menu",
    "jp": "十五段",
-   "en": ""
+   "en": "15th Dan"
   },
   {
    "id": "0daac8",
    "kind": "menu",
    "jp": "十六段",
-   "en": ""
+   "en": "16th Dan"
   },
   {
    "id": "0daad0",
    "kind": "menu",
    "jp": "十七段",
-   "en": ""
+   "en": "17th Dan"
   },
   {
    "id": "0daad8",
    "kind": "menu",
    "jp": "十八段",
-   "en": ""
+   "en": "18th Dan"
   },
   {
    "id": "0daae0",
    "kind": "menu",
    "jp": "十九段",
-   "en": ""
+   "en": "19th Dan"
   },
   {
    "id": "0daae8",
    "kind": "menu",
    "jp": "二十段",
-   "en": ""
+   "en": "20th Dan"
   },
   {
    "id": "0daaf0",
    "kind": "menu",
    "jp": "三十段",
-   "en": ""
+   "en": "30th Dan"
   },
   {
    "id": "0daaf8",
    "kind": "menu",
    "jp": "四十段",
-   "en": ""
+   "en": "40th Dan"
   },
   {
    "id": "0dab00",
    "kind": "menu",
    "jp": "五十段",
-   "en": ""
+   "en": "50th Dan"
   },
   {
    "id": "0dab08",
    "kind": "menu",
    "jp": "六十段",
-   "en": ""
+   "en": "60th Dan"
   },
   {
    "id": "0dab10",
    "kind": "menu",
    "jp": "七十段",
-   "en": ""
+   "en": "70th Dan"
   },
   {
    "id": "0dab18",
    "kind": "menu",
    "jp": "八十段",
-   "en": ""
+   "en": "80th Dan"
   },
   {
    "id": "0dab20",
    "kind": "menu",
    "jp": "九十段",
-   "en": ""
+   "en": "90th Dan"
   },
   {
    "id": "0dab28",
    "kind": "menu",
    "jp": "装備",
-   "en": ""
+   "en": "Equip"
   },
   {
    "id": "0dab30",
    "kind": "menu",
    "jp": "道具",
-   "en": ""
+   "en": "Item"
   },
   {
    "id": "0dab38",
    "kind": "menu",
    "jp": "技",
-   "en": ""
+   "en": "Skill"
   },
   {
    "id": "0dab40",
    "kind": "menu",
    "jp": "魂神",
-   "en": ""
+   "en": "Tamagami"
   },
   {
    "id": "0dab48",
    "kind": "menu",
    "jp": "相性",
-   "en": ""
+   "en": "Affinity"
   },
   {
    "id": "0dab50",
    "kind": "menu",
    "jp": "参戦",
-   "en": ""
+   "en": "Join"
   },
   {
    "id": "0dab88",
    "kind": "menu",
    "jp": "はずす",
-   "en": ""
+   "en": "Remove"
   },
   {
    "id": "0dabc8",
    "kind": "menu",
    "jp": "セーブ",
-   "en": ""
+   "en": "Save"
   },
   {
    "id": "0dac28",
    "kind": "menu",
    "jp": "変更",
-   "en": ""
+   "en": "Change"
   },
   {
    "id": "0dac38",
    "kind": "menu",
    "jp": "×%.2d",
-   "en": ""
+   "en": "x%.2d"
   },
   {
    "id": "0dac40",
    "kind": "menu",
    "jp": "はい",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "0dac48",
    "kind": "menu",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "0dae68",
    "kind": "menu",
    "jp": "伊波",
-   "en": ""
+   "en": "Inami"
   },
   {
    "id": "0dae70",
    "kind": "menu",
    "jp": "飛鳥",
-   "en": ""
+   "en": "Asuka"
   },
   {
    "id": "0dae78",
    "kind": "menu",
    "jp": "はい",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "0dae80",
    "kind": "menu",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "0dae90",
    "kind": "menu",
    "jp": "名前",
-   "en": ""
+   "en": "Name"
   },
   {
    "id": "0dae98",
    "kind": "menu",
    "jp": "あだな",
-   "en": ""
+   "en": "Nickname"
   },
   {
    "id": "0daed8",
@@ -3312,25 +3312,25 @@
    "id": "0daf58",
    "kind": "menu",
    "jp": "君",
-   "en": ""
+   "en": "-kun"
   },
   {
    "id": "0daf68",
    "kind": "menu",
    "jp": "さん",
-   "en": ""
+   "en": "-san"
   },
   {
    "id": "0daf70",
    "kind": "menu",
    "jp": "ちゃん",
-   "en": ""
+   "en": "-chan"
   },
   {
    "id": "0daf78",
    "kind": "menu",
    "jp": "キミ",
-   "en": ""
+   "en": "you"
   },
   {
    "id": "0dafb0",
@@ -3342,25 +3342,25 @@
    "id": "0db128",
    "kind": "menu",
    "jp": "買う",
-   "en": ""
+   "en": "Buy"
   },
   {
    "id": "0db130",
    "kind": "menu",
    "jp": "売る",
-   "en": ""
+   "en": "Sell"
   },
   {
    "id": "0db138",
    "kind": "menu",
    "jp": "交換",
-   "en": ""
+   "en": "Trade"
   },
   {
    "id": "0db140",
    "kind": "menu",
    "jp": "魂神",
-   "en": ""
+   "en": "Tamagami"
   },
   {
    "id": "0db148",
@@ -3402,121 +3402,121 @@
    "id": "0db178",
    "kind": "menu",
    "jp": "金額",
-   "en": ""
+   "en": "Cost"
   },
   {
    "id": "0db180",
    "kind": "menu",
    "jp": "×%.2d",
-   "en": ""
+   "en": "x%.2d"
   },
   {
    "id": "0db188",
    "kind": "menu",
    "jp": "売値",
-   "en": ""
+   "en": "Price"
   },
   {
    "id": "0db190",
    "kind": "menu",
    "jp": "個数",
-   "en": ""
+   "en": "Qty"
   },
   {
    "id": "0db198",
    "kind": "menu",
    "jp": "残り",
-   "en": ""
+   "en": "Left"
   },
   {
    "id": "0db1e0",
    "kind": "menu",
    "jp": "霊珠",
-   "en": ""
+   "en": "Orbs"
   },
   {
    "id": "0db1e8",
    "kind": "menu",
    "jp": "料金",
-   "en": ""
+   "en": "Fee"
   },
   {
    "id": "0db200",
    "kind": "menu",
    "jp": "ど",
-   "en": ""
+   "en": "-"
   },
   {
    "id": "0db208",
    "kind": "menu",
    "jp": "なた",
-   "en": ""
+   "en": "-"
   },
   {
    "id": "0db258",
    "kind": "menu",
    "jp": "はい",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "0db260",
    "kind": "menu",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "0db2a0",
    "kind": "menu",
    "jp": "不動庵",
-   "en": ""
+   "en": "Fudou Hermitage"
   },
   {
    "id": "0db2a8",
    "kind": "menu",
    "jp": "暦明洞",
-   "en": ""
+   "en": "Rekimei Cave"
   },
   {
    "id": "0db2b0",
    "kind": "menu",
    "jp": "興和苑",
-   "en": ""
+   "en": "Kouwaen Garden"
   },
   {
    "id": "0db2b8",
    "kind": "menu",
    "jp": "天照館",
-   "en": ""
+   "en": "Tenshoukan"
   },
   {
    "id": "0db2c0",
    "kind": "menu",
    "jp": "菊宮堂",
-   "en": ""
+   "en": "Kikumiya-dou"
   },
   {
    "id": "0db2c8",
    "kind": "menu",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   },
   {
    "id": "0db2d0",
    "kind": "menu",
    "jp": "書院",
-   "en": ""
+   "en": "Library"
   },
   {
    "id": "0db2d8",
    "kind": "menu",
    "jp": "校長室",
-   "en": ""
+   "en": "Principal's Office"
   },
   {
    "id": "0db2e0",
    "kind": "menu",
    "jp": "職員室",
-   "en": ""
+   "en": "Staff Room"
   },
   {
    "id": "0db2e8",
@@ -3528,145 +3528,145 @@
    "id": "0db2f0",
    "kind": "menu",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "0db2f8",
    "kind": "menu",
    "jp": "武道館",
-   "en": ""
+   "en": "Martial Arts Hall"
   },
   {
    "id": "0db300",
    "kind": "menu",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "0db308",
    "kind": "menu",
    "jp": "蛍雪寮",
-   "en": ""
+   "en": "Keisetsu Dorm"
   },
   {
    "id": "0db310",
    "kind": "menu",
    "jp": "白鷺寮",
-   "en": ""
+   "en": "Shirasagi Dorm"
   },
   {
    "id": "0db318",
    "kind": "menu",
    "jp": "中等部",
-   "en": ""
+   "en": "Junior High"
   },
   {
    "id": "0db320",
    "kind": "menu",
    "jp": "校門",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0db348",
    "kind": "menu",
    "jp": "はい",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "0db350",
    "kind": "menu",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "0db380",
    "kind": "menu",
    "jp": "第一話",
-   "en": ""
+   "en": "Episode 1"
   },
   {
    "id": "0db388",
    "kind": "menu",
    "jp": "第二話",
-   "en": ""
+   "en": "Episode 2"
   },
   {
    "id": "0db390",
    "kind": "menu",
    "jp": "第三話",
-   "en": ""
+   "en": "Episode 3"
   },
   {
    "id": "0db398",
    "kind": "menu",
    "jp": "第四話",
-   "en": ""
+   "en": "Episode 4"
   },
   {
    "id": "0db3a0",
    "kind": "menu",
    "jp": "第五話",
-   "en": ""
+   "en": "Episode 5"
   },
   {
    "id": "0db3a8",
    "kind": "menu",
    "jp": "第六話",
-   "en": ""
+   "en": "Episode 6"
   },
   {
    "id": "0db3b0",
    "kind": "menu",
    "jp": "第七話",
-   "en": ""
+   "en": "Episode 7"
   },
   {
    "id": "0db3b8",
    "kind": "menu",
    "jp": "第八話",
-   "en": ""
+   "en": "Episode 8"
   },
   {
    "id": "0db3c0",
    "kind": "menu",
    "jp": "第九話",
-   "en": ""
+   "en": "Episode 9"
   },
   {
    "id": "0db3c8",
    "kind": "menu",
    "jp": "第十話",
-   "en": ""
+   "en": "Episode 10"
   },
   {
    "id": "0db3d0",
    "kind": "menu",
    "jp": "外伝",
-   "en": ""
+   "en": "Side Story"
   },
   {
    "id": "0db3f8",
    "kind": "menu",
    "jp": "１位",
-   "en": ""
+   "en": "１."
   },
   {
    "id": "0db408",
    "kind": "menu",
    "jp": "攻撃力",
-   "en": ""
+   "en": "Attack"
   },
   {
    "id": "0db410",
    "kind": "menu",
    "jp": "感応力",
-   "en": ""
+   "en": "Sense"
   },
   {
    "id": "0db418",
    "kind": "menu",
    "jp": "瞬発力",
-   "en": ""
+   "en": "Speed"
   },
   {
    "id": "0db420",
@@ -3678,19 +3678,19 @@
    "id": "0db428",
    "kind": "menu",
    "jp": "㎝",
-   "en": ""
+   "en": "cm"
   },
   {
    "id": "0db430",
    "kind": "menu",
    "jp": "点",
-   "en": ""
+   "en": "pt"
   },
   {
    "id": "0db438",
    "kind": "menu",
    "jp": "個",
-   "en": ""
+   "en": "x"
   },
   {
    "id": "0db458",
@@ -3762,19 +3762,19 @@
    "id": "0db4b0",
    "kind": "menu",
    "jp": "　　曲",
-   "en": ""
+   "en": "Music"
   },
   {
    "id": "0db4b8",
    "kind": "menu",
    "jp": "効果音",
-   "en": ""
+   "en": "Sound"
   },
   {
    "id": "0db4c0",
    "kind": "menu",
    "jp": "　音声",
-   "en": ""
+   "en": "Voice"
   },
   {
    "id": "0db4c8",

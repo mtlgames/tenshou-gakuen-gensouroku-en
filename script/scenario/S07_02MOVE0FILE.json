@@ -6,140 +6,140 @@
    "id": "00004c",
    "kind": "place",
    "jp": "朱雀大門",
-   "en": ""
+   "en": "Suzaku Gate"
   },
   {
    "id": "000077",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "これで、主だったところは[n]見ていただいたのですが……",
-   "en": ""
+   "en": "That more or less covers the main sights, but..."
   },
   {
    "id": "0000c5",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "もっと、忍者の隠れ里みたいのを[n]想像していたから、ガッカリだわ",
-   "en": ""
+   "en": "I was picturing something more like a hidden ninja[n]village, so I'm kind of let down."
   },
   {
    "id": "000135",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "あはは、そりゃムチャですよ[n]普通に文明生活を送ってますからね",
-   "en": ""
+   "en": "Ahaha, that's asking too much. We lead perfectly[n]ordinary, civilized lives, you know."
   },
   {
    "id": "00017d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "文明生活……[p:20]ってのも[n]理解に苦しみますけど",
-   "en": ""
+   "en": "Though what exactly is \"civilized\" about them...[p:20] is[n]hard to say."
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "ぶっちゃけて言うと……[w]ファーストインプレッションは[n]悪くなかったわ……[w]月詠への独特な感情も[n]理解の範囲だし……",
-   "en": ""
+   "en": "To put it bluntly...[w]my first impression wasn't bad...[w]And I can see where you're coming from with those[n]peculiar feelings about Tsukuyomi..."
   },
   {
    "id": "00024f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "さあ、そこです……[p:20]俺としては、[n]宥和の方向へ導きたいのですがね",
-   "en": ""
+   "en": "Now, that's just it...[p:20] Personally, I'd like to steer[n]things toward reconciliation."
   },
   {
    "id": "00029d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "“今そこにある”異常事態にも[n]備えたいし",
-   "en": ""
+   "en": "I also want us ready for the \"clear and present\"[n]emergency."
   },
   {
    "id": "0002d1",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "だいたい、尊皇だ、[p:20]佐幕だ、[p:20]みたいな[n]斬った張ったを繰り返している程、[w]余裕のある状況では[n]なくなっているのでしょう？",
-   "en": ""
+   "en": "After all, we can hardly afford to keep crossing[n]swords like the old factions,[w]all \"Revere the Emperor!\"[p:20] and \"Back the Shogun!\"[p:20][w]Not with things as they are now, can we?"
   },
   {
    "id": "000358",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "我々の世界を管轄する[n]お役所の方としては、どうお考えです？",
-   "en": ""
+   "en": "As someone from the office in charge of our world,[n]what is your view?"
   },
   {
    "id": "0003ac",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "危機に備えるという部分は[n]賛成できるわね[w]そのために、あたしも動いているような[n]ものだし……[w]防衛関連、警察関連も[n]コトが起きないと動けない……",
-   "en": ""
+   "en": "Being ready for a crisis, I can get behind.[w]That's more or less why I'm on the move, too...[w]The defense people and the police can't act until[n]something actually happens..."
   },
   {
    "id": "000446",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "と言っても、戦う術は、[n]ほとんどないしね",
-   "en": ""
+   "en": "Not that they'd have much to fight it with."
   },
   {
    "id": "000488",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "天魔のおイタ位で済めば、[n]我々でカタをつけられるんですがね",
-   "en": ""
+   "en": "If it stopped at tenma playing their little pranks,[n]we could settle it ourselves."
   },
   {
    "id": "0004cb",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "とにかく、しばらく調査させて[n]いただくわ",
-   "en": ""
+   "en": "Anyway, I'll be doing some investigating around[n]here for a while."
   },
   {
    "id": "000507",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "お願いします……[p:20]深雪さんの存在が[n]この郷を変えてくれるかもしれないから",
-   "en": ""
+   "en": "Please do...[p:20] Having you here might just change this[n]village, Miyuki-san."
   },
   {
    "id": "00055a",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "まっ、責任重大ね",
-   "en": ""
+   "en": "Well, no pressure, huh?"
   },
   {
    "id": "00057e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺にも少し考えがありますんでね[w]深雪さんが郷をかき回してくれれば、[n]時間も稼げる",
-   "en": ""
+   "en": "I have a few ideas of my own, you see.[w]If you'd stir the village up for us, Miyuki-san, it[n]would buy me some time."
   },
   {
    "id": "0005d9",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "では、こちらは東京へ出向きます[w]審議官は、ごゆるりと[n]郷の空気を吸いこんでいて下さい",
-   "en": ""
+   "en": "Well then, we'll be off to Tokyo.[w]Do take it easy, Commissioner, and breathe in the[n]village air."
   },
   {
    "id": "000646",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "気軽に言ってくれるわ",
-   "en": ""
+   "en": "He makes it sound so easy."
   },
   {
    "id": "000666",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "数百年、秘匿されてきた鎮守人の聖地で[n]どこまで何が出来るやら……",
-   "en": ""
+   "en": "The holy land of the shizumori, kept secret for[n]centuries.[w]How much can I really get done here, and how far[n]can I go...?"
   }
  ]
 }

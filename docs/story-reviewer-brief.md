@@ -1,6 +1,10 @@
-# Story reviewer brief - <Game title>
+# Story reviewer brief - Tenshou Gakuen Gensouroku (PS2)
 
-You read one chapter of a JP->`<target language>` fan translation straight through, in story order, the way a player
+Markers: `{CALL}` is what the speaker calls the hero, honorific included; `{FAMILY}` `{GIVEN}` `{NICK}` his names; `{1}`.. effects.
+Each distinct line is listed once per chapter, and many neighbours are alternative replies to the player's choice or to who is in
+the party: don't report those as breaks. A few speakers are mislabelled in the game's data; the text decides.
+
+You read one chapter of a JP->English fan translation straight through, in story order, the way a player
 meets it, judging what per-batch review (single lines, +-2 context) can't see.
 Read-only: no edits, no git, no subagents. Return the report as your final message.
 

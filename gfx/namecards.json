@@ -1,0 +1,38 @@
+{
+  "styles": {
+    "name": {"font": "KaushanScript-Regular.ttf", "size": 44, "leading": 44, "box": [6, 4, 276, 88], "glow": [0, 0, 0, 4], "outline": [20, 20, 20, 2], "narrow": 0.8}
+  },
+  "pictures": {
+    "1964": [{"replace": "Asuka\nInami", "style": "name"}],
+    "1965": [{"replace": "Yuina\nShinokami", "style": "name"}],
+    "1966": [{"replace": "Ayahito\nKujou", "style": "name"}],
+    "1967": [{"replace": "Kazuki\nIchinose", "style": "name"}],
+    "1968": [{"replace": "Makoto\nWakabayashi", "style": "name"}],
+    "1969": [{"replace": "Misaki\nNasuno", "style": "name"}],
+    "1970": [{"replace": "Kotone\nSanada", "style": "name"}],
+    "1971": [{"replace": "Kanae\nHouzouin", "style": "name"}],
+    "1972": [{"replace": "Takumi\nSakakibara", "style": "name"}],
+    "1973": [{"replace": "Nagi\nHikawa", "style": "name"}],
+    "1974": [{"replace": "Kou\nMikami", "style": "name"}],
+    "1975": [{"replace": "Iori\nHimemiya", "style": "name"}],
+    "1976": [{"replace": "Takashi\nKyouragi", "style": "name"}],
+    "1977": [{"replace": "Rin\nHoushou", "style": "name"}],
+    "1978": [{"replace": "Yasutane\nKazama", "style": "name"}],
+    "1979": [{"replace": "Izuna", "style": "name"}],
+    "1980": [{"replace": "Hougen", "style": "name"}],
+    "1981": [{"replace": "Haruaki\nAbe", "style": "name"}],
+    "1982": [{"replace": "Tamayori", "style": "name"}],
+    "1983": [{"replace": "Shizuki\nIchinose", "style": "name"}],
+    "1984": [{"replace": "Katsuhiko\nOotsu", "style": "name"}],
+    "1985": [{"replace": "Hayato\nIwami", "style": "name"}],
+    "1986": [{"replace": "Natsuko\nYamabuki", "style": "name"}],
+    "1987": [{"replace": "Ayame\nKikumiya", "style": "name"}],
+    "1988": [{"replace": "Aiko\nTachibana", "style": "name"}],
+    "1989": [{"replace": "Jun'ichirou\nMori", "style": "name"}],
+    "1990": [{"replace": "Rika\nKure", "style": "name"}],
+    "1991": [{"replace": "Miyuki\nKaze", "style": "name"}],
+    "1992": [{"replace": "Al", "style": "name"}],
+    "2164": [{"replace": "Ayaka\nMunechika", "style": "name"}],
+    "2165": [{"replace": "Ai\nShibaura", "style": "name"}]
+  }
+}

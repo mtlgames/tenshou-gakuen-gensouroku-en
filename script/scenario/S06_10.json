@@ -6,21 +6,21 @@
    "id": "00007f",
    "kind": "place",
    "jp": "伊勢神宮",
-   "en": ""
+   "en": "Ise Grand Shrine"
   },
   {
    "id": "0000b6",
    "kind": "dlg",
    "speaker": "？(山吹)",
    "jp": "みんなー！",
-   "en": ""
+   "en": "Heeey, everyone!"
   },
   {
    "id": "0000df",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "何とか、事態は収まったようね",
-   "en": ""
+   "en": "It looks like you got things settled somehow!"
   },
   {
    "id": "00011a",
@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "何とも言えませんね",
-   "en": ""
+   "en": "I'm not so sure about that."
   },
   {
    "id": "000150",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ただ、何かが変わり始めていることに[n]ようやく気づきました[w][c:ff69020103]もう遅すぎるかもしれませんが……",
-   "en": ""
+   "en": "But I've finally realized that something is[n]beginning to change.[w][c:ff69020103]Though it may already be too late..."
   },
   {
    "id": "0001cd",
@@ -55,147 +55,147 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "どうしたの？　伽月ちゃん",
-   "en": ""
+   "en": "What's wrong, Kazuki-chan?"
   },
   {
    "id": "000219",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あのキモノ女はさておき……[w][c:ff69030203]何なんだよ、[r:　あ]月[r:　い]詠の[r:つ　]生[r:ら　]徒……[n]ヒトなのに、ヒトの目じゃなかった",
-   "en": ""
+   "en": "Never mind that kimono lady...[w][c:ff69030203]What the heck was with those Tsukuyomi kids?[n]They were human, but their eyes sure weren't."
   },
   {
    "id": "0002b4",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20]……[w][c:ff69020103][c:ff6a020203]さしずめ、[p:20]月詠学院が無理やり作った[n]バケモンといったところだろう……[w][c:ff69020203]違うか、晃？",
-   "en": ""
+   "en": "...[p:20]...[w][c:ff69020103][c:ff6a020203]I'd say[p:20] Tsukuyomi Academy forcibly turned them[n]into monsters...[w][c:ff69020203]Am I wrong, Kou?"
   },
   {
    "id": "00033f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイ……[p:20][n]あんなん見たことあらへん……[w]ワイらだけやと思っとった……[n][r:とう]作[r:ま]戦をこなす生徒は……",
-   "en": ""
+   "en": "I...[p:20][n]I never seen anythin' like that...[w]I thought we were the only ones...[n]The only students they sent out to fight tenma..."
   },
   {
    "id": "0003cb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]総代、月詠と戦争になるの？",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]President, are we going to war with Tsukuyomi?"
   },
   {
    "id": "000416",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20]……[p:20][c:ff6a020200]わからん[w][c:ff69020200]だが伽月、[p:20]お前も言ったとおり、[n]あの目や邪気は、尋常じゃない……[w]作戦をこなす……[p:20]と言うより、[n]操られている……[p:20]と言った方が[w]正しいのではないか……？",
-   "en": ""
+   "en": "...[p:20]...[p:20] [c:ff6a020200]I don't know.[w][c:ff69020200]But, Kazuki,[p:20] it's as you said. Those eyes, that[n]malice, they were anything but normal...[w]Rather than carrying out an operation...[p:20][n]wouldn't it be closer to the truth to say...[p:20][w]that they were being controlled...?"
   },
   {
    "id": "0004ea",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20][c:ff6a020200]もう少し、情報が必要かもしれんな",
-   "en": ""
+   "en": "...[p:20][c:ff6a020200]We may need a little more information."
   },
   {
-   "id": "000544",
+   "id": "000538",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "は……[p:20]月詠をどう思う？",
-   "en": ""
+   "jp": "[c:ff32030003000000][c:ff340300]は……[p:20]月詠をどう思う？",
+   "en": "[c:ff32030003000000][c:ff340300]...[p:20] What do you think about[n]Tsukuyomi?"
   },
   {
    "id": "0005bc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]コーちゃんの母校だしね……[p:20][n][c:ff69030103]でも……複雑な気分だよ……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]I mean, it's Kou-chan's old school...[p:20][n][c:ff69030103]But still... I've got kinda mixed feelings..."
   },
   {
    "id": "000625",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]コーちゃんの母校だしね……[p:20][n][c:ff69030103]でも……複雑な気分だよ……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]I mean, it's Kou-chan's old school...[p:20][n][c:ff69030103]But still... I've got kinda mixed feelings..."
   },
   {
    "id": "0006a9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そう……[w][c:ff6a030100]……[p:20][c:ff6a030200][c:ff69030103]正直……[p:20]あの学校に……[n]いい印象はないな……あたし……",
-   "en": ""
+   "en": "Yeah...[w][c:ff6a030100]...[p:20][c:ff6a030200][c:ff69030103]Honestly...[p:20] that school...[n]I don't get a good feeling about it... I really don't..."
   },
   {
    "id": "00073b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうは、言っても……[w]でも……[p:20]正直……あの学校に……[n]いい印象はないな……あたし……",
-   "en": ""
+   "en": "You can say that, but...[w]Honestly...[p:20] that school...[n]I don't get a good feeling about it... I really don't..."
   },
   {
    "id": "0007af",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]わかってるけど……[p:20][n][c:ff69030103]でも……複雑な気分だよ……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]I know that, but...[p:20][n][c:ff69030103]I've still got kinda mixed feelings..."
   },
   {
    "id": "000810",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]頭じゃ、わかってる[p:20][n][c:ff69030103]でも……なんだか、ヤリ切れないよ……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]In my head, I get it.[p:20][n][c:ff69030103]But it's just... hard to take, somehow..."
   },
   {
    "id": "000896",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あんまり、興味ない？[p:20][n][c:ff69030103]でも……[w]うまく言えないけど……[p:20][n]正直……好きじゃない……かも……",
-   "en": ""
+   "en": "Not that interested, huh?[p:20][n][c:ff69030103]But...[w]I can't really put it right, but...[p:20][n]honestly... I don't think... I like them..."
   },
   {
    "id": "000932",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そう……そんな風に言えちゃうんだ……[w][c:ff6a030100]……[p:20][c:ff6a030200][c:ff69030103]正直……あの学校に……[n]悪いイメージしかないんだ、あたし……",
-   "en": ""
+   "en": "Oh... So you can just say it like that...[w][c:ff6a030100]...[p:20][c:ff6a030200][c:ff69030103]Honestly... that school...[n]I can't think of one good thing about it..."
   },
   {
    "id": "0009e7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]解るよ……[n]あたしも気にくわないもん",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]I hear you...[n]They rub me the wrong way, too."
   },
   {
    "id": "000a55",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]解るよ……[n]あたしも好きじゃないもの",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]I hear you...[n]I don't like 'em, either."
   },
   {
    "id": "000aa3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]そっか……そうだよね……[p:20][n][c:ff69030103]解んないよね……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Oh... Yeah, I guess so...[p:20][n][c:ff69030103]There's just no telling, huh...?"
   },
   {
    "id": "000b00",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]そっか……そうだよね……[p:20][n][c:ff69030103]コーちゃんにも悪いし……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Oh... Yeah, I guess so...[p:20][n][c:ff69030103]It wouldn't be fair to Kou-chan, either..."
   },
   {
    "id": "000b85",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]そうでしょ？[p:20][n][c:ff69030103]なーんか、バシッと言ってやりたいもん",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]I know, right?[p:20][n][c:ff69030103]I just wanna give 'em a real piece of my mind!"
   },
   {
    "id": "000c0a",
@@ -209,35 +209,35 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "だよね～！[p:20][n][c:ff69030103]アイツら、なんか気取ってるし！",
-   "en": ""
+   "en": "I knooow, right!?[p:20][n][c:ff69030103]They're, like, all stuck-up!"
   },
   {
    "id": "000c72",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]そっか……そうだよね……[n][c:ff69030103]コーちゃんの事もあるしね",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Oh... Yeah, I guess so...[n][c:ff69030103]There's Kou-chan to think about, too."
   },
   {
    "id": "000cd3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]そっか……そうだよね……[w][c:ff69030103]解んないよね……[n]相手は、天魔じゃないし……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Oh... Yeah, I guess so...[w][c:ff69030103]There's just no telling, huh...?[n]It's not like we're up against tenma..."
   },
   {
    "id": "000d47",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]そっか……そうだよね……[n][c:ff69030103]コーちゃんの事もあるしね",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Oh... Yeah, I guess so...[n][c:ff69030103]There's Kou-chan to think about, too."
   },
   {
    "id": "000db1",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "あなたたちは、[n]素晴らしいお役目を果たしたわ[w]もっと、胸をはりなさい！！[w]懲罰問題は、心配しないで！[w]あたしが[r:な]自[r:い]慢[r:す]の[r:ば]身[r:でぃ]体を張ってでも[n]回避してみせるから……ね？[w]なんたって顧問ですもん！[n]さあ、帰りましょう！",
-   "en": ""
+   "en": "You all did a wonderful job out there.[w]So stick those chests out a little more!![w]And don't you worry about any punishment![w]I'll get you out of it, even if I have to put this[n]va-va-voom body I'm so proud of on the line...[w]Okay?[w]I'm your faculty advisor, after all![n]Come on, let's go home!"
   },
   {
    "id": "000ea9",
@@ -245,14 +245,14 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "あっ、それから……[w]烈[r:　　た]士[r:　　い]曲[r:　　い]水四[r:く　　]龍[r:さ　　]聖[r:い　　]ノ宴は[n]サスペンデッドになってるわん[w]だって、そうでしょ？",
-   "en": ""
+   "en": "Oh, and one more thing...[w]The Banquet[w]of the Four Dragon Saints--that's the Sports[n]Festival to you and me--is officially \"suspended\"![w]Well, of course it is, right?"
   },
   {
    "id": "000f50",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "ウチが出ないと盛り上がんないからね！",
-   "en": ""
+   "en": "It's just no fun without us in it!"
   },
   {
    "id": "000f98",
@@ -266,28 +266,28 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "みんな、頭を切り替えろ！[n]体育祭は終わってないぞ！[c:ff7812001e0080][w][c:ff69020103]我々がいない間に、[n]どちらが優勢になっているか……",
-   "en": ""
+   "en": "Everyone, switch gears![n]The Sports Festival isn't over yet![c:ff7812001e0080][w][c:ff69020103]I wonder which side has taken the lead while we[n]were away..."
   },
   {
    "id": "001043",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まあ、仮に紅だとしても、[n]すぐにひっくり返してやるがな",
-   "en": ""
+   "en": "Well, even if it is Red,[n]we'll turn that around in no time."
   },
   {
    "id": "001085",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "な、[p:20]そうだろ？　伽月",
-   "en": ""
+   "en": "Won't we,[p:20] Kazuki?"
   },
   {
    "id": "0010b7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あっ、あったりまえじゃん！",
-   "en": ""
+   "en": "D-darn right we will!"
   },
   {
    "id": "0010eb",
@@ -295,98 +295,98 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "アホかっ！！[w]ワイら紅麒がブッチギリで優勝や！！",
-   "en": ""
+   "en": "Are ya nuts!?[w]We Crimson Kirin are gonna win this by a mile!!"
   },
   {
    "id": "001127",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "な？　[c:ff3203000a000000][c:ff340300]？",
-   "en": ""
+   "en": "Right, [c:ff3203000a000000][c:ff340300]?"
   },
   {
    "id": "0011bf",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "それや！[n]ワイらのド根性、見せたるで！",
-   "en": ""
+   "en": "That's the stuff![n]We'll show 'em what guts look like!"
   },
   {
    "id": "0011f1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん！　負けたほうは[n]罰ゲームでっせ？",
-   "en": ""
+   "en": "President-han! The losers[n]gotta play a penalty game, okay?"
   },
   {
    "id": "00125e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "それや！[n]ワイらのド根性、見せたるで！",
-   "en": ""
+   "en": "That's the stuff![n]We'll show 'em what guts look like!"
   },
   {
    "id": "001290",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん！　負けたほうは[n]罰ゲームでっせ？",
-   "en": ""
+   "en": "President-han! The losers[n]gotta play a penalty game, okay?"
   },
   {
    "id": "0012dd",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうやろ！[n]何が何でも優勝や！！",
-   "en": ""
+   "en": "Ain't that right![n]We're winnin' this no matter what!!"
   },
   {
    "id": "001309",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん！　罰ゲーム、賭けまへんか？",
-   "en": ""
+   "en": "President-han! How's about we make the losers play[n]a penalty game?"
   },
   {
    "id": "001350",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうやろ！[n]何が何でも優勝や！！",
-   "en": ""
+   "en": "Ain't that right![n]We're winnin' this no matter what!!"
   },
   {
    "id": "00137c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん！　罰ゲーム、賭けまへんか？",
-   "en": ""
+   "en": "President-han! How's about we make the losers play[n]a penalty game?"
   },
   {
    "id": "0013c3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん、気合い入れな……[p:20][n][c:ff690a0103]せやな……",
-   "en": ""
+   "en": "C'mon, ya gotta get fired up...[p:20][n][c:ff690a0103]Yeah, I guess..."
   },
   {
    "id": "001401",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お前、負けたら全員のパシリや！",
-   "en": ""
+   "en": "If we lose, you're everybody's errand boy!"
   },
   {
    "id": "001442",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん、気合い入れな……[p:20][n][c:ff690a0103]せやな……",
-   "en": ""
+   "en": "C'mon, ya gotta get fired up...[p:20][n][c:ff690a0103]Yeah, I guess..."
   },
   {
    "id": "001480",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お前、負けたら全員のパシリや！",
-   "en": ""
+   "en": "If we lose, you're everybody's errand boy!"
   },
   {
    "id": "0014e1",
@@ -394,14 +394,14 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "おーし、また盛り上がってきたあ！",
-   "en": ""
+   "en": "Awright, now we're cookin' again!"
   },
   {
    "id": "001512",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん！　罰ゲーム賭けまへんか？",
-   "en": ""
+   "en": "President-han! How's about we make the losers play[n]a penalty game?"
   },
   {
    "id": "001577",
@@ -409,244 +409,244 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "おーし、また盛り上がってきたあ！",
-   "en": ""
+   "en": "Awright, now we're cookin' again!"
   },
   {
    "id": "0015a8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん！　罰ゲーム賭けまへんか？",
-   "en": ""
+   "en": "President-han! How's about we make the losers play[n]a penalty game?"
   },
   {
    "id": "0015ed",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "解る、解るで……[n]せやけど、入れ込むトコちゃうがな！",
-   "en": ""
+   "en": "I get it, pal, I get it...[n]But this ain't the place to get so worked up!"
   },
   {
    "id": "00162d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ええか？　勝負の秘訣は駆け引きや！",
-   "en": ""
+   "en": "Listen up. The secret to a contest is strategy!"
   },
   {
    "id": "00165b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん！　負けたほうは[n]罰ゲームでっせ？",
-   "en": ""
+   "en": "President-han! The losers[n]gotta play a penalty game, okay?"
   },
   {
    "id": "0016a8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "解る、解るで……[n]せやけど、入れ込むトコちゃうがな！",
-   "en": ""
+   "en": "I get it, pal, I get it...[n]But this ain't the place to get so worked up!"
   },
   {
    "id": "0016e8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ええか？　勝負の秘訣は駆け引きや！",
-   "en": ""
+   "en": "Listen up. The secret to a contest is strategy!"
   },
   {
    "id": "001716",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん！　負けたほうは[n]罰ゲームでっせ？",
-   "en": ""
+   "en": "President-han! The losers[n]gotta play a penalty game, okay?"
   },
   {
    "id": "001763",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん、気合い入れな……[p:20][n][c:ff690a0103]せやな……",
-   "en": ""
+   "en": "C'mon, ya gotta get fired up...[p:20][n][c:ff690a0103]Yeah, I guess..."
   },
   {
    "id": "0017a1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お前、負けたら全員のパシリや！",
-   "en": ""
+   "en": "If we lose, you're everybody's errand boy!"
   },
   {
    "id": "0017e2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん、気合い入れな……[p:20][n][c:ff690a0103]せやな……",
-   "en": ""
+   "en": "C'mon, ya gotta get fired up...[p:20][n][c:ff690a0103]Yeah, I guess..."
   },
   {
    "id": "001820",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お前、負けたら全員のパシリや！",
-   "en": ""
+   "en": "If we lose, you're everybody's errand boy!"
   },
   {
    "id": "001861",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん、気合い入れな……[p:20][n][c:ff690a0103]せやな……",
-   "en": ""
+   "en": "C'mon, ya gotta get fired up...[p:20][n][c:ff690a0103]Yeah, I guess..."
   },
   {
    "id": "00189f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お前、負けたら全員のパシリや！",
-   "en": ""
+   "en": "If we lose, you're everybody's errand boy!"
   },
   {
    "id": "0018e0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん、気合い入れな……[p:20][n][c:ff690a0103]せやな……",
-   "en": ""
+   "en": "C'mon, ya gotta get fired up...[p:20][n][c:ff690a0103]Yeah, I guess..."
   },
   {
    "id": "00191e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お前、負けたら全員のパシリや！",
-   "en": ""
+   "en": "If we lose, you're everybody's errand boy!"
   },
   {
    "id": "00197f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやねん、せっかく気合い[n]入れとんのに……",
-   "en": ""
+   "en": "Aw, c'mon, here I am, gettin' all psyched up, and[n]you..."
   },
   {
    "id": "0019bc",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうか、そないに九条　綾人が泣くとこ[n]見たないんかい？",
-   "en": ""
+   "en": "Oh, I get it. Ya really can't stand the thought of[n]seein' Ayahito Kujou cry, huh?"
   },
   {
    "id": "001a35",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやねん、せっかく気合い[n]入れとんのに……",
-   "en": ""
+   "en": "Aw, c'mon, here I am, gettin' all psyched up, and[n]you..."
   },
   {
    "id": "001a72",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうか、そないに九条　綾人が泣くとこ[n]見たないんかい？",
-   "en": ""
+   "en": "Oh, I get it. Ya really can't stand the thought of[n]seein' Ayahito Kujou cry, huh?"
   },
   {
    "id": "001aeb",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやねん、せっかく気合い[n]入れとんのに……",
-   "en": ""
+   "en": "Aw, c'mon, here I am, gettin' all psyched up, and[n]you..."
   },
   {
    "id": "001b28",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうか、そんなに九条　綾人が泣くとこ[n]見たないんかい？",
-   "en": ""
+   "en": "Oh, I get it. Ya really can't stand the thought of[n]seein' Ayahito Kujou cry, huh?"
   },
   {
    "id": "001b90",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はっはっは、それは楽しみだ[w]各自、２日後に再開される[n]体育祭に備えておくように",
-   "en": ""
+   "en": "Hahaha, now that I look forward to.[w]The Sports Festival resumes in two days. See that[n]you're all ready for it."
   },
   {
    "id": "001be9",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "執行部、解散だ！",
-   "en": ""
+   "en": "Executive Committee, dismissed!"
   },
   {
    "id": "001ca6",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "……[p:20][c:ff6a180200]みんな、強い子たち……",
-   "en": ""
+   "en": "...[p:20][c:ff6a180200]Such strong kids, all of them..."
   },
   {
    "id": "001ce8",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "何かが変わり始めた、か……[p:20][n][c:ff6a180100]……[p:20][c:ff6a180200][c:ff69180103]そのとおりかもね",
-   "en": ""
+   "en": "Something is beginning to change, huh...[p:20][n][c:ff6a180100]...[p:20][c:ff6a180200][c:ff69180103]Maybe he's right."
   },
   {
    "id": "001ea7",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "001ee0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "おはようございます",
-   "en": ""
+   "en": "Good morning."
   },
   {
    "id": "001f1e",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あ～、[c:ff32030006000000][c:ff340300]！　ゆ～ちゃん！[n]おっはよ～っ！",
-   "en": ""
+   "en": "Aaah, [c:ff32030006000000][c:ff340300]! Yuu-chan![n]Good mooorning!"
   },
   {
    "id": "001f59",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "おはよう[n]今日は、体育祭最終日ですね",
-   "en": ""
+   "en": "Good morning. Today is the last day of the Sports[n]Festival, is it not?"
   },
   {
    "id": "001f86",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴とね、ゆ～ちゃんはね、[n]あかぐみのおうえんだんだからね[w]いっしょうけんめい[n]おうえんするねっ！",
-   "en": ""
+   "en": "Koto and Yuu-chan are the Red team's cheering[n]squad, you know![w]We're gonna cheer super-duper hard!"
   },
   {
    "id": "00201b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふっ、そうですね[n]いろんな競技の応援にいかなくちゃ",
-   "en": ""
+   "en": "Hehehe, yes, we are.[n]We have all sorts of events to go and cheer at."
   },
   {
    "id": "00205d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうだ、[c:ff32030001000000][c:ff340300]も一緒に[n]いかがです？",
-   "en": ""
+   "en": "Oh, I know. [c:ff32030001000000][c:ff340300], would you care[n]to come along with us?"
   },
   {
    "id": "0020a2",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　いこうよ、いこうよ～！",
-   "en": ""
+   "en": "Yaaay! Let's go, let's gooo!"
   },
   {
    "id": "0020d6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふっ、それでは行きましょう",
-   "en": ""
+   "en": "Hehehe. Then let us be on our way."
   }
  ]
 }

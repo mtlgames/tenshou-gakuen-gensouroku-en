@@ -6,91 +6,91 @@
    "id": "00004d",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "000076",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でね、私が困っていたら[n]その時、総代がこう言ったんです……",
-   "en": ""
+   "en": "And then, just when I was at a loss,[n]the President said this to me..."
   },
   {
    "id": "0000c3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あら？　那須乃？",
-   "en": ""
+   "en": "Oh? Nasuno?"
   },
   {
    "id": "000139",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あら、紫上じゃありませんか[p:20][n][c:ff6a050100]……[p:20][c:ff6a050200]そちらの方は？",
-   "en": ""
+   "en": "Why, if it isn't Shinokami.[p:20][n][c:ff6a050100]...[p:20][c:ff6a050200]And who might this be?"
   },
   {
    "id": "000187",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私と同じ組の、[c:ff32030001000000][c:ff340300]です",
-   "en": ""
+   "en": "This is [c:ff32030001000000][c:ff340300], from my class."
   },
   {
-   "id": "0001b7",
+   "id": "0001b3",
    "kind": "dlg",
    "speaker": "那須乃",
-   "jp": "さん……？[p:20][n]失礼ですが、どちらのお家柄？",
-   "en": ""
+   "jp": "[c:ff340000]さん……？[p:20][n]失礼ですが、どちらのお家柄？",
+   "en": "[c:ff340000]-san...?[p:20][n]Pardon me, but of which house might you be?"
   },
   {
    "id": "0001f1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "那須乃、そういうのは……",
-   "en": ""
+   "en": "Nasuno, please do not..."
   },
   {
    "id": "000222",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まさか！[p:20][n]血統ではなく、“俗”の者！？",
-   "en": ""
+   "en": "It cannot be![p:20] Not of the bloodlines at all, but a[n]\"commoner\"!?"
   },
   {
    "id": "000266",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そういう言い方は失礼ですよ！",
-   "en": ""
+   "en": "That is a very rude thing to say!"
   },
   {
    "id": "0002a1",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050200][c:ff69050103]ひとつ、ご忠告さしあげますわ[w][c:ff69050203]お友達は、ご自分の立場を考えて[n]きちんと選ぶことですわ",
-   "en": ""
+   "en": "...[p:20][c:ff6a050200][c:ff69050103]I shall favor you with one piece of advice.[w][c:ff69050203]One ought to consider one's own standing, and[n]choose one's friends accordingly."
   },
   {
    "id": "00032e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "那須乃！",
-   "en": ""
+   "en": "Nasuno!"
   },
   {
    "id": "000368",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]……[w][c:ff6a010200][c:ff69010103]ごめんなさい……[n]悪い人じゃないんですけど……",
-   "en": ""
+   "en": "...[p:20]...[w][c:ff6a010200][c:ff69010103]I am sorry...[n]She is not a bad person, but..."
   },
   {
    "id": "0003be",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "さぁ、行きましょうか……",
-   "en": ""
+   "en": "Come, shall we go...?"
   }
  ]
 }

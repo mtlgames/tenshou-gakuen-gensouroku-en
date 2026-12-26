@@ -6,186 +6,186 @@
    "id": "000081",
    "kind": "place",
    "jp": "執行部室　前",
-   "en": ""
+   "en": "Committee Room Door"
   },
   {
    "id": "0000b8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ここが、鎮守人たちを輩出しとる[n]秘密基地かいな",
-   "en": ""
+   "en": "So this here's the secret base that's been crankin'[n]out all the shizumori?"
   },
   {
    "id": "000159",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "00018b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "よお、[c:ff32030002000000][c:ff340300][w]ん？　そっちは……[n]月詠の……[p:20]御神　晃だな？",
-   "en": ""
+   "en": "Hello there, [c:ff32030002000000][c:ff340300].[w]Hm? And that would be...[n]Tsukuyomi's...[p:20] Kou Mikami, wouldn't it?"
   },
   {
    "id": "0001d7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "こんちわー[n]総代はんやないですか",
-   "en": ""
+   "en": "Howdy![n]Well, if it ain't President-han!"
   },
   {
    "id": "000200",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "久しぶりだな",
-   "en": ""
+   "en": "It's been a while."
   },
   {
    "id": "000218",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "諸事がたてこんでいてな、[n]出迎えに行けずに、すまなかった",
-   "en": ""
+   "en": "I've been swamped with one thing and another.[n]Sorry I couldn't come out to meet you."
   },
   {
    "id": "00026a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ええて、ええて[n]そないなこと気にせんといてーな",
-   "en": ""
+   "en": "S'all right, s'all right![n]Don't ya give it another thought!"
   },
   {
    "id": "0002a4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイも堅苦しいの苦手やし",
-   "en": ""
+   "en": "I ain't much for the stiff formal stuff, anyhow."
   },
   {
    "id": "0002d6",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふふっ、そうか[w]お前には、今後の執行部活動に[n]参加してもらうから、心しておいてくれ",
-   "en": ""
+   "en": "Heh, is that so?[w]You'll be taking part in the Committee's activities[n]from here on, so be ready for it."
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そら当然の人事やな！[w]ワイも月詠代表さかいな[n]その実力、みなさんにご披露しまっせ！",
-   "en": ""
+   "en": "Well, natch! Ya picked the right man![w]I'm Tsukuyomi's representative, after all! I'm gonna[n]show you folks just what I can do!"
   },
   {
    "id": "00039e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ペンタ＝ファングの赤い一番星とは、[n]ワイのことや！！",
-   "en": ""
+   "en": "The Penta Fang's Number One Red Star,[n]that's me!!"
   },
   {
    "id": "0003f3",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はっはっは[n]期待してるぞ",
-   "en": ""
+   "en": "Hahaha![n]I'm expecting great things."
   },
   {
    "id": "000414",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おおよ、ワイが来たからには、[n]大船に乗った気でいておくんなはれ！",
-   "en": ""
+   "en": "You bet! Now that I'm on board, just sit back and[n]relax like you're on a luxury liner!"
   },
   {
    "id": "000460",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ほんだら、他も案内してもらうさかい、[n]今日はこれで失礼しますわ",
-   "en": ""
+   "en": "Well, I still got the rest of the tour comin', so that's[n]all from me for today."
   },
   {
    "id": "0004b8",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うむ、[c:ff32030002000000][c:ff340300]、[n]あとは頼んだぞ",
-   "en": ""
+   "en": "Mm. [c:ff32030002000000][c:ff340300], I leave the rest to you."
   },
   {
-   "id": "000586",
+   "id": "00057a",
    "kind": "dlg",
    "speaker": "御神",
-   "jp": "、そこはさっき[n]案内してもらったで",
-   "en": ""
+   "jp": "[c:ff3203000a000000][c:ff340300]、そこはさっき[n]案内してもらったで",
+   "en": "[c:ff3203000a000000][c:ff340300], ya already showed me around[n]there."
   },
   {
    "id": "0006d9",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
-   "id": "00070c",
+   "id": "000700",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "、おーっす！[n]いや～、とうとうこの日が来たね！！",
-   "en": ""
+   "jp": "[c:ff32030003000000][c:ff340300]、おーっす！[n]いや～、とうとうこの日が来たね！！",
+   "en": "Mornin', [c:ff32030003000000][c:ff340300]![n]Maaan, the big day's finally here!!"
   },
   {
    "id": "000748",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "確か、部室でチーム分けの[n]発表だったよね？　急ごう！",
-   "en": ""
+   "en": "They're announcing the teams in the clubroom,[n]right? C'mon, hurry!"
   },
   {
    "id": "0007ea",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
-   "id": "00082a",
+   "id": "000826",
    "kind": "dlg",
    "speaker": "山吹",
-   "jp": "くん、一之瀬さん、おはよう[n]あとは、御神くんだけかな？",
-   "en": ""
+   "jp": "[c:ff340000]くん、一之瀬さん、おはよう[n]あとは、御神くんだけかな？",
+   "en": "[c:ff340000]-kun, Ichinose-san, good morning![n]So now we're just missing Mikami-kun?"
   },
   {
    "id": "00087a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あれ？　あいつ、まだ来てないの？",
-   "en": ""
+   "en": "Huh? He's not here yet?"
   },
   {
    "id": "0008b4",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "先生、そろそろ演武場に[n]移動する時間ですわ[w][c:ff69050103]その前に、菊宮堂にも[n]寄りたいですし……",
-   "en": ""
+   "en": "Sensei, it is nearly time for us to proceed to the[n]arena.[w][c:ff69050103]And I should like to call at Kikumiya-dou before[n]that..."
   },
   {
    "id": "00092e",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あんな男を待っていたら、[n]それこそ我が執行部全員、[w]失格になってしまいますわ！",
-   "en": ""
+   "en": "If we wait for that man, every last one of us on the[n]Executive Committee[w]will end up disqualified!"
   },
   {
    "id": "000995",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "おいおい、美沙紀[n]そんなにカリカリしなさんな……",
-   "en": ""
+   "en": "Now, now, Misaki.[n]Don't get so worked up..."
   },
   {
    "id": "0009ce",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "御前は、いつもそうやって……[n]甘過ぎですわ！！",
-   "en": ""
+   "en": "You are always like this, Your Excellency...[n]You are far too lenient!!"
   },
   {
    "id": "000a16",
@@ -193,35 +193,35 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "う～ん……[p:20]じゃあ、",
-   "en": ""
+   "en": "Hmmm...[p:20] Well then--"
   },
   {
    "id": "000a39",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "先に話を進めちゃいましょうか[w]では、予選チームを発表しまーす[w]第一班！　九条くんと紫上さん！[n]第二班！　宝蔵院くんと一之瀬さん！[c:ff78ffff780080][w]第三班！　那須乃さん、[c:ff340000]くん、[n]御神くん！　以上でーす！",
-   "en": ""
+   "en": "let's just go right ahead, shall we?[w]Now announcing the teams for the preliminaries![w]Team One! Kujou-kun and Shinokami-san![n]Team Two! Houzouin-kun and Ichinose-san![c:ff78ffff780080][w]Team Three! Nasuno-san, [c:ff340000]-kun, and[n]Mikami-kun! That's aaall!"
   },
   {
    "id": "000b1a",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "なっ、なんですの！？　その組分けは！[n]納得いきませんわ！！[w][c:ff69050103]私も、第一班として[n]参戦させていただきますわ！！",
-   "en": ""
+   "en": "Wh-what is the meaning of these teams!?[n]I will not stand for it!![w][c:ff69050103]I shall be competing as a member of Team One!!"
   },
   {
    "id": "000b93",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "ダーメ！[n]これはもう、決定事項だもん！",
-   "en": ""
+   "en": "No can dooo![n]It's already been decided!"
   },
   {
    "id": "000bd3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "先生、御神くんは[n]転入したてですし[w][c:ff32030001000000][c:ff340300]と那須乃の連係も……[w]彼に妙な[n]プレッシャーを与えてしまうのでは…",
-   "en": ""
+   "en": "Sensei, Mikami-kun has only just transferred here,[w]and the teamwork between [c:ff32030001000000][c:ff340300] and[n]Nasuno...[w]Will it not put undue pressure on him...?"
   },
   {
    "id": "000c5d",
@@ -229,21 +229,21 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "いいえ、紫上参事、いけません[w][c:ff69180103]「天魔に会うては、天魔を斬り……[n]仏に会うては、仏を斬り[w]ヨソ者に会うては、そいつを斬る」",
-   "en": ""
+   "en": "No, Councilor Shinokami, that won't do.[w][c:ff69180103]\"Meet a tenma, slay the tenma...[n]Meet the Buddha, slay the Buddha.[w]Meet an outsider, slay HIM!\""
   },
   {
    "id": "000cee",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "これぞ執行部の戦いよん！[w]負ければ即、死！[n]ウチの面目、丸つぶれなの！",
-   "en": ""
+   "en": "That's how the Committee fights, kiddos![w]Lose, and you're dead on the spot![n]We'd never live it down!"
   },
   {
    "id": "000d3c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いよっ、熱いね！",
-   "en": ""
+   "en": "Whoo, you tell 'em!"
   },
   {
    "id": "000d55",
@@ -257,62 +257,62 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おはようさんー！",
-   "en": ""
+   "en": "Mornin', folks!"
   },
   {
    "id": "000dc4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや～、まいったでー[n]ワイ、低血圧で朝弱いねん！！",
-   "en": ""
+   "en": "Whooo, what a day! I got low blood pressure, so I'm[n]no good in the mornin'!!"
   },
   {
    "id": "000dff",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "くぬぬ……！",
-   "en": ""
+   "en": "Grrrgh...!"
   },
   {
    "id": "000e1f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ん？　なんやなんや？[n]調子でも悪いんか？",
-   "en": ""
+   "en": "Hm? What's up, what's up?[n]Ya feelin' under the weather?"
   },
   {
    "id": "000e61",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "さぁ、みんな揃ったところで一時解散！[n]１時間後に朱雀大門に集合！！",
-   "en": ""
+   "en": "Okaaay, now that everybody's here, you're[n]dismissed! Meet at the Suzaku Gate in one hour!!"
   },
   {
    "id": "000f68",
    "kind": "place",
    "jp": "執行部室　前",
-   "en": ""
+   "en": "Committee Room Door"
   },
   {
    "id": "000f9e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや～、校内は、[n]だいたい把握できたわ！[w]執行部の方々にも挨拶できたし[n]ホンマ、[c:ff3203000a000000][c:ff340300]のおかげや！",
-   "en": ""
+   "en": "Well, I pretty much got the whole school figured[n]out now![w]Even got to say howdy to the Committee folks. All[n]thanks to you, [c:ff3203000a000000][c:ff340300]!"
   },
   {
    "id": "001027",
    "kind": "dlg",
    "speaker": "？(伽月)",
    "jp": "あっ！　見つけた！！",
-   "en": ""
+   "en": "Ah! Found him!!"
   },
   {
    "id": "001044",
    "kind": "dlg",
    "speaker": "？",
    "jp": "ま、待ってください",
-   "en": ""
+   "en": "P-please wait!"
   },
   {
    "id": "00106a",
@@ -320,14 +320,14 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "001084",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "（おおっ！　頭ん中、電気走ったで！）",
-   "en": ""
+   "en": "(Hoo boy! I just got zapped right in the brain!)"
   },
   {
    "id": "0010c2",
@@ -335,238 +335,238 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "アンタが月詠の……",
-   "en": ""
+   "en": "So you're the Tsukuyomi..."
   },
   {
    "id": "0010e5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "って、あれ？　[c:ff32030003000000][c:ff340300]！？",
-   "en": ""
+   "en": "Wait, huh? [c:ff32030003000000][c:ff340300]!?"
   },
   {
    "id": "001117",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ご一緒だったんですね",
-   "en": ""
+   "en": "So you were together."
   },
   {
    "id": "001134",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "い、[p:20]いやー、親切な[c:ff3203000a000000][c:ff340300]に[n]校内を案内してもろてましてん",
-   "en": ""
+   "en": "W-[p:20]well, ya see, [c:ff3203000a000000][c:ff340300] here was nice[n]enough to be showin' me around the school."
   },
   {
    "id": "00117f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうだったんですか",
-   "en": ""
+   "en": "Oh, is that so?"
   },
   {
    "id": "00119a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なるほど……[c:ff32030003000000][c:ff340300]と[n]チョロチョロしてたのか……",
-   "en": ""
+   "en": "I get it... So you were scurrying around with[n][c:ff32030003000000][c:ff340300]..."
   },
   {
    "id": "0011dc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "どおりでなかなか[n]見つからないわけだよ",
-   "en": ""
+   "en": "No wonder we had such a hard time finding you."
   },
   {
    "id": "001222",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "紫上　結奈はんと、[n]一之瀬　伽月はんですな[w]あんさんらとお会いするのは、[n]これで二度目やね",
-   "en": ""
+   "en": "You'd be Yuina Shinokami-han and Kazuki[n]Ichinose-han, right?[w]This makes twice I've had the pleasure."
   },
   {
    "id": "001287",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイは、御神　晃いいます[w]上野での一件は水に流してもろて[n]仲良くやりましょう……ハイ！",
-   "en": ""
+   "en": "Kou Mikami's the name.[w]Let's call that whole Ueno thing water under the[n]bridge, and all be pals... Okey-dokey!"
   },
   {
    "id": "0012e5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いえ、こちらこそ……",
-   "en": ""
+   "en": "Oh, the pleasure is ours..."
   },
   {
    "id": "001302",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おニィーさん、調子いいんじゃないの！[w]キミには、月詠について[n]いろいろと聞きたいことがあんだよね",
-   "en": ""
+   "en": "Well, aren't you a smooth talker, mister![w]There's all kinds of stuff I wanna ask you about[n]Tsukuyomi, y'know."
   },
   {
    "id": "001375",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そんな恐い顔せんといてーや[w]ワイ、イジメられるのと納豆は[n]ごっつ苦手やねん",
-   "en": ""
+   "en": "Aw, don't gimme that scary face![w]There's two things I just can't stomach: gettin'[n]picked on, and natto."
   },
   {
    "id": "0013c7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんとかファングじゃあるまいし[n]そんな卑怯なことするか！",
-   "en": ""
+   "en": "Look, we're not the \"Something Fang\"![n]We don't pull dirty stuff like that!"
   },
   {
    "id": "00141a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、ワイの話せる範囲で追々……[n]ってことでカンニンしてーな",
-   "en": ""
+   "en": "Well, I'll tell ya what I can, bit by bit...[n]So cut me some slack here, huh?"
   },
   {
    "id": "001482",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "御神くん、あなたの入学を[n]執行部参事として歓迎します",
-   "en": ""
+   "en": "Mikami-kun, as Councilor of the Executive[n]Committee, I welcome you to our school."
   },
   {
    "id": "0014c6",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]個人的に歓迎されたい……",
-   "en": ""
+   "en": "...[p:20]Wouldn't mind a more personal kinda welcome..."
   },
   {
    "id": "0014ef",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい？",
-   "en": ""
+   "en": "Pardon?"
   },
   {
    "id": "001510",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いっ、いや……なんでもありまへん",
-   "en": ""
+   "en": "Uh, no... Never mind me!"
   },
   {
    "id": "00154b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "転入していらして[n]いきなりなんですが……[w]数日後に[n]昇段演武という行事が開かれます",
-   "en": ""
+   "en": "I am sorry to spring this on you when you have only[n]just transferred here...[w]but in a few days we shall be holding an event[n]called the promotion bouts."
   },
   {
    "id": "0015b6",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そういや、[n]道中、チラホラ耳にしたワードやね[w]なんでっか？[n]その昇段ナンタラってのは……",
-   "en": ""
+   "en": "Come to think of it, I kept hearin' that word here[n]and there on the way over.[w]So what's the deal?[n]What's this promotion whatsit all about?"
   },
   {
    "id": "001627",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "生徒たちが日頃の鍛錬を試される[n]武術大会です[w]天照館高校に在籍する生徒は、[n]全員参加しなければなりません[w]部に在籍している生徒は、[n]部を通じての参加となります",
-   "en": ""
+   "en": "It is a martial arts tournament where the students'[n]daily training is put to the test.[w]Every student enrolled at Tenshoukan High School[n]must take part.[w]Students who belong to a club enter as members of[n]that club."
   },
   {
    "id": "0016dd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そっか、今年は部から参加か！",
-   "en": ""
+   "en": "Oh yeah, this year we get to enter as a club!"
   },
   {
    "id": "001705",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しかしアンタも[n]演武の直前に来るなんて…",
-   "en": ""
+   "en": "Man, talk about timing! Showing up right before[n]the bouts..."
   },
   {
    "id": "001739",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "運がいいね～、楽しめるよ！",
-   "en": ""
+   "en": "You're one lucky guy! You're gonna have a blast!"
   },
   {
    "id": "00175f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "去年は、一般の部で[n]参加したんだけど……[w][c:ff69030103]予選ってチーム戦だからさ…[w]周りの連中に[n]足引っ張られてボロボロ…",
-   "en": ""
+   "en": "Last year I entered in the open division...[w][c:ff69030103]but the preliminaries are team matches, see...[w]and everybody around me dragged me down till I[n]was toast..."
   },
   {
    "id": "0017df",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "今年は、部の連中で組めるから[n]かなり期待できるね！",
-   "en": ""
+   "en": "This year I get to team up with you guys from the[n]club, so I've got real high hopes!"
   },
   {
    "id": "00181d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "絶対、決勝個人戦まで行くぞー！！",
-   "en": ""
+   "en": "I'm totally making it to the individual finals!!"
   },
   {
    "id": "001849",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "【一之瀬・】、[n]あんたとチーム組んでやろうか？",
-   "en": ""
+   "en": "Hey, want me to team up with you?"
   },
   {
    "id": "001891",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "部内の予選チーム編成は、執行部顧問の[n]山吹先生が決定します",
-   "en": ""
+   "en": "The teams for our club's preliminaries are decided[n]by the Committee's adviser, Yamabuki-sensei."
   },
   {
    "id": "0018e5",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんや、転入早々、[n]面白そうな気配やな！",
-   "en": ""
+   "en": "Well, well, I only just transferred in, and it already[n]smells like fun!"
   },
   {
    "id": "001919",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "よっしゃ、月詠の赤い荒鷲と言われた[n]ワイの実力、見せたるで！",
-   "en": ""
+   "en": "All righty! They don't call me the Red Eagle of[n]Tsukuyomi for nothin'! I'll show ya what I got!"
   },
   {
    "id": "00196f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっ、いいノリしてるね～！",
-   "en": ""
+   "en": "Ooh, I like your style!"
   },
   {
    "id": "001995",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁ、とにかく、クラスメイトとして[n]これからヨロシク！！",
-   "en": ""
+   "en": "Well, anyway, glad to have you as a classmate!!"
   },
   {
    "id": "0019e7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "こちらこそ、よろしゅう！！",
-   "en": ""
+   "en": "Right back at ya!!"
   }
  ]
 }

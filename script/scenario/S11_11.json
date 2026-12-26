@@ -6,7 +6,7 @@
    "id": "00010d",
    "kind": "place",
    "jp": "書院",
-   "en": ""
+   "en": "Library"
   },
   {
    "id": "000134",
@@ -39,7 +39,7 @@
    "id": "00020d",
    "kind": "choice",
    "jp": "断る",
-   "en": ""
+   "en": "Refuse"
   },
   {
    "id": "000282",
@@ -363,7 +363,7 @@
    "id": "001c07",
    "kind": "place",
    "jp": "東京・某所",
-   "en": ""
+   "en": "Somewhere in Tokyo"
   },
   {
    "id": "001c34",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "急ぎましょう！",
-   "en": ""
+   "en": "Let us hurry!"
   },
   {
    "id": "0026fc",
@@ -738,13 +738,13 @@
    "id": "00334d",
    "kind": "place",
    "jp": "不動庵",
-   "en": ""
+   "en": "Fudou Hermitage"
   },
   {
    "id": "0033b9",
    "kind": "place",
    "jp": "不動庵　内",
-   "en": ""
+   "en": "Inside the Hermitage"
   },
   {
    "id": "0033eb",

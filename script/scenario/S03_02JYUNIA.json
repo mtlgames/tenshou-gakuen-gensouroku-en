@@ -6,55 +6,54 @@
    "id": "000067",
    "kind": "place",
    "jp": "中等部",
-   "en": ""
+   "en": "Junior High"
   },
   {
    "id": "00008d",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "アルぅ～？[p:20]　アルぅ～？[p:20][n]どこぉ～？",
-   "en": ""
+   "en": "Aaaal?[p:20] Aaaal?[p:20][n]Where are youuu?"
   },
   {
-   "id": "0000e4",
+   "id": "0000d6",
    "kind": "dlg",
    "speaker": "琴音",
-   "joined": "before",
-   "jp": "ねえねえ、アルみなかった？",
-   "en": ""
+   "jp": "[c:ff32030006000000][c:ff340300][n]ねえねえ、アルみなかった？",
+   "en": "[c:ff32030006000000][c:ff340300]! Hey, hey, did you see Al?"
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "さっきね、おっきいのに[n]おどかされてからね、[w]それからね、どこにもいないの[n]おなか、ぺこぺこだとおもうの",
-   "en": ""
+   "en": "See, a great big guy scared him before,[w]and then, and then, he's not anywhere! Koto thinks[n]his tummy's all empty..."
   },
   {
-   "id": "000189",
+   "id": "00017d",
    "kind": "dlg",
    "speaker": "琴音",
-   "jp": "、アルみつけたら[n]琴におしえてね？　ぜったいね！",
-   "en": ""
+   "jp": "[c:ff32030006000000][c:ff340300]、アルみつけたら[n]琴におしえてね？　ぜったいね！",
+   "en": "[c:ff32030006000000][c:ff340300], if you find Al, you'll tell Koto,[n]right? Super promise!"
   },
   {
    "id": "0001c0",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "アルぅ～？[p:20]　アルぅ～？[p:20]　琴だよぉ～？[p:20][n]もうこわくないよぉ～？　[p:20]どこぉ～？",
-   "en": ""
+   "en": "Aaaal?[p:20] Aaaal?[p:20] It's Kotooo![p:20][n]It's not scary anymooore![p:20] Where are youuu?"
   },
   {
    "id": "000285",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "0003a0",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "0003cb",
@@ -62,95 +61,95 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "おう、[c:ff32030007000000][c:ff340300]！[n]今日は道場で待っちょるぞ[w][c:ff69070103]ワシは修行の準備があるので先に行くが",
-   "en": ""
+   "en": "Ho there, [c:ff32030007000000][c:ff340300]! Today I'll be waiting[n]for ye at the dojo![w][c:ff69070103]I've some preparing to do for the training,[w]so I'll be off ahead of ye..."
   },
   {
    "id": "000439",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "すぐに来いよ！",
-   "en": ""
+   "en": "Come right along, lad!"
   },
   {
    "id": "000520",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "000547",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "あれ～？[n][c:ff340000]クン、いま帰り？",
-   "en": ""
+   "en": "Oh myyy! [c:ff340000]-kun, are you only heading[n]home now?"
   },
   {
    "id": "000571",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "走らないと門限、間に合わないわよぉ～[n]ダッシュ、ダッシュ～！",
-   "en": ""
+   "en": "If you don't run, you'll never make curfeeew! Dash,[n]dash, daaash!"
   },
   {
    "id": "000656",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "000672",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おーい、[c:ff32030003000000][c:ff340300]！",
-   "en": ""
+   "en": "Heeey, [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "00069b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタ、武道館に行かなかったろ[n]先輩、鬼の形相で捜してるぞ",
-   "en": ""
+   "en": "You never went to the Martial Arts Hall, did ya?[w]Senpai's hunting for you, and he looks like an[n]angry ogre."
   },
   {
    "id": "0006e5",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　[c:ff32030007000000][c:ff340300]！[n]何をしておる！！",
-   "en": ""
+   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're[n]doing!?"
   },
   {
    "id": "00071f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "稽古をつけてやろうと言っておるに[n]なぜ来んのだ！！[w]今からでよい！[n]武道館まで、ちくと来んかい！！",
-   "en": ""
+   "en": "I offer to train ye, and ye don't even turn up!?[w]It's not too late! Get yourself over to the Martial[n]Arts Hall this instant!!"
   },
   {
    "id": "00079a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははははは！[n][c:ff32030003000000][c:ff340300]～、がんばれよぉ～！",
-   "en": ""
+   "en": "Ahahahaha! Give it your aaall, [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "00082f",
    "kind": "place",
    "jp": "武道館",
-   "en": ""
+   "en": "Martial Arts Hall"
   },
   {
    "id": "000862",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "……[p:20][c:ff6a070200]ったく、これからを担う勇士が……[p:20][n][c:ff69070200]いいか、早速、始めるぞ！[w]今日は裏山まで持久走！[n]続いて、山中の大岩を使って体力作り！[w]逃げようなどと思うなよ[n]行くぞ！",
-   "en": ""
+   "en": "...[p:20][c:ff6a070200]Good grief, and this is one of the warriors our[n]future rests on...[p:20] [c:ff69070200]Now listen, we start right away![w]Today's a long-distance run to the hill out back![w]After that, ye'll build your strength pushing the[n]great boulder up there![w]And don't even think of running away! Let's go!"
   },
   {
    "id": "0009d7",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "どうじゃ！　少しは堪えたか？[w]明日は道場の方で待っておる！[n]忘れずに来るように！　いいな！！",
-   "en": ""
+   "en": "Well, lad!? Did ye feel that one a wee bit?[w]Tomorrow I'll be waiting for ye at the dojo! Don't ye[n]forget to come! Is that clear!?"
   }
  ]
 }

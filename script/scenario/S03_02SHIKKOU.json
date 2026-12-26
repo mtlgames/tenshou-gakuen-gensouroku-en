@@ -6,54 +6,54 @@
    "id": "000072",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "0000ac",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "よう、[c:ff32030002000000][c:ff340300][n]どうした？",
-   "en": ""
+   "en": "Hey there, [c:ff32030002000000][c:ff340300]. What brings you[n]here?"
   },
   {
    "id": "0000cc",
    "kind": "choice",
    "jp": "月詠学院について聞く",
-   "en": ""
+   "en": "Ask about Tsukuyomi Academy"
   },
   {
    "id": "0000e6",
    "kind": "choice",
    "jp": "執行部室を出る",
-   "en": ""
+   "en": "Leave the Committee Room"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうか……[n]もうお前の耳に届いたか……",
-   "en": ""
+   "en": "I see... So you've heard already, have you..."
   },
   {
    "id": "000137",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "しかし、その手の噂が[n]伝わるのは、実に早いものだな",
-   "en": ""
+   "en": "Then again, that sort of rumor always does travel[n]fast."
   },
   {
    "id": "000175",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "月詠学院との交歓学生の話が[n]進んでいるのは本当のことだ[w][c:ff69020103]今も上と掛け合っているんだが……[w]なにせ、風間師範の提案事項だ[n]どこまで俺の力が通用するかわからん[w][c:ff69020203]しかし、まだ時間はある[n]執行部の誰も月詠に行かせる気はない",
-   "en": ""
+   "en": "It's true that talks about exchange students with[n]Tsukuyomi Academy are moving ahead.[w][c:ff69020103]I'm taking it up with the people at the top even[n]now...[w]But this is Master Kazama's own proposal, after all.[n]I can't tell how far my influence will carry.[w][c:ff69020203]Still, there's time yet. I have no intention of letting[n]anyone from the Committee go to Tsukuyomi."
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう心配するな",
-   "en": ""
+   "en": "Don't you worry about it."
   },
   {
    "id": "00027e",
@@ -61,33 +61,33 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "なんだ、つれない奴だな",
-   "en": ""
+   "en": "What, leaving already? That's cold."
   },
   {
    "id": "0002a5",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ん？　俺か？",
-   "en": ""
+   "en": "Hm? Me?"
   },
   {
    "id": "0002bd",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "もう少ししたら兄弟子に会いに行く[n]それまでは書類の整理さ",
-   "en": ""
+   "en": "I'm off to see my senior from the dojo in a little[n]while. Until then, it's sorting papers for me."
   },
   {
    "id": "00036e",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "000489",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "0004b4",
@@ -95,95 +95,95 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "おう、[c:ff32030007000000][c:ff340300]！[n]今日は道場で待っちょるぞ[w][c:ff69070103]ワシは修行の準備があるので先に行くが",
-   "en": ""
+   "en": "Ho there, [c:ff32030007000000][c:ff340300]! Today I'll be waiting[n]for ye at the dojo![w][c:ff69070103]I've some preparing to do for the training,[w]so I'll be off ahead of ye..."
   },
   {
    "id": "000522",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "すぐに来いよ！",
-   "en": ""
+   "en": "Come right along, lad!"
   },
   {
    "id": "000609",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "000630",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "あれ～？[n][c:ff340000]クン、いま帰り？",
-   "en": ""
+   "en": "Oh myyy! [c:ff340000]-kun, are you only heading[n]home now?"
   },
   {
    "id": "00065a",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "走らないと門限、間に合わないわよぉ～[n]ダッシュ、ダッシュ～！",
-   "en": ""
+   "en": "If you don't run, you'll never make curfeeew! Dash,[n]dash, daaash!"
   },
   {
    "id": "00073f",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "00075b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おーい、[c:ff32030003000000][c:ff340300]！",
-   "en": ""
+   "en": "Heeey, [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "000784",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタ、武道館に行かなかったろ[n]先輩、鬼の形相で捜してるぞ",
-   "en": ""
+   "en": "You never went to the Martial Arts Hall, did ya?[w]Senpai's hunting for you, and he looks like an[n]angry ogre."
   },
   {
    "id": "0007ce",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　[c:ff32030007000000][c:ff340300]！[n]何をしておる！！",
-   "en": ""
+   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're[n]doing!?"
   },
   {
    "id": "000808",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "稽古をつけてやろうと言っておるに[n]なぜ来んのだ！！[w]今からでよい！[n]武道館まで、ちくと来んかい！！",
-   "en": ""
+   "en": "I offer to train ye, and ye don't even turn up!?[w]It's not too late! Get yourself over to the Martial[n]Arts Hall this instant!!"
   },
   {
    "id": "000883",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははははは！[n][c:ff32030003000000][c:ff340300]～、がんばれよぉ～！",
-   "en": ""
+   "en": "Ahahahaha! Give it your aaall, [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "000918",
    "kind": "place",
    "jp": "武道館",
-   "en": ""
+   "en": "Martial Arts Hall"
   },
   {
    "id": "00094b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "……[p:20][c:ff6a070200]ったく、これからを担う勇士が……[p:20][n][c:ff69070200]いいか、早速、始めるぞ！[w]今日は裏山まで持久走！[n]続いて、山中の大岩を使って体力作り！[w]逃げようなどと思うなよ[n]行くぞ！",
-   "en": ""
+   "en": "...[p:20][c:ff6a070200]Good grief, and this is one of the warriors our[n]future rests on...[p:20] [c:ff69070200]Now listen, we start right away![w]Today's a long-distance run to the hill out back![w]After that, ye'll build your strength pushing the[n]great boulder up there![w]And don't even think of running away! Let's go!"
   },
   {
    "id": "000ac0",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "どうじゃ！　少しは堪えたか？[w]明日は道場の方で待っておる！[n]忘れずに来るように！　いいな！！",
-   "en": ""
+   "en": "Well, lad!? Did ye feel that one a wee bit?[w]Tomorrow I'll be waiting for ye at the dojo! Don't ye[n]forget to come! Is that clear!?"
   }
  ]
 }

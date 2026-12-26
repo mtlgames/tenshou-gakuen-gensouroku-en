@@ -6,35 +6,35 @@
    "id": "00007e",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "0000a7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うわあ、もうすっかり夜だあ……",
-   "en": ""
+   "en": "Whoa, it's already pitch-dark out..."
   },
   {
    "id": "0000df",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "遅くまでつき合わせてしまって……[n]ごめんなさい……[c:ff32030001000000][c:ff340300]も……",
-   "en": ""
+   "en": "I am sorry to have kept you so late...[n]You too, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいよいいよ！[n]でもさ、結奈、さっきの話じゃないけど[w]ホント、ひとりで抱えてないでさ、[n]早いとこ言った方がいいよ",
-   "en": ""
+   "en": "No problem, no problem![n]But hey, Yuina, about what we said before...[w]Seriously, don't carry it all by yourself. You oughta[n]tell them, and soon."
   },
   {
    "id": "0001b8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あのじいちゃん、アレでも一応、[n]「郷司」やってんだしさ",
-   "en": ""
+   "en": "That old guy's technically our \"Village Chief,\"[n]believe it or not."
   },
   {
    "id": "000208",
@@ -42,28 +42,28 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "ふふっ、もう伽月さんたら……",
-   "en": ""
+   "en": "Hehe, oh, Kazuki-san, really..."
   },
   {
    "id": "000231",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "000327",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だめっ！！[n]！　あっ…………",
-   "en": ""
+   "en": "No!![n]! Ah......"
   },
   {
    "id": "000486",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何！？　今の……[w]あっ！？　す、朱雀大門が燃えて……[n]邪気で覆われてる！？[w][c:ff69030103]このザラついた気……ヒトの験力？[p:20][n][c:ff69030203]まさか……ウワサの来訪者なの！？[w][c:ff32030003000000][c:ff340300]、くい止めるよ[n]手分けして侵入者を捜そう！[w]早く！　あんたは向こうへ、急いで！！",
-   "en": ""
+   "en": "What!? What was that...?[w]Ah!? S-Suzaku Gate's on fire...[n]and there's malice covering the whole thing!?[w][c:ff69030103]This prickly presence...[w]Is it human gen power?[p:20] [c:ff69030203]Don't tell me... it's that[n]visitor everybody's talking about!?[w][c:ff32030003000000][c:ff340300], we gotta stop them![n]Let's split up and find the intruder![w]Quick! You go that way, hurry!!"
   },
   {
    "id": "000601",
@@ -77,49 +77,49 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "どうしたんだよ、結奈！[w]郷が危ないんだ！　動け！[n]験力酔いしてる場合か？",
-   "en": ""
+   "en": "Yuina, what's wrong with you!?[w]The village is in danger! Move! You think this is[n]any time to be reeling from gen power?"
   },
   {
    "id": "000671",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はっ、はい！",
-   "en": ""
+   "en": "Y-yes!"
   },
   {
    "id": "00068f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっと？　[c:ff32030001000000][c:ff340300]は？",
-   "en": ""
+   "en": "Um... Where is [c:ff32030001000000][c:ff340300]?"
   },
   {
    "id": "0006c4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もう！　そんなにボッとしてたの？[n]アイツはもう行っちゃったよ",
-   "en": ""
+   "en": "Jeez! Were you that out of it?[n]He's already gone!"
   },
   {
    "id": "000719",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]まずい……[n][c:ff32030001000000][c:ff340300]ひとりでは……",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Oh, no... [c:ff32030001000000][c:ff340300], all alone..."
   },
   {
    "id": "000755",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "とにかく急ごう[n]頭痛めるのは、その後にして！",
-   "en": ""
+   "en": "Let's just hurry![n]You can worry about it later!"
   },
   {
    "id": "000795",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   }
  ]
 }

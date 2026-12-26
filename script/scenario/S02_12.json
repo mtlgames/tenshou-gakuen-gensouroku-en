@@ -6,28 +6,28 @@
    "id": "0000b7",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "やっと授業が終わりました[n]確か朱雀大門に集合でしたよね[w]山吹先生のお話ですと、[n]今回のお役目は、京都は鞍馬山……",
-   "en": ""
+   "en": "Classes are over at last. We were supposed to meet[n]at the Suzaku Gate, weren't we?[w]According to Yamabuki-sensei, this time our duty[n]takes us to Mt. Kurama in Kyoto..."
   },
   {
-   "id": "000168",
+   "id": "000164",
    "kind": "dlg",
    "speaker": "榊原",
-   "jp": "さん、一之瀬さん、[n]準備を整えて行きましょうか",
-   "en": ""
+   "jp": "[c:ff340000]さん、一之瀬さん、[n]準備を整えて行きましょうか",
+   "en": "[c:ff340000]-san, Ichinose-san,[n]shall we get ready and go?"
   },
   {
    "id": "0001b0",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ゴメン、ばらっち！[n]あたし、ヤボ用があるんだ[w]後から行くから、[n][c:ff32030003000000][c:ff340300]と先に行ってて！",
-   "en": ""
+   "en": "Sorry, Baracchi![n]I got a little something to take care of.[w]I'll catch up with you,[n]so go on ahead with [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "000234",
@@ -35,14 +35,14 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "あれれ……[p:20]行っちゃいましたね",
-   "en": ""
+   "en": "Oh dear...[p:20] There she goes."
   },
   {
    "id": "000265",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "それじゃあ僕らも行きましょうか",
-   "en": ""
+   "en": "Well, shall we be going, too?"
   }
  ]
 }

@@ -7,69 +7,69 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": ""
+   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "俺は……[p:60]ほう……[p:120][n]これが俺に与えた肉体か……",
-   "en": ""
+   "en": "I am...[p:60] Ahh...[p:120][n]So this is the flesh I have been given..."
   },
   {
    "id": "0001f4",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "感じるぞ……[p:65]神なる力を……",
-   "en": ""
+   "en": "I feel it...[p:65] the power of a god..."
   },
   {
    "id": "00022d",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そうですよ[p:70][n]これであんたは使命を果たせるんだ",
-   "en": ""
+   "en": "That's right.[p:70][n]Now you can fulfill your mission."
   },
   {
    "id": "000298",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "小僧……[p:60]何をほざく？[p:60][n]……[p:40]喰らうぞ！！",
-   "en": ""
+   "en": "Whelp...[p:60] What are you babbling about?[p:60][n]...[p:40]I shall devour you!!"
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "やめた方がいいよ[p:70][n]アンタの望みも終わっちゃうよ？",
-   "en": ""
+   "en": "I wouldn't, if I were you.[p:70][n]You'd never get your wish then, you know?"
   },
   {
    "id": "00033a",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……貴様、[p:40]まさか……",
-   "en": ""
+   "en": "...You...[p:40] It cannot be..."
   },
   {
    "id": "00036d",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": ""
+   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "0003ea",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "くくくくっ……",
-   "en": ""
+   "en": "Heheheheh..."
   },
   {
    "id": "0005c3",
    "kind": "dlg",
    "jp": "　　　　　第四話　災厄な男[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 4: A Disaster of a Man[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   }
  ]
 }

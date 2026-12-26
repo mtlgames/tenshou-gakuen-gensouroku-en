@@ -7,77 +7,77 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ああっ、[c:ff3203000b000000][c:ff340300]！[p:5][n]あたしたちと一緒に回ってくれるんだぁ",
-   "en": ""
+   "en": "Oh my gosh, [c:ff3203000b000000][c:ff340300]![p:5][n]You're gonna go around with us? Yaaay!"
   },
   {
    "id": "000101",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "しっかし……[p:60][n]つくづく古臭いね……",
-   "en": ""
+   "en": "Still, baby...[p:60][n]this place is just so old-fashioned..."
   },
   {
    "id": "00013c",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "せめてキレイな巫女さんでも[n]いないのかねぇ……",
-   "en": ""
+   "en": "Couldn't they at least have a pretty shrine maiden[n]or two around...?"
   },
   {
    "id": "000185",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "一年の始まりくらい、[p:10][n]真面目にやれんのか、[p:15]お前は……",
-   "en": ""
+   "en": "You...[p:10] Can you not be serious[n]even[p:15] at the start of the year?"
   },
   {
    "id": "0001dc",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ねぇねぇ、[p:20]あたしの服どう？[p:45][n]これ、[p:15]結構お気に入りなの！[p:30]　似合う？",
-   "en": ""
+   "en": "Hey, hey,[p:20] what do you think of my outfit?[p:45] I, like,[p:15][n]totally love this one![p:30] Does it look good on me?"
   },
   {
    "id": "000249",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ああ、[p:30]いい線いってるぜ！",
-   "en": ""
+   "en": "Yeah,[p:30] looking pretty fine, baby!"
   },
   {
    "id": "00027a",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "しかし、ナンだね……[p:40][n]私服のオレっちらの方が目立つくらい、",
-   "en": ""
+   "en": "Still, how do I put this...[p:40][n]All these folks in kimonos,"
   },
   {
    "id": "0002cd",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "着物姿の連中が多いってのも、[p:50][n]珍しい光景だよねぇ……",
-   "en": ""
+   "en": "so many that it's us in our street clothes who stand[n]out...[p:50] That's a rare scene, you know?"
   },
   {
    "id": "000320",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "みんな、[p:40]そろそろ戻るぞ……",
-   "en": ""
+   "en": "Everyone.[p:40] Time to go back..."
   },
   {
    "id": "000359",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "えー、[p:20]何で？[p:40][n]まだお参りもしてないじゃん！",
-   "en": ""
+   "en": "Whaaat?[p:20] How come?[p:40][n]We haven't even said our prayers yet!"
   },
   {
    "id": "0003a6",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "賛成だ……",
-   "en": ""
+   "en": "Agreed..."
   },
   {
    "id": "0003c3",
@@ -91,35 +91,35 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "オレっちは、[n]そんなに退屈してないぜ",
-   "en": ""
+   "en": "Yours truly isn't all that bored, you know."
   },
   {
    "id": "00045d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "振り袖姿のレディーたちってのも[p:30][n]悪かないからねぇ",
-   "en": ""
+   "en": "Ladies in long-sleeved kimonos...[p:30][n]That's not bad at all, baby."
   },
   {
    "id": "0004ac",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……帰るぞ",
-   "en": ""
+   "en": "...We are leaving."
   },
   {
    "id": "0004d1",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……あんたらに言わせりゃ",
-   "en": ""
+   "en": "...So what you guys are sayin'"
   },
   {
    "id": "0004fc",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "任務以外は、不要ってことかい！？[p:35][n]つまらない連中だよ、ったく！！",
-   "en": ""
+   "en": "is if it ain't a mission, it ain't worth doing!?[p:35][n]You guys are boring as hell!!"
   }
  ]
 }

@@ -7,70 +7,70 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふう……[p:20]片付いた",
-   "en": ""
+   "en": "Whew...[p:20] All cleaned up."
   },
   {
    "id": "0000b2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "では奥へ参りましょうか？[n]ねぇ……お・嬢・様！",
-   "en": ""
+   "en": "Shall we proceed, then?[n]Hmm... Mi-la-dy?"
   },
   {
    "id": "0000fa",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "いいこと、一之瀬伽月[n]あなたは私の後ろを歩きなさいな！",
-   "en": ""
+   "en": "Listen well, Kazuki Ichinose![n]You shall walk behind me!"
   },
   {
    "id": "000139",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へいへい……[p:20]で、討魔になったら[n]突っ込むのは、あたしらだもんね",
-   "en": ""
+   "en": "Yeah, yeah...[p:20] And when the quelling starts, we're[n]the ones who get to charge in, right?"
   },
   {
    "id": "000196",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "この奥に[r:ご]御[r:ほう]封[r:がん]岩があるのだけれど[n]どうやら、利益が滅しているのね[c:ff6a050103][w][c:ff6a050203]祓えば、再び魔を封じることが[n]出来るはずですわ",
-   "en": ""
+   "en": "Deeper in there is a Seal Rock, but it would appear[n]that its blessing has died away.[c:ff6a050103][w][c:ff6a050203]Cleanse it, and it should be able to seal evil once[n]more."
   },
   {
    "id": "000239",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "敵を突破して[n]あなたと私で、岩を祓いますわよ[w]付いてこられますかしら？[w][c:ff32030005000000][c:ff340300]と榊原拓実は、[n]私たちの陽動をお願いしますわ",
-   "en": ""
+   "en": "We shall break through the enemy, and you and I[n]shall cleanse the rock.[w]Can you keep up, I wonder?[w][c:ff32030005000000][c:ff340300] and Takumi Sakakibara, you[n]may create a diversion for us."
   },
   {
    "id": "0002d1",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ぼ……僕ら、[p:20]おとり……ですか？",
-   "en": ""
+   "en": "W-we're...[p:20] the decoys...?"
   },
   {
    "id": "000312",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "男子たるもの女子を守るが務め、[n]当然でしょう！！[w][c:ff69050203][c:ff340000][c:ff340100]、[n]何か異論でもありまして？",
-   "en": ""
+   "en": "It is a gentleman's duty to protect the ladies. That[n]goes without saying!![w][c:ff69050203][c:ff340100] [c:ff340000],[n]have you some objection?"
   },
   {
    "id": "0003de",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050200]なれなれしいですわね",
-   "en": ""
+   "en": "...[p:20][c:ff6a050200]You are being overly familiar."
   },
   {
    "id": "000431",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "なかなか解ってきたわね[n]それで、よろしくてよ",
-   "en": ""
+   "en": "You are beginning to understand.[n]Yes, that will do nicely."
   },
   {
    "id": "00047a",
@@ -78,98 +78,98 @@
    "speaker": "那須乃",
    "joined": "after",
    "jp": "……[p:20][c:ff6a050200]頼りないですわね",
-   "en": ""
+   "en": "...[p:20][c:ff6a050200]You hardly inspire confidence."
   },
   {
    "id": "0004a8",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "討魔は気合いが一番でしてよ！",
-   "en": ""
+   "en": "Fighting spirit is everything in a quelling!"
   },
   {
    "id": "0004fb",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050200]まったく……[n]男子らしく振る舞いなさい！",
-   "en": ""
+   "en": "...[p:20][c:ff6a050200]Honestly...[n]Do conduct yourself like a man!"
   },
   {
    "id": "00054d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "不甲斐ない……[n]肝の小さい証拠ですわ……",
-   "en": ""
+   "en": "How pathetic...[n]The mark of a timid heart..."
   },
   {
    "id": "000592",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……自信をお持ちでないのね[n]度量の小さい……",
-   "en": ""
+   "en": "...You have no confidence, I see.[n]What a small spirit..."
   },
   {
    "id": "0005eb",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それだけのことを言うからには[n]それなりの働きをしてみせなさい",
-   "en": ""
+   "en": "Since you make such bold claims, I expect deeds to[n]match."
   },
   {
    "id": "000664",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050200][c:ff69050103]あなた[n]男子としてのプライドはありませんの？",
-   "en": ""
+   "en": "...[p:20][c:ff6a050200][c:ff69050103]You there,[n]have you no pride as a man?"
   },
   {
    "id": "0006af",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "何を迷うことがありまして？",
-   "en": ""
+   "en": "Whatever is there to hesitate about?"
   },
   {
    "id": "0006da",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "とにかく、任せましたわよ！",
-   "en": ""
+   "en": "In any case, I leave it to you!"
   },
   {
    "id": "0006fd",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "は、はい…",
-   "en": ""
+   "en": "Y-yes..."
   },
   {
-   "id": "000727",
+   "id": "00071b",
    "kind": "dlg",
    "speaker": "那須乃",
-   "jp": "も[n]もちろん、よろしいですわね",
-   "en": ""
+   "jp": "[c:ff32030005000000][c:ff340300]も[n]もちろん、よろしいですわね",
+   "en": "[c:ff32030005000000][c:ff340300], you, too, have no objection, of[n]course."
   },
   {
    "id": "00075b",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それでは、ご同道の皆、[n]いざ、参る！",
-   "en": ""
+   "en": "Now then, my companions,[n]onward to battle!"
   },
   {
    "id": "000915",
    "kind": "dlg",
    "speaker": "謎の男",
    "jp": "して、ミサよ[n]連れも身内だな？",
-   "en": ""
+   "en": "So, Misa,[n]these friends of yers are our own folk, too, eh?"
   },
   {
    "id": "00094d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "はい、俗人ですが、御前が……",
-   "en": ""
+   "en": "Yes. They are commoners, but His Excellency..."
   },
   {
    "id": "000983",
@@ -177,91 +177,91 @@
    "speaker": "謎の男",
    "joined": "after",
    "jp": "わっははは……なるほど、[n]あやつめ、面白いことを始めたのう[w]俗だろうと、血だろうと構わん",
-   "en": ""
+   "en": "Wahahaha... I see. That rascal's gone and started[n]something interesting![w]Common-born or highborn, it's all one to me!"
   },
   {
    "id": "0009eb",
    "kind": "dlg",
    "speaker": "謎の男",
    "jp": "何はともあれ……[p:20]よう来てくれたな[w]ワシが宝蔵院　鼎だ",
-   "en": ""
+   "en": "Be that as it may...[p:20] 'tis good of ye to come.[w]I'm Kanae Houzouin."
   },
   {
    "id": "000a6e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ほうぞういん……[p:20]かなめ……？",
-   "en": ""
+   "en": "Houzouin...[p:20] Kaname...?"
   },
   {
    "id": "000aa1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ああっ！　あの二十歳越えても[n]卒業できないっていう名物オヤジ！？",
-   "en": ""
+   "en": "Ohhh! You're that famous old geezer who's past[n]twenty and still can't graduate!?"
   },
   {
    "id": "000afb",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なっ！？　オヤ……[p:20][c:ff69070103]ぐぐぐ……[n]ズケズケという娘だの……[w][c:ff69070203]それから……[p:20]かなめではない[n]一度で覚えんかい、かなえじゃい！",
-   "en": ""
+   "en": "Wha--!? Old gee--[p:20] [c:ff69070103]Grrrngh...[n]Ye don't mince yer words, do ye, lass...[w][c:ff69070203]And another thing...[p:20] it's not KanaME.[n]Get it right the first time! It's KanaE!"
   },
   {
    "id": "000b9a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "二年伍組、一之瀬　伽月です[n]執行部やってま～す！　",
-   "en": ""
+   "en": "Kazuki Ichinose, Class 2-5.[n]I'm on the Executive Committeeee!"
   },
   {
    "id": "000bd8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あっ、こっちが[c:ff340000]　[c:ff340100]です[n]よろしく、大先輩！！　[p:20]で……",
-   "en": ""
+   "en": "Oh, and this here's [c:ff340100] [c:ff340000]. Nice to[n]meet you, O great and mighty Senpai!![p:20] And..."
   },
   {
    "id": "000c30",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "同じく二年伍組、榊原　拓実です",
-   "en": ""
+   "en": "Takumi Sakakibara, from Class 2-5 as well."
   },
   {
    "id": "000c68",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "んん？　お主も、うちの生徒なのか？",
-   "en": ""
+   "en": "Hmm? Are ye one of our students, too?"
   },
   {
    "id": "000c93",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "先輩が眠りこけてる間に[n]時代は動いたんです",
-   "en": ""
+   "en": "Times have changed while you were snoozing,[n]Senpai."
   },
   {
    "id": "000cd7",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それにしても、ご無事で何よりでしたわ",
-   "en": ""
+   "en": "All the same, it is a great relief to find you[n]unharmed."
   },
   {
    "id": "000d07",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "しかし、師範代ほどのお方が、[n]この体たらく……意外でしたわ",
-   "en": ""
+   "en": "And yet, that an assistant master such as yourself[n]should end up in this sorry state... I am surprised."
   },
   {
    "id": "000d5b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "がっはっはっはっは[n]やっぱりお主が一番キツい……まあ聞け",
-   "en": ""
+   "en": "Gahahahaha! Ye've still got the sharpest tongue of[n]all... Now hear me out."
   },
   {
    "id": "000d9f",
@@ -269,62 +269,62 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "封じたはずの天魔に逆襲を喰らってのう[w]とっさに金剛陣で自ら仮死状態となり[n]毒がまわるのを抑えていたというワケだ[w][c:ff69070103]この鼎……不覚をとったわい",
-   "en": ""
+   "en": "The tenma I thought I'd sealed struck back at me,[n]y'see.[w]Quick as I could,[w]I put meself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
   },
   {
    "id": "000e42",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "いや～、とにかく腹が減ったぞ[w]さぁ、京の街に下りようではないか[n]話は、それからだわい",
-   "en": ""
+   "en": "Ahh, but I'm starving, by thunder![w]Come, let's go down into Kyoto town.[n]The talking can wait till after."
   },
   {
    "id": "000fc0",
    "kind": "place",
    "jp": "紫陽花",
-   "en": ""
+   "en": "Ajisai"
   },
   {
    "id": "000ff0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "さすが、お三人は[n]早くもご活躍で、私も嬉しいです",
-   "en": ""
+   "en": "You three are already doing such fine work.[n]That makes me happy, too."
   },
   {
    "id": "00103a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "先輩方のご指導のおかげです",
-   "en": ""
+   "en": "It's all thanks to our seniors' guidance."
   },
   {
    "id": "00105d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "うふふ、[c:ff32030001000000][c:ff340300]も榊原君も、[n]ご謙遜ですね",
-   "en": ""
+   "en": "Hehe, you are too modest, [c:ff32030001000000][c:ff340300]. And[n]you, Sakakibara-kun."
   },
   {
    "id": "0010a5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんだよー、[p:20]それじゃ[n]あたしだけが、お調子モンみたいじゃん",
-   "en": ""
+   "en": "Hey, c'mon,[p:20] now it sounds like I'm the only one[n]with a big head."
   },
   {
    "id": "0010ef",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それはそうと、宝蔵院先輩は[n]あれから帰ってきたの？",
-   "en": ""
+   "en": "Anyway, did Houzouin-senpai ever come home[n]after that?"
   },
   {
    "id": "00113b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "報告では、道中で修行しながら[n]帰路につくという名目でしたが……[w]お戻りになられたという[n]お話は聞きませんね",
-   "en": ""
+   "en": "According to the report, he was officially training[n]along the way as he made his journey home, but...[w]I have not heard that he has returned."
   },
   {
    "id": "0011be",
@@ -332,160 +332,160 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "三年、３回戦目だもんなぁ……",
-   "en": ""
+   "en": "Well, he IS on round three of third year..."
   },
   {
    "id": "0011eb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "きっと、バツが悪いんだ！",
-   "en": ""
+   "en": "I bet he's too embarrassed!"
   },
   {
    "id": "00120c",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "一之瀬さん、それダイレクトすぎです",
-   "en": ""
+   "en": "Ichinose-san, that's a little too direct."
   },
   {
    "id": "001248",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あまりそのような事を気にされる方では[n]ないと思うのですが……[w]道中、また何か悪い事に巻き込まれて[n]いないか、少し不安ではあるんです…",
-   "en": ""
+   "en": "I do not think he is a person who minds that sort of[n]thing very much...[w]I am a little worried that he may have been caught[n]up in some trouble again on the way..."
   },
   {
    "id": "0012d4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人、強そうだから[n]へーきっしょ！",
-   "en": ""
+   "en": "That guy looks tough.[n]He'll be fiiine!"
   },
   {
    "id": "001306",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だと、いいんですが…",
-   "en": ""
+   "en": "I do hope so..."
   },
   {
    "id": "0013bb",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "0013e4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おう、綾人！[p:20][n]今、戻ったぞ！！",
-   "en": ""
+   "en": "Oho, Ayahito![p:20][n]I'm back!!"
   },
   {
    "id": "001412",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "それにしてもお主……[p:20]ワシの留守中に[n]面白いメンツを揃えたのう！",
-   "en": ""
+   "en": "I must say, lad...[p:20] ye've gathered yerself an[n]interesting bunch while I was away!"
   },
   {
    "id": "00146e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "彼らがいれば、俺もうまくお役目を[n]果たせそうな気がします",
-   "en": ""
+   "en": "With them here, I have a feeling that I can carry[n]out my own duty well, too."
   },
   {
    "id": "0014c0",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まあ、今年度もよろしく頼むぞ",
-   "en": ""
+   "en": "Well, I'm in yer hands again this school year!"
   },
   {
    "id": "0014e8",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まさか、綾人と同級になるとは[n]思わんかったがな……",
-   "en": ""
+   "en": "Never thought I'd end up in the same year as ye,[n]Ayahito..."
   },
   {
    "id": "001526",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おっと、[p:20]総代に向かって[n]綾人はマズいか",
-   "en": ""
+   "en": "Oops,[p:20] I shouldn't be calling the President plain[n]Ayahito, should I?"
   },
   {
    "id": "00156a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "いえ、今までどおりでお願いしますよ",
-   "en": ""
+   "en": "No, please go on as you always have."
   },
   {
    "id": "001598",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それにしても鼎さん、[n]鎮守行脚に出過ぎですよ、まったく",
-   "en": ""
+   "en": "Even so, Kanae-san, you really do go off on those[n]guardian pilgrimages too often."
   },
   {
    "id": "0015e8",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まさか、また壮行の宴に間に合わんとは[n]しくじったわい、わははははは！",
-   "en": ""
+   "en": "To miss the send-off banquet yet again...[n]I bungled that one, wahahahaha!"
   },
   {
    "id": "001638",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "実はな、卒業してしまうと[n][r:う]道[r:ち]場を継がされるでの[w]自然と足の運びが鈍ったのかもしれん[w]行脚と師範代代理っちゅーことで[n]オヤジ殿には、許してもらっとるがの",
-   "en": ""
+   "en": "Truth is, once I graduate, I'll be made to take over[n]the family dojo.[w]Could be that's why I've been dragging me feet[n]without even knowing it.[w]Me old man lets it pass, what with the pilgrimages,[n]and me standing in as assistant master."
   },
   {
    "id": "0016e1",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "今回は帰りが遅かったので[n]皆さん、心配してましたよ",
-   "en": ""
+   "en": "You were so late getting back this time that[n]everyone was worried."
   },
   {
    "id": "001727",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なんの、ウチじゃ食い[r:ぶ]扶[r:ち]持が減って[n]喜んでおるわい",
-   "en": ""
+   "en": "Naught of the sort. Back home they're glad to have[n]one less mouth to feed!"
   },
   {
    "id": "00176f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "それにな、神子の降臨は[n]自分の目で見届けたくての……",
-   "en": ""
+   "en": "Besides, I wanted to see the descent of the Divine[n]Child with me own eyes..."
   },
   {
    "id": "0017ac",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "道場へは、戻られないんですか？",
-   "en": ""
+   "en": "Won't you be going back to the dojo?"
   },
   {
    "id": "0017de",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "わはははは[p:20][n]金剛術まで使って窮地を逃れ、[w]後輩に助けられたとあっては[n]おめおめと家には戻れぬわ",
-   "en": ""
+   "en": "Wahahahaha![p:20] I had to use the Adamant art to get[n]out of a tight spot,[w]and then a bunch of underclassmen had to come to[n]me rescue.[w]How could I show me face at home after that?"
   },
   {
    "id": "00184b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "夜叉より怖いオヤジ殿に殺される",
-   "en": ""
+   "en": "Me old man's scarier than any yaksha. He'd kill me!"
   },
   {
    "id": "001875",
@@ -493,41 +493,41 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "ときに綾人、モノは相談じゃが……",
-   "en": ""
+   "en": "By the by, Ayahito, I've a wee favor to ask..."
   },
   {
    "id": "0018a6",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "屋敷に置いてくれんか？",
-   "en": ""
+   "en": "Would ye put me up at yer manor?"
   },
   {
    "id": "0018d6",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふふふ、わかりました[n]でも、今日だけですよ",
-   "en": ""
+   "en": "Heheh, very well.[n]But only for today, mind you."
   },
   {
    "id": "00190c",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "明日は、きちんと家に戻って、[n]家族を安心させてくださいね[w]では、参りましょうか？",
-   "en": ""
+   "en": "Tomorrow, make sure you go home and set your[n]family's minds at ease.[w]Now then, shall we be off?"
   },
   {
    "id": "00196f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "待て待て、その前に再会を祝して[n]湯豆腐でも、どうだ！[w]京都の湯豆腐は、そりゃあ、もう……",
-   "en": ""
+   "en": "Wait, wait! Before that, how about some hot tofu to[n]toast our reunion![w]Kyoto's hot tofu, now, I tell ye, it's just..."
   },
   {
    "id": "001b95",
    "kind": "dlg",
    "jp": "　　　　第二話　執行部、西へ[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "            Episode 2: The Committee Goes West[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   }
  ]
 }

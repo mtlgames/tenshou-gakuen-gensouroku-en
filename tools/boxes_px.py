@@ -35,17 +35,17 @@ ONE_LINE = DIALOGUE._replace(lines=1)  # another string follows on the second li
 
 # Width of each other box: at least its widest Japanese line.
 WIDTH = {
-    "choice": 468, "place name": 236, "battle condition": 572, "speaker name": 78,
-    "character name": 78, "item name": 182, "skill name": 182,
-    "album title": 468, "extras sound title": 468, "extras character name": 208, "extras text": 520,
+    "choice": 468, "place name": 236, "battle condition": 572, "speaker name": 136,
+    "character name": 146, "item name": 182, "skill name": 182,
+    "album title": 468, "extras sound title": 468, "extras character name": 220, "extras text": 520,
     "ranking name": 260, "hero name": 104, "hero nickname": 130, "save slot": 130, "save chapter": 160, "save place": 208, "save time": 140,
     "save money": 175, "save yes or no": 78,
-    "memory card message": 650, "battle popup": 520, "battle reward": 520, "battle command": 104,
+    "memory card message": 650, "battle popup": 520, "battle reward": 520, "battle command": 108,
     "battle menu": 104, "battle turn": 130, "form of address": 104, "battle result": 182, "battle result label": 86, "bonus effect": 156,
-    "rank": 104, "battle bonus": 156, "confirm": 468, "yes or no": 78, "formation menu": 78, "formation count": 56,
+    "rank": 104, "battle bonus": 156, "confirm": 468, "yes or no": 78, "formation menu": 108, "formation count": 56,
     "name label": 62, "nickname label": 104, "error message": 494, "map place": 300, "map menu": 104, "map heading": 156, "map message": 520,
     "map question": 468,
-    "training rules": 624,"training result": 468,"training ranking": 76, "ranking unit": 34, "shop menu": 52, "shop number": 26,
+    "training rules": 624,"training result": 468,"training ranking": 76, "ranking unit": 34, "shop menu": 108, "shop number": 26,
     "shop count": 52, "extras help": 286, "extras locked": 208,"extras sound menu": 78,
     "config help": 468,
 }

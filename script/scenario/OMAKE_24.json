@@ -7,161 +7,161 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく……",
-   "en": ""
+   "en": "Honestly..."
   },
   {
    "id": "0000c3",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あの連中ときたら[p:15][n]なんと下らない遊戯をしているのやら…",
-   "en": ""
+   "en": "What a perfectly inane game[p:15] that lot is playing..."
   },
   {
    "id": "000112",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "しかも御前まで参加されるなんて[p:10]……[p:50][n]信じられませんわ！！",
-   "en": ""
+   "en": "And to think that even His Excellency would take[n]part...[p:10][p:50] I simply cannot believe it!!"
   },
   {
    "id": "00016d",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "まぁまぁ、[p:50]美沙紀ちゃんも[n]そんなにツンケンしないの！",
-   "en": ""
+   "en": "Now, now,[p:50] Misaki-chan, don't be such a[n]grumpy-pants!"
   },
   {
    "id": "0001b8",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "折角、来たんだから、[p:50][n]ゆっくりバカンス楽しもうよ～！",
-   "en": ""
+   "en": "We came all this way,[p:50] so let's take it niiice and easy[n]and enjoy our vacation!"
   },
   {
    "id": "00020d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "先生に言われなくとも[p:60][n]そのつもりですわ！",
-   "en": ""
+   "en": "I had every intention of doing so[p:60] without being[n]told, Sensei!"
   },
   {
    "id": "000254",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "う～ん[p:20]……[p:70]気持ちいいわねぇ～",
-   "en": ""
+   "en": "Mmmmm...[p:20][p:70] This feels sooo gooood!"
   },
   {
    "id": "00028b",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "こんなにたくさんの[n]日の光を浴びるのって[p:10]久しぶり～！",
-   "en": ""
+   "en": "It's been aaages since Teacher got to soak up[p:10] this[n]much sunshine!"
   },
   {
    "id": "0002e0",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あまり調子に乗りすぎますと[p:95][n]お肌に悪いですわよ",
-   "en": ""
+   "en": "If you get too carried away,[p:95] you shall ruin your[n]skin, you know."
   },
   {
    "id": "000331",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "わかってまーす！",
-   "en": ""
+   "en": "Teacher knooows!"
   },
   {
    "id": "00038a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ちがう、こっちだ、こっち！[p:30][n]ほら琴音！[p:30]　こっちだぞ！！",
-   "en": ""
+   "en": "No, this way, over here![p:30][n]Come on, Kotone![p:30] This way!!"
   },
   {
    "id": "0003f3",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……むむむむむ……！！[p:40][n]みえた～！　[p:30]ずばり、[p:10]ここだ～！",
-   "en": ""
+   "en": "...Mmmmmmm...!![p:40][n]Koto sees it![p:30] It's riiight...[p:10] HERE!"
   },
   {
    "id": "000494",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あいた～っ！！[p:30][n]いてっ……[p:20]あたっ……おわっ！",
-   "en": ""
+   "en": "YEOOOWCH!![p:30][n]Ow...[p:20] Ouch... Whoa!"
   },
   {
    "id": "0004db",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ぐぅぅぅぅ……[p:50]このガキ～……",
-   "en": ""
+   "en": "Grrrrrrr...[p:50] Ya little braaat..."
   },
   {
    "id": "000516",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……はれれ？[p:60][n]スイカが、[p:10]かみかみになった～？",
-   "en": ""
+   "en": "...Huuuh?[p:60][n]The watermelon[p:10] turned into Kami-Kamiii?"
   },
   {
    "id": "000579",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はっはっはっはっは",
-   "en": ""
+   "en": "Hahahahaha!"
   },
   {
    "id": "0005a6",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何さらしとんのじゃ、ワレ！！",
-   "en": ""
+   "en": "What the hell do ya think you're doin'!!"
   },
   {
    "id": "0005d5",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "オノレの叩きくさったのは、[p:40][n]ワイの足じゃっ！！！",
-   "en": ""
+   "en": "That thing ya just whacked[p:40] was my LEG!!!"
   },
   {
    "id": "000624",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはは～！[p:40]　琴、だいしっぱい～！[p:60][n]はずかし～！！",
-   "en": ""
+   "en": "Nyahahaaa![p:40] Koto goofed up biiig![p:60][n]So embarrassiiing!!"
   },
   {
    "id": "00067d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ぜんっ…ぜん、可愛いないわい！！",
-   "en": ""
+   "en": "That... ain't... one bit cute!!"
   },
   {
    "id": "0006b0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おー……いたっ！[p:40][n]くー……いたっ！",
-   "en": ""
+   "en": "Ohhh... Owww![p:40][n]Ngh... Owww!"
   },
   {
    "id": "0006f1",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、[p:30]琴ね、[p:50][n]もっかいやりた～い！",
-   "en": ""
+   "en": "Koto wants...[p:30] Koto wants...[p:50][n]Koto wants to do it agaaain!"
   },
   {
    "id": "000736",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "もっ……もうええわっ！[p:10][n]もうやらんでええがな！！",
-   "en": ""
+   "en": "N-no more, ya hear!?[p:10][n]You're done! No more turns for you!!"
   }
  ]
 }

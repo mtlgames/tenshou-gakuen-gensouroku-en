@@ -6,14 +6,14 @@
    "id": "00005b",
    "kind": "place",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   },
   {
    "id": "000081",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "っしゃ！！　[c:ff79012c00]うりゃ！！[c:ff79012c00][n][c:ff79012d00]はーっ！！",
-   "en": ""
+   "en": "Hah!! [c:ff79012c00]Uryaaa!![c:ff79012c00][n][c:ff79012d00]Haaah!!"
   },
   {
    "id": "0000c3",
@@ -21,7 +21,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "……[p:20][c:ff6a030200]っと、",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Whew, and--"
   },
   {
    "id": "0000e8",
@@ -29,56 +29,56 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "おっす！",
-   "en": ""
+   "en": "Hey there!"
   },
   {
    "id": "0000fc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんだ、[c:ff32030003000000][c:ff340300]も[n]秘密の特訓のクチ？",
-   "en": ""
+   "en": "What, [c:ff32030003000000][c:ff340300], are you here for some[n]secret training, too?"
   },
   {
    "id": "000184",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "今回ばかりは、さすがにアンタでも[n]手の内は見せられないね",
-   "en": ""
+   "en": "This one time, I can't show my hand, not even to[n]you."
   },
   {
    "id": "0001d9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へへっ、残念だけど、今回は[n]アンタといえど、手の内は教えないよん",
-   "en": ""
+   "en": "Heheh, too bad, but this time I'm not telling what[n]I've got up my sleeve, not even to you!"
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ダメダメ！！[w][c:ff69030103]決勝ラウンドじゃ、いつアンタと闘うか[n]解らないんだから……",
-   "en": ""
+   "en": "Nope, no way!![w][c:ff69030103]In the final round, I could end up fighting you any[n]time..."
   },
   {
    "id": "0002ab",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おおっと！！　甘えたって、だめ～[w][c:ff69030103]決勝ラウンドでアンタと闘うかも[n]しれないんだから……",
-   "en": ""
+   "en": "Whoa there!! Sweet-talking me won't wooork![w][c:ff69030103]I might have to fight you in the final round,[n]y'know..."
   },
   {
    "id": "000322",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "人のこと、気ぃ使う前に[n]自分の作戦、考えなきゃね",
-   "en": ""
+   "en": "Before you go worrying about other people, you[n]gotta think up your own game plan!"
   },
   {
    "id": "00036a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おおっと！！[w][c:ff69030103]平和主義者、気取ったって[n]作戦は教えられないねえ……",
-   "en": ""
+   "en": "Whoa there!![w][c:ff69030103]You can play the pacifist all you want, I'm still not[n]telling you my game plan..."
   },
   {
    "id": "0003c8",
@@ -86,14 +86,14 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "おっ、特訓ナシとは言うねぇ！",
-   "en": ""
+   "en": "Ooh, no special training? Big talk!"
   },
   {
    "id": "0003f5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしも負けないよ！！",
-   "en": ""
+   "en": "I'm not gonna lose, either!!"
   },
   {
    "id": "00042e",
@@ -101,63 +101,63 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "おっ、特訓しないとは",
-   "en": ""
+   "en": "Ooh, skipping the special training, huh..."
   },
   {
    "id": "000453",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "こりゃ、油断できないね！！",
-   "en": ""
+   "en": "Now I really can't let my guard down!!"
   },
   {
    "id": "0004b0",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "気合い入ってんじゃん！[n]上等上等！！",
-   "en": ""
+   "en": "Hey, you're all psyched up![n]Bring it on, bring it on!!"
   },
   {
    "id": "000517",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なに～、そこまでアツいのか！[n]上等じゃん！！",
-   "en": ""
+   "en": "Whoa, you're THAT fired up!?[n]Then bring it on!!"
   },
   {
    "id": "00058b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]大丈夫か？",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Are you okay?"
   },
   {
    "id": "0005ea",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]あのね……[n]おじけづいてないよね？",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Hey, um...[n]You're not getting cold feet, are you?"
   },
   {
    "id": "00065c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ほー、そう、あたしをいなそうって[n]言うんだ！　そりゃ結構！！",
-   "en": ""
+   "en": "Oh, sooo, you think you can brush me off like that,[n]huh! Well, fine by me!!"
   },
   {
    "id": "0006db",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっ、その冷たい視線[n]蒼き炎が燃えてるね！！",
-   "en": ""
+   "en": "Ooh, that icy stare...[n]The blue flames are burning, huh!!"
   },
   {
    "id": "00074f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]大丈夫か？",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Are you okay?"
   },
   {
    "id": "0007a3",
@@ -171,21 +171,21 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あのね……[n]秘密特訓は、秘密だから意味あんの！",
-   "en": ""
+   "en": "Listen, you... The whole point of secret training is[n]that it's a secret!"
   },
   {
    "id": "000831",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]マジ、大丈夫か？",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Seriously, are you okay?"
   },
   {
    "id": "00085f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それにしても、バトルロイヤルってのは[n]気になるよね……",
-   "en": ""
+   "en": "That battle royal thing's got me kinda worried,[n]though..."
   },
   {
    "id": "0008a1",
@@ -193,163 +193,163 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ガチンコだったら、結構、[n]自信あるんだけどなー！[w]あー、楽しみだなー！！",
-   "en": ""
+   "en": "If it was just a straight-up fight, I'd like my[n]chances![w]Maaan, I can't wait!!"
   },
   {
    "id": "0008f5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さっ、特訓特訓！！",
-   "en": ""
+   "en": "C'mon, training, training!!"
   },
   {
    "id": "000972",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "000a87",
    "kind": "place",
    "jp": "武道館",
-   "en": ""
+   "en": "Martial Arts Hall"
   },
   {
    "id": "000afb",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "昇段演武も決勝ラウンドに入り、[p:10][n]佳境を迎えています",
-   "en": ""
+   "en": "The promotion bouts have entered the final round[p:10][n]and are now nearing their climax!"
   },
   {
    "id": "000b44",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "結果は歴然……",
-   "en": ""
+   "en": "The results speak for themselves..."
   },
   {
    "id": "000b65",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "我が執行部勢が圧倒的な強さを[n]見せつけていました",
-   "en": ""
+   "en": "Our Executive Committee has been showing off its[n]overwhelming strength."
   },
   {
    "id": "000ba8",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "ここらへんは、[p:40][n]さすがというべきでしょうね",
-   "en": ""
+   "en": "Well,[p:40][n]that's our Committee for you!"
   },
   {
    "id": "000c32",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "決勝戦は、[p:40]各準決ブロックを勝ち残った[n]３人が、争うこととなります",
-   "en": ""
+   "en": "The final[p:40] will pit the winners[n]of the three semifinal groups against one another."
   },
   {
    "id": "000c89",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "順当なら……",
-   "en": ""
+   "en": "If all goes as expected..."
   },
   {
    "id": "000ca8",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "年の功で[p:40]“師範代”宝蔵院　鼎、[p:80][n]“Ｍｒ．パーフェクト”[p:60]九条　綾人……",
-   "en": ""
+   "en": "my picks would be the seasoned[p:40] \"Assistant Master\"[n]Kanae Houzouin,[p:80] \"Mr. Perfect\"[p:60] Ayahito Kujou..."
   },
   {
    "id": "000d0b",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "“無冠の女帝”[p:40]紫上　結奈あたりが[p:20][n]優勝しそうですが、[p:40]果たして……",
-   "en": ""
+   "en": "or perhaps \"the Uncrowned Empress,\"[p:40] Yuina[n]Shinokami.[p:20] But will it really[p:40] turn out that way...?"
   },
   {
    "id": "000e32",
    "kind": "dlg",
    "jp": "　　　　　～準決勝　第１組～[w][c:ff4b0103][c:ff4b0400]那須乃は、配下である若林を巧みに使い[n]九条を牽制しつつ間を保っていたが[w]若林が九条に一蹴されると[n]接近戦に持ち込まれ、あえなくダウン[w]順当に九条が決勝へコマを進めた",
-   "en": ""
+   "en": "                       -- Semifinal, Group 1 --[w]         [c:ff4b0103][c:ff4b0400]Nasuno made skillful use of her follower[n]                               Wakabayashi,[w] holding Kujou in check and keeping her distance.[w] But once Kujou made short work of Wakabayashi,[w]he forced her into close combat and quickly put her[n]                                      down.[w]        As expected, Kujou advanced to the final."
   },
   {
    "id": "000f47",
    "kind": "dlg",
    "jp": "　　　　　～準決勝　第２組～[w][c:ff4b0103][c:ff4b0400]傍観する真田をよそに、[w]奇しくも月詠代表というカタチになった[n]御神と宝蔵院の一騎打ちとなった[w]これは、実力者・宝蔵院の楽勝に[n]思われたが、組み合った途端、[w]真田のひのたまが炸裂！[w]不意をつかれた両名は[n]膝をつけられる格好になった",
-   "en": ""
+   "en": "                       -- Semifinal, Group 2 --[w]      [c:ff4b0103][c:ff4b0400]While Sanada looked on from the sidelines,[w] it came down to single combat between Houzouin[n]                                and Mikami,[w]    who, as chance would have it, now stood for all[n]                                 Tsukuyomi.[w]      An easy win was expected for the formidable[n] Houzouin, but the instant the two came to grips...[w]                    Sanada's Fireball exploded![w]  Caught off guard, both men were brought to their[n]                                      knees."
   },
   {
    "id": "00109a",
    "kind": "dlg",
    "jp": "　　　　　～準決勝　第３組～[w][c:ff4b0103][c:ff4b0400]そして、[c:ff340000]　[c:ff340100]……",
-   "en": ""
+   "en": "                       -- Semifinal, Group 3 --[w]             [c:ff4b0103][c:ff4b0400]And then, [c:ff340100] [c:ff340000]..."
   },
   {
    "id": "001214",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あーあ……[p:20]あっとゆう間に[n]昇段演武、終わってもうたな……[w]肝心なトコ出られんかったワイが[n]言うのもナンやけど……",
-   "en": ""
+   "en": "Aw, man...[p:20] The promotion bouts were over before[n]ya knew it, huh...[w]Not that I got any right to talk, seein' as I missed[n]the big part..."
   },
   {
    "id": "001293",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "結局、[p:20]なんじゃかんじゃあっても[n]フタを開けてみれば……[w]総代はんが[n]総合ポイントで首席やもんな",
-   "en": ""
+   "en": "So,[p:20] after all that fuss and bother, the results come[n]in and whaddya know...[w]President-han takes first place on total points."
   },
   {
    "id": "001300",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ホンマ、スキのないお方やなぁ……",
-   "en": ""
+   "en": "There just ain't one chink in that man's armor..."
   },
   {
    "id": "00133a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しょうがないって！[p:20][n]アレはバケモノなんだからさっ！",
-   "en": ""
+   "en": "Well, whaddya expect![p:20][n]The guy's a monster, after all!"
   },
   {
    "id": "00137c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なっ、[c:ff32030003000000][c:ff340300]！",
-   "en": ""
+   "en": "Right, [c:ff32030003000000][c:ff340300]!?"
   },
   {
    "id": "0013aa",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "完全無欠のエースか[p:20][n]かっこええのー！！",
-   "en": ""
+   "en": "The ace without a flaw, huh?[p:20][n]Man, that's cool!!"
   },
   {
    "id": "0013e0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ありゃ、[p:20]月詠の飛河と互角か[n]それ以上やで！",
-   "en": ""
+   "en": "I tell ya,[p:20] he's a match for our Hikawa over at[n]Tsukuyomi, maybe even better!"
   },
   {
    "id": "001428",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人の本気は[n]誰も見たコトないからね……",
-   "en": ""
+   "en": "Nobody's ever seen that guy get serious, though..."
   },
   {
    "id": "00145e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "一度くらい本気にさせてみたいよ！",
-   "en": ""
+   "en": "I'd love to make him get serious, just once!"
   },
   {
    "id": "00148f",
@@ -357,201 +357,201 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "演武など、[p:20]しょせん“演”だから……",
-   "en": ""
+   "en": "\"Exhibition bouts[p:20] are only an exhibition,[w]after all...\""
   },
   {
    "id": "0014cb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なーんて余裕、カマしてたからなぁ[w][c:ff69030103]ちえーっ、来年の演武こそ……",
-   "en": ""
+   "en": "he goes, all cool and smug about it.[w][c:ff69030103]Tch, just you wait till next year's bouts..."
   },
   {
    "id": "001527",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんだかんだで、[n]あんさんは、ポジティヴやなぁ",
-   "en": ""
+   "en": "Say what ya like, you're one positive gal, ya know[n]that?"
   },
   {
    "id": "001561",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "エライもんやで……[p:20][n]ワイなんか……",
-   "en": ""
+   "en": "That's really somethin'...[p:20][n]Now me, on the other hand..."
   },
   {
    "id": "0015a1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "気にしない、気にしない！[p:20][n]そのうち、調子出るって！",
-   "en": ""
+   "en": "Don't sweat it, don't sweat it![p:20][n]You'll hit your stride before you know it!"
   },
   {
    "id": "0015f1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうやなっ！　がんばるわ！",
-   "en": ""
+   "en": "You're right! I'll give it all I got!"
   },
   {
    "id": "001617",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なぁ、[c:ff3203000a000000][c:ff340300][p:20][n]ワイらも強くなって……",
-   "en": ""
+   "en": "Hey, [c:ff3203000a000000][c:ff340300],[p:20][n]let's you and me get strong, too..."
   },
   {
    "id": "001651",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[r:じょ]女[r:し]子にキャーキャー言われたいのー！",
-   "en": ""
+   "en": "and have all the girls squealin' over us!"
   },
   {
    "id": "00169b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "動機が不純すぎて、期待薄だよ……[p:20][n][c:ff69030103]ありえへん、ありえへん…",
-   "en": ""
+   "en": "With a motive that impure, I'm not holding my[n]breath...[p:20] [c:ff69030103]Ain't happenin', pal. Ain't happenin'..."
   },
   {
    "id": "001880",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": ""
+   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
   },
   {
    "id": "0018db",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "俺は……[p:60]ほう……[p:120][n]これが俺に与えた肉体か……",
-   "en": ""
+   "en": "I am...[p:60] Ahh...[p:120][n]So this is the flesh I have been given..."
   },
   {
    "id": "001928",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "感じるぞ……[p:65]神なる力を……",
-   "en": ""
+   "en": "I feel it...[p:65] the power of a god..."
   },
   {
    "id": "001961",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そうですよ[p:70][n]これであんたは使命を果たせるんだ",
-   "en": ""
+   "en": "That's right.[p:70][n]Now you can fulfill your mission."
   },
   {
    "id": "0019cc",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "小僧……[p:60]何をほざく？[p:60][n]……[p:40]喰らうぞ！！",
-   "en": ""
+   "en": "Whelp...[p:60] What are you babbling about?[p:60][n]...[p:40]I shall devour you!!"
   },
   {
    "id": "001a19",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "やめた方がいいよ[p:70][n]アンタの望みも終わっちゃうよ？",
-   "en": ""
+   "en": "I wouldn't, if I were you.[p:70][n]You'd never get your wish then, you know?"
   },
   {
    "id": "001a6e",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……貴様、[p:40]まさか……",
-   "en": ""
+   "en": "...You...[p:40] It cannot be..."
   },
   {
    "id": "001aa1",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": ""
+   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "001b1e",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "くくくくっ……",
-   "en": ""
+   "en": "Heheheheh..."
   },
   {
    "id": "001cf7",
    "kind": "dlg",
    "jp": "　　　　　第四話　災厄な男[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 4: A Disaster of a Man[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   },
   {
    "id": "001def",
    "kind": "dlg",
    "jp": "　　　　　～決勝戦　開始～",
-   "en": ""
+   "en": "                         -- The Final Begins --"
   },
   {
    "id": "001f04",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あーあ……[p:20]あっとゆう間に[n]昇段演武、終わってもうたな……[w]肝心なトコ出られんかったワイが[n]言うのもナンやけど……",
-   "en": ""
+   "en": "Aw, man...[p:20] The promotion bouts were over before[n]ya knew it, huh...[w]Not that I got any right to talk, seein' as I missed[n]the big part..."
   },
   {
    "id": "001f83",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "結局、[p:20]なんじゃかんじゃあっても[n]フタを開けてみれば……[w]総代はんが[n]総合ポイントで首席やもんな",
-   "en": ""
+   "en": "So,[p:20] after all that fuss and bother, the results come[n]in and whaddya know...[w]President-han takes first place on total points."
   },
   {
    "id": "001ff0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ホンマ、スキのないお方やなぁ……",
-   "en": ""
+   "en": "There just ain't one chink in that man's armor..."
   },
   {
    "id": "00202a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しょうがないって！[p:20][n]アレはバケモノなんだからさっ！",
-   "en": ""
+   "en": "Well, whaddya expect![p:20][n]The guy's a monster, after all!"
   },
   {
    "id": "00206c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なっ、[c:ff32030003000000][c:ff340300]！",
-   "en": ""
+   "en": "Right, [c:ff32030003000000][c:ff340300]!?"
   },
   {
    "id": "00209a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "完全無欠のエースか[p:20][n]かっこええのー！！",
-   "en": ""
+   "en": "The ace without a flaw, huh?[p:20][n]Man, that's cool!!"
   },
   {
    "id": "0020d0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ありゃ、[p:20]月詠の飛河と互角か[n]それ以上やで！",
-   "en": ""
+   "en": "I tell ya,[p:20] he's a match for our Hikawa over at[n]Tsukuyomi, maybe even better!"
   },
   {
    "id": "002118",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人の本気は[n]誰も見たコトないからね……",
-   "en": ""
+   "en": "Nobody's ever seen that guy get serious, though..."
   },
   {
    "id": "00214e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "一度くらい本気にさせてみたいよ！",
-   "en": ""
+   "en": "I'd love to make him get serious, just once!"
   },
   {
    "id": "00217f",
@@ -559,298 +559,298 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "演武など、[p:20]しょせん“演”だから……",
-   "en": ""
+   "en": "\"Exhibition bouts[p:20] are only an exhibition,[w]after all...\""
   },
   {
    "id": "0021bb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なーんて余裕、カマしてたからなぁ[w][c:ff69030103]ちえーっ、来年の演武こそ……",
-   "en": ""
+   "en": "he goes, all cool and smug about it.[w][c:ff69030103]Tch, just you wait till next year's bouts..."
   },
   {
    "id": "002217",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんだかんだで、[n]あんさんは、ポジティヴやなぁ",
-   "en": ""
+   "en": "Say what ya like, you're one positive gal, ya know[n]that?"
   },
   {
    "id": "002251",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "エライもんやで……[p:20][n]ワイなんか……",
-   "en": ""
+   "en": "That's really somethin'...[p:20][n]Now me, on the other hand..."
   },
   {
    "id": "002291",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "気にしない、気にしない！[p:20][n]そのうち、調子出るって！",
-   "en": ""
+   "en": "Don't sweat it, don't sweat it![p:20][n]You'll hit your stride before you know it!"
   },
   {
    "id": "0022e1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうやなっ！　がんばるわ！",
-   "en": ""
+   "en": "You're right! I'll give it all I got!"
   },
   {
    "id": "002307",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なぁ、[c:ff3203000a000000][c:ff340300][p:20][n]ワイらも強くなって……",
-   "en": ""
+   "en": "Hey, [c:ff3203000a000000][c:ff340300],[p:20][n]let's you and me get strong, too..."
   },
   {
    "id": "002341",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[r:じょ]女[r:し]子にキャーキャー言われたいのー！",
-   "en": ""
+   "en": "and have all the girls squealin' over us!"
   },
   {
    "id": "00238b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "動機が不純すぎて、期待薄だよ……[p:20][n][c:ff69030103]ありえへん、ありえへん…",
-   "en": ""
+   "en": "With a motive that impure, I'm not holding my[n]breath...[p:20] [c:ff69030103]Ain't happenin', pal. Ain't happenin'..."
   },
   {
    "id": "002570",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": ""
+   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
   },
   {
    "id": "0025cb",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "俺は……[p:60]ほう……[p:120][n]これが俺に与えた肉体か……",
-   "en": ""
+   "en": "I am...[p:60] Ahh...[p:120][n]So this is the flesh I have been given..."
   },
   {
    "id": "002618",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "感じるぞ……[p:65]神なる力を……",
-   "en": ""
+   "en": "I feel it...[p:65] the power of a god..."
   },
   {
    "id": "002651",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そうですよ[p:70][n]これであんたは使命を果たせるんだ",
-   "en": ""
+   "en": "That's right.[p:70][n]Now you can fulfill your mission."
   },
   {
    "id": "0026bc",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "小僧……[p:60]何をほざく？[p:60][n]……[p:40]喰らうぞ！！",
-   "en": ""
+   "en": "Whelp...[p:60] What are you babbling about?[p:60][n]...[p:40]I shall devour you!!"
   },
   {
    "id": "002709",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "やめた方がいいよ[p:70][n]アンタの望みも終わっちゃうよ？",
-   "en": ""
+   "en": "I wouldn't, if I were you.[p:70][n]You'd never get your wish then, you know?"
   },
   {
    "id": "00275e",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……貴様、[p:40]まさか……",
-   "en": ""
+   "en": "...You...[p:40] It cannot be..."
   },
   {
    "id": "002791",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": ""
+   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "00280e",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "くくくくっ……",
-   "en": ""
+   "en": "Heheheheh..."
   },
   {
    "id": "0029e7",
    "kind": "dlg",
    "jp": "　　　　　第四話　災厄な男[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 4: A Disaster of a Man[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   },
   {
    "id": "002b3e",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "おめでとう！",
-   "en": ""
+   "en": "Congratulations!"
   },
   {
    "id": "002b5d",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "第一期昇段検定において、[p:40][n]あなたは、[p:30]見事優勝となりました！",
-   "en": ""
+   "en": "In the first-term promotion trials,[p:40][n]you[p:30] are our glorious champion!"
   },
   {
    "id": "002bb7",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "執行部顧問としても、[p:30]鼻が高いわ～！",
-   "en": ""
+   "en": "As the Committee's adviser,[p:30] Teacher's so prouuud!"
   },
   {
    "id": "002bf8",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "すごい、[p:10]すご～いっ！[p:30][n]かっこい～い！",
-   "en": ""
+   "en": "Wow,[p:10] wooow![p:30][n]You're so cooool!"
   },
   {
    "id": "002c37",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴、[p:10]まけちゃったね！[p:60][n]てへっ！　[p:30]ざんね～ん！",
-   "en": ""
+   "en": "Koto[p:10] lost, didn't she![p:60][n]Teehee![p:30] Too baaad!"
   },
   {
    "id": "002c8a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "今日の俺は、[p:25]いいとこナシだったな",
-   "en": ""
+   "en": "I didn't have[p:25] one good moment today, did I?"
   },
   {
    "id": "002cc1",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それにしても、[p:50]お前の技の切れには[p:10]……[n]脱帽だよ",
-   "en": ""
+   "en": "Still,[p:50] those moves of yours were razor-sharp[p:10]...[n]I take my hat off to you."
   },
   {
    "id": "002d0a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "これからも、[p:30]執行部のために[p:50][n]おまえの力を貸してくれ",
-   "en": ""
+   "en": "I'm counting on you[p:30] to keep lending the Committee[p:50][n]your strength."
   },
   {
    "id": "002d5f",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それでは、[p:30]記念品の贈呈で～す！[p:80][n]はい、[p:30]どうぞ～！",
-   "en": ""
+   "en": "And now,[p:30] for the presentation of the priiize![p:80][n]Here you go,[p:30] it's all yours!"
   },
   {
    "id": "002dc0",
    "kind": "dlg",
    "jp": "　　　　体練聖石を　もらった[n]　　　　霊翔聖石を　もらった",
-   "en": ""
+   "en": "                    Received Holy Vigor Stone.[n]                      Received Holy Gen Stone."
   },
   {
    "id": "002ec8",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "昇段演武は、[p:35]下馬評で圧倒的劣勢だった[p:50][n]ニューヒーローの誕生で幕を閉じた",
-   "en": ""
+   "en": "The promotion bouts[p:35] closed with the birth of a new[n]hero,[p:50][w]an underdog almost no one had expected to win."
   },
   {
    "id": "002f29",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "偶然が重なったとはいえ[p:60][n]天照館創立以来、[p:50]最強と謳われた",
-   "en": ""
+   "en": "Luck may have played its part,[p:60][w]but his opponent was hailed as the strongest[p:50] since[n]Tenshoukan was founded."
   },
   {
    "id": "002f7a",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "九条　綾人を制しての勝利は[p:60][n]充分、[p:60]賞賛に値するものであった",
-   "en": ""
+   "en": "A victory over Ayahito Kujou himself[p:60][n]was fully[p:60] worthy of praise."
   },
   {
    "id": "002ffc",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "準決勝まで進んだ各員については[p:60][n]その戦歴を元に、[p:70]昇段が適用された",
-   "en": ""
+   "en": "All who had reached the semifinals[p:60][n]were promoted[p:70] according to their record in battle."
   },
   {
    "id": "0031fc",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": ""
+   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
   },
   {
    "id": "003257",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "俺は……[p:60]ほう……[p:120][n]これが俺に与えた肉体か……",
-   "en": ""
+   "en": "I am...[p:60] Ahh...[p:120][n]So this is the flesh I have been given..."
   },
   {
    "id": "0032a4",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "感じるぞ……[p:65]神なる力を……",
-   "en": ""
+   "en": "I feel it...[p:65] the power of a god..."
   },
   {
    "id": "0032dd",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そうですよ[p:70][n]これであんたは使命を果たせるんだ",
-   "en": ""
+   "en": "That's right.[p:70][n]Now you can fulfill your mission."
   },
   {
    "id": "003348",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "小僧……[p:60]何をほざく？[p:60][n]……[p:40]喰らうぞ！！",
-   "en": ""
+   "en": "Whelp...[p:60] What are you babbling about?[p:60][n]...[p:40]I shall devour you!!"
   },
   {
    "id": "003395",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "やめた方がいいよ[p:70][n]アンタの望みも終わっちゃうよ？",
-   "en": ""
+   "en": "I wouldn't, if I were you.[p:70][n]You'd never get your wish then, you know?"
   },
   {
    "id": "0033ea",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……貴様、[p:40]まさか……",
-   "en": ""
+   "en": "...You...[p:40] It cannot be..."
   },
   {
    "id": "00341d",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": ""
+   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "00349a",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "くくくくっ……",
-   "en": ""
+   "en": "Heheheheh..."
   },
   {
    "id": "003673",
    "kind": "dlg",
    "jp": "　　　　　第四話　災厄な男[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 4: A Disaster of a Man[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   }
  ]
 }

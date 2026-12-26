@@ -6,70 +6,70 @@
    "id": "00009e",
    "kind": "place",
    "jp": "菊宮堂",
-   "en": ""
+   "en": "Kikumiya-dou"
   },
   {
    "id": "0000bc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あれ？　彩女さんがいない……[n]ごめんくださーい！！[w]……[p:20]……[p:20]……",
-   "en": ""
+   "en": "Huh? Ayame-san's not here...[n]Hellooo, anybody home!?[w]...[p:20] ...[p:20] ..."
   },
   {
    "id": "000117",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おーい！！　お客だよー！！",
-   "en": ""
+   "en": "Heeey!! You got customers!!"
   },
   {
    "id": "000145",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "なんだい、うるさいねぇ……[n]ちゃんと聞こえてるよ……",
-   "en": ""
+   "en": "What's all this racket...[n]I can hear ya just fine..."
   },
   {
    "id": "0001ad",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "この店、彩女さんの気分次第で[n]開いてたり閉めてたりするからな～[w]……[p:20]全然、繁盛してないんでしょ",
-   "en": ""
+   "en": "This place opens and closes whenever Ayame-san[n]feels like it.[w]...[p:20]Bet business is totally dead, huh?"
   },
   {
    "id": "00021c",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "あーっ、うるさい娘だね！[n]放っといて、おくれ",
-   "en": ""
+   "en": "Agh, what a racket you're makin', girl![n]Leave me be."
   },
   {
    "id": "000251",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "本日の一番のお客だって、いうのに[n]……[p:20]彩女さん、今、寝てたんでしょ",
-   "en": ""
+   "en": "And here we are, your first customers today...[n][p:20]Ayame-san, you were asleep just now, weren't you?"
   },
   {
    "id": "0002a5",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "なっ、何、言ってんだい[n]裏でちょいと薬丸をこさえてたところさ",
-   "en": ""
+   "en": "Wha-- What're ya talkin' about?[n]I was out back, mixin' up some pills."
   },
   {
    "id": "0002ea",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ホントかな～？　寝起きの時みたいに[n]機嫌悪そうだけど？",
-   "en": ""
+   "en": "Suuure you were. You're as cranky as somebody[n]who just rolled outta bed."
   },
   {
    "id": "000329",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "そりゃアンタみたいな冷やかしが[n]店先で大声出すからだよ！",
-   "en": ""
+   "en": "That's 'cause time-wasters like you come hollerin'[n]at my shopfront!"
   },
   {
    "id": "00036d",
@@ -77,70 +77,70 @@
    "speaker": "菊宮",
    "joined": "after",
    "jp": "ふむ、[c:ff340100]も一緒かい",
-   "en": ""
+   "en": "Hmph, [c:ff340100]'s with ya, eh?"
   },
   {
    "id": "000392",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ん？　その子は……？",
-   "en": ""
+   "en": "Hm? And who's the kid...?"
   },
   {
    "id": "0003af",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "榊原　拓実くん！[n]通称ばらっちね！！",
-   "en": ""
+   "en": "Takumi Sakakibara-kun![n]A.K.A. Baracchi!!"
   },
   {
    "id": "0003dc",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "よろしくお願いします",
-   "en": ""
+   "en": "but I hope we'll get along."
   },
   {
    "id": "0003fe",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ああ、そういや石見から聞いたよ[w]綾人が爺さん連中に[n]ねじ込んだってアレだろ？",
-   "en": ""
+   "en": "Ah, right, Iwami told me.[w]You're the one Ayahito rammed past the old[n]geezers, yeah?"
   },
   {
    "id": "00045a",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "そうかい、あんたなのかい[n]まぁ、しっかりやんな[w]初顔の上品そうな彼がいるから[n]ちょっと、口上……[w]行事、祭事から、除霊、呪殺…[w]……[p:20]菊宮家秘伝の仙丹や守護札、[n]品物の売買から朱砂の交換まで……[w]幅広く商いをしている萬屋だよ",
-   "en": ""
+   "en": "So you're him, huh?[n]Well, do yer best.[w]Seein' as we got a refined-lookin' new face, I'll give[n]ya the pitch...[w]Festivals and rites, spirit cleansin', death curses...[w][p:20]The Kikumiya family's secret elixirs and charms,[n]buyin' and sellin' goods, even tradin' for cinnabar...[w]We're a general store with a finger in every pie."
   },
   {
    "id": "000552",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あの、朱砂って……？",
-   "en": ""
+   "en": "Um, cinnabar...?"
   },
   {
    "id": "000580",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "彩女さんは、朱砂の欠片っていう[n]赤い石を集めてるんだって",
-   "en": ""
+   "en": "Ayame-san collects these red stones called[n]Cinnabar Shards."
   },
   {
    "id": "0005c4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁ、あたしらからすれば、[n]ただの石っころなんだけどね",
-   "en": ""
+   "en": "Just plain old rocks to the rest of us, though."
   },
   {
    "id": "000614",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "年寄りの道楽といっしょさ[w]あの石とだったらウチの特注の品と[n]交換してやるから、せっせと集めといで[w]さ、御託はこれくらいにして[n]じっくり品定めしてっとくれ",
-   "en": ""
+   "en": "It's like any old-timer's hobby.[w]Bring me those stones and I'll trade ya my[n]custom-made goods,[w]so get out there and gather 'em up.[w]Now, enough jabberin'.[n]Take yer time and look the wares over."
   }
  ]
 }

@@ -16,14 +16,14 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "そして、[p:60]九条総代は[p:30]常に光輝き[p:80][n]　全校生徒の天として、",
-   "en": ""
+   "en": "And[p:60] President Kujou[p:30] was ever radiant,[p:80][n]like the heavens above every student here."
   },
   {
    "id": "000124",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　また、[p:40]絶え間ない精進は[p:45]月として[n]　我が校を照らし、[p:55]支えていました",
-   "en": ""
+   "en": " And[p:40] in his ceaseless devotion[p:45] he was as the moon,[n]       shining upon our school[p:55] and sustaining it."
   },
   {
    "id": "000185",
@@ -37,56 +37,56 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "郷を代表するお歴々……[p:55][n]鎮守人の先輩方……",
-   "en": ""
+   "en": "The dignitaries of the village...[p:55][n]Our elders among the shizumori..."
   },
   {
    "id": "000287",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そして、[p:50]執行部員たちで行われた[p:60][n]追悼式第二幕……",
-   "en": ""
+   "en": "And[p:50] the members of the Committee. Together[p:60][n]we held the second part of the memorial..."
   },
   {
    "id": "0002d2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "泣き崩れる部員もいる中、[p:70][n]私は[p:35]お[r:ざ]座なりな[r:ちょう]弔[r:じ]辞を読むことで、",
-   "en": ""
+   "en": "While some of our members broke down in tears,[p:70][n]I[p:35] read out an empty eulogy."
   },
   {
    "id": "00033d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "参事としての責任を[p:60][n]果たそうとだけしていました",
-   "en": ""
+   "en": "All I was trying to do[p:60][n]was discharge my duty as Councilor."
   },
   {
    "id": "0003b4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "口先だけの[r:セリ]言[r:フ]葉を述べることが、[p:60][n]いったい、[p:30]何になるのでしょうか？",
-   "en": ""
+   "en": "To recite words that come only from the lips...[p:60][n]What good[p:30] could that possibly do?"
   },
   {
    "id": "000463",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "誰かの満足感を充足させるだけで、[p:70][n]何の意味があるのでしょうか…？",
-   "en": ""
+   "en": "If it does no more than leave somebody satisfied,[p:70][n]what meaning can it have...?"
   },
   {
    "id": "0004ba",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "特に……[p:90][n]あの方の命を奪ってまで、",
-   "en": ""
+   "en": "And above all...[p:90][n]for the one who had to protect the peace,"
   },
   {
    "id": "0004f3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安寧を護らねばならなかった彼にとって[p:85][n]何の慰めになるのでしょう……",
-   "en": ""
+   "en": "even if it meant taking that man's life,[p:85][n]what comfort could it be...?"
   },
   {
    "id": "00064b",
@@ -100,7 +100,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　　昨日のことのように……』",
-   "en": ""
+   "en": "       seem as though they were only yesterday...'"
   }
  ]
 }

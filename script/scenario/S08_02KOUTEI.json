@@ -6,21 +6,21 @@
    "id": "00006b",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "0000ac",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あっ、[c:ff32030004000000][c:ff340300]……",
-   "en": ""
+   "en": "Oh, [c:ff32030004000000][c:ff340300]..."
   },
   {
    "id": "0000f8",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "んん？　おお……",
-   "en": ""
+   "en": "Hrm? Ohh..."
   },
   {
    "id": "000122",
@@ -28,70 +28,70 @@
    "speaker": "若林",
    "joined": "after",
    "jp": "そうだ、この前はお疲れ様でした……",
-   "en": ""
+   "en": "Oh, um, thank you for everything the other day..."
   },
   {
    "id": "00015a",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……[p:20][c:ff6a040200]あの……[p:20]えっと……",
-   "en": ""
+   "en": "...[p:20][c:ff6a040200]Um...[p:20] Well..."
   },
   {
    "id": "000186",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "……[p:20]何を言っとるんだ、お主は……",
-   "en": ""
+   "en": "...[p:20]What are ye mumbling about, lad...?"
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "いや……[p:20]その……",
-   "en": ""
+   "en": "N-no...[p:20] I just..."
   },
   {
    "id": "0001e8",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "はは……[w]九条総代の捜索、[n]うまくいくといいですね……",
-   "en": ""
+   "en": "Haha...[w]The search for President Kujou... I, um, I hope it[n]goes well..."
   },
   {
    "id": "000237",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "あったりまえじゃい！[n]何、訳のわからん不安を！！[w]だいたい、お主のその自信のなさが[n]ミサをつけあがらせるんじゃ！",
-   "en": ""
+   "en": "O' course it will, by thunder![n]What's all this daft fretting!![w]It's that lack o' confidence of yours that lets Misa[n]walk all over ye!"
   },
   {
    "id": "0002af",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "えっ……[p:20]いや……今の会話と[n]那須乃さんに、どういう関係が……",
-   "en": ""
+   "en": "Huh...?[p:20] Um... what does Nasuno-san have to do with[n]what we were just..."
   },
   {
    "id": "0002fd",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "くぬぬぬ……[p:20]ウジウジと……[p:20][n][c:ff69070203]文句があるなら、大声で言わんか！",
-   "en": ""
+   "en": "Grrrgh...[p:20] Shilly-shallying again...[p:20][n][c:ff69070203]If ye've a complaint, out with it, good and loud!"
   },
   {
    "id": "00034f",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……[p:20]いえ、別に……ありません……",
-   "en": ""
+   "en": "...[p:20]N-no, it's nothing... I don't have any..."
   },
   {
-   "id": "000388",
+   "id": "00037c",
    "kind": "dlg",
    "speaker": "宝蔵院",
-   "jp": "！　主も何だ！！[n]その辛気くさい顔は！！[w]今のお主らを綾人が見たら[n]大目玉、間違いなしだぞい！[w]そうは思わんのか！！",
-   "en": ""
+   "jp": "[c:ff32030007000000][c:ff340300]！　主も何だ！！[n]その辛気くさい顔は！！[w]今のお主らを綾人が見たら[n]大目玉、間違いなしだぞい！[w]そうは思わんのか！！",
+   "en": "[c:ff32030007000000][c:ff340300]! And what's the matter with ye!![n]What's that gloomy mug for!![w]If Ayahito saw the lot of ye now, he'd give ye the[n]scolding of yer lives, I tell ye![w]Don't ye think so!!"
   },
   {
    "id": "000453",
@@ -99,7 +99,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "覇気が足らん！！",
-   "en": ""
+   "en": "Ye've no fire in ye, lad!!"
   },
   {
    "id": "00047c",
@@ -107,7 +107,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "もっと、覇気を入れい！！",
-   "en": ""
+   "en": "Put more fire in it, lad!!"
   },
   {
    "id": "0004bf",
@@ -115,7 +115,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "むむむ……[p:20][c:ff6a070203][c:ff69070203]覇気が足らん！！",
-   "en": ""
+   "en": "Hrrrm...[p:20] [c:ff6a070203][c:ff69070203]There's no fire in ye!!"
   },
   {
    "id": "000512",
@@ -123,7 +123,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "むむむ……[p:20][c:ff6a070203][c:ff69070203]覇気が足らん！！",
-   "en": ""
+   "en": "Hrrrm...[p:20] [c:ff6a070203][c:ff69070203]There's no fire in ye!!"
   },
   {
    "id": "000565",
@@ -131,7 +131,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "むむむ……[p:20][c:ff6a070203][c:ff69070203]覇気が足らん！！",
-   "en": ""
+   "en": "Hrrrm...[p:20] [c:ff6a070203][c:ff69070203]There's no fire in ye!!"
   },
   {
    "id": "0005b8",
@@ -139,7 +139,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "むむむ……[p:20][c:ff6a070203][c:ff69070203]覇気が足らん！！",
-   "en": ""
+   "en": "Hrrrm...[p:20] [c:ff6a070203][c:ff69070203]There's no fire in ye!!"
   },
   {
    "id": "000601",
@@ -147,7 +147,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "男が歯を見せるな！！",
-   "en": ""
+   "en": "A man doesn't go about grinning!!"
   },
   {
    "id": "000636",
@@ -155,7 +155,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "男が歯を見せるな！！",
-   "en": ""
+   "en": "A man doesn't go about grinning!!"
   },
   {
    "id": "000670",
@@ -163,7 +163,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "む……[p:20][c:ff6a070203]そうじゃ、その意気じゃい！！",
-   "en": ""
+   "en": "Hrm...[p:20] [c:ff6a070203]Aye, that's the spirit, lad!!"
   },
   {
    "id": "0006c1",
@@ -171,7 +171,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "む……[p:20][c:ff6a070203]そうじゃ、その意気じゃい！！",
-   "en": ""
+   "en": "Hrm...[p:20] [c:ff6a070203]Aye, that's the spirit, lad!!"
   },
   {
    "id": "000717",
@@ -179,7 +179,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "むむむ……[p:20][c:ff6a070203][c:ff69070203]何を迷っておる！！",
-   "en": ""
+   "en": "Hrrrm...[p:20] [c:ff6a070203][c:ff69070203]What are ye dithering for!!"
   },
   {
    "id": "00076c",
@@ -187,7 +187,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "むむむ……[p:20][c:ff6a070203][c:ff69070203]何を迷っておる！！",
-   "en": ""
+   "en": "Hrrrm...[p:20] [c:ff6a070203][c:ff69070203]What are ye dithering for!!"
   },
   {
    "id": "0007af",
@@ -195,7 +195,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "覇気が足らん！！",
-   "en": ""
+   "en": "Ye've no fire in ye, lad!!"
   },
   {
    "id": "0007d8",
@@ -203,7 +203,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "覇気が足らん！！",
-   "en": ""
+   "en": "Ye've no fire in ye, lad!!"
   },
   {
    "id": "000801",
@@ -211,7 +211,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "覇気が足らん！！",
-   "en": ""
+   "en": "Ye've no fire in ye, lad!!"
   },
   {
    "id": "00082a",
@@ -219,7 +219,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "覇気が足らん！！",
-   "en": ""
+   "en": "Ye've no fire in ye, lad!!"
   },
   {
    "id": "000853",
@@ -227,7 +227,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "覇気が足らん！！",
-   "en": ""
+   "en": "Ye've no fire in ye, lad!!"
   },
   {
    "id": "000865",
@@ -235,41 +235,41 @@
    "speaker": "宝蔵院",
    "joined": "before",
    "jp": "ワシは、道場に帰る！",
-   "en": ""
+   "en": "I'm off back to the dojo!"
   },
   {
    "id": "0008a7",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "宝蔵院さんも、[n]不安で仕方がないんですね……[w]ああいう人だから、[n]解りやすいっていうか……[w]僕は、ネガティブだから、[n]いろいろと嫌なことを考えちゃって……[w][c:ff69040103]もし……[p:20]九条総代が見つからなかったら[n]執行部は、どうなるんだろうとか……[w]ふぅ……",
-   "en": ""
+   "en": "Houzouin-san is worried sick, too, isn't he...[w]With somebody like him, it's, um, easy to tell...[w]I'm a negative person, so I end up imagining all[n]sorts of awful things...[w][c:ff69040103]Like...[p:20] if President Kujou isn't found, what will[n]happen to the Committee...[w]Haah..."
   },
   {
    "id": "0009ae",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あ、すいません……[n]また考え事を……",
-   "en": ""
+   "en": "Oh, s-sorry...[n]I was lost in thought again..."
   },
   {
    "id": "0009e1",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "本当、いけませんね",
-   "en": ""
+   "en": "I really have to stop that."
   },
   {
    "id": "0009ff",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "謹慎中でもありますし、[n]そろそろ寮に帰ります[w][c:ff32030004000000][c:ff340300]も、あまりムリを[n]しないでください……それでは……",
-   "en": ""
+   "en": "We're supposed to be in confinement, after all, so I[n]should be getting back to the dorm.[w]Please don't push yourself too hard either,[n][c:ff32030004000000][c:ff340300]... Goodbye, then..."
   },
   {
    "id": "000af8",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "000c0e",
@@ -285,105 +285,105 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "そして、[p:60]九条総代は[p:30]常に光輝き[p:80][n]　全校生徒の天として、",
-   "en": ""
+   "en": "And[p:60] President Kujou[p:30] was ever radiant,[p:80][n]like the heavens above every student here."
   },
   {
    "id": "000c79",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　また、[p:40]絶え間ない精進は[p:45]月として[n]　我が校を照らし、[p:55]支えていました",
-   "en": ""
+   "en": " And[p:40] in his ceaseless devotion[p:45] he was as the moon,[n]       shining upon our school[p:55] and sustaining it."
   },
   {
    "id": "000cda",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　その中で、[p:55]使命を全うすることにより[p:55][n]　最高の責務を…………』",
-   "en": ""
+   "en": "           Amid all this,[p:55] in fulfilling his mission,[p:55][n]          he took upon himself the highest of......'"
   },
   {
    "id": "000d6d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "郷を代表するお歴々……[p:55][n]鎮守人の先輩方……",
-   "en": ""
+   "en": "The dignitaries of the village...[p:55][n]Our elders among the shizumori..."
   },
   {
    "id": "000de0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そして、[p:50]執行部員たちで行われた[p:60][n]追悼式第二幕……",
-   "en": ""
+   "en": "And[p:50] the members of the Committee. Together[p:60][n]we held the second part of the memorial..."
   },
   {
    "id": "000e2b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "泣き崩れる部員もいる中、[p:70][n]私は[p:35]お[r:ざ]座なりな[r:ちょう]弔[r:じ]辞を読むことで、",
-   "en": ""
+   "en": "While some of our members broke down in tears,[p:70][n]I[p:35] read out an empty eulogy."
   },
   {
    "id": "000e96",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "参事としての責任を[p:60][n]果たそうとだけしていました",
-   "en": ""
+   "en": "All I was trying to do[p:60][n]was discharge my duty as Councilor."
   },
   {
    "id": "000f0d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "口先だけの[r:セリ]言[r:フ]葉を述べることが、[p:60][n]いったい、[p:30]何になるのでしょうか？",
-   "en": ""
+   "en": "To recite words that come only from the lips...[p:60][n]What good[p:30] could that possibly do?"
   },
   {
    "id": "000fbc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "誰かの満足感を充足させるだけで、[p:70][n]何の意味があるのでしょうか…？",
-   "en": ""
+   "en": "If it does no more than leave somebody satisfied,[p:70][n]what meaning can it have...?"
   },
   {
    "id": "001013",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "特に……[p:90][n]あの方の命を奪ってまで、",
-   "en": ""
+   "en": "And above all...[p:90][n]for the one who had to protect the peace,"
   },
   {
    "id": "00104c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安寧を護らねばならなかった彼にとって[p:85][n]何の慰めになるのでしょう……",
-   "en": ""
+   "en": "even if it meant taking that man's life,[p:85][n]what comfort could it be...?"
   },
   {
    "id": "0011ab",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "『顧みますれば……[p:50][n]　総代が健在であった日々が",
-   "en": ""
+   "en": "'When I look back...[p:50][n]the days when our President was with us"
   },
   {
    "id": "001236",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　　昨日のことのように……』",
-   "en": ""
+   "en": "       seem as though they were only yesterday...'"
   },
   {
    "id": "001326",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "悲嘆にくれる間もなく、天照の連中には[n]謹慎の沙汰が下りようとしている[w]２日後の追悼式は、[n]その決定打にもなるのだろう……[w]執行部がなくなっちゃうんだったら、[n]あたしらも行き場がないしな～[w][c:ff3203000b000000][c:ff340300]、どうしたらいい？",
-   "en": ""
+   "en": "There's not even time to grieve. The Tenshou guys[n]are about to be officially confined to quarters.[w]And the memorial in two days will probably settle it[n]for good...[w]If the Committee goes poof, then, like, we've got[n]nowhere to go either...[w][c:ff3203000b000000][c:ff340300], what are we supposed to do?"
   },
   {
    "id": "001494",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "法眼という謎の人物の追跡に失敗し、[n]天照執行部の張った転位陣で、[w]まさに這々の体で“逃げ帰ってきた”[n]我らＢＩＴ室退魔班メンバーは、[w]状況を考慮され、天照館高校に[n]留め置かれている[w]命を張り、私たちを脱出させた[n]九条　綾人[r:ロ]失[r:スト]踪の現実は、[w]日を追うごとに、この郷に[n]我々でさえ、かつて感じたことのない[w]重苦しい空気を充満させていく……",
-   "en": ""
+   "en": "We of the BIT Room's exorcism squad failed in our[n]pursuit of the mysterious man called Hougen.[w]Through the transfer circle that the Tenshou[n]Committee had set up,[w]we \"turned tail and ran,\" with barely our lives.[w]In view of the situation, we are being kept at[n]Tenshoukan High School.[w]Ayahito Kujou staked his life to let us escape. The[n]reality of his loss[w]fills this village, more with each passing day, with a[n]heavy air such as even we have never felt before..."
   }
  ]
 }

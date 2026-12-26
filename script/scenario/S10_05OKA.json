@@ -6,172 +6,172 @@
    "id": "00005f",
    "kind": "place",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   },
   {
    "id": "000085",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……やな",
-   "en": ""
+   "en": "...Yep."
   },
   {
    "id": "000096",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……でしょ",
-   "en": ""
+   "en": "...Right?"
   },
   {
    "id": "0000d1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おお？　何や、こないなところに……[n]黄昏にでも来たんか？",
-   "en": ""
+   "en": "Oh? What brings ya to a place like this...?[n]Come to gaze off into the sunset?"
   },
   {
    "id": "00010b",
    "kind": "choice",
    "jp": "飛河が気になる",
-   "en": ""
+   "en": "Hikawa's on my mind."
   },
   {
    "id": "00011f",
    "kind": "choice",
    "jp": "御神が気になる",
-   "en": ""
+   "en": "Mikami's on my mind."
   },
   {
    "id": "000133",
    "kind": "choice",
    "jp": "京羅樹が気になる",
-   "en": ""
+   "en": "Kyouragi's on my mind."
   },
   {
    "id": "000168",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ああ……飛河の、あの態度のことやろ？[w]会った奴は、み～んな同じこと[n]聞くさかいな",
-   "en": ""
+   "en": "Ahh... Ya mean that attitude of Hikawa's, right?[w]Everybody I run into asks me the same darn thing."
   },
   {
    "id": "0001c7",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "コウちゃん……",
-   "en": ""
+   "en": "Kou-chan..."
   },
   {
    "id": "0001de",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ええんや、ラギー！",
-   "en": ""
+   "en": "It's fine, Raggy!"
   },
   {
    "id": "00020d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "オレっちが説明するよ",
-   "en": ""
+   "en": "Let yours truly explain, baby."
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "別に説明する必要は……",
-   "en": ""
+   "en": "Ya don't gotta explain nothin'..."
   },
   {
    "id": "00026c",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "たいしたことじゃないよ[w]アイツ、[c:ff3203000c000000][c:ff340300]に[n]興味持ってたみたいだし……[w][c:ff6a0c0100]……",
-   "en": ""
+   "en": "It's no big deal.[w]He seemed pretty interested in [c:ff3203000c000000][c:ff340300],[n]so...[w][c:ff6a0c0100]..."
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "丁度、今、話してたコトでも[n]あるしね",
-   "en": ""
+   "en": "Besides, it's just what we were talking about."
   },
   {
    "id": "000300",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しかしやなぁ……",
-   "en": ""
+   "en": "Yeah, but..."
   },
   {
-   "id": "000330",
+   "id": "000324",
    "kind": "dlg",
    "speaker": "京羅樹",
-   "jp": "もさ、噂は聞いてるだろ？[w]オレっちらがユー達とは違って[n]後天的に力を得たことはさ？",
-   "en": ""
+   "jp": "[c:ff3203000c000000][c:ff340300]もさ、噂は聞いてるだろ？[w]オレっちらがユー達とは違って[n]後天的に力を得たことはさ？",
+   "en": "[c:ff3203000c000000][c:ff340300], you've heard the rumors too,[n]right?[w]That we got our powers later in life, unlike you[n]folks?"
   },
   {
    "id": "00039b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まあ、カンがイイってだけで、ワイらも[n]元々は異能者ってワケやなかったんや",
-   "en": ""
+   "en": "Well, our hunches were good, but that's all. We[n]weren't what ya'd call psychics to begin with."
   },
   {
    "id": "0003fd",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "人聞き悪く言うと……[n]つまり[r:モル]実[r:モッ]験[r:ト]台ってヤツかな[w][c:ff690c0103]月詠の思想を体現させるべく……[w][c:ff690c0203]そう、ユーたち天照に対抗するために[n]験力を無理やり植え付けられたってワケ",
-   "en": ""
+   "en": "To put it in a not-so-nice way...[n]we were guinea pigs, I guess.[w][c:ff690c0103]To bring Tsukuyomi's ideals to life...[w][c:ff690c0203]Yeah, to stand up to you Tenshou folks, they went[n]and planted gen power in us by force."
   },
   {
    "id": "0004bc",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "今でこそ蒼き炎を燃やすだけやが……[w]飛河もな～、昔は、もうちっと[n]熱い[r:ヤツ]男やったなあ",
-   "en": ""
+   "en": "Nowadays all he does is burn with that blue flame,[n]but...[w]Hikawa, he used to be a guy with a bit more fire in[n]him."
   },
   {
    "id": "000523",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "アイツは……飛河　薙は[n]劇的にパワーをゲットしたあの日から[w]自分の力にのめり込んでいったんだ[n]……[p:20][c:ff690c0203]取り憑かれたようにさ[w]任務にクールなワケじゃなくて、験力を[n]使うことにのめりこんでいった、",
-   "en": ""
+   "en": "That guy... Nagi Hikawa... Ever since the day he got[n]his powers in such a dramatic way,[w]he's been getting more and more hooked on his[n]own strength. ...[p:20][c:ff690c0203]Like he was possessed.[w]That cool act of his on missions? It isn't cool at all.[n]He's just hooked on using his gen power..."
   },
   {
    "id": "0005f2",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……つーのがアタリかなっ！",
-   "en": ""
+   "en": "...or something like that would be my guess, baby!"
   },
   {
    "id": "000615",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "飛河は特に力が上がったしなぁ",
-   "en": ""
+   "en": "Hikawa's power sure shot up somethin' special,[n]after all."
   },
   {
    "id": "000645",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "変化もデカかったな……",
-   "en": ""
+   "en": "And the change in him was big, too..."
   },
   {
    "id": "000667",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まぁ、あんまり気にしてても[n]仕方ないっしょ！[w]これから楽しく生きていければ[n]それでＯＫってことで！",
-   "en": ""
+   "en": "Well, no use fretting too much about it, right?[w]As long as we can live it up from here on out, it's all[n]OK!"
   },
   {
    "id": "0006e7",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "じゃあ、そろそろ[r:へや]寮に帰りますか、[n]コウちゃん？",
-   "en": ""
+   "en": "So, shall we head back to our rooms, Kou-chan?"
   },
   {
    "id": "000737",
@@ -179,126 +179,126 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "せやな！",
-   "en": ""
+   "en": "Yep!"
   },
   {
    "id": "000750",
    "kind": "dlg",
    "speaker": "御神",
-   "jp": "ほなまたな、",
-   "en": ""
+   "jp": "ほなまたな、[c:ff3203000a000000][c:ff340300]",
+   "en": "Well, see ya, [c:ff3203000a000000][c:ff340300]."
   },
   {
    "id": "000798",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイか？　",
-   "en": ""
+   "en": "Me?"
   },
   {
    "id": "0007b1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何や、今更……[n]照れるやないか！",
-   "en": ""
+   "en": "What, after all this time...?[n]You're makin' me blush here!"
   },
   {
    "id": "0007ee",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ひょっとして……[n]コウちゃんに、ホの字？",
-   "en": ""
+   "en": "Don't tell me...[n]you're sweet on Kou-chan?"
   },
   {
    "id": "000831",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "こないロマンチックな場所で[n]告白されたら……[w][c:ff6a0a0100]……",
-   "en": ""
+   "en": "If ya went and confessed your love to me in a[n]romantic spot like this...[w][c:ff6a0a0100]..."
   },
   {
    "id": "00087b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "って、そんなわけあるか、ボケッ！[w][c:ff690a0103]ワイは、べっぴんなお姉さん以外[n]受け付けないんや！！",
-   "en": ""
+   "en": "Yeah, as if, ya dope![w][c:ff690a0103]Only gorgeous older ladies need apply!!"
   },
   {
    "id": "0008f9",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……[p:20]女の子と付き合ったことも[n]ないくせに",
-   "en": ""
+   "en": "...[p:20]You've never even dated a girl."
   },
   {
    "id": "000933",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なっ……！？　何を言うとんのや！！[w]ワイは、月詠学院の女子１０００人から[n]コクられてんねん！[w][c:ff690a0103]ただ、ちょっとばかし[n]理想が高いだけや！！",
-   "en": ""
+   "en": "Wha--!? What're ya talkin' about!![w]I've had a thousand girls at Tsukuyomi Academy[n]tell me they love me![w][c:ff690a0103]I just got kinda high standards, is all!!"
   },
   {
    "id": "0009d8",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "しょーがないねー[n]ウソもマトモにつけないのかよっ[w][c:ff690c0103]ウチの女子……[n]１０００人もいないっつーの",
-   "en": ""
+   "en": "Hopeless, baby.[n]You can't even tell a proper lie![w][c:ff690c0103]Our school doesn't even HAVE a thousand girls!"
   },
   {
    "id": "000a49",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ねぇ、[c:ff3203000c000000][c:ff340300]、コウちゃんの[n]女の子関係……よーく解った？",
-   "en": ""
+   "en": "So, [c:ff3203000c000000][c:ff340300], got the whole picture now...[n]about Kou-chan's love life?"
   },
   {
    "id": "000a90",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "オッ、オノレ、ラギー！！",
-   "en": ""
+   "en": "R-Raggy, why, you--!!"
   },
   {
    "id": "000ab1",
    "kind": "dlg",
    "speaker": "京羅樹",
-   "jp": "おっと、退散退散！！[n]またな、",
-   "en": ""
+   "jp": "おっと、退散退散！！[n]またな、[c:ff3203000c000000][c:ff340300]",
+   "en": "Whoops, time to run, time to run!![n]Catch you later, [c:ff3203000c000000][c:ff340300]!"
   },
   {
    "id": "000b12",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "コラッ、待てや、ラギー！",
-   "en": ""
+   "en": "Hey! Get back here, Raggy!"
   },
   {
    "id": "000b6a",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "おっと、ご指名頂きましたー[n]まず生まれは……",
-   "en": ""
+   "en": "Ooh, looks like I've been requested, baby![n]First off, I was born in..."
   },
   {
    "id": "000b9f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "コイツは、ただのお調子モンや！[n]以上！！",
-   "en": ""
+   "en": "This guy's just a big ol' goofball![n]The end!!"
   },
   {
    "id": "000bf4",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……[p:20][c:ff6a0c0200]ずいぶん、簡単な説明だね",
-   "en": ""
+   "en": "...[p:20][c:ff6a0c0200]That's an awfully simple explanation."
   },
   {
    "id": "000c22",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "それで、しまいやろが！[n]他に何かあるっちゅーんか？",
-   "en": ""
+   "en": "That's all there is to it, ain't it!?[n]Ya sayin' there's somethin' more to ya?"
   },
   {
    "id": "000c62",
@@ -306,35 +306,35 @@
    "speaker": "京羅樹",
    "joined": "after",
    "jp": "……[p:20][c:ff6a0c0200]まぁ……そうかもしれないけど……",
-   "en": ""
+   "en": "...[p:20][c:ff6a0c0200]Well... maybe not, but..."
   },
   {
    "id": "000ca0",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "あ、そうそう、これ重要！！",
-   "en": ""
+   "en": "Oh, right, this part's important!!"
   },
   {
    "id": "000cc6",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "一緒にエンジョイしてくれる女の子、[n]募集中でーす！[w][c:ff3203000c000000][c:ff340300]もいい娘の情報あったら[n]よろしくな",
-   "en": ""
+   "en": "Now looking for a girl to enjoy life with me![w][c:ff3203000c000000][c:ff340300], if you hear of a good one, let[n]me know, baby!"
   },
   {
    "id": "000d30",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]それが、[n]お調子モンやっちゅうねん……",
-   "en": ""
+   "en": "...[p:20]That's exactly what makes ya a goofball..."
   },
   {
    "id": "000d72",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "じゃあ、そろそろ[r:へや]寮に帰りますか、[n]コウちゃん？",
-   "en": ""
+   "en": "So, shall we head back to our rooms, Kou-chan?"
   },
   {
    "id": "000dc2",
@@ -342,54 +342,54 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "せやな！",
-   "en": ""
+   "en": "Yep!"
   },
   {
    "id": "000ddb",
    "kind": "dlg",
    "speaker": "御神",
-   "jp": "ほなまたな、",
-   "en": ""
+   "jp": "ほなまたな、[c:ff3203000a000000][c:ff340300]",
+   "en": "Well, see ya, [c:ff3203000a000000][c:ff340300]."
   },
   {
    "id": "000e83",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "000f2f",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "000f58",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うわあ、もうすっかり夜だあ……",
-   "en": ""
+   "en": "Whoa, it's already pitch-dark out..."
   },
   {
    "id": "000f90",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "遅くまでつき合わせてしまって……[n]ごめんなさい……[c:ff32030001000000][c:ff340300]も……",
-   "en": ""
+   "en": "I am sorry to have kept you so late...[n]You too, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "000fee",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいよいいよ！[n]でもさ、結奈、さっきの話じゃないけど[w]ホント、ひとりで抱えてないでさ、[n]早いとこ言った方がいいよ",
-   "en": ""
+   "en": "No problem, no problem![n]But hey, Yuina, about what we said before...[w]Seriously, don't carry it all by yourself. You oughta[n]tell them, and soon."
   },
   {
    "id": "001069",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あのじいちゃん、アレでも一応、[n]「郷司」やってんだしさ",
-   "en": ""
+   "en": "That old guy's technically our \"Village Chief,\"[n]believe it or not."
   },
   {
    "id": "0010b9",
@@ -397,28 +397,28 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "ふふっ、もう伽月さんたら……",
-   "en": ""
+   "en": "Hehe, oh, Kazuki-san, really..."
   },
   {
    "id": "0010e2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "0011d8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だめっ！！[n]！　あっ…………",
-   "en": ""
+   "en": "No!![n]! Ah......"
   },
   {
    "id": "001337",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何！？　今の……[w]あっ！？　す、朱雀大門が燃えて……[n]邪気で覆われてる！？[w][c:ff69030103]このザラついた気……ヒトの験力？[p:20][n][c:ff69030203]まさか……ウワサの来訪者なの！？[w][c:ff32030003000000][c:ff340300]、くい止めるよ[n]手分けして侵入者を捜そう！[w]早く！　あんたは向こうへ、急いで！！",
-   "en": ""
+   "en": "What!? What was that...?[w]Ah!? S-Suzaku Gate's on fire...[n]and there's malice covering the whole thing!?[w][c:ff69030103]This prickly presence...[w]Is it human gen power?[p:20] [c:ff69030203]Don't tell me... it's that[n]visitor everybody's talking about!?[w][c:ff32030003000000][c:ff340300], we gotta stop them![n]Let's split up and find the intruder![w]Quick! You go that way, hurry!!"
   },
   {
    "id": "0014b2",
@@ -432,69 +432,69 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "どうしたんだよ、結奈！[w]郷が危ないんだ！　動け！[n]験力酔いしてる場合か？",
-   "en": ""
+   "en": "Yuina, what's wrong with you!?[w]The village is in danger! Move! You think this is[n]any time to be reeling from gen power?"
   },
   {
    "id": "001522",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はっ、はい！",
-   "en": ""
+   "en": "Y-yes!"
   },
   {
    "id": "001540",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっと？　[c:ff32030001000000][c:ff340300]は？",
-   "en": ""
+   "en": "Um... Where is [c:ff32030001000000][c:ff340300]?"
   },
   {
    "id": "001575",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もう！　そんなにボッとしてたの？[n]アイツはもう行っちゃったよ",
-   "en": ""
+   "en": "Jeez! Were you that out of it?[n]He's already gone!"
   },
   {
    "id": "0015ca",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]まずい……[n][c:ff32030001000000][c:ff340300]ひとりでは……",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Oh, no... [c:ff32030001000000][c:ff340300], all alone..."
   },
   {
    "id": "001606",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "とにかく急ごう[n]頭痛めるのは、その後にして！",
-   "en": ""
+   "en": "Let's just hurry![n]You can worry about it later!"
   },
   {
    "id": "001646",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "00179a",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "0017da",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、[c:ff32030003000000][c:ff340300]、いいところに……",
-   "en": ""
+   "en": "Oh, [c:ff32030003000000][c:ff340300], just the guy I needed..."
   },
   {
    "id": "001808",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あんたさ、何か聞いてない？[n]結奈、ちょっとヘンでしょ？[w]ワケ聞いても話してくれないんだよね[w][c:ff69030103]ねぇ、結奈……どしたの？[n]あんたらしくないじゃん[w]グチの聞き役くらいだったら[n]いつでも相手するよ",
-   "en": ""
+   "en": "Hey, have you heard anything?[n]Yuina's acting kinda weird, right?[w]I ask her why, but she won't tell me.[w][c:ff69030103]Hey, Yuina... What's up?[n]This isn't like you.[w]If you just need somebody to gripe to, I'm here for[n]you anytime, y'know."
   },
   {
    "id": "0018d4",
@@ -508,7 +508,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（……ずいぶん経つけど……[n]　まだ言わない……か）[w]（おまけに、[c:ff32030003000000][c:ff340300]まで[n]　だんまり決め込んでるし……）[w]（いったい何があったんだろ……）[p:20][n][c:ff6a030200]あ、あのさぁ……",
-   "en": ""
+   "en": "(...It's been a pretty long time now...[n]and she's still not talking...)[w](And on top of that, even [c:ff32030003000000][c:ff340300]'s[n]keeping his mouth shut...)[w](What the heck happened...?)[p:20][n][c:ff6a030200]S-so, listen..."
   },
   {
    "id": "001aad",
@@ -516,84 +516,84 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "……[p:20]……[p:20][c:ff6a010200]ごめんなさい……",
-   "en": ""
+   "en": "...[p:20] ...[p:20][c:ff6a010200]I am so sorry..."
   },
   {
    "id": "001af5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……実は、冬休みの間に……[w]私と……[c:ff32030001000000][c:ff340300]が[n]玉依どのに呼ばれて……",
-   "en": ""
+   "en": "Um... To tell the truth, during winter break...[w]Tamayori-dono summoned me... and[n][c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "001b4e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それ以来……胸騒ぎが止まらなくて……",
-   "en": ""
+   "en": "Ever since then... I cannot shake this feeling of[n]dread..."
   },
   {
    "id": "001b9e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "玉依さんに！？　それ、初耳！[w]彼女の呼び出しってことは……[n]ひょっとして、例のご託宣？[w]何？　何て言われたの！？",
-   "en": ""
+   "en": "Tamayori-san did!? First I've heard of it![w]If she's the one who called you...[n]was it one of her oracles?[w]What? What did she say to you!?"
   },
   {
    "id": "001c26",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "悪しき意志を持つ来訪者……[p:20][n][c:ff69010103]外敵が、この郷を訪れる……と……",
-   "en": ""
+   "en": "A visitor bearing evil intent...[p:20] [c:ff69010103]An enemy from[n]outside will come to this village... she said..."
   },
   {
    "id": "001c86",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]まっさかー！[w]だって、邪念に対しての郷の守護は[n]完璧でしょ！？",
-   "en": ""
+   "en": "...[p:20]No waaay![w]I mean, the village's protection against wicked[n]thoughts is perfect, isn't it!?"
   },
   {
    "id": "001cde",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200][r:さき]前の事件以降、結界は脆弱化し、[n]鎮守人の方々も、各地に配置されました",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Since the last incident,[w]the barrier has grown fragile, and the shizumori[n]have been posted all over the country as well."
   },
   {
    "id": "001d51",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "封処や御封地が[n]荒らされてるみたいだもんね～[w][c:ff69030103]そっかー、手薄な今なら、郷を襲撃する[n]絶好の機会……ってワケか……",
-   "en": ""
+   "en": "Yeah, I hear the seal sites and Sealed Grounds are[n]getting torn up left and right...[w][c:ff69030103]I seeee.[w]So now, with hardly anybody left to defend it, is the[n]perfect chance to attack the village... is that it...?"
   },
   {
    "id": "001dce",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そんな……伽月さん……[w]かような失態あらば、[n]郷史上以来の一大事ですよ",
-   "en": ""
+   "en": "Surely not... Kazuki-san...[w]Such a failure would be the gravest crisis in the[n]history of the village."
   },
   {
    "id": "001e26",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]上のお歴々には、相談したの？[w]もう、[c:ff32030003000000][c:ff340300]やウチらだけで[n]解決できるレベルじゃないかも",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Did you talk to the bigwigs about it?[w]This might not be something [c:ff32030003000000][c:ff340300][n]and the rest of us can solve by ourselves anymore."
   },
   {
    "id": "001ea8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いえ……[p:20][c:ff69010103]ですが、様々な状況を[n]想定しても、破天荒すぎて……",
-   "en": ""
+   "en": "No...[p:20][c:ff69010103]But however many possibilities I consider, the[n]very idea seems too extraordinary..."
   },
   {
    "id": "001f0c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんな悠長なこと、[n]言ってる場合じゃないじゃん！[w]万が一ってこともあるわけだからさ！",
-   "en": ""
+   "en": "This is no time to be taking it easy like that![w]I mean, what if it really does happen!?"
   },
   {
    "id": "001f85",
@@ -601,56 +601,56 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "……[p:20][c:ff6a010200]そうですね、相談してみます",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Yes, you are right. I shall consult them."
   },
   {
    "id": "001fbd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "伽月さん……ありがとう",
-   "en": ""
+   "en": "Kazuki-san... Thank you."
   },
   {
    "id": "001fed",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ……結界防衛都市、「天照郷」が、[n]天魔に襲われるなんて……[w][c:ff69030103]玉依さんの易じゃなきゃ、[n]誰も信じられないよね……",
-   "en": ""
+   "en": "Phew... Tenshou Village, the fortress behind its[n]barrier, attacked by tenma...[w][c:ff69030103]If it wasn't Tamayori-san's divination,[n]nobody would ever believe it..."
   },
   {
    "id": "002074",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しっかし、結奈も[c:ff32030003000000][c:ff340300]も[n]そんな大事なことを隠してるとは……",
-   "en": ""
+   "en": "Still, Yuina, and [c:ff32030003000000][c:ff340300], too...[n]You were hiding something that big from me...?"
   },
   {
    "id": "0020c7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はあ、情けない……",
-   "en": ""
+   "en": "Haaah, that's just sad..."
   },
   {
    "id": "0020ed",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "てゆーか水臭い！[n]紫陽花のアメリカンより薄いぞぉ！",
-   "en": ""
+   "en": "I mean, what are we, strangers!? Our friendship's[n]weaker than the American coffee at Ajisai!"
   },
   {
    "id": "00212b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "む～、許さん！　そこへ直れ！[n]成敗してくれる！",
-   "en": ""
+   "en": "Grrr, unforgivable! On your knees, both of you![n]I shall smite you where you kneel!"
   },
   {
    "id": "002162",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "うふふ……伽月さんったら……",
-   "en": ""
+   "en": "Hehehe... Oh, Kazuki-san, honestly..."
   }
  ]
 }

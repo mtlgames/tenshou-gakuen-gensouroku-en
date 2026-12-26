@@ -6,230 +6,230 @@
    "id": "00035c",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "00039c",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "えー、お早うございます[n]本日は特に連絡事項はありません[w]えー、まあ昇段演武が近いとはいえ[n]稽古のやりすぎで体調を崩さないように[w]それから、もうひとつだけ……[w]以前から募集しておりました[n]東京の月詠学院との交歓学生の件ですが[w]希望者がいなかったので[n]学校側で指名することになりました",
-   "en": ""
+   "en": "Ahem, good morning, everyone. There are no[n]particular announcements today.[w]Ahem, well, I do know the promotion bouts are[n]coming up,[w]but please don't ruin your health by overdoing your[n]training.[w]Oh, and just one more thing...[w]It concerns the exchange student we are to send to[n]Tsukuyomi Academy in Tokyo,[w]for which we have been seeking volunteers.[w]As nobody came forward, it has been decided that[n]the school will name someone."
   },
   {
    "id": "0004cf",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（さすがの総代様も、力及ばず……[p:20]か）[w][c:ff6a030200][c:ff69030103]質問です！[n]指名の選定基準はなんでしょう",
-   "en": ""
+   "en": "(So it was too much even for our mighty[n]President-sama...[p:20] huh?)[w][c:ff6a030200][c:ff69030103]Question![n]How do you decide who gets picked?"
   },
   {
    "id": "000544",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "もちろん、各教科の成績についても[n]考査されますが[w]本人の資質が大きな評価になります",
-   "en": ""
+   "en": "Your grades in each subject will be considered, of[n]course,[w]but the greatest weight will be given to your[n]individual qualities."
   },
   {
    "id": "0005b4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（どうせ、執行部の誰かが飛ばされる[n]　デキレースなんでしょうが……）[w][c:ff6a030200][c:ff69030103]評価というと、優秀な生徒か、または[n]いらない生徒が行くって事ですか？[w]片道切符ですよね……[p:20]確か今回は",
-   "en": ""
+   "en": "(Bet the whole thing's rigged, and somebody from[n]the Committee's getting shipped off...)[w][c:ff6a030200][c:ff69030103]So how's that gonna work? Do you send your best[n]student, or somebody you can do without?[w]It's a one-way ticket, right...?[p:20] This time around, I[n]mean."
   },
   {
    "id": "000684",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "一之瀬さん……[p:20][c:ff69170103]解ってください[n]私だってつらいんです……[w]この郷で生活する皆さんであれば、[n]お解りでしょうが……[w][c:ff69170203]決定事項は、絶対です……[w]この件に関しましては、後ほど、改めて[n]みなさんにご報告することになります[w][c:ff6a170100]……",
-   "en": ""
+   "en": "Ichinose-san...[p:20] [c:ff69170103]Please understand.[n]This is painful for me, too...[w]I'm sure all of you who live in this village are well[n]aware...[w][c:ff69170203]that what has been decided is absolute...[w]I shall be reporting to you all on this matter again[n]at a later time.[w][c:ff6a170100]..."
   },
   {
    "id": "00077f",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それでは、ＨＲ終わります",
-   "en": ""
+   "en": "That concludes homeroom, then."
   },
   {
    "id": "0007c0",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "石見教官のあの態度、[n]なんだか雲行きがあやしいぞ……[w][c:ff69030103]執行部のいらないメンツといえば……[n]あたしか……[p:20][c:ff69030203]アンタだよ、",
-   "en": ""
+   "jp": "石見教官のあの態度、[n]なんだか雲行きがあやしいぞ……[w][c:ff69030103]執行部のいらないメンツといえば……[n]あたしか……[p:20][c:ff69030203]アンタだよ、[c:ff32030003000000][c:ff340300]",
+   "en": "The way Teach was acting...[n]I smell trouble.[w][c:ff69030103]If we're talking Committee members nobody[n]needs...[w]that's gotta be me...[p:20] [c:ff69030203]or you, [c:ff32030003000000][c:ff340300]."
   },
   {
    "id": "0008bf",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うん、いやな予感がするよ……",
-   "en": ""
+   "en": "Yeah, I've got a bad feeling about this..."
   },
   {
    "id": "00090e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "う～ん、苦しい状況だね～",
-   "en": ""
+   "en": "Hmmm, things are looking pretty grim, huh?"
   },
   {
    "id": "000949",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしにも[n]どうすればいいか解らない……",
-   "en": ""
+   "en": "I don't know what we oughta do, either..."
   },
   {
    "id": "000994",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ゴメン……あたしも[n]なんて言っていいか解らない……",
-   "en": ""
+   "en": "Sorry... I don't know what to say, either..."
   },
   {
    "id": "0009e9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんなこと言っても[n]解らないよ……",
-   "en": ""
+   "en": "You can say that,[n]but I've got no clue..."
   },
   {
    "id": "000a2e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしが……何か……[n]これ以上、出来るわけじゃないもん……",
-   "en": ""
+   "en": "It's not like... there's anything more... I can do[n]about it..."
   },
   {
    "id": "000a8b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もう！　ピクニックに行くんじゃ[n]ないんだぞ！",
-   "en": ""
+   "en": "Jeez! This isn't some picnic we're going on!"
   },
   {
    "id": "000ada",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もう！　遠足気分じゃ困るんだぞ！",
-   "en": ""
+   "en": "Jeez! Quit acting like it's a field trip!"
   },
   {
    "id": "000b22",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]そんなこと言ったってさ……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Easy for you to say..."
   },
   {
    "id": "000b71",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]だって、あたしだって……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]I mean, it's not like I..."
   },
   {
    "id": "000bb9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしだって[n]急に言われたら……解らない……",
-   "en": ""
+   "en": "You spring that on me all of a sudden...[n]I don't know, either..."
   },
   {
    "id": "000c08",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしにも解らない……[p:20][n][c:ff69030103]まして……アンタが……",
-   "en": ""
+   "en": "I don't know, either...[p:20][n][c:ff69030103]And if it turned out... to be you..."
   },
   {
    "id": "000c72",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタねぇ……[n][r:ひ]他[r:と]人[r:ごと]事じゃないんだよ！！",
-   "en": ""
+   "en": "Look, you...[n]This isn't somebody else's problem!!"
   },
   {
    "id": "000ce1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタねぇ……わかってる？[n][r:ひ]他[r:と]人[r:ごと]事じゃないんだよ！！",
-   "en": ""
+   "en": "Look, you... Do you even get it?[n]This isn't somebody else's problem!!"
   },
   {
    "id": "000d4c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんな顔されたって[n]あたしだって……",
-   "en": ""
+   "en": "Don't give me that face.[n]It's not like I..."
   },
   {
    "id": "000d93",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんなこと言われたって……[p:20][n][c:ff69030103]どうしていいか、解んないよ……",
-   "en": ""
+   "en": "You can say that, but...[p:20][n][c:ff69030103]I don't know what to do..."
   },
   {
    "id": "000e09",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタねぇ……[p:20][c:ff69030103]まったく！[p:20][c:ff69030203][n][r:ひ]他[r:と]人[r:ごと]事じゃないんだよ！！",
-   "en": ""
+   "en": "Look, you...[p:20] [c:ff69030103]Honestly![p:20][c:ff69030203][n]This isn't somebody else's problem!!"
   },
   {
    "id": "000f6e",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "000f9c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ～……[p:20][n][c:ff69030103]あ～あ、なんか気が重いなぁ……[w]明日は学校休みだけど、[n]今日はおとなしく……",
-   "en": ""
+   "en": "Phewww...[p:20][n][c:ff69030103]Maaan, this is really weighing on me...[w]No school tomorrow, but I guess today I'll just take[n]it easy and..."
   },
   {
-   "id": "00102c",
+   "id": "001028",
    "kind": "dlg",
    "speaker": "榊原",
-   "jp": "さん、一之瀬さん、[n]これから街にでも行きませんか？",
-   "en": ""
+   "jp": "[c:ff340000]さん、一之瀬さん、[n]これから街にでも行きませんか？",
+   "en": "[c:ff340000]-san, Ichinose-san, would you like to go[n]into town with me?"
   },
   {
    "id": "001078",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ん？　[p:20]いや、別にいいけど……",
-   "en": ""
+   "en": "Hm?[p:20] Well, sure, I don't mind..."
   },
   {
    "id": "0010a4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しかし、ばらっちからのお誘いとは[n]めずらしいね",
-   "en": ""
+   "en": "But an invite from you, Baracchi? That's a rare one."
   },
   {
    "id": "0010f1",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]そうでしたっけ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Oh... Is it really?"
   },
   {
    "id": "001128",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁ、いっか！",
-   "en": ""
+   "en": "Eh, who cares!"
   },
   {
    "id": "001142",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よし、気持ち切り替えて[n]街に繰り出そう！！",
-   "en": ""
+   "en": "All right, shake it off, and let's hit the town!!"
   }
  ]
 }

@@ -7,35 +7,35 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ＨＩ！[p:20][n]まだ生きてたのね？",
-   "en": ""
+   "en": "Hi![p:20] So you're still alive?"
   },
   {
    "id": "00015f",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "あら、[p:40]ご挨拶ね",
-   "en": ""
+   "en": "My,[p:40] what a greeting."
   },
   {
    "id": "00018a",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "[r:いん]隠[r:とく]匿の郷で[p:20]余計なモノ見て、[p:40][n]消されたのかと思ってたわ",
-   "en": ""
+   "en": "I was thinking you'd seen something you shouldn't[n]have[p:20] in that hidden village[p:40] and been silenced."
   },
   {
    "id": "0001f1",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "それは、こっちのセリフよ[p:60][n]一体どこまでやんのよ、[p:25]月詠さんは……",
-   "en": ""
+   "en": "That's my line.[p:60] Just how far do you plan to take[n]this,[p:25] Tsukuyomi-san...?"
   },
   {
    "id": "00024a",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "……九条　綾人に手をつけたのは[n]失敗ね、[p:30][r:リー]梨[r:ホァ]華",
-   "en": ""
+   "en": "...Laying hands on Ayahito Kujou was a mistake,[p:30] Li[n]Hua."
   },
   {
    "id": "00029d",
@@ -43,7 +43,7 @@
    "speaker": "嘉瀬",
    "joined": "after",
    "jp": "一体、ナニを企んでるの？[w]そろそろ",
-   "en": ""
+   "en": "What on earth are you people plotting?[w]Isn't it about time"
   },
   {
    "id": "0002d0",
@@ -51,112 +51,112 @@
    "speaker": "嘉瀬",
    "joined": "before",
    "jp": "[r:カ]手[r:ー]の[r:ド]内を見せてくれても[n]いいんじゃない？",
-   "en": ""
+   "en": "you showed me your hand?"
   },
   {
    "id": "000323",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "……遅すぎたかもしれないわ、[p:40][n]私たち……",
-   "en": ""
+   "en": "...We may have been too late,[p:40] all of us..."
   },
   {
    "id": "000360",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "もう少し早く気づいていれば……",
-   "en": ""
+   "en": "If only I had noticed a little sooner..."
   },
   {
    "id": "000399",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "姉妹校同士のケンカじゃ[n]済まなくなってるのよ……",
-   "en": ""
+   "en": "This has gone way past a spat between sister[n]schools, you know..."
   },
   {
    "id": "0003dc",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "やがて、天照館も本気で動き出す[p:70][n]そうなったら……",
-   "en": ""
+   "en": "Before long, Tenshoukan will start moving in[n]earnest, too.[p:70] And when that happens..."
   },
   {
    "id": "000429",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "中央構造帯の異常については[p:40][n]あなたも調べてたわね",
-   "en": ""
+   "en": "You were looking into the anomalies along the[n]Median Tectonic Belt,[p:40] too, weren't you?"
   },
   {
    "id": "00046e",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "もし、[p:40]あれが共鳴の始まりだとしたら[p:60][n]……どう思う？",
-   "en": ""
+   "en": "Suppose[p:40] that was the beginning of a resonance.[p:60][n]...What would you make of it?"
   },
   {
    "id": "0004c3",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "どうって？",
-   "en": ""
+   "en": "What would I make of it?"
   },
   {
    "id": "0004e6",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ようやく解ったの",
-   "en": ""
+   "en": "I finally understand."
   },
   {
    "id": "000507",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "この学校は終わりのない道を[n]歩き始めてるって……",
-   "en": ""
+   "en": "This school has set out on a road that has no end..."
   },
   {
    "id": "000548",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "月と天の交代を……[p:120][n]月が司る世界を創造するために……",
-   "en": ""
+   "en": "The moon taking heaven's place...[p:120] To create a[n]world where the moon presides..."
   },
   {
    "id": "00059b",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "もしかして、[p:40]富士に何かが[n]起ころうとしてる……？",
-   "en": ""
+   "en": "Don't tell me[p:40] something's about to happen at Mt.[n]Fuji...?"
   },
   {
    "id": "0005e2",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "天照も、[p:30]時代の[r:ちょう]寵[r:じ]児を[r:やっ]躍[r:き]起になって[n]捜そうとしてるわ",
-   "en": ""
+   "en": "Tenshou's[p:30] going all out to find the chosen one of[n]the age, too."
   },
   {
    "id": "00064f",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "かごめ、かごめ、[p:30][r:かご]篭の中の鳥は[p:40][n]いついつ出やる？",
-   "en": ""
+   "en": "Kagome, kagome.[p:30] The bird in the cage,[p:40] when, oh[n]when will it come out?"
   },
   {
    "id": "00069e",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "夜明けの晩に、[p:40][n]鶴と亀がすべった……",
-   "en": ""
+   "en": "In the evening of the dawn,[p:40] the crane and the[n]turtle slipped..."
   },
   {
    "id": "0006d7",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "……この歌、[p:30]聞いたことあるでしょ？",
-   "en": ""
+   "en": "...You've heard this song[p:30] before, haven't you?"
   },
   {
    "id": "000706",
@@ -172,168 +172,168 @@
    "speaker": "嘉瀬",
    "joined": "before",
    "jp": "篭の中の[p:10]鳥って？",
-   "en": ""
+   "en": "The bird[p:10] in the cage?"
   },
   {
    "id": "000749",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "あなた、[p:25]いつか言ってたわね",
-   "en": ""
+   "en": "You told me once,[p:25] remember?"
   },
   {
    "id": "000778",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "なぜか代々、[p:20]家に伝わる[r:わらべ]童[r:　うた]歌が[p:20][n]いつの日にか……",
-   "en": ""
+   "en": "About that children's song[p:20] handed down in your[n]family for generations, for some reason...[p:20][w]and how someday..."
   },
   {
    "id": "0007dd",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "解らない、[p:30]解らないわ！",
-   "en": ""
+   "en": "I don't know.[p:30] I just don't know!"
   },
   {
    "id": "000810",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "「かごめかごめ……」[p:50][n]……あの榊原　拓実も歌ってた",
-   "en": ""
+   "en": "\"Kagome, kagome...\"[p:50] ...Takumi Sakakibara was[n]singing it, too."
   },
   {
    "id": "000861",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "リーホァ、あなた……[p:5][n]電話じゃ危険だわ！！",
-   "en": ""
+   "en": "Li Hua, you...[p:5] It's too dangerous over the phone!!"
   },
   {
    "id": "0008a8",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ふふ、[p:30]危なくなったら[n]あなたに助けてもらうわよ",
-   "en": ""
+   "en": "Hehe,[p:30] if I get into danger, I'll have you come and[n]rescue me."
   },
   {
    "id": "0008eb",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それも、[p:30]科学者としての探求心が[n][r:おび]怯えに取って代わったらね",
-   "en": ""
+   "en": "That is,[p:30] once my curiosity as a scientist has won out[n]over my fear."
   },
   {
    "id": "00094a",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "……言い出したら聞かないのは[n]知ってるけど……",
-   "en": ""
+   "en": "...I know you never listen once you've made up your[n]mind, but..."
   },
   {
    "id": "00098b",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "くれぐれも、気をつけるのよ[p:10][n]そっちの学院長、[p:5]マトモじゃないわ",
-   "en": ""
+   "en": "Be very, very careful.[p:10] That Headmaster of yours[p:5][n]isn't right in the head."
   },
   {
    "id": "0009e8",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ふふっ、[p:30]ご忠告ありがとう",
-   "en": ""
+   "en": "Hehe,[p:30] thank you for the warning."
   },
   {
    "id": "000a15",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ねぇ、[p:30]じゃあお礼にもうひとつ[n]教えてあげる",
-   "en": ""
+   "en": "Say,[p:30] why don't I tell you one more thing in return?"
   },
   {
    "id": "000a58",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "「エターナル・ジーン」って[n]聞いたことある？",
-   "en": ""
+   "en": "Have you ever heard the term \"Eternal Gene\"?"
   },
   {
    "id": "000aa3",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "？？　[p:50]何それ……",
-   "en": ""
+   "en": "??[p:50] What's that...?"
   },
   {
    "id": "000ad0",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "興味深い単語でしょ？[p:70][n]詳しいことが解ったら知らせるわ……",
-   "en": ""
+   "en": "An intriguing phrase, isn't it?[p:70] I'll let you know once[n]I've learned the details..."
   },
   {
    "id": "000b1d",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それから……[p:50]あの子達を頼むわよ",
-   "en": ""
+   "en": "Oh, and...[p:50] look after those children for me."
   },
   {
    "id": "000b50",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ここは今……[p:60][n]戻せる状況じゃないから……",
-   "en": ""
+   "en": "The way things are here now...[p:60] I can't have them[n]come back..."
   },
   {
    "id": "000b8d",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "じゃあね……",
-   "en": ""
+   "en": "Goodbye, then..."
   },
   {
    "id": "000bb4",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "リーホァ！[n]待ちなさい、ちょっと！",
-   "en": ""
+   "en": "Li Hua! Wait, hold on a minute!"
   },
   {
    "id": "000c68",
    "kind": "dlg",
    "speaker": "？(飛河)",
    "jp": "それが、[p:50]あなたの[n][r:こ]月[r:こ]詠でのケジメなのか？",
-   "en": ""
+   "en": "Is that[p:50] how you settle your accounts here at[n]Tsukuyomi?"
   },
   {
    "id": "000cc4",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "！　飛河くん！？[p:90][n][c:ff6a1c0100]……[p:20][c:ff6a1c0200]あなた、[p:30]天照じゃなかったの？",
-   "en": ""
+   "en": "!! Hikawa-kun!?[p:90] [c:ff6a1c0100]...[p:20][c:ff6a1c0200]Weren't you[p:30] at Tenshou?"
   },
   {
    "id": "000d3f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "フッ……[p:60][n]元々、集団行動は得意じゃない",
-   "en": ""
+   "en": "Hmph...[p:60] I never was a team player."
   },
   {
    "id": "000d82",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それに……",
-   "en": ""
+   "en": "Besides..."
   },
   {
    "id": "000da5",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それに……[p:60]何？",
-   "en": ""
+   "en": "Besides...[p:60] what?"
   },
   {
    "id": "000dc5",
@@ -349,14 +349,14 @@
    "speaker": "飛河",
    "joined": "before",
    "jp": "いや[p:50][n]それで、何から片づける？",
-   "en": ""
+   "en": "Nothing.[p:50] So. What do we deal with first?"
   },
   {
    "id": "000e1e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それとも、撤退するか？",
-   "en": ""
+   "en": "Or do we withdraw?"
   },
   {
    "id": "000e53",
@@ -372,35 +372,35 @@
    "speaker": "呉",
    "joined": "before",
    "jp": "撤退？[p:80]　いつから冗談が[n]言えるようになったの？",
-   "en": ""
+   "en": "Withdraw?[p:80] Since when do you know how to make[n]jokes?"
   },
   {
    "id": "000ebe",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "あなたがいるなら心強いわ[p:80][n]もう少し校内を調査したいの",
-   "en": ""
+   "en": "It's reassuring to have you here.[p:80] I want to[n]investigate the school a little further."
   },
   {
    "id": "000f11",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "フッ、[p:50]あんた一応、教師だったよな？[p:80][n]少しは生徒の安全も考えないのか？",
-   "en": ""
+   "en": "Hmph.[p:50] You're technically a teacher, aren't you?[p:80] No[n]concern for your student's safety?"
   },
   {
    "id": "000f81",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "うふふ、[p:60]考えてほしいの？",
-   "en": ""
+   "en": "Hehehe,[p:60] would you like me to give it some thought?"
   },
   {
    "id": "000fc9",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "別に……[p:50][c:ff69090103]聞いてみただけだ",
-   "en": ""
+   "en": "Not really...[p:50] [c:ff69090103]Just asking."
   }
  ]
 }

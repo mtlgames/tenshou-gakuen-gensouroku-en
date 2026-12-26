@@ -1,0 +1,63 @@
+{
+  "styles": {"plaque": {"size": 24, "color": [255, 255, 248], "outline": [20, 10, 5, 2], "shadow": [20, 10, 5, 2, 2]}, "title": {"size": 30, "color": [255, 255, 255], "outline": [0, 0, 0, 2], "shadow": [0, 0, 0, 3, 3]}, "halo": {"size": 27, "color": [222, 185, 130], "outline": [222, 185, 130, 5], "shadow": [70, 30, 10, 2, 3]}, "ranking": {"size": 27, "color": [255, 255, 255], "outline": [30, 15, 8, 2]}, "label": {"size": 19, "color": [255, 255, 255], "outline": [20, 10, 5, 2]}},
+  "pictures": {
+    "0093": [
+      {"stretch": [19, 11, 156, 31], "column": 17},
+      {"text": "HP Training", "box": [20, 12, 156, 32], "style": "plaque"}
+    ],
+    "0094": [
+      {"stretch": [19, 11, 156, 31], "column": 17},
+      {"text": "Stat Training", "box": [20, 12, 156, 32], "style": "plaque"}
+    ],
+    "0095": [
+      {"stretch": [19, 11, 156, 31], "column": 17},
+      {"text": "Skill Training", "box": [20, 12, 156, 32], "style": "plaque"}
+    ],
+    "2287": [
+      {"clear": [44, 0, 401, 48]},
+      {"text": "HP Training    Regulations", "box": [48, 2, 392, 44], "style": "title"}
+    ],
+    "2288": [
+      {"clear": [44, 0, 401, 48]},
+      {"text": "HP Training    Rules", "box": [48, 2, 392, 44], "style": "title"}
+    ],
+    "2289": [
+      {"clear": [44, 0, 401, 48]},
+      {"text": "Stat Training    Regulations", "box": [48, 2, 392, 44], "style": "title"}
+    ],
+    "2290": [
+      {"clear": [44, 0, 401, 48]},
+      {"text": "Stat Training    Rules", "box": [48, 2, 392, 44], "style": "title"}
+    ],
+    "2291": [
+      {"clear": [44, 0, 401, 48]},
+      {"text": "Skill Training    Regulations", "box": [48, 2, 392, 44], "style": "title"}
+    ],
+    "2292": [
+      {"clear": [44, 0, 401, 48]},
+      {"text": "Skill Training    Rules", "box": [48, 2, 392, 44], "style": "title"}
+    ],
+    "2301": [
+      {"clear": [39, 0, 301, 22]},
+      {"stretch": [43, 22, 296, 34], "column": 41},
+      {"text": "HP Training Ranking", "box": [44, 1, 296, 40], "style": "halo"},
+      {"text": "HP Training Ranking", "box": [44, 1, 296, 40], "style": "ranking"}
+    ],
+    "2302": [
+      {"clear": [39, 0, 301, 22]},
+      {"stretch": [43, 22, 296, 34], "column": 41},
+      {"text": "Stat Training Ranking", "box": [44, 1, 296, 40], "style": "halo"},
+      {"text": "Stat Training Ranking", "box": [44, 1, 296, 40], "style": "ranking"}
+    ],
+    "2303": [
+      {"clear": [39, 0, 301, 22]},
+      {"stretch": [43, 22, 296, 34], "column": 41},
+      {"text": "Skill Training Ranking", "box": [44, 1, 296, 40], "style": "halo"},
+      {"text": "Skill Training Ranking", "box": [44, 1, 296, 40], "style": "ranking"}
+    ],
+    "2293": [
+      {"stretch": [62, 11, 51, 26], "column": 61},
+      {"text": "Time", "box": [63, 11, 50, 26], "style": "label"}
+    ]
+  }
+}

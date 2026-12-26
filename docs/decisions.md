@@ -20,3 +20,13 @@ D1-D8 are the owner's standing answers, given in the harness prompt on 2026-12-2
 | D10 | 2026-12-26 | Text engine and font | half-width original font, VWF | VWF in PT Serif Bold (OFL): 52 characters a line on average instead of 40, no abbreviations (D4). Digits keep half a cell so columns line up |
 | D11 | 2026-12-26 | Name entry | keep kana pages, Latin page | One Latin page; family 6, given 6, nickname 10 letters, ranking 20 (the fields of the save stay as they are). Default hero: Asuka Inami, nickname Inamin (the default fields hold 5 and 8 letters) |
 | D12 | 2026-12-26 | Text no player sees | translate, leave | Left Japanese: test mode, battle debug viewer, CSV column names, save title for the console's own browser (`tools/boxes_px.py` lists them; the gate refuses English there) |
+
+D13-D17 were made by the agent under D6 (nobody to ask); the owner may overrule them.
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D13 | 2026-12-26 | Kanji icons in 24x24 cells (stats, conditions) | leave kanji, letter tags | Letter tags (HP, ATK, PSN ...): a full word can't be read in 24 px. The one exception to D4; the words stand beside most of them |
+| D14 | 2026-12-26 | Vertical chapter cards and titles | horizontal, turned | English turned 90 degrees clockwise in the same column; the number as Roman numerals, because the game puts 11 and 12 together from two pictures (X over I) |
+| D15 | 2026-12-26 | Logo | keep, redraw | The art stays (no official English logo, D5); its tiny kana reading becomes "Tenshou Gakuen Gensouroku" in every picture and movie |
+| D16 | 2026-12-26 | Names in the skill movies | leave, caption, redraw | Standing names are rubbed out and redrawn in English; where the kanji fly about as the effect itself (combination skills) they stay and an English caption shows |
+| D17 | 2026-12-26 | Form of speaker and character names | shorter names, smaller letters | Names in full; the name plate at 18 px, battle 20, shop 20, party menu 17 (`asm/vwf.asm`) |

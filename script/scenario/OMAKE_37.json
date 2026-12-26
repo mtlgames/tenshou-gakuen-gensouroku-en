@@ -14,105 +14,105 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "シンデレラ～！！[p:100][n]わたくしの靴はどこ～？",
-   "en": ""
+   "en": "Cinderellaaaa!![p:100] Wherever are my shoooes?"
   },
   {
    "id": "000193",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はっ…[p:30]はい[p:10]お姉さま、[p:50]ここに",
-   "en": ""
+   "en": "Y-[p:30]Yes,[p:10] dear sister,[p:50] right here."
   },
   {
    "id": "0001d6",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ちょいと…[p:30]ニンデレラ…",
-   "en": ""
+   "en": "See here...[p:30] Ninderella..."
   },
   {
    "id": "000205",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ちゃんと掃除をしろって…[p:10][n]言ったじゃろうが！",
-   "en": ""
+   "en": "Didn't I tell ye...[p:10] to clean this place properly!"
   },
   {
    "id": "000250",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "す…[p:20]すみません、[p:30]お義母様",
-   "en": ""
+   "en": "I'm...[p:20] I'm so sorry,[p:30] Stepmother."
   },
   {
    "id": "00028d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく…[p:60]御前…[p:70]シンデレラは、[p:50][n]グズで困りますわね",
-   "en": ""
+   "en": "Honestly...[p:60] Your Excellenc--[p:70] Cinderella is such a[n]slowpoke,[p:50] it is quite vexing."
   },
   {
    "id": "0002e0",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "名前のとおり、[p:10]灰やススにまみれて…[p:70][n]汚らしいこと、[p:10]この上ないですわ！",
-   "en": ""
+   "en": "Just like your name,[p:10] all covered in cinders and[n]soot...[p:70] You could not possibly[p:10] be any filthier!"
   },
   {
    "id": "000345",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "タダ飯喰らいの役立たずなんですから、[p:50][n]掃除くらいキチンとやっておきなさい！",
-   "en": ""
+   "en": "You are a freeloader and a good-for-nothing,[p:50] so[n]the least you can do is clean properly!"
   },
   {
    "id": "0003a8",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "おーっほっほっほっほっほ…[p:60][n]ほーっほっほっほっほっほ…",
-   "en": ""
+   "en": "Ohohohohohoho...[p:60] Hohohohohohoho..."
   },
   {
    "id": "0003ff",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "さぁて、[p:10]娘達…[p:45]お城へ行くぞい！[p:60][n]トンデレラ！",
-   "en": ""
+   "en": "Right, then,[p:10] me daughters...[p:45] Off to the castle with[n]us![p:60] Swinderella!"
   },
   {
    "id": "00044c",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お主は、[p:40]ワシが戻ってくるまでに[p:40][n]掃除と洗濯を済ませておくんだぞい！",
-   "en": ""
+   "en": "As for ye,[p:40] have the cleaning and the washing[p:40] done[n]before I'm back, d'ye hear!"
   },
   {
    "id": "0004b3",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あー、[p:35]今宵の舞踏会、[p:60]楽しみですわ",
-   "en": ""
+   "en": "Ahh,[p:35] how I look forward[p:60] to tonight's ball!"
   },
   {
    "id": "0004f0",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "当然、[p:50]私が王子様に[p:30][n]告[p:5]白[p:5]されるんで[p:5]しょうけど！",
-   "en": ""
+   "en": "Naturally,[p:50] it is I to whom the prince[p:30] shall con[p:5]fess[p:5][n]his[p:5] love!"
   },
   {
    "id": "000547",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "おーっほっほっほっほっほ…[p:30][n]ほーっほっほっほっほっほ…",
-   "en": ""
+   "en": "Ohohohohohoho...[p:30] Hohohohohohoho..."
   },
   {
    "id": "00059e",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "（師範代、[p:40]シンデレラですわ）",
-   "en": ""
+   "en": "(Assistant Master,[p:40] it is Cinderella.)"
   },
   {
    "id": "0005db",
@@ -126,21 +126,21 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "…わたしも…[p:40]綺麗な服を着て、[p:60][n]舞踏会に[p:20]行ってみたい…",
-   "en": ""
+   "en": "...If only I, too...[p:40] could put on a lovely gown[p:60] and go[p:20][n]to the ball..."
   },
   {
    "id": "0006b4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "かわいそうなシンデレラ！[p:70][n]お前の望みをかなえてやろうかの！",
-   "en": ""
+   "en": "Poor, poor Cinderella![p:70] Shall I make that wish of[n]yours come true, my child?"
   },
   {
    "id": "00078f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "…うん、[p:50]シンデレラだったな",
-   "en": ""
+   "en": "...Yes,[p:50] Cinderella, it was."
   }
  ]
 }

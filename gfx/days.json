@@ -1,0 +1,24 @@
+{
+  "styles": {
+    "day": {"font": "KaushanScript-Regular.ttf", "size": 38, "leading": 50, "box": [60, 120, 520, 200], "outline": [0, 0, 0, 2], "shadow": [0, 0, 0, 2, 3]}
+  },
+  "pictures": {
+    "2139": [{"replace": "After school...", "style": "day"}],
+    "2140": [{"replace": "Two weeks later...", "style": "day"}],
+    "2141": [{"replace": "Ten days later...", "style": "day"}],
+    "2142": [{"replace": "The next day...", "style": "day"}],
+    "2143": [{"replace": "A few days later...", "style": "day"}],
+    "2144": [{"replace": "A few hours later...", "style": "day"}],
+    "2145": [{"replace": "A few weeks later...", "style": "day"}],
+    "2146": [{"replace": "The year 2001", "style": "day"}],
+    "2147": [{"replace": "The day of the promotion bouts", "style": "day"}],
+    "2148": [{"replace": "Banquet of the Four Dragon Saints\nThe final day", "style": "day"}],
+    "2149": [{"replace": "Three weeks earlier...", "style": "day"}],
+    "2150": [{"replace": "Two weeks earlier...", "style": "day"}],
+    "2151": [{"replace": "Two days before\nthe memorial service...", "style": "day"}],
+    "2152": [{"replace": "The day before\nthe memorial service", "style": "day"}],
+    "2153": [{"replace": "After the closing ceremony...", "style": "day"}],
+    "2154": [{"replace": "After the opening ceremony...", "style": "day"}],
+    "2155": [{"replace": "The day of the farewell banquet", "style": "day"}]
+  }
+}

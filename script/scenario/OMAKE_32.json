@@ -16,56 +16,56 @@
    "speaker": "九条",
    "joined": "before",
    "jp": "よっと！",
-   "en": ""
+   "en": "There!"
   },
   {
    "id": "0000f9",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "やった！[p:40][n]ゲームセット～！",
-   "en": ""
+   "en": "Yaaay![p:40][n]Game, set, aaand match!"
   },
   {
    "id": "00012a",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "九条くん、[p:20]すってきぃ～！！",
-   "en": ""
+   "en": "Kujou-kun,[p:20] you are sooo dreamyyy!!"
   },
   {
    "id": "000168",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ええっ！　[p:10]ウソッ！？[p:20][n]もう終わり！？",
-   "en": ""
+   "en": "Whaaat!?[p:10] No way!?[p:20][n]It's over already!?"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "げっ……[p:45][n]ラブゲームだよ……",
-   "en": ""
+   "en": "Yikes...[p:45][n]He didn't drop a single game..."
   },
   {
    "id": "0001da",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "総代……[p:50][n]試合決めるの早すぎ……",
-   "en": ""
+   "en": "President...[p:50][n]You finished the match way too fast..."
   },
   {
    "id": "00021a",
    "kind": "dlg",
    "speaker": "審判",
    "jp": "ゲームセットアンドマッチ[p:30]　九条　綾人[p:30][n]３セット０[p:80]　６－０[p:80]　６－０[p:80]　６－０",
-   "en": ""
+   "en": "Game, set and match,[p:30] Ayahito Kujou![p:30][n]Three sets to love![p:80] 6-0,[p:80] 6-0,[p:80] 6-0!"
   },
   {
    "id": "000296",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うぅ……[p:40]何か完全に置いてかれたぁ……",
-   "en": ""
+   "en": "Awww...[p:40] He's totally left me in the dust..."
   }
  ]
 }

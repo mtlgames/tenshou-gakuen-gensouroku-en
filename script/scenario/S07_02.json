@@ -6,105 +6,105 @@
    "id": "000042",
    "kind": "place",
    "jp": "朱雀大門",
-   "en": ""
+   "en": "Suzaku Gate"
   },
   {
    "id": "000074",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "それにしても、大袈裟な門ね！[n]要塞都市って感じかしら？",
-   "en": ""
+   "en": "Still, that is one over-the-top gate! What is this, a[n]fortress city?"
   },
   {
    "id": "0000c4",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "数百年前の名残なんでしょうけどね[w]ただ、郷の周りには[n]結界を張り巡らせてあるので[w]ここからしか出入りできず不便なんです",
-   "en": ""
+   "en": "I suppose it's a relic from a few centuries back.[w]But there are barriers set up all around the village,[w]so this is the only way in or out. It's quite[n]inconvenient."
   },
   {
    "id": "000141",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "ふ～ん、秘密基地って大変ね[n]あたしも監視下に置かれてるってコト？",
-   "en": ""
+   "en": "Hmmm, running a secret base sounds like a real[n]headache. So am I under surveillance, too?"
   },
   {
    "id": "000195",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "いえいえ、そのような失礼なことは[n]俺の面子にかけてさせませんので……",
-   "en": ""
+   "en": "No, no. On my honor, I won't let them do anything[n]so rude..."
   },
   {
    "id": "0001e5",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ひととおり案内させていただいたら[n]後は自由に歩き回って下さい",
-   "en": ""
+   "en": "Once I've shown you around, please feel free to[n]wander wherever you like."
   },
   {
    "id": "00022a",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "話せるじゃない！[n]お偉方に口聞きしてくれたんだ？",
-   "en": ""
+   "en": "Now you're speaking my language! So you put in a[n]word with the bigwigs for me?"
   },
   {
    "id": "00026e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この郷は、戒厳令下の街というわけでは[n]ないんですよ[w]別に観光客が足を踏み入れても[n]咎められるワケじゃなし……",
-   "en": ""
+   "en": "This village isn't some town under martial law, you[n]know.[w]It's not as though a tourist who set foot in here[n]would be taken to task..."
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "今でも修験者の入山は、認めてますよ",
-   "en": ""
+   "en": "Even now, we allow mountain ascetics to come in[n]and train."
   },
   {
    "id": "000321",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そりゃあ、観光しに来る物好きは[n]いないわよね[w]普通の人間だったら……",
-   "en": ""
+   "en": "Well, sure, nobody's eccentric enough to come here[n]for the sights.[w]No ordinary person, anyway..."
   },
   {
    "id": "000370",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "よっぽどのマニアでなければ、[n]比叡山とか月山は登らないってことか",
-   "en": ""
+   "en": "Same way nobody climbs Mt. Hiei or Mt. Gassan[n]unless they're a real fanatic, huh?"
   },
   {
    "id": "0003ca",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "しかし、内部は霊的にもピュアなので[n]気をつけて下さい[w]無闇な験力の発露は危険ですから",
-   "en": ""
+   "en": "But it's spiritually pure in here, too, so please be[n]careful.[w]Letting your gen power loose without good reason[n]is dangerous."
   },
   {
    "id": "000437",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "あたしはノーマルだから平気よ[n][c:ff6a1d0100]……",
-   "en": ""
+   "en": "I'm normal, so I'll be fine. [c:ff6a1d0100]..."
   },
   {
    "id": "000472",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そうか、聞いたことあるわ[w]天照郷って、ニュートラル過ぎて[n]酸素が濃すぎる状態と同じなのよね",
-   "en": ""
+   "en": "Oh, right, I've heard about that.[w]Tenshou Village is so neutral, it's like being in air[n]with too much oxygen in it."
   },
   {
    "id": "0004e5",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "結界というのも、外界からの邪気を[n]防御すると言うよりは、[w]こちらからの波動が洩れないようにする[n]意味合いが強いんですよ",
-   "en": ""
+   "en": "The same goes for the barrier. It's not so much[n]there to keep out malice from the outside world[w]as it is to keep our own energies from leaking out."
   }
  ]
 }

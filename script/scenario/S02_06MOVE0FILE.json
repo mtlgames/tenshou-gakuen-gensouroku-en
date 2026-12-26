@@ -6,27 +6,27 @@
    "id": "000050",
    "kind": "place",
    "jp": "奥津小路",
-   "en": ""
+   "en": "Okutsu Lane"
   },
   {
-   "id": "00007b",
+   "id": "000077",
    "kind": "dlg",
    "speaker": "？",
-   "jp": "クン！",
-   "en": ""
+   "jp": "[c:ff340000]クン！",
+   "en": "[c:ff340000]-kun!"
   },
   {
    "id": "0000a5",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "もう……[p:20]やっと見つけたわ[c:ff7811001e0080][w]九条くんの話、聞いてなかったの！？[n]朱雀大門に集合って言ったのに～！[w]ダメダメじゃないの～！[n]さぁ、朱雀大門に急ぐわよ！",
-   "en": ""
+   "en": "Jeepers...[p:20] I finally found you![c:ff7811001e0080][w]Weren't you listening to Kujou-kun!?[n]He said to meet at the Suzaku Gate![w]That's a big, big no-no![n]Come on, hurry to the Suzaku Gate!"
   },
   {
    "id": "0001d9",
    "kind": "place",
    "jp": "朱雀大門",
-   "en": ""
+   "en": "Suzaku Gate"
   },
   {
    "id": "000200",
@@ -34,14 +34,14 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "よし、全員揃ったな",
-   "en": ""
+   "en": "Good, everyone's here."
   },
   {
    "id": "000223",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "では、ゆくぞ！！",
-   "en": ""
+   "en": "Then let's move out!!"
   }
  ]
 }

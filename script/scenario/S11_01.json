@@ -6,7 +6,7 @@
    "id": "000051",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "00007c",
@@ -265,7 +265,7 @@
    "id": "001387",
    "kind": "place",
    "jp": "都内某所",
-   "en": ""
+   "en": "Somewhere in Tokyo"
   },
   {
    "id": "0013c2",
@@ -341,14 +341,14 @@
    "id": "0018a3",
    "kind": "place",
    "jp": "書院",
-   "en": ""
+   "en": "Library"
   },
   {
-   "id": "0018d6",
+   "id": "0018ca",
    "kind": "dlg",
    "speaker": "鳳翔",
    "joined": "after",
-   "jp": "か[n]そういえば、この前",
+   "jp": "[c:ff3203000d000000][c:ff340300]か[n]そういえば、この前",
    "en": ""
   },
   {
@@ -412,7 +412,7 @@
    "id": "001b56",
    "kind": "place",
    "jp": "渡り廊下",
-   "en": ""
+   "en": "Covered Walkway"
   },
   {
    "id": "001b76",

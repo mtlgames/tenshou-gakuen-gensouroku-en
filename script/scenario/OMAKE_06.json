@@ -7,28 +7,28 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "綾人様は、急用ですか……[p:60][n]ふぅ、[p:60]それではしかたありませんね",
-   "en": ""
+   "en": "Ayahito-sama has urgent business...?[p:60][n]*sigh*[p:60] Then there is nothing to be done."
   },
   {
    "id": "0000e7",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "あやつめ、[p:40]カタクルシイ場になると[p:30][n]うまく急用が入りおる",
-   "en": ""
+   "en": "That rascal.[p:40][w]The moment things turn stiff and formal,[p:30] some[n]urgent business always comes along for him."
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "郷司様…[p:60]どうぞ",
-   "en": ""
+   "en": "Chief-sama...[p:60] please, have some."
   },
   {
    "id": "00016d",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ん？　[p:30]おお[p:65][n]それでは、[p:30]お手前頂戴しようかの",
-   "en": ""
+   "en": "Hm?[p:30] Ohh.[p:65][n]Then[p:30] I shall have the pleasure of your tea."
   },
   {
    "id": "0001b6",
@@ -42,42 +42,42 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "うん、[p:30]うまい！[p:60]　さすがじゃ！[p:80][n]いやあ、[p:30]結構な点前じゃわい",
-   "en": ""
+   "en": "Mmm,[p:30] delicious![p:60] You never disappoint![p:80][n]My, my,[p:30] what a fine hand you have at tea."
   },
   {
    "id": "000246",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "さあ、[p:30][n]どうぞお召し上がりください",
-   "en": ""
+   "en": "Now,[p:30][n]please, have yours as well."
   },
   {
    "id": "00027f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……あの",
-   "en": ""
+   "en": "...Um."
   },
   {
    "id": "00029a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "昨日は、なんだか[p:30][n]お付き合いさせてしまったみたいで…",
-   "en": ""
+   "en": "I am afraid I imposed on you yesterday,[p:30][n]having you keep me company..."
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "本当に[p:20]すみませんでした",
-   "en": ""
+   "en": "I am truly[p:20] sorry about that."
   },
   {
    "id": "00031a",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "そういえば、[p:20][n]石見のやつ、遅いのぉ……",
-   "en": ""
+   "en": "Come to think of it,[p:20][n]that Iwami is late, isn't he..."
   }
  ]
 }

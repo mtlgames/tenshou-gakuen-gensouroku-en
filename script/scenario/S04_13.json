@@ -6,14 +6,14 @@
    "id": "0000a1",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "0000cf",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はいはい、午前授業終了っと！[n]本戦まであと３日っ！",
-   "en": ""
+   "en": "Okay, okay, morning classes are over![n]Only three days to the finals!"
   },
   {
    "id": "000112",
@@ -21,182 +21,182 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "待ちに待った個人戦だし……",
-   "en": ""
+   "en": "The individual matches I've been waiting for..."
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "くぅ～！　燃えてきた～！",
-   "en": ""
+   "en": "Ooooh, I'm all fired up!"
   },
   {
    "id": "000161",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "帰って秘密の特訓だぁ～！！",
-   "en": ""
+   "en": "I'm going home to do some secret traaaining!!"
   },
   {
    "id": "00019a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "はぁ～、よっぽど楽しみなんやね[w]ワイも月詠代表として、[n]燃えんわけやないけど……[w][c:ff690a0103]カヅはん並には、よういかんわ",
-   "en": ""
+   "en": "Whew, she's really lookin' forward to it, ain't she?[w]I'm Tsukuyomi's representative, so it ain't like I got[n]no fire in me, but...[w][c:ff690a0103]no way I can match Kazu-han."
   },
   {
    "id": "00021c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "さーて、ワイも帰るかな[n]ほな、さいならー",
-   "en": ""
+   "en": "Welp, guess I'll head home, too.[n]So long, folks!"
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "皆さん、張り切ってますね[n][c:ff32030001000000][c:ff340300]は、いかがですか？",
-   "en": ""
+   "en": "Everyone is in such high spirits.[n]How about you, [c:ff32030001000000][c:ff340300]?"
   },
   {
    "id": "00030a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ、本番が楽しみですね",
-   "en": ""
+   "en": "Hehehe, I am looking forward to the day."
   },
   {
    "id": "000357",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですか、本番になるのが[n]待ち遠しいですね",
-   "en": ""
+   "en": "I see. You can hardly wait for the day to come,[n]then."
   },
   {
    "id": "0003a6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ、あの……[p:20]個人戦では、私も[n]お力添えはできませんから……",
-   "en": ""
+   "en": "Oh, um...[p:20] I am afraid I cannot lend you my aid in[n]the individual matches..."
   },
   {
    "id": "000409",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ、あの……[p:20]個人戦では、私も[n]お力添えはできませんから……",
-   "en": ""
+   "en": "Oh, um...[p:20] I am afraid I cannot lend you my aid in[n]the individual matches..."
   },
   {
    "id": "000481",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "え？　私ですか？　",
-   "en": ""
+   "en": "Pardon? Me?"
   },
   {
    "id": "0004a2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "皆さんに[n]負けないようにがんばります……",
-   "en": ""
+   "en": "I shall do my best not to lose to the others..."
   },
   {
    "id": "000502",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私ですか？　",
-   "en": ""
+   "en": "Me?"
   },
   {
    "id": "00051d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふっ、皆さんと[n]直接あたらないといいですね",
-   "en": ""
+   "en": "Hehe, I only hope I am not matched directly[n]against any of you."
   },
   {
    "id": "00056c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "うふふ……楽しみですか",
-   "en": ""
+   "en": "Hehehe... You are looking forward to it?"
   },
   {
    "id": "0005a5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "うふふ……楽しみですか[n]伽月さんみたいですね",
-   "en": ""
+   "en": "Hehehe... You are looking forward to it?[n]You sound just like Kazuki-san."
   },
   {
    "id": "000604",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ごめんなさい……[n]茶化したわけではないんです……",
-   "en": ""
+   "en": "I am sorry...[n]I did not mean to make fun of you..."
   },
   {
    "id": "000667",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ごめんなさい……[n]変な意味はないんですけど……",
-   "en": ""
+   "en": "I am sorry...[n]I did not mean anything strange by it..."
   },
   {
    "id": "0006d8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "執行部員として、自信を持ってください",
-   "en": ""
+   "en": "You are a member of the Executive Committee.[n]Please have confidence in yourself."
   },
   {
    "id": "00073f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "執行部員ですから、迷いは禁物です",
-   "en": ""
+   "en": "We are members of the Executive Committee. We[n]must not waver."
   },
   {
    "id": "000782",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですか……[n]お互い全力をつくしましょう",
-   "en": ""
+   "en": "I see...[n]Let us both give it everything we have."
   },
   {
    "id": "0007cf",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですか……[n]では、本番で会いましょう",
-   "en": ""
+   "en": "I see...[n]Then I shall see you at the tournament."
   },
   {
    "id": "00083a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そんな弱気ではいけませんよ",
-   "en": ""
+   "en": "You must not be so fainthearted."
   },
   {
    "id": "000897",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "緊張は仕方ないですけど、[n]逃げ腰はいけませんね",
-   "en": ""
+   "en": "It is only natural to be nervous, but you must not[n]let it make you shrink back."
   },
   {
    "id": "0008dd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……？",
-   "en": ""
+   "en": "Um...?"
   },
   {
    "id": "0008f3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "とにかく、当日は、[n]お互いにがんばりましょう[w]それでは、失礼します",
-   "en": ""
+   "en": "In any case, let us both do our best on the day.[w]If you will excuse me, then."
   }
  ]
 }

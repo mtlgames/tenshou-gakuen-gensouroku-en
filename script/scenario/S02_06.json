@@ -6,14 +6,14 @@
    "id": "0000d6",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぁ～あ……おはようさん……[w]ちょっと、総代……[n]執行部は、日曜日もナシなわけ？",
-   "en": ""
+   "en": "Fwaaah... Mornin'...[w]Hey, President...[n]Doesn't the Committee even get Sundays off?"
   },
   {
    "id": "000178",
@@ -21,21 +21,21 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "それは、天魔のヤツに言ってくれ",
-   "en": ""
+   "en": "Take that up with the tenma."
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "よし、これで全員そろったな……",
-   "en": ""
+   "en": "Good, that's everyone..."
   },
   {
    "id": "0001d8",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "みなも休日に呼び出して悪いが、[p:20][n]我ら執行部にお役目の通達が来た[w]とうとう、お前達３人も[n]初の実戦に取り掛かる日が来たな……",
-   "en": ""
+   "en": "Sorry to call you all in on a day off,[p:20] but the[n]Committee has received its orders.[w]The day has finally come for you three to face your[n]first real battle..."
   },
   {
    "id": "00026f",
@@ -43,77 +43,77 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "やっと本番！？",
-   "en": ""
+   "en": "The real deal, finally!?"
   },
   {
    "id": "00028e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やった～！！",
-   "en": ""
+   "en": "Woo-hooo!!"
   },
   {
    "id": "0002a6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "正直、鎮守人には興味ないけどさ、[n]模擬稽古には、飽き飽きしてたんだ",
-   "en": ""
+   "en": "Honestly,[w]I couldn't care less about being a shizumori, but I[n]was sick to death of all those practice fights."
   },
   {
    "id": "000302",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "お役目を甘くみるんじゃないぞ、伽月[w][c:ff69020103]確かに俺達、執行部は、鎮守人達の[n]サポート的な役割がほとんどだ[w][c:ff69020203]だが、油断を天魔につけいられれば、[n]命を落とすことに変わりはない[w][c:ff69020103][c:ff6a020100]……[p:20][c:ff6a020200]事実、執行部の歴史の中で[n]前例があることも聞いている……[w][c:ff69020200]もっとも今後、そのようなことは[n]あってはならないし、俺がさせない[w]とにかく……[p:20]慎重に慎重を期すに[n]越したことはないんだぞ",
-   "en": ""
+   "en": "Don't you take our duties lightly, Kazuki.[w][c:ff69020103]It's true that we in the Committee mostly play a[n]supporting role to the shizumori.[w][c:ff69020203]But let a tenma exploit one careless moment, and[n]you can lose your life all the same.[w][c:ff69020103][c:ff6a020100]...[p:20][c:ff6a020200]In fact, I've heard it has happened before in the[n]Committee's history...[w][c:ff69020200]But that must never happen again, and I won't let[n]it.[w]In any case...[p:20] you can never be too careful.[n]Remember that."
   },
   {
    "id": "000499",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "わかったよ、総代……",
-   "en": ""
+   "en": "I got it, President..."
   },
   {
    "id": "0004b9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしら３人、ビッと気合い入れて[n]お役目してくるからさ",
-   "en": ""
+   "en": "The three of us are gonna get good and fired up[n]and do our duty."
   },
   {
    "id": "000509",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "じゃあ、[p:20]さっそく御祓いに行ってね[n]今回は総代の[r:サポ]支[r:ート]援なのよん",
-   "en": ""
+   "en": "Okaaay,[p:20] then off you go and do some cleansing[n]right away![w]This time you'll be the President's little helpers!"
   },
   {
    "id": "000571",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "サポート？　[p:20]総代を？[p:20][n]一緒に[r:や]討[r:る]魔ってコトですか？",
-   "en": ""
+   "en": "Helpers?[p:20] For the President?[p:20][n]You mean we do the quelling together?"
   },
   {
    "id": "0005c1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "夏ちゃんてば、心配性なんだから！[n]あんなに稽古つんできたのに？　[r:ジョ]冗[r:ーク]談？",
-   "en": ""
+   "en": "Jeez, Nacchan, you're such a worrywart! After all[n]that training we did? You're kidding, right?"
   },
   {
    "id": "000631",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "えっと、[p:20]冗談とかそういうのじゃなくて[n][c:ff340000]クンは、どうです？",
-   "en": ""
+   "en": "Ummm,[p:20] Teacher's not really kidding or anything...[n]How about you, [c:ff340000]-kun?"
   },
   {
    "id": "00067d",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "九条班のサポート役はイヤ？",
-   "en": ""
+   "en": "You don't want to play helper for Kujou's team?"
   },
   {
    "id": "0006b1",
@@ -121,175 +121,175 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "それは俺も興味ありますね",
-   "en": ""
+   "en": "I'd like to know that myself."
   },
   {
    "id": "0006da",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どうなんだ、[c:ff32030002000000][c:ff340300]？",
-   "en": ""
+   "en": "Well, [c:ff32030002000000][c:ff340300]?"
   },
   {
    "id": "000747",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "よし、その意気だ！[n]期待してるぞ",
-   "en": ""
+   "en": "Good, that's the spirit![n]I expect great things from you."
   },
   {
    "id": "0007af",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふふっ、こちらも頼りにしているぞ[n]楽しみだな！",
-   "en": ""
+   "en": "Heh, I'm counting on you, too.[n]I look forward to it!"
   },
   {
    "id": "0007f5",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうか、異存はないんだな[n]しっかりしろよ！",
-   "en": ""
+   "en": "I see, so you have no objections.[n]Then stay sharp!"
   },
   {
    "id": "000831",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "大丈夫か？　あまり簡単に考えるなよ",
-   "en": ""
+   "en": "Are you sure? Don't treat this too lightly."
   },
   {
    "id": "000865",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "お前達の能力を疑うワケじゃないが[n]物事には手順が必要だ、[p:20][c:ff69020203]わかってくれ",
-   "en": ""
+   "en": "It's not that I doubt your abilities, but there's an[n]order to these things.[p:20] [c:ff69020203]I hope you understand."
   },
   {
    "id": "0008ca",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どうした、自信を持っていいんだぞ[n]心配するな！　[p:20]いいな？",
-   "en": ""
+   "en": "What's the matter? You've every right to be[n]confident. Don't worry![p:20] All right?"
   },
   {
    "id": "00091e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "お前達の能力を疑うワケじゃないが[n]しばらくは様子を見させてくれ",
-   "en": ""
+   "en": "It's not that I doubt your abilities,[n]but let me see how you do for a while."
   },
   {
    "id": "0009a4",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "おい……[p:20]どうしたんだ？[n]今からビビってどうする！",
-   "en": ""
+   "en": "Hey now...[p:20] what's the matter?[n]You can't be getting cold feet already!"
   },
   {
    "id": "000a1f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20][c:ff6a020200]異議なし……と解釈していいんだな",
-   "en": ""
+   "en": "...[p:20][c:ff6a020200]I may take that as \"no objections,\" then?"
   },
   {
    "id": "000a5d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "実戦においては、ただ闇雲に[n]討魔をするだけでは務まらん[w]状況をいち早く把握し、[p:20][n]臨機応変に対処することが重要だぞ",
-   "en": ""
+   "en": "In a real battle, you can't just go around quelling[n]blindly.[w]What matters is to grasp the situation quickly[p:20] and[n]adapt as it changes."
   },
   {
    "id": "000aef",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "わかったよー、[p:20]要はあたしらが[n]これからやらなきゃいけないコトって[w]力押しじゃやれないってことね？",
-   "en": ""
+   "en": "Okay, I get it.[p:20] So basically, this stuff we gotta do[n]from here on out...[w]you can't just muscle your way through it, right?"
   },
   {
    "id": "000b5b",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "そうなのよ！　[p:20]すごいわ～[w]伽月ちゃんにしては[n]ずいぶん呑み込みが早かったわね",
-   "en": ""
+   "en": "That's exactly it![p:20] Amaaazing![w]You sure caught on fast for once, Kazuki-chan!"
   },
   {
    "id": "000bbe",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はいはい、どうせ呑み込みが悪くて[n]その上、文句が多いですよ[w][c:ff69030203]夏っちゃん、[n]大人しい顔してキツいコトを……",
-   "en": ""
+   "en": "Yeah, yeah, I know. I'm slow on the uptake, and I[n]whine a lot on top of it.[w][c:ff69030203]Nacchan, for somebody who looks so sweet, you[n]sure can be brutal..."
   },
   {
    "id": "000c44",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それとな、[p:20]今は出払っていて、[n]なかなか機会もなかったが……[w]他の執行部員にも面通しさせなくてはな",
-   "en": ""
+   "en": "And another thing.[p:20] They've been away, so there[n]hasn't been much of a chance...[w]but I must have you meet the other Committee[n]members, too."
   },
   {
    "id": "000cb0",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "他？　[p:20]そうか、執行部のメンツって[n]総代と結奈しか思いつかなかったな",
-   "en": ""
+   "en": "Others?[p:20][w]Oh, right. When I thought of the Committee, only[n]you and Yuina came to mind, President."
   },
   {
    "id": "000d10",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "そうですね～[w]表立って執行部……[p:20]生徒会の[n]執務をしているスタッフもいるけど……",
-   "en": ""
+   "en": "That's riiight![w]There's the staff who do the public Committee[n]work...[p:20] you know, the student council stuff, but..."
   },
   {
    "id": "000d6d",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "“こっちの”スタッフは公表されて[n]いないんだものね[w]九条総代と紫上さんは、表裏ともに[n]兼務してますけども",
-   "en": ""
+   "en": "the staff on \"this side\" are kept hush-hush, see?[w]President Kujou and Shinokami-san do both jobs,[n]though, out front and behind the scenes."
   },
   {
    "id": "000dee",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どうだ、伽月、[p:20]ウラにオモテに[n]俺は頑張ってるよなあ！",
-   "en": ""
+   "en": "How about that, Kazuki?[p:20] Out front, behind the[n]scenes... Don't I just work hard!"
   },
   {
    "id": "000e40",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はあああい、[p:20][c:ff69030103]とおおおっても[p:20][n]がむばって努力されてると思いマース！",
-   "en": ""
+   "en": "Yeeeees, sir![p:20] [c:ff69030103]I think you're trying veeeery,[p:20][n]veeeery haaaard, sir!"
   },
   {
    "id": "000ea3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]あほか、自分で言うな",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]What a dope. Don't toot your own horn."
   },
   {
    "id": "000ef6",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふはははは[p:20][n]では、ブリーフィング終了だ",
-   "en": ""
+   "en": "Hahahaha![p:20][n]Well then, that concludes the briefing."
   },
   {
    "id": "000f2c",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "各自、討魔に備えて[r:ス]臨[r:タン]戦[r:バ]待[r:イ]機！[n]本日午後、朱雀大門に集合だ",
-   "en": ""
+   "en": "Everyone, stand by for the quelling![n]We meet at the Suzaku Gate this afternoon."
   },
   {
    "id": "000f98",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁて、[p:20]待ちに待ったデビュー戦だ！",
-   "en": ""
+   "en": "All right,[p:20] our big debut fight! I've been dying for[n]this!"
   }
  ]
 }

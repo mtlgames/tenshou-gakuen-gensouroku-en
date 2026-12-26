@@ -6,35 +6,35 @@
    "id": "000056",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おお、探しておったぞ",
-   "en": ""
+   "en": "Ooh, I've been looking for ye, lad!"
   },
   {
    "id": "0000ab",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ワシもとうとうやった！[n]あの稽古を終わらせたわ！！",
-   "en": ""
+   "en": "I've done it, too, at long last! I got through that[n]wretched training!!"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "そこでだ！[n]ちくっと顔をかしてくれんか？[w][c:ff69070103]この連日の修行の成果、[n]ワシの目でしかと確かめたい故……",
-   "en": ""
+   "en": "And so! Would ye come along with me a wee[n]moment?[w][c:ff69070103]I'd see with my own two eyes what all these days of[n]training have made of ye..."
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "主と手合わせじゃい！",
-   "en": ""
+   "en": "Ye're to have a bout with me, lad!"
   }
  ]
 }

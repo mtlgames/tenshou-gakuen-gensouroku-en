@@ -6,182 +6,182 @@
    "id": "000387",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "000408",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "はいはい、[c:ff7902ffff]お静かに[p:30][n]えー、私……",
-   "en": ""
+   "en": "Now, now, [c:ff7902ffff]settle down, please.[p:30][n]Ahem. I..."
   },
   {
    "id": "000444",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "不肖・石見が、[p:20]今年も皆さんを[n]受け持つことになりました",
-   "en": ""
+   "en": "Humble as I am, I, Iwami,[p:20] shall be in charge of you[n]all again this year."
   },
   {
    "id": "00048b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よっ、石見さん",
-   "en": ""
+   "en": "Yo, Iwami-san!"
   },
   {
    "id": "0004a2",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "相も変わらぬ[r:ツラ]面で申し訳ないですが[n]また一年よろしくおつきあいの程を……[w]それと、[p:20]さっそくですが、[n]転入生を紹介いたしましょう",
-   "en": ""
+   "en": "I do apologize that it's the same old face, but I hope[n]you'll bear with me for another year...[w]And now,[p:20] without further ado, allow me to[n]introduce a transfer student."
   },
   {
    "id": "000532",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "待ってました！　教官！",
-   "en": ""
+   "en": "Finally! Bring 'em on, Teach!"
   },
   {
    "id": "00055c",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ご存知でしたか？　早耳ですね",
-   "en": ""
+   "en": "Oh, you knew? Dear me, word does travel fast."
   },
   {
    "id": "000584",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "では……[p:20]特別編入を認められ、[n]我が伍組の仲間に加わる、[w]榊原　拓実君を紹介します[p:20][n]どうぞ、[p:20]一声ご挨拶いただけますか",
-   "en": ""
+   "en": "Now then...[p:20] he has been granted special admission[n]and will be joining us in Class 2-5.[w]Allow me to introduce Takumi Sakakibara-kun.[p:20][n]Would you care to say a few words?"
   },
   {
    "id": "0006a3",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "榊原　拓実です",
-   "en": ""
+   "en": "I'm Takumi Sakakibara."
   },
   {
    "id": "0006c4",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "郷の外からやってきた[p:60][n]右も左も解らない新参者ですが",
-   "en": ""
+   "en": "I come from outside the village,[p:60] and I'm so new I[n]can't tell left from right here,"
   },
   {
    "id": "00070d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "よろしくお願いします",
-   "en": ""
+   "en": "but I hope we'll get along."
   },
   {
    "id": "000751",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ひゅーひゅー、[p:20]ばらっちだね[w]エモノは何、使うの？[p:20][n]格闘技は何系？　[p:20]アルティメットは？",
-   "en": ""
+   "en": "Woo-hoo![p:20] You're Baracchi, then![w]So what weapon do you use?[p:20][n]What style do you fight?[p:20] You do ultimate fighting?"
   },
   {
    "id": "0007ca",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "質問攻めでは、お気の毒ですよ",
-   "en": ""
+   "en": "The poor boy. Please, not so many questions."
   },
   {
    "id": "0007ef",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何だよー、優等生！[n]仕切り禁止だかんね～！",
-   "en": ""
+   "en": "Aw, c'mon, Little Miss Perfect![n]Nobody put you in charge!"
   },
   {
    "id": "000833",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "えーっと、[p:20]そうですね……[p:20][c:ff340000]君[w]榊原君に、天照館の事や郷の事を[n]教えてあげてもらえますか？",
-   "en": ""
+   "en": "Hmm,[p:20] let me see...[p:20] [c:ff340000]-kun.[w]Might I ask you to teach Sakakibara-kun about[n]Tenshoukan and the village?"
   },
   {
-   "id": "0008b2",
+   "id": "0008ae",
    "kind": "dlg",
    "speaker": "榊原",
-   "jp": "さん……ですか[p:20][n]よろしくお願いします",
-   "en": ""
+   "jp": "[c:ff340000]さん……ですか[p:20][n]よろしくお願いします",
+   "en": "[c:ff340000]-san... is it?[p:20][n]I'm pleased to meet you."
   },
   {
    "id": "000935",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "よかった、優しそうな人で……[p:20][n]よろしくお願いします",
-   "en": ""
+   "en": "Oh, good. You seem kind...[p:20][n]I'm pleased to meet you."
   },
   {
    "id": "000983",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ありがとうございます",
-   "en": ""
+   "en": "Thank you very much."
   },
   {
    "id": "0009b7",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "よかった、優しそうな人で……",
-   "en": ""
+   "en": "Oh, good. You seem kind..."
   },
   {
    "id": "0009eb",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ありがとうございます",
-   "en": ""
+   "en": "Thank you very much."
   },
   {
    "id": "000a11",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "000a4e",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "000a8b",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "000ac8",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "000b05",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "000b5c",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それでは、朝のＨＲ終わります",
-   "en": ""
+   "en": "That concludes morning homeroom, then."
   },
   {
    "id": "000ca5",
@@ -189,14 +189,14 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "あ、[p:20][c:ff340000]さん[w]え？　[p:20]校内を案内して下さるんですか？",
-   "en": ""
+   "en": "Oh,[p:20] [c:ff340000]-san.[w]Pardon?[p:20] You'll show me around the school?"
   },
   {
    "id": "000cef",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "わあ、お願いします！",
-   "en": ""
+   "en": "Wow, yes, please!"
   }
  ]
 }

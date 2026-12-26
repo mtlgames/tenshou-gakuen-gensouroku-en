@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "あら……[p:30]どうしたの？",
-   "en": ""
+   "en": "Oh...[p:30] What's the matter?"
   },
   {
    "id": "000169",
@@ -15,7 +15,7 @@
    "speaker": "嘉瀬",
    "joined": "after",
    "jp": "[r:なが]長[r:い]居も悪いから[p:10]失礼したの[w]……",
-   "en": ""
+   "en": "I didn't want to outstay my welcome,[p:10] so I left.[w]..."
   },
   {
    "id": "0001aa",
@@ -23,189 +23,189 @@
    "speaker": "嘉瀬",
    "joined": "before",
    "jp": "今、オタクをつついても[p:10][n]面白くないんだもん",
-   "en": ""
+   "en": "It's no fun poking at you people[p:10][n]right now, you know."
   },
   {
    "id": "0001f1",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "またあ、[p:50]ずいぶん[r:たの]愉しんだんじゃない？",
-   "en": ""
+   "en": "Oh, come now.[p:50] You enjoyed yourself plenty, didn't[n]you?"
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そうね……[p:55][n]どうにも解らないことだらけ……",
-   "en": ""
+   "en": "Let me see...[p:55][n]There's just so much I can't make head or tail of..."
   },
   {
    "id": "00027d",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "調査は[p:5]いったん、打ち切るわ",
-   "en": ""
+   "en": "I'm calling off the investigation[p:5] for now."
   },
   {
    "id": "0002b4",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "あら、[p:40]めずらしく諦めがいいのね",
-   "en": ""
+   "en": "Oh my,[p:40] it isn't like you to give up so easily."
   },
   {
    "id": "0002f1",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そうね、[p:55]一方的に調べて解ったのは、[p:50][n]ずいぶん、[p:5]キナくさいってことくらいよ",
-   "en": ""
+   "en": "True.[p:55] All I've managed to find out on my own[p:50][n]is that something[p:5] smells awfully fishy here."
   },
   {
    "id": "000358",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "……神祇庁が重い腰を上げる前に[p:30][n]火遊びはやめておくことね",
-   "en": ""
+   "en": "...You'd better quit playing with fire[p:30] before the[n]Divine Affairs Agency gets up off its backside."
   },
   {
    "id": "0003ad",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ご忠告ありがとう[p:65][n]学院長にも伝えておくわ",
-   "en": ""
+   "en": "Thank you for the warning.[p:65][n]I'll be sure to pass it on to the Headmaster."
   },
   {
    "id": "0003f4",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "それから……[p:65][n]あなただからズバリ聞くけど……",
-   "en": ""
+   "en": "One more thing...[p:65][n]Since it's you, I'll come right out and ask..."
   },
   {
    "id": "000437",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "赤い土をイジって[p:50][n]何を起こそうとしてるの？",
-   "en": ""
+   "en": "What are you people trying to set off,[p:50][n]messing around with that red earth?"
   },
   {
    "id": "00047e",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そこまでご存じだったら[p:30][n]もう少しデータお出ししましょうか？",
-   "en": ""
+   "en": "My, if you know that much already,[p:30][n]shall I serve you up a little more data?"
   },
   {
    "id": "0004cd",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "探査衛星からの画像もおつけしますけど[p:60][n]ふふっ",
-   "en": ""
+   "en": "I could even throw in the images from the survey[n]satellite.[p:60] Heh heh."
   },
   {
    "id": "000518",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "「衛星みどり」……[p:55][n]やっぱり、あなたのおイタだったのね",
-   "en": ""
+   "en": "The satellite \"Midori\"...[p:55][n]So that WAS one of your naughty little pranks."
   },
   {
    "id": "000565",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そこそこにしておかないと[p:30][n][r:こ]神[r:っ]祇[r:ち]庁だけじゃ抑えられなくなるわよ",
-   "en": ""
+   "en": "If you don't keep it within reason,[p:30][w]we at the Divine Affairs Agency won't be able to[n]keep a lid on it by ourselves."
   },
   {
    "id": "0005d0",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "正直……[p:40]私にも[p:30][n]情報は下りてきてないわ",
-   "en": ""
+   "en": "To be honest...[p:40] even I[p:30][n]haven't been given any information."
   },
   {
    "id": "000619",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "学院の陰謀に手を貸して[p:45][n][r:　お]神[r:なわ]祇[r:ちょ]条[r:う]例[r:だ]違[r:い　]反じゃ、笑えないわ",
-   "en": ""
+   "en": "If you lend a hand in the[w]Academy's plot[p:45] and get hauled off in cuffs under[n]the Divine Affairs Ordinance, I won't be laughing."
   },
   {
    "id": "000696",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それもウチのボスに言ってよ[p:50][n]……で、[p:40]今[p:5]どこにいるの？",
-   "en": ""
+   "en": "Say that to my boss, too, would you?[p:50][n]...So,[p:40] where[p:5] are you now?"
   },
   {
    "id": "0006f1",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "すっごおおおい、[p:30]山の中！[p:50][n]もう泣きそうよ",
-   "en": ""
+   "en": "Waaay, waaay[p:30] up in the mountains![p:50][n]I'm about ready to cry."
   },
   {
    "id": "00073a",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ふーん、[p:40]天照か……[p:80][n]イイ判断ね",
-   "en": ""
+   "en": "Hmm.[p:40] Tenshou, is it...?[p:80][n]Good call."
   },
   {
    "id": "00077b",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "地脈の乱れ……[p:70][n]何かあそこで見つかればいいんだけど",
-   "en": ""
+   "en": "The disturbance in the ley lines...[p:70][n]If only I could find something there."
   },
   {
    "id": "0007ca",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ふふふっ",
-   "en": ""
+   "en": "Heh heh heh."
   },
   {
    "id": "0007e3",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "でも、[p:30][r:あ]嘉[r:なた]瀬がそんなに[n][r:　ま]仕[r:じ]事[r:　め]熱心だったなんて[p:10]知らなかったわ",
-   "en": ""
+   "en": "Still,[p:30] I never knew Miyuki Kaze took her work[n]so seriously.[p:10]"
   },
   {
    "id": "000862",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "何よ、[p:40]これだけ付き合い長いのに[p:30][n]やっと、わかったの？",
-   "en": ""
+   "en": "Excuse me?[p:40] We've known each other this long,[p:30][n]and you've only just noticed?"
   },
   {
    "id": "0008b1",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "あいかわらず、ニブイんだから……",
-   "en": ""
+   "en": "You're as slow on the uptake as ever..."
   },
   {
    "id": "0008ea",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そう？",
-   "en": ""
+   "en": "Am I?"
   },
   {
    "id": "000901",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "いつも気分と勘だけで[p:30][n]仕事してると思ってたけど",
-   "en": ""
+   "en": "And here I thought you did your job[p:30][n]on nothing but whims and hunches."
   },
   {
    "id": "00094e",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "人聞き悪いわね……",
-   "en": ""
+   "en": "Don't go saying things like that about me..."
   }
  ]
 }

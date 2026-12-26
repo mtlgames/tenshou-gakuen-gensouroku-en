@@ -6,7 +6,7 @@
    "id": "0000fa",
    "kind": "place",
    "jp": "東京・某所",
-   "en": ""
+   "en": "Somewhere in Tokyo"
   },
   {
    "id": "000127",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "急ぎましょう！",
-   "en": ""
+   "en": "Let us hurry!"
   },
   {
    "id": "000bef",
@@ -381,13 +381,13 @@
    "id": "001840",
    "kind": "place",
    "jp": "不動庵",
-   "en": ""
+   "en": "Fudou Hermitage"
   },
   {
    "id": "0018ac",
    "kind": "place",
    "jp": "不動庵　内",
-   "en": ""
+   "en": "Inside the Hermitage"
   },
   {
    "id": "0018de",

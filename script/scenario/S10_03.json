@@ -6,56 +6,56 @@
    "id": "00005d",
    "kind": "place",
    "jp": "都内某所",
-   "en": ""
+   "en": "Somewhere in Tokyo"
   },
   {
    "id": "00009f",
    "kind": "dlg",
    "speaker": "森",
    "jp": "どうですか？　呉先生、ご機嫌は……",
-   "en": ""
+   "en": "How are we today, Kure-sensei? In good spirits, I[n]trust...?"
   },
   {
    "id": "0000eb",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そうね……軟禁されてるワリには[n]まあまあですかね……",
-   "en": ""
+   "en": "Let me see... For someone under house arrest,[n]tolerable, I suppose..."
   },
   {
    "id": "00012b",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そろそろアキてますけど",
-   "en": ""
+   "en": "Though I am getting rather bored."
   },
   {
    "id": "00015b",
    "kind": "dlg",
    "speaker": "森",
    "jp": "ハハッ、軟禁だなんて人聞きの悪い！[n]優秀な先生に力を貸していただきたくて[w]幾日も交渉させて[n]いただいているんじゃないですか",
-   "en": ""
+   "en": "Haha, house arrest? You make it sound so sinister![w]We merely wish to enlist the aid of a scientist of[n]your caliber.[w]That is why we have spent all these days[n]negotiating with you, is it not?"
   },
   {
    "id": "0001ee",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "モノは言いようね……",
-   "en": ""
+   "en": "What a lovely way to put it..."
   },
   {
    "id": "00021e",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "で、学院長は何を企んでらっしゃるの？[n]そろそろ真実を教えてくださらない？[w]真世紀がどうの、とかいう戯れ言は[n]聞き飽きましたわ",
-   "en": ""
+   "en": "So, Headmaster, what is it you're scheming?[n]Isn't it time you told me the truth?[w]I've heard quite enough of this True Century[n]nonsense."
   },
   {
    "id": "0002b3",
    "kind": "dlg",
    "speaker": "森",
    "jp": "また、先生……それが真実ですよ[n]天啓をバカにしてはいけません[w]この私に、神が下さった[n]啓示なのですから",
-   "en": ""
+   "en": "Come now, Sensei... That IS the truth.[n]One must not make light of divine inspiration.[w]It is a revelation that God has granted to me, after[n]all."
   },
   {
    "id": "000332",
@@ -63,7 +63,7 @@
    "speaker": "呉",
    "joined": "after",
    "jp": "天照郷の脈を弱め、[n]法眼というバケモノを使い、[w]さらには丹生の層を揺さぶり……[w]そんな大がかりに[n]何をしようとおっしゃいますか？[w]世界征服ですか？",
-   "en": ""
+   "en": "You weaken the veins of Tenshou Village, you[n]make use of that monster Hougen,[w]and on top of that you shake the cinnabar strata...[w]What do you mean to do on such a grand scale, I[n]wonder?[w]Conquer the world?"
   },
   {
    "id": "0003d3",
@@ -71,249 +71,249 @@
    "speaker": "呉",
    "joined": "before",
    "jp": "フィクションの世界じゃあるまいし……[w]人類滅亡させた後に[n]ただ一人の地上の王となるなどと[w]幼稚な夢想を抱いているわけでは[n]ないのでしょう？",
-   "en": ""
+   "en": "This is hardly the world of fiction...[w]Surely you don't harbor some childish daydream[w]of wiping out mankind and becoming the one and[n]only king on earth?"
   },
   {
    "id": "000475",
    "kind": "dlg",
    "speaker": "森",
    "jp": "これはまた、手厳しいおっしゃり方……[n]そこが魅力ですかな、先生……",
-   "en": ""
+   "en": "My, how harshly you put things...[n]I suppose that is part of your charm, Sensei..."
   },
   {
    "id": "0004c3",
    "kind": "dlg",
    "speaker": "森",
    "jp": "真実は、現実となって、間もなく[n]目に見えるカタチでお見せしますよ",
-   "en": ""
+   "en": "Before long, the truth will become reality, and you[n]shall see it with your own eyes."
   },
   {
    "id": "000514",
    "kind": "dlg",
    "speaker": "森",
    "jp": "はははははははははははは",
-   "en": ""
+   "en": "Hahahahahahahahahaha!"
   },
   {
    "id": "000535",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "[r:ゲ]俗[r:ス]物め……",
-   "en": ""
+   "en": "Despicable little man..."
   },
   {
    "id": "000554",
    "kind": "dlg",
    "speaker": "森",
    "jp": "何とでも言って下さって結構、[n]私に跪くのは、あなただろうからね……[w]私は心が広い、その時まで待ちますよ",
-   "en": ""
+   "en": "Call me whatever you please. You are the one who[n]will be kneeling before me, after all...[w]I am a generous man. I shall wait until that time[n]comes."
   },
   {
    "id": "0005d8",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "（この男は風間のことを忘れている……[n]　彼は一体、何をしているの？）[w][c:ff691c0103]（あたしの分析が正しければ[n]　おそらく……）",
-   "en": ""
+   "en": "(This man has forgotten all about Kazama...[n]What in the world is Kazama doing?)[w][c:ff691c0103](If my analysis is correct,[n]then most likely...)"
   },
   {
    "id": "000752",
    "kind": "place",
    "jp": "七瀬神宮",
-   "en": ""
+   "en": "Nanase Shrine"
   },
   {
    "id": "0007ca",
    "kind": "place",
    "jp": "七瀬神宮　内",
-   "en": ""
+   "en": "Inside Nanase Shrine"
   },
   {
    "id": "0007ee",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "紫上様、[c:ff340000]様、[n]お呼び立てしてしまい申し訳ありません",
-   "en": ""
+   "en": "Shinokami-sama, [c:ff340000]-sama,[n]pray forgive me for summoning you here."
   },
   {
    "id": "000850",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "玉依どのが、火急にと[n]申されることなので、急いて参りました[w]して、何か不安な[r:け]卦が、また？",
-   "en": ""
+   "en": "You said that it was most urgent, Tamayori-dono,[n]so we came in haste.[w]Tell us, has another troubling sign appeared?"
   },
   {
    "id": "0008d9",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "今回の卦につきましては…[p:20][n]少々、戸惑いを感じておりまする[w]事の大事を図りきれず[n]郷司にもご報告しておりませぬ故…[w][c:ff69140103]これは……[p:20]恐らく…[w][c:ff340000]様にも[n]関わることかと……",
-   "en": ""
+   "en": "As to the present sign...[p:20][n]I must own to some bewilderment.[w]I cannot take the full measure of its gravity,[w]and so I have not yet reported it even to the Village[n]Chief...[w][c:ff69140103]This is...[p:20] It may well be...[w]a matter that touches upon [c:ff340000]-sama also..."
   },
   {
    "id": "000997",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "遠慮なく……[p:20][n]ここには、我ら３名しか居りませぬ",
-   "en": ""
+   "en": "Please speak freely...[p:20][n]There is no one here but the three of us."
   },
   {
    "id": "0009de",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "……[p:20][c:ff6a140200][c:ff69140200]大きな力が[n]こちらに向かっております",
-   "en": ""
+   "en": "...[p:20][c:ff6a140200][c:ff69140200]A great power is making its way toward us."
   },
   {
    "id": "000a2e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それは外敵ということですか？[w]天照郷には、幾重にも強い守りが[n]あります[w]邪念や邪気が、おいそれとは[n]進入できるはずが……",
-   "en": ""
+   "en": "Do you mean an enemy from outside?[w]Tenshou Village is guarded by layer upon layer of[n]strong defenses.[w]No wicked thought and no malice should be able to[n]enter so easily..."
   },
   {
    "id": "000abe",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "暦と昨今の１３連座の瓦解によって[n]天照郷の守護はやや落ち始めております",
-   "en": ""
+   "en": "By the turning of the calendar and the late collapse[n]of the Thirteen Linked Seals,[w]the protection over Tenshou Village hath begun to[n]wane."
   },
   {
    "id": "000b1e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "１３の座をもって、防御の一輪を為す[p:20][n]……ですか……",
-   "en": ""
+   "en": "The thirteen seals together form a single ring of[n]defense...[p:20] Is that what you mean...?"
   },
   {
    "id": "000b60",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "では、その[r:かん]間[r:げき]隙を縫って[n]外敵が入り込んでくると…？",
-   "en": ""
+   "en": "Then an enemy will slip in through that gap...?"
   },
   {
    "id": "000bbc",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "敵と考えるが、よろしいでしょうが……[p:20][n]それは、あくまでも意志なのです[w][c:ff69140103]強い意志を持つ者と言った方が[n][r:せい]正[r:こく]鵠を射ているかもしれません",
-   "en": ""
+   "en": "You would do well to think of it as an enemy...[p:20][n]Yet it is, in the end, a will.[w][c:ff69140103]To call it one who bears a strong will may be nearer[n]the mark."
   },
   {
    "id": "000c5d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "は？　意志を持つ者…ですか？",
-   "en": ""
+   "en": "Pardon? One who bears... a will?"
   },
   {
    "id": "000c87",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "それは、[c:ff340000]様に[n]対して向かっています[w]様々な局面で強い力を見せてきた[n][c:ff340000]様に対しての、[w]憎悪、[r:い]畏[r:けい]敬、果ては[r:きょう]興[r:　しゅ]趣まで[n]感じられ……[w]包み隠さない、むき出しの感情が[n]近づいてきていると……[w][c:ff69140103]天は申しております",
-   "en": ""
+   "en": "It is making its way toward [c:ff340000]-sama.[w]Toward [c:ff340000]-sama, who hath shown great[n]power at many a turn, I sense[w]hatred, awe, and even fascination...[w]Feelings naked and unconcealed are drawing[n]near...[w][c:ff69140103]So the heavens declare."
   },
   {
    "id": "000d83",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それは、[r:い]何[r:つ]時です？",
-   "en": ""
+   "en": "When will this be?"
   },
   {
    "id": "000daf",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "備えは、早いほど吉かと……[p:20][n]間違えであれば、良いのですが……",
-   "en": ""
+   "en": "The sooner you prepare, the better it shall be...[p:20][n]Would that I were mistaken..."
   },
   {
    "id": "000e29",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "わかりました…[p:20][n]ありがとうございます",
-   "en": ""
+   "en": "I understand...[p:20][n]Thank you very much."
   },
   {
-   "id": "000e6f",
+   "id": "000e6b",
    "kind": "dlg",
    "speaker": "玉依",
-   "jp": "様、御注意下され……",
-   "en": ""
+   "jp": "[c:ff340000]様、御注意下され……",
+   "en": "[c:ff340000]-sama, I beg of thee, take care..."
   },
   {
    "id": "000e8f",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "しかし、あなた様にとって、此度のこと[n]決して悪い卦ではないように思われます[w]なぜでしょう……[p:30]わかりませぬが",
-   "en": ""
+   "en": "And yet, it seemeth to me that for thee, this is by no[n]means an ill sign.[w]Why that should be...[p:30] I cannot tell."
   },
   {
    "id": "000ffe",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "001037",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それでは、皆さん[p:20][n]今年最初のＨＲを終了します[w]休み明けで、なかなか授業に[n]身が入らないでしょうが[w]皆さんも今年の４月には、最上級生です[p:20][n]明日からは、気を張っていきましょう[w]では、今日はこれまで",
-   "en": ""
+   "en": "Well then, everyone,[p:20] that concludes the first[n]homeroom of the year.[w]The break has only just ended, so I imagine it's[n]hard to put your hearts into your lessons,[w]but come April, you will all be in your final year.[p:20][w]Starting tomorrow, let's all make an effort to stay[n]focused.[w]That will be all for today."
   },
   {
    "id": "001138",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぁ～あ……[p:20]確かに、体がダルい……",
-   "en": ""
+   "en": "*Yaaawn*...[p:20] Yeah, my body feels like lead..."
   },
   {
    "id": "001178",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "頭に血が回らへん……[p:20][n]完ペキに休みボケやぁ……",
-   "en": ""
+   "en": "The blood ain't reachin' my head...[p:20][n]It's vacation brain, a hundred percent..."
   },
   {
    "id": "0011c4",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "今日は、二人とも……[p:20][n]居眠りばっかりでしたもんね",
-   "en": ""
+   "en": "You two did nothing but... um,[p:20] doze off all day[n]today."
   },
   {
    "id": "001212",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "最近、執行部のお役目もないし……[w][c:ff69030103]何て言うかさ……[p:20][n]生活にハリが出ないんだよね",
-   "en": ""
+   "en": "We haven't had any Committee duties lately,[n]either...[w][c:ff69030103]How do I put it...?[p:20][n]Life's got no zing to it, y'know?"
   },
   {
    "id": "001282",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "それだけ平穏だということでは[n]ないでしょうか",
-   "en": ""
+   "en": "Doesn't that just mean that things are peaceful?"
   },
   {
    "id": "0012c8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "せやな……[p:20]せやけど……[w]何や解らんことや心配事も[n]ぼちぼち残っとるんやが……",
-   "en": ""
+   "en": "Yeah, I guess...[p:20] But y'know...[w]there's still a fair few things hangin' around that[n]we don't get, or that've got me worried..."
   },
   {
    "id": "001348",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200][c:ff69010103]皆さん、[p:20]今は[n]いつ何が起こるかも知れぬ状況……[w][c:ff69010203]各自、くれぐれも執行部員として、[n]心身ともに準備を怠らないように",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200][c:ff69010103]Everyone,[p:20] as matters stand, we cannot know what[n]may happen, or when...[w][c:ff69010203]As members of the Committee, see to it that each of[n]you is prepared at all times, in body and mind."
   },
   {
    "id": "0013db",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんや、深刻な顔して……[p:20][n]やけにピリピリしとるやないか",
-   "en": ""
+   "en": "What's with the serious face...?[p:20][n]You're awful on edge today."
   },
   {
    "id": "001423",
@@ -327,14 +327,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "よろしいですね？",
-   "en": ""
+   "en": "Is that understood?"
   },
   {
    "id": "001454",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "りょ……[p:20]了解……",
-   "en": ""
+   "en": "R-[p:20]roger..."
   },
   {
    "id": "001488",
@@ -348,14 +348,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "では、失礼……",
-   "en": ""
+   "en": "Then, if you will excuse me..."
   },
   {
    "id": "0014ea",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "どうしちゃったんだろ、結奈……[p:20][n]あんな思いつめた顔して……",
-   "en": ""
+   "en": "What's gotten into Yuina...?[p:20][n]She had this look like she's worrying herself sick..."
   }
  ]
 }

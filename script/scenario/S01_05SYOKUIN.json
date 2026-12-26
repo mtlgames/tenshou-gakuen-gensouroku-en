@@ -6,35 +6,35 @@
    "id": "0000a0",
    "kind": "place",
    "jp": "職員室",
-   "en": ""
+   "en": "Staff Room"
   },
   {
    "id": "0000e3",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "失礼します[p:20][n]ここが職員室ですか……",
-   "en": ""
+   "en": "Excuse me.[p:20][n]So this is the staff room..."
   },
   {
    "id": "000112",
    "kind": "dlg",
    "speaker": "？",
    "jp": "あら？",
-   "en": ""
+   "en": "Oh?"
   },
   {
    "id": "000132",
    "kind": "dlg",
    "speaker": "教師",
    "jp": "君たち二年生？[p:20][n]あれ？　キミは……",
-   "en": ""
+   "en": "Are you two second-years?[p:20][n]Huh? And you are...?"
   },
   {
    "id": "000161",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あっ、どっ、どうも初めまして[w]この度、東京の[r:す]須[r:ざ]佐高校から[n]転入して参りました[w]二年伍組の榊原　拓実です",
-   "en": ""
+   "en": "Oh, h-hello, it's nice to meet you.[w]I've just transferred here from Suza High in Tokyo.[w]I'm Takumi Sakakibara, Class 2-5."
   },
   {
    "id": "0001e5",
@@ -42,70 +42,70 @@
    "speaker": "教師",
    "joined": "after",
    "jp": "ああ！　あなたが例の～……",
-   "en": ""
+   "en": "Oh! So you're that whatchamacallit..."
   },
   {
    "id": "000210",
    "kind": "dlg",
    "speaker": "教師",
    "jp": "なんだっけ？",
-   "en": ""
+   "en": "What was it again?"
   },
   {
    "id": "000225",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "特例編入生……ですか？",
-   "en": ""
+   "en": "A special admission student...?"
   },
   {
    "id": "00024f",
    "kind": "dlg",
    "speaker": "教師",
    "jp": "そう！　それそれ！！[n]あたしは山吹、三年の担任よ",
-   "en": ""
+   "en": "Yes! That's the one!![n]I'm Yamabuki! I've got a third-year class."
   },
   {
    "id": "0002be",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "でも、この学園も、ホント窮屈よねぇ[w][c:ff69180103]特例編入生は、天照館制服に[n]一年、袖を通さず、なんて……[w][c:ff69180203]まったく、[p:20]長老衆って頭固いのよねぇ[n]郷司は結構、話せるんだけど……",
-   "en": ""
+   "en": "But honestly, this school is just so stuffy![w][c:ff69180103]Making special admission students go a whole year[n]without the Tenshoukan uniform...[w][c:ff69180203]Honestly,[p:20] those Elders are such blockheads! The[n]Village Chief's pretty easy to talk to, though..."
   },
   {
    "id": "000373",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いや、[p:20]まぁ、[p:20]は、はははは……",
-   "en": ""
+   "en": "Oh, no,[p:20] well,[p:20] ha, hahahaha..."
   },
   {
    "id": "0003ab",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "ところで君達、何か用？[n]石見先生なら、先ほど出かけたわよ？",
-   "en": ""
+   "en": "So, did you two need something?[n]If it's Iwami-sensei, he just stepped out!"
   },
   {
    "id": "0003ee",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ、[p:20]特に……[w]今、[c:ff340000]さんに学校内を[n]案内してもらっているところなんですよ",
-   "en": ""
+   "en": "No,[p:20] not really...[w][c:ff340000]-san is just showing me around the[n]school right now."
   },
   {
    "id": "000446",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "やったわね[n]お友達ができて良かった良かった～",
-   "en": ""
+   "en": "Well, lucky you![n]You made a friend! Good, good, gooood!"
   },
   {
    "id": "00047b",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "はい、[p:20]ありがとうございます[n]それでは、そろそろ失礼します",
-   "en": ""
+   "en": "Yes,[p:20] thank you very much.[n]Well then, we should be on our way."
   },
   {
    "id": "000539",
@@ -113,132 +113,132 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "……[p:20][c:ff6a080200]ふぅ……",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Phew..."
   },
   {
    "id": "00055b",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "何だか、不思議な先生ですね",
-   "en": ""
+   "en": "She's a curious sort of teacher, isn't she?"
   },
   {
-   "id": "00062f",
+   "id": "00062b",
    "kind": "dlg",
    "speaker": "榊原",
-   "jp": "さん、そこはすでに[n]案内してもらってますが……",
-   "en": ""
+   "jp": "[c:ff340000]さん、そこはすでに[n]案内してもらってますが……",
+   "en": "[c:ff340000]-san, you've already[n]shown me around there..."
   },
   {
-   "id": "000694",
+   "id": "000690",
    "kind": "dlg",
    "speaker": "榊原",
-   "jp": "さん[n]今日は、本当にありがとうございました[w]おかげで学内は、[n]だいたい把握することができました",
-   "en": ""
+   "jp": "[c:ff340000]さん[n]今日は、本当にありがとうございました[w]おかげで学内は、[n]だいたい把握することができました",
+   "en": "[c:ff340000]-san,[n]thank you so much for today.[w]Thanks to you, I pretty much know my way around[n]the school now."
   },
   {
    "id": "0006fd",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そろそろ、寮に戻りましょうか",
-   "en": ""
+   "en": "Shall we head back to the dorm?"
   },
   {
    "id": "000815",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "00084e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よっ、お二人さん！[p:20][n]ねぇ、ばらっち、[p:20]学校内はどうだった？",
-   "en": ""
+   "en": "Yo, you two![p:20][n]So, Baracchi,[p:20] how was the school tour?"
   },
   {
    "id": "000897",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "建物とかにも趣きがあって、[n]とても新鮮でしたよ",
-   "en": ""
+   "en": "The buildings have so much character. It was all[n]very new to me."
   },
   {
    "id": "0008ce",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そっか、天照郷は[n]郷全体が古くさいからねー",
-   "en": ""
+   "en": "Yeah? Well, everything in Tenshou Village is[n]ancient."
   },
   {
    "id": "000904",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ところで、[c:ff32030003000000][c:ff340300]の案内で満足できた？[n][p:20]こいつ、昔っから愛想ないからさー",
-   "en": ""
+   "en": "So, did [c:ff32030003000000][c:ff340300] do an okay job showing[n]you around? [p:20]This guy's never been Mr. Friendly."
   },
   {
    "id": "00095d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "えっ、そんな……[p:20]とても楽しかったです[n]おかげで助かりました",
-   "en": ""
+   "en": "Oh, no, not at all...[p:20] I had a lot of fun.[n]It was a great help."
   },
   {
    "id": "0009b6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そっか、[p:20]ならよかった！",
-   "en": ""
+   "en": "Yeah?[p:20] That's good, then!"
   },
   {
    "id": "0009dc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よーし！　[p:20]この調子であたしが郷を[n]案内してあげる！！",
-   "en": ""
+   "en": "All riiight![p:20] While we're on a roll, I'll show you[n]around the village!!"
   },
   {
    "id": "000a24",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ええ！？　今からですか？",
-   "en": ""
+   "en": "What!? Right now?"
   },
   {
    "id": "000a50",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうだよ、あたしじゃ不満？",
-   "en": ""
+   "en": "Yep. What, I'm not good enough for you?"
   },
   {
    "id": "000a73",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ、[p:20]そういうわけじゃ……[p:20][n]でも、これからですと寮に戻るのが……",
-   "en": ""
+   "en": "No,[p:20] it's not that...[p:20][n]But if we go now, getting back to the dorm..."
   },
   {
    "id": "000acf",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そーんなの、ぜ～んぜん[n]だ～いじょうぶよ～！[w]ねっ！　[p:20][c:ff340100]！！",
-   "en": ""
+   "en": "Pfft, that's tooootally nooo problem![w]Right,[p:20] [c:ff340100]!?"
   },
   {
    "id": "000b73",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さっすが幼なじみ！[n]話せる～！！",
-   "en": ""
+   "en": "That's my childhood friend for you![n]You get it!!"
   },
   {
    "id": "000b9f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうと決まれば、[n]郷へレッツ・ラ・ゴー！",
-   "en": ""
+   "en": "Then it's settled![n]Village, here we go-go-gooo!"
   },
   {
    "id": "000bdf",
@@ -246,28 +246,28 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "へへへ……[p:20]だろ？",
-   "en": ""
+   "en": "Heheheh...[p:20] Right?"
   },
   {
    "id": "000c04",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうと決まれば、繰り出すよ！！",
-   "en": ""
+   "en": "Then it's settled! Let's hit the road!!"
   },
   {
    "id": "000c3f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]何、それ？[n]説得してるつもり？　",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]What's that?[n]You trying to talk me out of it?"
   },
   {
    "id": "000c7b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ダメダメ！[w]さぁ、でっぱぁーつ！！",
-   "en": ""
+   "en": "Nope, nope![w]Now then, off we gooo!!"
   },
   {
    "id": "000cb4",
@@ -275,84 +275,84 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "へへへ……[p:20]だろ？",
-   "en": ""
+   "en": "Heheheh...[p:20] Right?"
   },
   {
    "id": "000cd9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうと決まれば、繰り出すよ！！",
-   "en": ""
+   "en": "Then it's settled! Let's hit the road!!"
   },
   {
    "id": "000d0f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんな脅しが通用すると思ってんの？",
-   "en": ""
+   "en": "You think a threat like that's gonna work on me?"
   },
   {
    "id": "000d3d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁ、二人とも[n]ウジウジしてないで行くよッ！！",
-   "en": ""
+   "en": "C'mon, you two, quit moping around and let's go!!"
   },
   {
    "id": "000d83",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "相変わらずノリ悪いな～",
-   "en": ""
+   "en": "Still a total wet blanket, I see."
   },
   {
    "id": "000da5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁ、二人とも[n]ウジウジしてないで行くよッ！！",
-   "en": ""
+   "en": "C'mon, you two, quit moping around and let's go!!"
   },
   {
    "id": "000deb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何、その態度！[w][c:ff69030103]もーう……絶対に帰らない！！[p:20][n][c:ff69030203]さぁ、二人とも行くよッ！！",
-   "en": ""
+   "en": "What's with that attitude![w][c:ff69030103]Arrrgh... I am SO not going home!![p:20][n][c:ff69030203]C'mon, you two, let's go!!"
   },
   {
    "id": "000e58",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "相変わらずノリ悪いな～",
-   "en": ""
+   "en": "Still a total wet blanket, I see."
   },
   {
    "id": "000e7a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁ、二人とも[n]ウジウジしてないで行くよッ！！",
-   "en": ""
+   "en": "C'mon, you two, quit moping around and let's go!!"
   },
   {
    "id": "000ed0",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "言いたいことがあれば[n]ハッキリ言う！！",
-   "en": ""
+   "en": "If you got something to say, then spit it out!!"
   },
   {
    "id": "000f02",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁ、却下だけどね",
-   "en": ""
+   "en": "I'm gonna shoot it down, though."
   },
   {
    "id": "000f20",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁ、二人とも[n]ウジウジしてないで行くよッ！！",
-   "en": ""
+   "en": "C'mon, you two, quit moping around and let's go!!"
   }
  ]
 }

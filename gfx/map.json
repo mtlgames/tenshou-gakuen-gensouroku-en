@@ -1,0 +1,31 @@
+{
+  "styles": {
+    "label": {"font": "PT_Serif-Web-Bold.ttf", "size": 16, "leading": 14, "outline": [58, 22, 14, 2], "narrow": 0.72}
+  },
+  "pictures": {
+    "2100": [{"replace": "Library", "style": "label", "size": 18}],
+    "2103": [{"replace": "Principal's\nOffice", "style": "label"}],
+    "2104": [{"replace": "Staff Room", "style": "label", "size": 18}],
+    "2105": [{"replace": "Committee\nRoom", "style": "label"}],
+    "2106": [{"replace": "Classroom", "style": "label", "size": 18}],
+    "2107": [{"replace": "Martial\nArts Hall", "style": "label"}],
+    "2108": [{"replace": "Schoolyard", "style": "label", "size": 18, "narrow": 0.68}],
+    "2109": [{"replace": "Keisetsu\nDorm", "style": "label"}],
+    "2110": [{"replace": "Shirasagi\nDorm", "style": "label"}],
+    "2111": [{"replace": "Junior High", "style": "label", "size": 18}],
+    "2112": [{"replace": "School\nGate", "style": "label"}],
+    "2113": [{"replace": "Fudou\nHermitage", "style": "label"}],
+    "2114": [{"replace": "Rekimei\nCave", "style": "label"}],
+    "2115": [{"replace": "Kouwaen", "style": "label", "size": 18}],
+    "2116": [{"replace": "Houzouin Dojo", "style": "label", "size": 18}],
+    "2117": [{"replace": "Nanase Shrine", "style": "label", "size": 18}],
+    "2118": [{"replace": "Ouma Pond", "style": "label", "size": 18}],
+    "2119": [{"replace": "Tenshoukan", "style": "label", "size": 18}],
+    "2120": [{"replace": "Kikumiya-dou", "style": "label", "size": 18}],
+    "2121": [{"replace": "Ichinose House", "style": "label", "size": 18}],
+    "2122": [{"replace": "Ranpeki\nHeights", "style": "label"}],
+    "2123": [{"replace": "Okutsu Lane", "style": "label", "size": 18}],
+    "2124": [{"replace": "Rising Dragon\nFalls", "style": "label"}],
+    "2125": [{"replace": "Suzaku Gate", "style": "label", "size": 18}]
+  }
+}

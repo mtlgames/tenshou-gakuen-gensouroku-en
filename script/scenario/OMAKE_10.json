@@ -7,42 +7,42 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あ、[c:ff340000]さん",
-   "en": ""
+   "en": "Oh, [c:ff340000]-san."
   },
   {
    "id": "0000aa",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "聞きましたよ、[p:20]今日も明日も[n]鼎さんの稽古なんですってね[w]あの体格ですから……[n]相当、厳しいものなんでしょうね",
-   "en": ""
+   "en": "I hear[p:20] you have training with Kanae-san today and[n]tomorrow, too.[w]With a build like his... it must be awfully tough."
   },
   {
    "id": "000147",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ごっ、[p:20]ごめんなさい[n]大丈夫ですか？",
-   "en": ""
+   "en": "S-[p:20]sorry! Are you all right?"
   },
   {
    "id": "000176",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ、大丈夫ですよ[n]それより……[w]書類……[p:20]拾わなくていいんですか？",
-   "en": ""
+   "en": "It's okay, I'm fine. More importantly...[w]your papers...[p:20] Shouldn't you pick them up?"
   },
   {
    "id": "0001ca",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あ、あ、あ……",
-   "en": ""
+   "en": "Ah, ah, aah..."
   },
   {
    "id": "0001e1",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボクも手伝いますよ",
-   "en": ""
+   "en": "Here, let me help you."
   }
  ]
 }

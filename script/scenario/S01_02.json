@@ -6,49 +6,49 @@
    "id": "000059",
    "kind": "place",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   },
   {
    "id": "000082",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "今日もいい天気だ～[w]そういえば、ここに来るの[n]久しぶりだったねえ",
-   "en": ""
+   "en": "Another gorgeous day![w]Come to think of it, it's been a while since we came[n]up here, huh?"
   },
   {
    "id": "0000cd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何よ、[p:20][c:ff32030003000000][c:ff340300]！　黙ったきりで……[p:20][n]まだ生徒総代のこと気にしてんの？",
-   "en": ""
+   "en": "What's up,[p:20] [c:ff32030003000000][c:ff340300]? You're awfully[n]quiet...[p:20][w]Still hung up on the Student President?"
   },
   {
    "id": "000129",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "気にしない、気にしない！[n]こんなに清々しい日なんだからさ",
-   "en": ""
+   "en": "Forget about it, forget about it![n]It's way too nice a day for that!"
   },
   {
    "id": "00016d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それにしても、やっと二年だねえ[n]これで本格的に武術の修養ができるね[w][c:ff69030103]でもなー、[p:20]ガッコの授業じゃあ[n]おケイコと変わらないもんなあ",
-   "en": ""
+   "en": "Man, second-years at last, huh? Now we get to train[n]in martial arts for real.[w][c:ff69030103]Then again,[p:20] the classes at school are no better than[n]piano lessons..."
   },
   {
    "id": "000204",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "真の武道とは、実戦にアリ！[n]……でしょ？",
-   "en": ""
+   "en": "True martial arts are found in real combat![n]...Am I right?"
   },
   {
    "id": "000238",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうだ、[p:20]久々にスパーリングやんない？",
-   "en": ""
+   "en": "Hey,[p:20] wanna do some sparring? It's been ages."
   },
   {
    "id": "000279",
@@ -62,42 +62,42 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もう、解ったってばっ[n]軽々しくガチンコを口にしませんて！[w][c:ff69030203]まったく、[p:20]変なトコで堅いんだなっ！",
-   "en": ""
+   "en": "All right, I get it already![n]No more tossing around talk of real fights![w][c:ff69030203]Jeez,[p:20] you're stiff about the weirdest stuff!"
   },
   {
    "id": "000306",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうそう、[p:20]総代といえば、[n]こっそり教えてくれたんだけど[w]今度さ、[p:20]うちらのクラスに[n]転入生が来るんだってさ",
-   "en": ""
+   "en": "Oh yeah,[p:20] speaking of the President, he let me in on[n]a little secret.[w]Get this,[p:20] our class is getting a transfer student!"
   },
   {
    "id": "000381",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "中高一貫教育の天照館としては[n]異例中の異例でしょ？",
-   "en": ""
+   "en": "With Tenshoukan going straight from junior high[n]to high school, that's a freak exception, right?"
   },
   {
    "id": "0003bf",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "どうやら、総代の[r:きも]肝[r:い]煎りらしいよ",
-   "en": ""
+   "en": "Sounds like the President pulled some strings."
   },
   {
    "id": "0003f7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "でもさ、[p:20]新学期には[n]イキナリ精神鍛錬の行があるじゃん？[w]どんな子が来るのか知らないけど[n]転入早々、あれをやらされたら[w]嫌気がさすだろうなあ……",
-   "en": ""
+   "en": "But hey,[p:20] the new term kicks right off with that[n]spirit training, right?[w]Dunno what kinda kid we're getting, but if they get[n]thrown into that straight away...[w]they're gonna wanna bail."
   },
   {
    "id": "0004bd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]でも、マジでいい天気[n]桜も舞って、ちょっとした気分だあね[w]こんなのが、いつまでも続くといいねえ[p:20][n]いつまでもさ……",
-   "en": ""
+   "en": "...[p:20]Seriously, though, what a day. Cherry blossoms[n]dancing and all. Kinda puts you in a mood.[w]Wish it could stay like this forever...[p:20][n]Forever and ever..."
   },
   {
    "id": "0005ee",
@@ -105,7 +105,7 @@
    "speaker": "ナレーション女",
    "joined": "after",
    "jp": "　　彼の地、[p:50]最高峰の膝元に在り",
-   "en": ""
+   "en": "   There lies a land[p:50] at the foot of the highest peak."
   },
   {
    "id": "00062a",
@@ -113,7 +113,7 @@
    "speaker": "ナレーション女",
    "joined": "both",
    "jp": "　　　　その名ぞ、[p:50]天照郷……",
-   "en": ""
+   "en": "                  Its name...[p:50] is Tenshou Village."
   },
   {
    "id": "000670",
@@ -121,7 +121,7 @@
    "speaker": "ナレーション女",
    "joined": "both",
    "jp": "　　彼の学舎、[p:60]聖地天照郷に在り[p:80][n]文に長け武に秀でし処、[p:70]天照館……",
-   "en": ""
+   "en": "There stands a school[p:60] on Tenshou's sacred ground,[p:80][n]     famed for letters and for arms:[p:70] Tenshoukan..."
   },
   {
    "id": "0006e2",
@@ -129,7 +129,7 @@
    "speaker": "ナレーション女",
    "joined": "both",
    "jp": "　彼の堅牢な学徒、[p:60]天照館に在り[p:60][n]　　武道を究む、[p:60]最後の勇士……",
-   "en": ""
+   "en": " There stand its steadfast students,[p:60] at Tenshoukan,[p:60][n]  masters of the martial way,[p:60] the last of the brave..."
   },
   {
    "id": "000780",
@@ -137,7 +137,7 @@
    "speaker": "ナレーション女",
    "joined": "both",
    "jp": "　汝、[p:60][r:い]意[r:き]気[r:じ]自[r:じょ]如の不屈なる精神を育み[p:80][n]　　　汝、[p:60][r:こう　]行[r:うん　]雲[r:りゅう]流[r:　すい]水の境地を極む",
-   "en": ""
+   "en": "    Thou[p:60] shalt foster a spirit calm and unbending.[p:80][n] Thou[p:60] shalt be as drifting cloud and flowing water."
   },
   {
    "id": "000832",
@@ -145,188 +145,188 @@
    "speaker": "ナレーション女",
    "joined": "both",
    "jp": "　　汝、[p:60]時なれば、[p:30][r:しん]進[r:しゅ]取[r:か]果[r:かん]敢足れ[p:70][n]　汝、[p:60][r:こう]光[r:ふう]風[r:せい]霽[r:げつ]月の心、[p:80][r:ごう]剛[r:き]毅[r:か]果[r:だん]断を宿す",
-   "en": ""
+   "en": "   When the hour comes,[p:30] be thou bold and daring.[p:70][n] Clear as the moon after rain,[p:80] be thy heart resolute."
   },
   {
    "id": "000d2e",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "000daf",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "はいはい、[c:ff7902ffff]お静かに[p:30][n]えー、私……",
-   "en": ""
+   "en": "Now, now, [c:ff7902ffff]settle down, please.[p:30][n]Ahem. I..."
   },
   {
    "id": "000deb",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "不肖・石見が、[p:20]今年も皆さんを[n]受け持つことになりました",
-   "en": ""
+   "en": "Humble as I am, I, Iwami,[p:20] shall be in charge of you[n]all again this year."
   },
   {
    "id": "000e32",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よっ、石見さん",
-   "en": ""
+   "en": "Yo, Iwami-san!"
   },
   {
    "id": "000e49",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "相も変わらぬ[r:ツラ]面で申し訳ないですが[n]また一年よろしくおつきあいの程を……[w]それと、[p:20]さっそくですが、[n]転入生を紹介いたしましょう",
-   "en": ""
+   "en": "I do apologize that it's the same old face, but I hope[n]you'll bear with me for another year...[w]And now,[p:20] without further ado, allow me to[n]introduce a transfer student."
   },
   {
    "id": "000ed9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "待ってました！　教官！",
-   "en": ""
+   "en": "Finally! Bring 'em on, Teach!"
   },
   {
    "id": "000f03",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ご存知でしたか？　早耳ですね",
-   "en": ""
+   "en": "Oh, you knew? Dear me, word does travel fast."
   },
   {
    "id": "000f2b",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "では……[p:20]特別編入を認められ、[n]我が伍組の仲間に加わる、[w]榊原　拓実君を紹介します[p:20][n]どうぞ、[p:20]一声ご挨拶いただけますか",
-   "en": ""
+   "en": "Now then...[p:20] he has been granted special admission[n]and will be joining us in Class 2-5.[w]Allow me to introduce Takumi Sakakibara-kun.[p:20][n]Would you care to say a few words?"
   },
   {
    "id": "00104a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "榊原　拓実です",
-   "en": ""
+   "en": "I'm Takumi Sakakibara."
   },
   {
    "id": "00106b",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "郷の外からやってきた[p:60][n]右も左も解らない新参者ですが",
-   "en": ""
+   "en": "I come from outside the village,[p:60] and I'm so new I[n]can't tell left from right here,"
   },
   {
    "id": "0010b4",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "よろしくお願いします",
-   "en": ""
+   "en": "but I hope we'll get along."
   },
   {
    "id": "0010f8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ひゅーひゅー、[p:20]ばらっちだね[w]エモノは何、使うの？[p:20][n]格闘技は何系？　[p:20]アルティメットは？",
-   "en": ""
+   "en": "Woo-hoo![p:20] You're Baracchi, then![w]So what weapon do you use?[p:20][n]What style do you fight?[p:20] You do ultimate fighting?"
   },
   {
    "id": "001171",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "質問攻めでは、お気の毒ですよ",
-   "en": ""
+   "en": "The poor boy. Please, not so many questions."
   },
   {
    "id": "001196",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何だよー、優等生！[n]仕切り禁止だかんね～！",
-   "en": ""
+   "en": "Aw, c'mon, Little Miss Perfect![n]Nobody put you in charge!"
   },
   {
    "id": "0011da",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "えーっと、[p:20]そうですね……[p:20][c:ff340000]君[w]榊原君に、天照館の事や郷の事を[n]教えてあげてもらえますか？",
-   "en": ""
+   "en": "Hmm,[p:20] let me see...[p:20] [c:ff340000]-kun.[w]Might I ask you to teach Sakakibara-kun about[n]Tenshoukan and the village?"
   },
   {
-   "id": "001259",
+   "id": "001255",
    "kind": "dlg",
    "speaker": "榊原",
-   "jp": "さん……ですか[p:20][n]よろしくお願いします",
-   "en": ""
+   "jp": "[c:ff340000]さん……ですか[p:20][n]よろしくお願いします",
+   "en": "[c:ff340000]-san... is it?[p:20][n]I'm pleased to meet you."
   },
   {
    "id": "0012dc",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "よかった、優しそうな人で……[p:20][n]よろしくお願いします",
-   "en": ""
+   "en": "Oh, good. You seem kind...[p:20][n]I'm pleased to meet you."
   },
   {
    "id": "00132a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ありがとうございます",
-   "en": ""
+   "en": "Thank you very much."
   },
   {
    "id": "00135e",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "よかった、優しそうな人で……",
-   "en": ""
+   "en": "Oh, good. You seem kind..."
   },
   {
    "id": "001392",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ありがとうございます",
-   "en": ""
+   "en": "Thank you very much."
   },
   {
    "id": "0013b8",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "0013f5",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "001432",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "00146f",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "0014ac",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]あの、[p:20]よろしくお願いします",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Um,[p:20] it's nice to meet you."
   },
   {
    "id": "001503",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それでは、朝のＨＲ終わります",
-   "en": ""
+   "en": "That concludes morning homeroom, then."
   },
   {
    "id": "00164c",
@@ -334,14 +334,14 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "あ、[p:20][c:ff340000]さん[w]え？　[p:20]校内を案内して下さるんですか？",
-   "en": ""
+   "en": "Oh,[p:20] [c:ff340000]-san.[w]Pardon?[p:20] You'll show me around the school?"
   },
   {
    "id": "001696",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "わあ、お願いします！",
-   "en": ""
+   "en": "Wow, yes, please!"
   }
  ]
 }

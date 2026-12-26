@@ -6,121 +6,121 @@
    "id": "0003b7",
    "kind": "place",
    "jp": "東京・月詠学院",
-   "en": ""
+   "en": "Tsukuyomi Academy"
   },
   {
    "id": "0003dd",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボクが月詠学院にやってきて、[n]ＳＧコースという、[w]能力開発を主眼においた[n]カリキュラムのクラスに入れられ、[w]２ヶ月が経とうとしていた……[w]ここは天照館と何もかもが違う[w]堕ちていく者たちを[n]平気で切り捨てる学院[w]疑心に満ち、[n]表面上だけでなれ合う生徒達[w]でも、ボクはここの生活に[n]心地よさを感じている[w]天照館での生活よりも……",
-   "en": ""
+   "en": "Almost two months had passed since I came[w]to Tsukuyomi Academy and was placed in the SG[n]course, a program devoted to developing abilities...[w]Everything here is different from Tenshoukan.[w]An academy that casts aside those who fall behind[n]without a second thought.[w]Students full of suspicion, who are friends only on[n]the surface.[w]And yet, I feel comfortable living here.[w]More than I ever did at Tenshoukan..."
   },
   {
    "id": "00057b",
    "kind": "place",
    "jp": "エントランス",
-   "en": ""
+   "en": "Entrance"
   },
   {
    "id": "0005aa",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "はぁ～……[w]この学院、意外と広いんだよなぁ[n]未だによくわからないや[w][c:ff6a100100]……[p:20][c:ff6a100200]天照の時は、一之瀬さんが[n]イヤっていうほど案内してくれたのに",
-   "en": ""
+   "en": "Haaah...[w]This academy is bigger than you'd expect. I still[n]don't really know my way around.[w][c:ff6a100100]...[p:20][c:ff6a100200]Back at Tenshou, Ichinose-san showed me around[n]until I was sick of it."
   },
   {
    "id": "000646",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "000650",
    "kind": "choice",
    "jp": "教室へ",
-   "en": ""
+   "en": "To the classroom"
   },
   {
    "id": "00065c",
    "kind": "choice",
    "jp": "廊下へ",
-   "en": ""
+   "en": "To the hallway"
   },
   {
    "id": "000668",
    "kind": "choice",
    "jp": "ＢＩＴルームへ",
-   "en": ""
+   "en": "To the BIT Room"
   },
   {
    "id": "0006f7",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "000732",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ヘーイ！　天照ボーイ、タクぼん！！",
-   "en": ""
+   "en": "Heeey! Tenshou boy! Takubon!!"
   },
   {
    "id": "00075d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20]どうも、京羅樹さん",
-   "en": ""
+   "en": "...[p:20]Hello, Kyouragi-san."
   },
   {
    "id": "00079f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "おいおい……[n]未だに京羅樹さんかよ？[w]もう２ヶ月だろ、[n]ラギーって呼んでくれよ",
-   "en": ""
+   "en": "Hey, hey, hey...[n]Still with the \"Kyouragi-san\"?[w]It's been two months, my man! Call me Raggy!"
   },
   {
    "id": "0007f5",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "000811",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "それよりさぁ、どう？[n]（オレたちのファングはさ）",
-   "en": ""
+   "en": "Never mind that. How do you like it, huh?[n](Our Penta Fang, I mean.)"
   },
   {
    "id": "00084a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そうですね、わかりやすくていいです[n]天照のやり方より……[w]でも、今はまだ学院の皆さんに[n]ついていくのがやっとで……",
-   "en": ""
+   "en": "Well, it's nice and easy to understand.[n]More so than the way Tenshou does things...[w]But for now, it's all I can do just to keep up with[n]everyone at the academy..."
   },
   {
    "id": "0008cf",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まったあ、ご謙遜ご謙遜！[w]あの天照館に特例転入しちゃうんだから[n]タダモンじゃないくせによ～",
-   "en": ""
+   "en": "There you go again! So modest, so modest![w]You got special admission to Tenshoukan, of all[n]places.[w]You're no ordinary guy, and you know it, baby!"
   },
   {
    "id": "000931",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "たまたまですって",
-   "en": ""
+   "en": "That was only by chance, really."
   },
   {
    "id": "000955",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "よう！　お前さんは[n]どんだけ験、隠してやがんだ？[w]ニコニコして謀ろうたって[n]この京羅樹様の千里眼は見逃さないぜ！[w]てめえ、何、企んでやがんだ？[w]呉のリカちゃんとも[n]ツルんでるらしいじゃねえか？",
-   "en": ""
+   "en": "Yo! Just how much gen are you hiding, huh?[w]Go ahead, smile and play innocent. You won't slip[n]past the all-seeing eyes of the great Kyouragi-sama![w]What the hell are you plotting?[w]I hear you've been hanging around with Kure, too.[n]You know, our Rika-chan?"
   },
   {
    "id": "000a1b",
@@ -141,302 +141,302 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "なーんてな、ジョークよ[w]まあ、タクぼんくらいデキる奴なら[n]ＢＩＴでも欲しがる人材だろうからな[w]ははは、じゃーなー",
-   "en": ""
+   "en": "Juuust kidding! It's a joke, baby![w]Well, a guy with your talent is somebody BIT would[n]love to get their hands on, Takubon.[w]Hahaha, see yaaa!"
   },
   {
    "id": "000ac7",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "カラんで悪かったな、ハハハハハ[n]気にしないでくれよ",
-   "en": ""
+   "en": "Sorry for picking on you, hahahahaha![n]Don't let it bug you, okay?"
   },
   {
    "id": "000bc3",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "000bea",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "しかし、広くて長い廊下だなぁ",
-   "en": ""
+   "en": "This hallway sure is wide... and it just goes on and[n]on."
   },
   {
    "id": "000c21",
    "kind": "dlg",
    "speaker": "？(姫宮)",
    "jp": "さ・か・き・ば・ら・ちゃ～ん[n]どうしたの？",
-   "en": ""
+   "en": "Sa-ka-ki-ba-ra-chaaan![n]What's uuup?"
   },
   {
    "id": "000c54",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "！　伊織さん！！",
-   "en": ""
+   "en": "!! Iori-san!!"
   },
   {
    "id": "000c7e",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "な、なによぉ……そんなに驚いて……",
-   "en": ""
+   "en": "Wh-what's the big deal...? You don't have to, like,[n]jump out of your skin..."
   },
   {
    "id": "000ca9",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "い、いえ……[p:20]この学院で、声を[n]かけられること、あんまりないので……",
-   "en": ""
+   "en": "N-no, it's just...[p:20] People don't often speak to me at[n]this academy..."
   },
   {
    "id": "000d03",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "はははは、まあねぇ[n]ここの人は、よそ者に冷たいからねぇ",
-   "en": ""
+   "en": "Hahahaha, well, yeah.[n]People here are, like, totally cold to outsiders."
   },
   {
    "id": "000d45",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "で・も、あたしらは違うからね[w]キミ、使えそうだし……[n]あのアホより……",
-   "en": ""
+   "en": "But! We're not like that.[w]You look like you could be useful...[n]More than that dope, anyway..."
   },
   {
    "id": "000d93",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あのアホ？",
-   "en": ""
+   "en": "That dope?"
   },
   {
    "id": "000db1",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そ、榊原ちゃんの替わりに[n]天照に行った御神　晃",
-   "en": ""
+   "en": "Yup. Kou Mikami, the guy who went to Tenshou in[n]your place, Sakakibara-chan."
   },
   {
    "id": "000deb",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "力は、まあまあなんだけどねぇ……",
-   "en": ""
+   "en": "His power's, like, not bad, I guess, but..."
   },
   {
    "id": "000e17",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "その点、キミは力もオツムも[n]イイ線いってるよぉ～",
-   "en": ""
+   "en": "But youuu? You've totally got the power AND the[n]brains!"
   },
   {
    "id": "000e50",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "は、はぁ……",
-   "en": ""
+   "en": "Um, thank you...?"
   },
   {
    "id": "000e70",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ねえね、どっか遊びに行こうか！",
-   "en": ""
+   "en": "Hey, hey, let's go have fun somewhere!"
   },
   {
    "id": "000e97",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あの、いえ、ボクは、その、そんな……",
-   "en": ""
+   "en": "Um, no, I... I couldn't, I mean..."
   },
   {
    "id": "000ecf",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "いいって、いいって！[n]この間、教えたでしょ！？",
-   "en": ""
+   "en": "It's fine, it's fine![n]I told you the other day, didn't I!?"
   },
   {
    "id": "000f09",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ＳＧは、規定さえこなせば[n]いいんだから……[w]天照でもそうだったんでしょ？",
-   "en": ""
+   "en": "In SG, as long as you meet your quota, like,[n]anything goes...[w]It was like that at Tenshou, too, right?"
   },
   {
    "id": "000f59",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ、[p:20]まさか、そんな……",
-   "en": ""
+   "en": "Oh, no,[p:20] not at all..."
   },
   {
    "id": "000f9c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "もー、オ・ト・ボ・ケ！[n]ＳＧなんかに入れられたんだから[w]ウチだって、マトモなガッコじゃないの[n]わかるでしょ？[w]オタクの執行部みたいなー……てかっ",
-   "en": ""
+   "en": "Oh, youuu! Playing in-no-cent![w]I mean, they put you in SG, of all things. So you[n]know we're not a normal school, either, right?[w]We're, like, our school's version of your Executive[n]Committeeee... or whatever!"
   },
   {
    "id": "001033",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ、あまりそのようなことは[n]おっしゃらない方が……",
-   "en": ""
+   "en": "Um, I don't think you should say things like that[n]too openly..."
   },
   {
    "id": "001070",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "へーきへーき……[n]あなたも口カタそうだし",
-   "en": ""
+   "en": "No biggie, no biggie...[n]You look like you can keep a secret."
   },
   {
    "id": "0010a4",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "じゃあ、しょうがない[n]あたしは、部活でも行くかなー",
-   "en": ""
+   "en": "Well, too bad, then.[n]Maybe I'll, like, head over to my club or something."
   },
   {
    "id": "0010e2",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "じゃ、まったねー",
-   "en": ""
+   "en": "Okay, see ya laterrr!"
   },
   {
    "id": "0011c4",
    "kind": "place",
    "jp": "ＢＩＴルーム",
-   "en": ""
+   "en": "BIT Room"
   },
   {
    "id": "0011f3",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "あなたの方から、[n]来てくれるとは嬉しいわ[w][c:ff6a1c0100]……[p:20][c:ff6a1c0200]それで、わが生体情報工学研究会に[n]入ってくれるのかな？",
-   "en": ""
+   "en": "How lovely that you've come to me of your own[n]accord.[w][c:ff6a1c0100]...[p:20][c:ff6a1c0200]So, does this mean you'll join my Bioinformatics[n]Engineering Research Society?"
   },
   {
    "id": "00126d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "はあ……[p:20]まだ悩んでます",
-   "en": ""
+   "en": "Well...[p:20] I'm still thinking it over."
   },
   {
    "id": "001290",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そう、いいわよ、青春は悩まなきゃ[n]その方が口説きがいはあるしね",
-   "en": ""
+   "en": "I see. That's fine. What is youth without a little[n]agonizing? It makes you all the more worth wooing."
   },
   {
    "id": "0012d7",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボクなんかが、[n]お役に立てることってありますか？",
-   "en": ""
+   "en": "Is there really anything someone like me could help[n]you with?"
   },
   {
    "id": "001310",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "何、言ってるの[w][c:ff79013800]あなたのような能力を持った人間こそ[p:5][n]ウチで能力を伸ばせばいいのよ",
-   "en": ""
+   "en": "Oh my, what are you saying?[w][c:ff79013800]Someone with abilities like yours[p:5] is exactly who[n]ought to be developing them here with us."
   },
   {
    "id": "001376",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "協力するのは構いませんが……",
-   "en": ""
+   "en": "I don't mind cooperating, but..."
   },
   {
    "id": "0013a0",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "一歩前進ということ？[n]ウレしいわね",
-   "en": ""
+   "en": "Shall I call that a step forward?[n]I'm so pleased."
   },
   {
    "id": "0013eb",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "！　[p:20]榊原……",
-   "en": ""
+   "en": "!![p:20] Sakakibara..."
   },
   {
    "id": "001415",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "いいの、いいの[n]ちょっと話をしてただけだから[w]じゃあね、榊原君、[n]また改めて……",
-   "en": ""
+   "en": "It's all right, it's all right.[n]We were only having a little chat.[w]Goodbye, then, Sakakibara-kun.[n]We'll talk again..."
   },
   {
    "id": "00146d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "はい、失礼します",
-   "en": ""
+   "en": "Yes. Please excuse me."
   },
   {
    "id": "0014ac",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "さてと……",
-   "en": ""
+   "en": "Now, then..."
   },
   {
    "id": "0014bf",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "飛河君が来たら、始めようかしら……",
-   "en": ""
+   "en": "I suppose we'll begin once Hikawa-kun is here..."
   },
   {
    "id": "00154e",
    "kind": "place",
    "jp": "エントランス",
-   "en": ""
+   "en": "Entrance"
   },
   {
    "id": "00158a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ふう……[p:20][n]えっと、次は……",
-   "en": ""
+   "en": "Phew...[p:20][n]Um, next is..."
   },
   {
    "id": "0015b2",
    "kind": "choice",
    "jp": "教室へ",
-   "en": ""
+   "en": "To the classroom"
   },
   {
    "id": "0015c6",
    "kind": "choice",
    "jp": "廊下へ",
-   "en": ""
+   "en": "To the hallway"
   },
   {
    "id": "0015da",
    "kind": "choice",
    "jp": "ＢＩＴルームへ",
-   "en": ""
+   "en": "To the BIT Room"
   },
   {
    "id": "001601",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ふう……[w]あ、あれ？　トイレ、どこだろう？[n]未だに迷っちゃうなぁ……",
-   "en": ""
+   "en": "Phew...[w]H-huh? Where's the restroom?[n]I still get lost here..."
   },
   {
    "id": "001650",
@@ -444,14 +444,14 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "あ、あの人に聞いてみよう",
-   "en": ""
+   "en": "Oh, I'll ask that girl."
   },
   {
    "id": "001674",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あのう、すいません……",
-   "en": ""
+   "en": "Um, excuse me..."
   },
   {
    "id": "0016d6",
@@ -467,459 +467,459 @@
    "speaker": "橘",
    "joined": "before",
    "jp": "あなたは？[p:50][n][c:ff6a1a0100]……[c:ff6a1a0200]私に何かご用ですか？",
-   "en": ""
+   "en": "And you are...?[p:50][n][c:ff6a1a0100]...[c:ff6a1a0200]Did you need something from me?"
   },
   {
    "id": "00172e",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あ、榊原といいます[n]あの……このあたりにトイレは……",
-   "en": ""
+   "en": "Oh, my name is Sakakibara.[n]Um... is there a restroom around here...?"
   },
   {
    "id": "001770",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "……[p:20][c:ff6a1a0200]榊原？　２年の榊原さんですか？[n]転校生の？",
-   "en": ""
+   "en": "...[p:20][c:ff6a1a0200]Sakakibara? Are you Sakakibara-san from the[n]second year? The transfer student?"
   },
   {
    "id": "0017b0",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そ、[p:20]そうですけど……何か？",
-   "en": ""
+   "en": "Y-[p:20]yes, that's me... Is something wrong?"
   },
   {
    "id": "0017d7",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "あ、あなたが榊原さん……[n]コウ君の替わりに月詠に来た……",
-   "en": ""
+   "en": "S-so you're Sakakibara-san... The one who came to[n]Tsukuyomi in Kou-kun's place..."
   },
   {
    "id": "001818",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あっ、たぶんそうですけど……",
-   "en": ""
+   "en": "Oh, yes, I suppose that's me..."
   },
   {
    "id": "001848",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "わたしのコウ君が、こんなチビと……",
-   "en": ""
+   "en": "They took my Kou-kun and gave us this shrimp..."
   },
   {
    "id": "001873",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ち、ちび！？[n]いきなり失礼じゃないですか？",
-   "en": ""
+   "en": "Sh-shrimp!?[n]Isn't that a little rude, when we've only just met?"
   },
   {
    "id": "0018a6",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "ああ、私のコウ君が……",
-   "en": ""
+   "en": "Oh, my poor Kou-kun..."
   },
   {
    "id": "0018d0",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あっ、ちょっと！！[p:20][n]……[p:20]なんだ、あれ？",
-   "en": ""
+   "en": "Ah, wait a minute!![p:20][n]...[p:20]What was that about?"
   },
   {
    "id": "00196f",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "御神くんかぁ……[n]一体、どういう人なんだろう？",
-   "en": ""
+   "en": "Mikami-kun, huh...?[n]What kind of person is he, anyway?"
   },
   {
    "id": "0019a9",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "アホで、変な取り巻きがいる人？[p:20][n][c:ff69100103]う～ん……",
-   "en": ""
+   "en": "A dope with strange groupies?[p:20][n][c:ff69100103]Hmmm..."
   },
   {
    "id": "001a8c",
    "kind": "place",
    "jp": "ＢＩＴルーム",
-   "en": ""
+   "en": "BIT Room"
   },
   {
    "id": "001abb",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それで……[p:20]、急に招集かけて[n]今度は何をさせたいんだ？",
-   "en": ""
+   "en": "So...[p:20] You call us in without warning.[n]What do you want us to do this time?"
   },
   {
    "id": "001b0d",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "せっかちなのは、[n]ＬＴ値が下がっているせいかしら？[w]まずは話くらい聞いて欲しいわね",
-   "en": ""
+   "en": "So impatient. I wonder, is that because your LT[n]value has dropped?[w]You could at least hear me out first."
   },
   {
    "id": "001b67",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "気安く触るな……[p:20][n]話があるなら早くしなよ",
-   "en": ""
+   "en": "Hands off...[p:20][n]If you have something to say, say it."
   },
   {
    "id": "001b9c",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "アラ失礼、[p:20]では始めるわ[p:20][n]京羅樹君と姫宮さんは……？",
-   "en": ""
+   "en": "Oh my, pardon me.[p:20] Let's begin, then.[p:20][n]And Kyouragi-kun and Himemiya-san are...?"
   },
   {
    "id": "001bf0",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "いつものことです[w]連中には、決行の際に伝えれば[n]充分かと……",
-   "en": ""
+   "en": "Absent, as always.[w]It will suffice to inform those two when the[n]operation begins..."
   },
   {
    "id": "001c55",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そうね、じゃあ……[p:20][n]まず、あなたのチームに動いてもらうわ",
-   "en": ""
+   "en": "I suppose so. Well, then...[p:20][n]First, I'll have your team make a move."
   },
   {
    "id": "001c9a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "浄化か？　[p:20]鎮圧か？[p:20][n]それとも工作？",
-   "en": ""
+   "en": "Purification?[p:20] Suppression?[p:20][n]Or sabotage?"
   },
   {
    "id": "001cd8",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "海に行ってもらうわ……[p:20][n][r:いと]糸[r:い]魚[r:がわ]川のあたりね[w]ターゲットは、天照１３連座……[p:20][n]それを浄化してちょうだい[w][r:レ]指[r:シ]令[r:ピ]書はここに……",
-   "en": ""
+   "en": "I'm sending you to the seaside...[p:20][n]Somewhere around Itoigawa.[w]Your target is part of Tenshou's Thirteen Linked[n]Seals...[p:20] I'd like you to purify it.[w]Your orders are right here... My little recipe, if you[n]will."
   },
   {
    "id": "001d96",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "これ……[p:20]天津光隠神社か……[p:20][n]ん？　[p:20]学院長の花押がないようですが？",
-   "en": ""
+   "en": "This is...[p:20] Amatsu Hikarigakure Shrine...[p:20] Hm?[p:20] The[n]Headmaster's signature appears to be missing."
   },
   {
    "id": "001dfc",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "作戦の実行は私に一任されてるわ[p:20][n]あなた達は心配しないで結構よ",
-   "en": ""
+   "en": "The execution of this operation has been left[n]entirely to me.[p:20] You needn't worry about it."
   },
   {
    "id": "001e48",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それから……[p:20]例の周期と重なるため[n]お山の方々も[r:で]出[r:ば]張ってきているわ[w]学生連中だけどね……",
-   "en": ""
+   "en": "Also...[p:20] it coincides with the cycle you know about,[n]so the mountain folk will be paying a visit, too.[w]Just the students, though..."
   },
   {
    "id": "001ede",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "フン、あの連中か……[p:20][n]お題目はご立派だったがな[w][c:ff69090203]そうか……",
-   "en": ""
+   "en": "Hmph. That lot...[p:20][n]Fine words, at least.[w][c:ff69090203]I see..."
   },
   {
    "id": "001f2f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "メインの目的は[r:デー]そ[r:タあ]っ[r:つめ]ちか",
-   "en": ""
+   "en": "So the real objective is gathering data."
   },
   {
    "id": "001f77",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そこで、もうひとつ……[n]私は万全を期すタイプなのよね",
-   "en": ""
+   "en": "Which brings me to one more thing...[n]I'm the type who leaves nothing to chance, you see."
   },
   {
    "id": "001fb4",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "ん……？",
-   "en": ""
+   "en": "Hm...?"
   },
   {
    "id": "001fc5",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "例の[r:ぼうや]彼……[n]ずいぶん学院長が渋ってたんだけど",
-   "en": ""
+   "en": "You remember that boy...[n]The Headmaster was terribly reluctant about it,"
   },
   {
    "id": "002007",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "今回のミッションで[n]ようやく引っ張り出せたのよ",
-   "en": ""
+   "en": "but for this mission, I've finally managed to drag[n]him out."
   },
   {
    "id": "00203e",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "まさか、あいつを？[p:20][n]イキナリ実戦で？",
-   "en": ""
+   "en": "You cannot mean him?[p:20][n]Straight into real combat?"
   },
   {
    "id": "00207a",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "基本的な験力のポテンシャルには[n]問題ないわ[w]使いようによっては[n]飛河君にも肩を並べる実力よ",
-   "en": ""
+   "en": "There is nothing lacking in his basic potential for[n]gen power.[w]Put to good use, he could stand shoulder to[n]shoulder even with Hikawa-kun."
   },
   {
    "id": "0020ed",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それはよかった……[p:20][n]まあ、アンタの好きにするがいいさ[w][c:ff69090103]僕は[r:コ]ミッ[r:イ]ショ[r:ツ]ンをこなすだけだ[p:20][n]じゃあな",
-   "en": ""
+   "en": "How nice...[p:20][n]Well, do as you please.[w][c:ff69090103]I just get this mission done.[p:20][n]I'm leaving."
   },
   {
    "id": "002186",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "薙、いいのか？",
-   "en": ""
+   "en": "Nagi, is this all right with you?"
   },
   {
    "id": "00219d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ああ、あとはお前に任せる",
-   "en": ""
+   "en": "Yeah. The rest is yours."
   },
   {
    "id": "0021cd",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "仕方のない奴……",
-   "en": ""
+   "en": "Impossible, that one..."
   },
   {
    "id": "0021f7",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "気にしない、気にしない[p:20][n]ああいう子だから[w]あれでも意外に素直だから[n]きっと仲良くなれるわ[w]そうよね、凛？",
-   "en": ""
+   "en": "Never mind, never mind.[p:20][n]That's just how the boy is.[w]He's surprisingly sweet underneath, so I'm sure[n]you'll all become good friends.[w]Isn't that so, Rin?"
   },
   {
    "id": "00227b",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "フッ、興味本位だけでよくやる……[p:20][n][c:ff690d0103]大した教育者ですね",
-   "en": ""
+   "en": "Heh. You go to great lengths out of mere curiosity...[p:20][n][c:ff690d0103]A fine educator you are."
   },
   {
    "id": "0022d2",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "うふふふ、それって[n]褒めてもらってるのかしら？",
-   "en": ""
+   "en": "Hehehe. I wonder, should I take that as a[n]compliment?"
   },
   {
    "id": "00230c",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そうよ、必要とあらば[n]悪魔でも降臨させたいわね…",
-   "en": ""
+   "en": "That's right. If need be, I'd gladly summon the devil[n]himself..."
   },
   {
    "id": "002437",
    "kind": "place",
    "jp": "不動庵",
-   "en": ""
+   "en": "Fudou Hermitage"
   },
   {
    "id": "002455",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それでは郷司[n]若林の件、よろしくお願いいたします",
-   "en": ""
+   "en": "Then, Chief, I respectfully leave the matter of[n]Wakabayashi in your hands."
   },
   {
    "id": "00248e",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "転生に目覚めた子なら[n]存分に働いてくれるだろうて",
-   "en": ""
+   "en": "Now then, a child awakened to his past life ought[n]to do fine work for us, I should think."
   },
   {
    "id": "0024c7",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はい[n]私も期待しております",
-   "en": ""
+   "en": "Yes, sir.[n]I expect great things of him as well."
   },
   {
-   "id": "002555",
+   "id": "002549",
    "kind": "dlg",
    "speaker": "九条",
-   "jp": "……聞いていたのか？",
-   "en": ""
+   "jp": "[c:ff32030002000000][c:ff340300]……聞いていたのか？",
+   "en": "[c:ff32030002000000][c:ff340300]... You were listening?"
   },
   {
    "id": "002575",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まあ、聞いてのとおりだ[n]誠が正式に執行部に加入した！[w][c:ff69020103]最近……[p:20]月詠周辺も騒がしいしな[n][c:ff69020203]よい時期に強力な使い手が見つかった",
-   "en": ""
+   "en": "Well, it's just as you heard. Makoto has officially[n]joined the Executive Committee![w][c:ff69020103]There's been quite a stir[p:20] around Tsukuyomi lately,[n]too.[w][c:ff69020203]We've found a powerful fighter at just the right[n]time."
   },
   {
-   "id": "002612",
+   "id": "002606",
    "kind": "dlg",
    "speaker": "九条",
-   "jp": "も[n]誠のこと、よろしく頼むぞ",
-   "en": ""
+   "jp": "[c:ff32030002000000][c:ff340300]も[n]誠のこと、よろしく頼むぞ",
+   "en": "[c:ff32030002000000][c:ff340300], I'm counting on you to look[n]after Makoto, too."
   },
   {
    "id": "002692",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ああ、頼んだぞ",
-   "en": ""
+   "en": "Good, I'm counting on you."
   },
   {
    "id": "0026c3",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うまくやっていけそうだな",
-   "en": ""
+   "en": "Looks like you two will get on just fine."
   },
   {
    "id": "00271e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はははっ、仲良くやってくれ",
-   "en": ""
+   "en": "Hahaha! Get along, you two."
   },
   {
    "id": "00277b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はははっ、そりゃいい[n]うまくやっていってくれ",
-   "en": ""
+   "en": "Hahaha! That's what I like to hear.[n]I'm sure you'll make a good team."
   },
   {
    "id": "0027ca",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふむ、お前なら大丈夫だな",
-   "en": ""
+   "en": "Hmm. With you, I needn't worry."
   },
   {
    "id": "002805",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふむ、お前に任せておけば[n]安心できるな",
-   "en": ""
+   "en": "Hmm. If I leave it to you, I can rest easy."
   },
   {
    "id": "00286e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はははっ、仲良くやってくれ[n]活かすも殺すも、お前次第だぞ",
-   "en": ""
+   "en": "Hahaha! Get along, you two.[n]Whether his talent blooms or withers is up to you."
   },
   {
    "id": "0028e9",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はははっ、ありがたいな[n]活かすも殺すも、お前次第だ",
-   "en": ""
+   "en": "Hahaha! I appreciate it.[n]Whether his talent blooms or withers is up to you."
   },
   {
    "id": "00293e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "心配するな[n]あいつも、いい討魔をするさ",
-   "en": ""
+   "en": "Don't worry.[n]He'll do a fine job of quelling, too."
   },
   {
    "id": "002987",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "気をもむな[n]あいつも、いい討魔をするだろう",
-   "en": ""
+   "en": "Don't fret about it.[n]He'll do some fine quelling too, I'm sure."
   },
   {
    "id": "0029d4",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう考え込むな[n]いつものお前でいればいい",
-   "en": ""
+   "en": "Don't brood over it like that.[n]Just be your usual self."
   },
   {
    "id": "002a1f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう考え込むな[n]普段どおりやっていけ",
-   "en": ""
+   "en": "Don't brood over it like that.[n]Just carry on as you always do."
   },
   {
    "id": "002a86",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なんだ？　仲が悪いのか？[n]チームワークは肝心だぞ",
-   "en": ""
+   "en": "What's this? Don't you two get along?[n]Teamwork is vital, you know."
   },
   {
    "id": "002af9",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なんだ、その態度は？[n]お前らしくもない！",
-   "en": ""
+   "en": "What kind of attitude is that?[n]That's not like you at all!"
   },
   {
    "id": "002b44",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "心配するな[n]あいつを信じるんだよ",
-   "en": ""
+   "en": "Don't worry.[n]Just believe in him."
   },
   {
    "id": "002b87",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "心配するな[n]あいつの宿命を信じるんだよ",
-   "en": ""
+   "en": "Don't worry.[n]Believe in the destiny he carries."
   },
   {
    "id": "002bf0",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なんだ？　仲が悪いのか？[n]チームワークは肝心だぞ",
-   "en": ""
+   "en": "What's this? Don't you two get along?[n]Teamwork is vital, you know."
   },
   {
    "id": "002c2c",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "学年は一緒だが、執行部では[n][c:ff32030002000000][c:ff340300]、お前が先輩だ[w]頼んだぞ",
-   "en": ""
+   "en": "You're in the same year, but on the Executive[n]Committee, [c:ff32030002000000][c:ff340300], you're his senior.[w]I'm counting on you."
   },
   {
    "id": "002d09",
    "kind": "place",
    "jp": "天照郷",
-   "en": ""
+   "en": "Tenshou Village"
   }
  ]
 }

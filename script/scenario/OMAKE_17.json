@@ -14,14 +14,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あ、それから御神君、[w]宝蔵院さんは、２０才ですが、[n]ウチの在校生です[w]年齢的な話題は、禁句ですから、[n]気をつけてくださいね[w]それじゃあ、僕はこれで……",
-   "en": ""
+   "en": "Oh, and Mikami-kun, um...[w]Houzouin-san is twenty, but he's still a student[n]here.[w]Anything to do with his age is taboo, so please be[n]careful.[w]Well then, I'll be off now..."
   },
   {
    "id": "0001d6",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイ、傷つけるようなこと[n]言ってしもうたようやね……[c:ff78ffff780080][w][c:ff690a0103]人には、それぞれ知られたくない[n]過去があるんやもんなぁ……",
-   "en": ""
+   "en": "Looks like I went and said somethin' that hurt the[n]guy...[c:ff78ffff780080][w][c:ff690a0103]Everybody's got a past they'd sooner keep quiet,[n]don't they..."
   },
   {
    "id": "000262",
@@ -29,7 +29,7 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "よっしゃ、さっそく戻って、",
-   "en": ""
+   "en": "All righty, back in I go--"
   },
   {
    "id": "000292",
@@ -37,14 +37,14 @@
    "speaker": "御神",
    "joined": "before",
    "jp": "あやまらなアカン……",
-   "en": ""
+   "en": "I gotta tell him I'm sorry..."
   },
   {
    "id": "0002b5",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "って、なんや！？",
-   "en": ""
+   "en": "Whoa, what the heck!?"
   },
   {
    "id": "000360",
@@ -52,7 +52,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "ふん！！　",
-   "en": ""
+   "en": "Hngh!!"
   },
   {
    "id": "000392",
@@ -60,7 +60,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "ふん！！",
-   "en": ""
+   "en": "Hrngh!!"
   },
   {
    "id": "0003c4",
@@ -68,14 +68,14 @@
    "speaker": "宝蔵院",
    "joined": "before",
    "jp": "うらあぁ！！！！",
-   "en": ""
+   "en": "HRAAAAGH!!!!"
   },
   {
    "id": "0003ec",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]……[w]なんや、あのオッサン！[n]全然、落ち込んどらんやないかい！[w]……[p:20]あやまるのも[n]アホらしくなってきた……[w]ふぅ……[n]さぁてと……ほか、いこかー",
-   "en": ""
+   "en": "...[p:20]...[w]What's with that geezer!?[n]He ain't down in the dumps one bit![w]...[p:20]Now I'd feel like a dope apologizin'...[w]Phew...[n]Welp... let's go someplace else."
   }
  ]
 }

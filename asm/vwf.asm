@@ -415,6 +415,28 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
     addiu   a1, a1, 0x119
     addiu   a3, zero, 18
 
+; ---- character names: room for a surname of 146 units in battle (size 20), the shop (20), the party menu (17) -----
+.org 0x12B490
+    addiu   t7, zero, 10            ; pixels per half cell
+.org 0x12B4A4
+    addiu   a1, zero, 0x119
+.org 0x12B4B0
+    addiu   a3, zero, 20
+.org 0x12B4C0
+    sra     a0, a0, 1               ; a name may be wider than the 72 pixels it is centred on
+.org 0x1537EC
+    addiu   t6, zero, 20
+.org 0x15382C
+    addiu   a1, zero, 0x18D
+.org 0x153838
+    addiu   a3, zero, 20
+.org 0x13067C
+    addiu   a3, zero, 17
+.org 0x130684
+    addiu   a0, zero, 12
+.org 0x13068C
+    addiu   a1, zero, 0xE4
+
 ; ---- new code --------------------------------------------------------------------------------------------------
 .org CAVE
 .area CAVE_END-CAVE

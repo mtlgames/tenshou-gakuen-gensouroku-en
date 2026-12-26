@@ -3,7 +3,8 @@
 usage: python -X utf8 tools/build.py      # -> build/gensouroku_en.iso
 
 build() with no changes gives the original byte for byte (tests/test_build.py); run as a program it puts in the
-English of script/, the English font (tools/font.py) and the engine patch (tools/exe.py)."""
+English of script/, the English font (tools/font.py), the engine patch (tools/exe.py), and the pictures and movies of
+gfx/ (tools/gfx.py, tools/movies.py)."""
 import binascii
 import json
 import os
@@ -21,6 +22,8 @@ import exe
 import extract
 import fields
 import font
+import gfx
+import movies
 
 ROOT = Path(__file__).resolve().parents[1]
 MKPS2ISO = ROOT / "tools/mkps2iso/mkps2iso-1.1.1-win64"
@@ -100,5 +103,7 @@ def script_texts():
 
 if __name__ == "__main__":
     WORK = ROOT / "build/work"
-    build(WORK, OUT, *english(script_texts(), WORK))
+    changed, elf = english(script_texts(), WORK)
+    changed |= gfx.patches(changed)
+    build(WORK, OUT, changed | movies.made(), elf)
     print(f"built {OUT.relative_to(ROOT)}")

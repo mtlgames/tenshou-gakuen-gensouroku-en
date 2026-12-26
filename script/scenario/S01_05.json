@@ -8,14 +8,14 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "あ、[p:20][c:ff340000]さん[w]え？　[p:20]校内を案内して下さるんですか？",
-   "en": ""
+   "en": "Oh,[p:20] [c:ff340000]-san.[w]Pardon?[p:20] You'll show me around the school?"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "わあ、お願いします！",
-   "en": ""
+   "en": "Wow, yes, please!"
   }
  ]
 }

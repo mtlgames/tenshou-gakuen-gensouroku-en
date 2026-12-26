@@ -73,6 +73,11 @@ PATH = re.compile(r".*/[0-9A-Za-z_.%]+$")
 KANA = re.compile(r"[぀-ヿ]")
 
 
+def draws(i, form="scn"):
+    """A character, or the command that prints one of the hero's names."""
+    return i.kind == "char" or (form == "scn" and i.kind == "cmd" and i.op == 0x34)
+
+
 def script_units(data, instructions, form, inline):
     """(start, end, instructions) of each run of characters and inline codes."""
     targets = {j[1] for i in instructions for j in i.jumps}
@@ -82,10 +87,11 @@ def script_units(data, instructions, form, inline):
         return i.op == 0x76 if form == "btl" else i.op == 0x4B and data[i.at + 2] == 3
 
     def close():
-        last = max((k for k, i in enumerate(unit) if i.kind == "char"), default=None)
+        last = max((k for k, i in enumerate(unit) if draws(i, form)), default=None)
         if last is not None:
-            first = next(k for k, i in enumerate(unit) if i.kind == "char")
-            while first and ruby(unit[first - 1]):  # the reading is written before its kanji
+            first = next(k for k, i in enumerate(unit) if draws(i, form))
+            # the reading is written before its kanji, the character who speaks before the hero's name
+            while first and (ruby(unit[first - 1]) or unit[first].op == 0x34 and unit[first - 1].op == 0x32):
                 first -= 1
             yield unit[first].at, unit[last].end, unit[first:last + 1]
         unit.clear()
@@ -100,10 +106,10 @@ def script_units(data, instructions, form, inline):
     yield from close()
 
 
-def joined_at(instructions, line, page):
+def joined_at(instructions, line, page, form):
     """{(start, end) of a unit: Span.joined}. line, page: does this instruction break the line / start a fresh window?"""
-    marks = [(i.at, i.end, "text" if i.kind == "char" or line(i) else "page") for i in instructions
-             if i.kind == "char" or line(i) or page(i)]
+    marks = [(i.at, i.end, "text" if draws(i, form) or line(i) else "page") for i in instructions
+             if draws(i, form) or line(i) or page(i)]
     first = {at: k for k, (at, _, _) in enumerate(marks)}
     last = {end: k for k, (_, end, _) in enumerate(marks)}
 
@@ -150,7 +156,7 @@ def scenario(data):
                 spans.append(Span(at, end, textfmt.plain(data[start:end], "exe"), kind, "", "exe", "len8"))
     speaker_at = dict(speaker_at)
     joined = joined_at(ins, lambda i: i.op == 0x4C and i.kind == "cmd",
-                       lambda i: i.kind != "cmd" or i.op in (0x14, 0x16, 0x18, 0x50, 0x53, 0x56))
+                       lambda i: i.kind != "cmd" or i.op in (0x14, 0x16, 0x18, 0x50, 0x53, 0x56), "scn")
     for start, end, unit in script_units(data, ins, "scn", INLINE):
         spans.append(Span(start, end, unit_text(data, unit, "scn"), "dlg", speaker_at[unit[0].at],
                           joined=joined(start, end)))
@@ -168,7 +174,7 @@ def battle(data):
         speaker_at[i.at] = speaker
         for at, start, end in i.strings:
             spans.append(Span(at, end, textfmt.plain(data[start:end], "exe"), "choice", "", "exe", "len8"))
-    joined = joined_at(ins, lambda i: i.kind == "nl", lambda i: i.kind == "end" or i.op in (0x14, 0x84))
+    joined = joined_at(ins, lambda i: i.kind == "nl", lambda i: i.kind == "end" or i.op in (0x14, 0x84), "btl")
     for start, end, unit in script_units(data, ins, "btl", {0x75, 0x76}):  # colour, reading
         spans.append(Span(start, end, unit_text(data, unit, "btl"), "dlg", speaker_at[unit[0].at], "btl",
                           joined=joined(start, end)))
@@ -374,7 +380,7 @@ def dump():
             for e in entries:
                 if (e["id"], e["jp"]) in old:
                     e["en"] = old.pop((e["id"], e["jp"]))["en"]
-            lost = [e for e in old.values() if e.get("en")]
+            lost = [e for e in old.values() if e.get("en") and JAPANESE.search(e["jp"])]  # "……" is refilled by batches.py auto
             assert not lost, f"{path}: dump would drop English of {[e['id'] for e in lost][:5]}"
         path.parent.mkdir(parents=True, exist_ok=True)
         doc = {"file": name.replace("\\", "/"), "layout": layout, "entries": entries}

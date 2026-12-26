@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "して、[p:20]西からの緯脈は保たれたのか？",
-   "en": ""
+   "en": "So,[p:20] was the cross vein from the west preserved?"
   },
   {
    "id": "00009a",
@@ -21,63 +21,63 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "天下の大事とならねば[n]今は吉と考えるしかないのかの？",
-   "en": ""
+   "en": "So long as it doesn't become a crisis for the whole[n]realm, we can but call it good fortune for now, eh?"
   },
   {
    "id": "00014b",
    "kind": "dlg",
    "speaker": "若い男",
    "jp": "是非にもありませぬ",
-   "en": ""
+   "en": "We have no choice in the matter."
   },
   {
    "id": "000166",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "しかしのう……[p:20]若い連中の手を[n]汚すことにならねば良いが……",
-   "en": ""
+   "en": "Even so...[p:20] I do hope it won't come to the young ones[n]having to dirty their hands..."
   },
   {
    "id": "0001ad",
    "kind": "dlg",
    "speaker": "若い男",
    "jp": "致し方在りませぬ[w]各地の鎮守人は[n]魔封じに手一杯の様相[w]九条どのにお力を借りねば[n]事態の収拾は困難を極めるかと存じます",
-   "en": ""
+   "en": "It cannot be avoided.[w]The shizumori of every region appear to have their[n]hands full with sealing evil.[w]Unless we borrow Kujou-dono's strength,[w]I believe it will be exceedingly difficult to bring the[n]situation under control."
   },
   {
    "id": "00022a",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "それは、最終手段にしたいものだなあ",
-   "en": ""
+   "en": "I should like to keep that as our very last resort."
   },
   {
    "id": "000255",
    "kind": "dlg",
    "speaker": "長老",
    "jp": "ですが、[p:20]こちらは[n]“敵”の存在も目的も見えませぬ故",
-   "en": ""
+   "en": "And yet,[p:20] on our side, we cannot tell whether there[n]even is an \"enemy,\" much less what it is after."
   },
   {
    "id": "000294",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "一体、何が動いておるのだ？[w]こんな時こそ天照郷が天下のために[n]力を使わねばならぬのに……[w]何があろうとも、我らが拠り所……[n]１３連座は護りきらねばならん",
-   "en": ""
+   "en": "What in the world is stirring out there?[w]It is at times like these that Tenshou Village must[n]use its power for the sake of the realm...[w]Come what may, we must protect our foundation to[n]the last... the Thirteen Linked Seals."
   },
   {
    "id": "000333",
    "kind": "dlg",
    "speaker": "長老",
    "jp": "天照郷、[p:20]瓦解の折には……[n]国土が堕つる時と知るがよい",
-   "en": ""
+   "en": "Know this: should Tenshou Village[p:20] ever crumble...[n]that will be the hour this land falls."
   },
   {
    "id": "000374",
    "kind": "dlg",
    "speaker": "若い男",
    "jp": "心得ております",
-   "en": ""
+   "en": "I am well aware."
   }
  ]
 }

@@ -7,21 +7,21 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "待っとれよ、二人とも……[n]今、助けたるさかいなっ！！",
-   "en": ""
+   "en": "Hang on, you two...[n]I'm gonna save ya right now!!"
   },
   {
    "id": "0000ff",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "うあああああああっ！！！！",
-   "en": ""
+   "en": "RAAAAAAAAAAAGH!!!!"
   },
   {
    "id": "000133",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "晃っ！[n]一人で突っ込むな！",
-   "en": ""
+   "en": "Kou!![n]Don't charge in alone!"
   },
   {
    "id": "000167",
@@ -29,35 +29,35 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "だから、言ったろ、コウ……[w]動くとお嬢様方の[n]禁錮包囲の縛がキツくなるってさ！[w][c:ff69090103]まったく学習しない奴だね……",
-   "en": ""
+   "en": "I warned you, Kou...[w]Move, and the Prison Ring tightens around the[n]young ladies![w][c:ff69090103]You never learn..."
   },
   {
    "id": "0001ec",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ならば、また僕が教えてやろう！",
-   "en": ""
+   "en": "Then I'll teach you. Again!"
   },
   {
    "id": "000211",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "フッ！",
-   "en": ""
+   "en": "Hah!"
   },
   {
    "id": "000234",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "うぐっ……！！",
-   "en": ""
+   "en": "Guh...!!"
   },
   {
    "id": "000336",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……ううっ、[p:30][r:は]破[r:かい]界[r:めつ]滅[r:いん]印[r:　しょう]掌だと！",
-   "en": ""
+   "en": "...Ngh,[p:30] the Worldbreaker Seal Palm!?"
   },
   {
    "id": "000393",
@@ -65,7 +65,7 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "フン……",
-   "en": ""
+   "en": "Hmph..."
   },
   {
    "id": "0003b1",
@@ -73,14 +73,14 @@
    "speaker": "飛河",
    "joined": "before",
    "jp": "楽しくなってきた……",
-   "en": ""
+   "en": "This is getting fun..."
   },
   {
    "id": "0003e5",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[c:ff6a0a0200]ああ、そうかい！！[p:40][n]オノレらとは、[p:5]もう[p:10][r:エン]断[r:ギリ]絶や！",
-   "en": ""
+   "en": "...[c:ff6a0a0200]Oh, is that how it is!![p:40][n]Then I'm THROUGH[p:5] with every last[p:10] one of ya!"
   }
  ]
 }

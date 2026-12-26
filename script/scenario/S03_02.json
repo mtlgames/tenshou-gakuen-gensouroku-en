@@ -6,84 +6,84 @@
    "id": "0000c6",
    "kind": "place",
    "jp": "渡り廊下",
-   "en": ""
+   "en": "Covered Walkway"
   },
   {
    "id": "0000fc",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ん？　[c:ff32030007000000][c:ff340300]ではないか[w]どうだ、今から武道館に来んか？[n]稽古をつけてやるぞ",
-   "en": ""
+   "en": "Hm? If it isn't [c:ff32030007000000][c:ff340300]![w]What do ye say, lad, coming to the Martial Arts[n]Hall? I'll give ye some training!"
   },
   {
    "id": "00016c",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　[c:ff32030006000000][c:ff340300]、はっけ～ん！[c:ff7811001e0080][n]げんき？　げんき？[w]琴はげんき～！　アルもげんき～！[n]みんなげんきで、はっぴっぴ～！",
-   "en": ""
+   "en": "Yaaay! Koto found [c:ff32030006000000][c:ff340300]![c:ff7811001e0080][n]Are you peppy? Are you peppy?[w]Koto's peppyyy! Al's peppy, too! Everybody's peppy[n]and happy-wappyyy!"
   },
   {
    "id": "00024d",
    "kind": "dlg",
    "speaker": "アル(犬2)",
    "jp": "ワン！",
-   "en": ""
+   "en": "Woof!"
   },
   {
    "id": "0002a7",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "げっ！　[p:20]おい、小娘！[n]そ、[p:20]その傍らにおるものは……",
-   "en": ""
+   "en": "Gah![p:20] Hey, wee lass! Th-[p:20]that thing there beside ye..."
   },
   {
    "id": "0002ea",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "アルは琴のおともだち～！",
-   "en": ""
+   "en": "Al is Koto's frieeend!"
   },
   {
    "id": "000310",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うぐぐぐぐぅ……[n]神聖なる学舎に、け、獣とは……",
-   "en": ""
+   "en": "Grrrrgh... A b-beast, in these sacred halls of[n]learning..."
   },
   {
    "id": "0003a6",
    "kind": "dlg",
    "speaker": "アル(犬2)",
    "jp": "ワンワン！",
-   "en": ""
+   "en": "Woof woof!"
   },
   {
    "id": "000404",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ひっ！[p:20][n]よっ、[p:20]寄るな、獣！",
-   "en": ""
+   "en": "Eek![p:20][n]S-[p:20]stay back, beast!"
   },
   {
    "id": "000432",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "喝ーーっ！！",
-   "en": ""
+   "en": "HAAAAAH!!"
   },
   {
    "id": "00046b",
    "kind": "dlg",
    "speaker": "アル(犬2)",
    "jp": "キャインキャイン！",
-   "en": ""
+   "en": "Yipe, yipe!"
   },
   {
    "id": "000486",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あん！　アルぅ～！",
-   "en": ""
+   "en": "Aww! Aaaal!"
   },
   {
    "id": "0004c1",
@@ -91,63 +91,63 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "逃げていきおったか[w][c:ff69070103]これで、一安心……[p:20][c:ff69070203]ではなく",
-   "en": ""
+   "en": "It's run off, has it?[w][c:ff69070103]Now I can rest eas--[p:20] [c:ff69070203]I mean,"
   },
   {
    "id": "000509",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "学舎の平和は守られた！",
-   "en": ""
+   "en": "peace has been restored to these halls of learning!"
   },
   {
    "id": "00052b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "がっはっはっはっはっは",
-   "en": ""
+   "en": "Gahahahahahaha!"
   },
   {
    "id": "00054a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "おい、おまえ……",
-   "en": ""
+   "en": "Hey, you..."
   },
   {
    "id": "00056e",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ん？　[p:20]なんだ？",
-   "en": ""
+   "en": "Hm?[p:20] What is it?"
   },
   {
    "id": "00059a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "おまえ、アルいじめた～、[n]アルいじめたな～！[w]うらんでやるぅ～、[n]うらんでやるぞぉ～！",
-   "en": ""
+   "en": "You were mean to Aaal! You were mean to Al, you[n]were![w]Koto's gonna curse you! Koto's gonna curse youuu!"
   },
   {
    "id": "0005fb",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　アルぅ～！[n]どこいったのぉ～？",
-   "en": ""
+   "en": "Waaah! Aaaal! Where did you gooo?"
   },
   {
    "id": "000649",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なんじゃ～？　あれは？？",
-   "en": ""
+   "en": "What in thunder was that all about??"
   },
   {
    "id": "000680",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まあ、いいわい[p:20][c:ff780f001e0080][n]で、[p:20]さっきの続きじゃが……[w]伽月にも声をかけておくからの[n]お主は武道館へ行っておれ",
-   "en": ""
+   "en": "Bah, never mind.[p:20][c:ff780f001e0080][n]Now,[p:20] back to what I was saying...[w]I'll go fetch Kazuki as well, so get yourself to the[n]Martial Arts Hall, lad."
   }
  ]
 }

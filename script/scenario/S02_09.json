@@ -6,63 +6,63 @@
    "id": "0000a6",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "0000d4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はぁ～……[p:20]昼休みだぁ～……[w][c:ff69030103]古典、数Ⅱ、[r:グ]英[r:ラ]文[r:マー]法に日本史……[p:20][n]今日の課程は、拷問だった～……",
-   "en": ""
+   "en": "Haaah...[p:20] Finally, lunch break...[w][c:ff69030103]Classics, Math II, English Grammar, Japanese[n]History...[p:20] Today's timetable was pure torture..."
   },
   {
    "id": "000168",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "頭をリフレッシュするために[n]みんなで散歩でもしませんか？",
-   "en": ""
+   "en": "Why don't we all go for a stroll to clear our heads?"
   },
   {
    "id": "0001bf",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]ばらっち、年寄りみたい……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Baracchi, you sound like an old man..."
   },
   {
    "id": "0001f2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "でも、まぁ悪くないか[n]よーし！　そんじゃ行こう！！",
-   "en": ""
+   "en": "Then again, it's not a bad idea.[n]All riiight! Let's go!!"
   },
   {
    "id": "000250",
    "kind": "dlg",
    "speaker": "生徒(若林)",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "000261",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "はい？　[p:20]あ……え～っと……",
-   "en": ""
+   "en": "Yes?[p:20] Oh... Um, let me see..."
   },
   {
    "id": "0002ae",
    "kind": "dlg",
    "speaker": "生徒(若林)",
    "jp": "若林　誠です",
-   "en": ""
+   "en": "I'm Makoto Wakabayashi."
   },
   {
    "id": "0002ed",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "え！？　[p:20]あ……[p:20]はは……[n]あの、何か？",
-   "en": ""
+   "en": "Huh!?[p:20] Oh...[p:20] Ha ha...[n]Um, did you need something?"
   },
   {
    "id": "00032d",
@@ -70,42 +70,42 @@
    "speaker": "若林",
    "joined": "after",
    "jp": "実は、その……",
-   "en": ""
+   "en": "Actually, um..."
   },
   {
    "id": "00034c",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "いえ、やっぱりいいです……",
-   "en": ""
+   "en": "N-no, never mind..."
   },
   {
    "id": "000395",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あれれ……[p:20]行っちゃったよ",
-   "en": ""
+   "en": "Uh-oh...[p:20] There he goes."
   },
   {
    "id": "0003ba",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "同じクラスの方なのに[n]初めてお会いする気がしました",
-   "en": ""
+   "en": "He's in our class, and yet it felt as if I were meeting[n]him for the first time."
   },
   {
    "id": "000400",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しかたないよ[n]マコっちゃんは、存在感薄いから……",
-   "en": ""
+   "en": "Don't sweat it.[n]Makocchan's kinda easy to miss..."
   },
   {
    "id": "00043c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっと、昼休みが終わっちゃう[n]早く行こうよ！！",
-   "en": ""
+   "en": "Whoops, lunch break's gonna be over.[n]C'mon, let's get going!!"
   }
  ]
 }

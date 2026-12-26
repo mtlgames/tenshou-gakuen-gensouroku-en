@@ -7,49 +7,49 @@
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "法眼さんの破封のお陰で[p:40][n]各地の鎮守人は[p:5]大わらわでしょう",
-   "en": ""
+   "en": "Thanks to Hougen-san's breaking of the seals,[p:40][w]the shizumori of every province[p:5] must be run quite[n]off their feet."
   },
   {
    "id": "0000c0",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "これで、[p:30]時が稼げる",
-   "en": ""
+   "en": "And so[p:30] we gain time."
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "機は熟してきた……[p:60][n][r:に]丹[r:う]生は[p:20]我らの波動に応え始めている",
-   "en": ""
+   "en": "The hour grows ripe...[p:60] The cinnabar veins[p:20] have[n]begun to answer our energies."
   },
   {
    "id": "000154",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "結論を焦ってはいけません……[p:90][n]彼の地の守りは、[p:30]まだまだ[r:けん]堅[r:ろう]牢ですよ",
-   "en": ""
+   "en": "You must not rush to conclusions...[p:90] The defenses of[n]that land[p:30] are still as solid as ever."
   },
   {
    "id": "0001bf",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "脈が震えようと、[p:40]結界で[r:か]包[r:た]囲[r:め]しようとも[p:60][n]まだまだ崩せはしませぬ",
-   "en": ""
+   "en": "Though the veins may tremble,[p:40] though we hem it in[n]with barriers,[p:60] it will not crumble yet."
   },
   {
    "id": "000230",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "そうか……[p:80][n]では、どうするのだ",
-   "en": ""
+   "en": "I see...[p:80] Then what is to be done?"
   },
   {
    "id": "00026d",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "イズナと西へ向かっては[p:50][n]もらえませんか？",
-   "en": ""
+   "en": "Might I ask you[p:50] to journey west with Izuna?"
   },
   {
    "id": "0002b4",
@@ -63,91 +63,91 @@
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "陽の道を完全に塞がねばなりません[p:70][n]あれこそ、[p:50]彼の地の源……",
-   "en": ""
+   "en": "The yang path must be blocked completely.[p:70] That,[n]above all,[p:50] is the wellspring of that land..."
   },
   {
    "id": "00035e",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "大社……[p:60]出雲路へ参るのだ[p:120][n]あの小僧もあそこで消えている",
-   "en": ""
+   "en": "The Grand Shrine...[p:60] So we take the road to Izumo.[p:120][n]That boy vanished there, too."
   },
   {
    "id": "0003b1",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "小僧こそ、[p:15]地を継承する者だと[p:70][n][r:あるじ]主さまもお考えなのだよ",
-   "en": ""
+   "en": "The boy[p:15] is the very one who shall inherit the earth.[p:70][n]So our master believes as well, my dears."
   },
   {
    "id": "000412",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ならば、[p:30]私ひとりで出向こう[p:55][n]お前は好かぬ",
-   "en": ""
+   "en": "In that case,[p:30] I shall go alone.[p:55] You are not to my[n]liking."
   },
   {
    "id": "00045d",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "法眼さん……[p:50]彼の地の力、[p:60][n]甘く見てはなりませぬぞ",
-   "en": ""
+   "en": "Hougen-san...[p:50] The power of that land[p:60] must not be[n]taken lightly."
   },
   {
    "id": "0004a8",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "あなたを[p:5]数百年[r:から]絡めていた[p:5]大地の力……[p:100][n]彼の地は天の力を借りております故",
-   "en": ""
+   "en": "The power of the earth[p:5] held you in its coils[p:5] for[n]centuries...[p:100][w]and that land has borrowed the power of heaven[n]besides."
   },
   {
    "id": "000523",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "馬鹿のひとつ覚えばっかりじゃ[p:50][n]通用しないってコトだよ",
-   "en": ""
+   "en": "He means a fool with only the one trick[p:50] won't get[n]far there."
   },
   {
    "id": "000576",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "なにっ！",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "000599",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "これイズナ、[p:40]口汚い……",
-   "en": ""
+   "en": "Now, now, Izuna.[p:40] Such language..."
   },
   {
    "id": "0005c6",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "とにかく、[p:30]彼の地も[n]本腰を入れてきている様子",
-   "en": ""
+   "en": "In any case,[p:30] it would seem that land, too, has begun[n]to act in earnest."
   },
   {
    "id": "000609",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "恐らく連中も動くでしょうし……[p:60][n]くれぐれも[p:20]油断なきよう",
-   "en": ""
+   "en": "Those others will no doubt make their move as[n]well...[p:60] Do be[p:20] on your guard."
   },
   {
    "id": "000662",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ところで、[p:50]学院長は？",
-   "en": ""
+   "en": "By the way,[p:50] where is the Headmaster?"
   },
   {
    "id": "000695",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "また研究所でしょう[p:80][n]あの方も[r:いく]胆[r:じ]力が足りないようで……",
-   "en": ""
+   "en": "In his laboratory again, I expect.[p:80] That one, too,[n]appears to be short on courage..."
   }
  ]
 }

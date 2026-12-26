@@ -1,0 +1,30 @@
+{
+  "styles": {
+    "lit": {"size": 22, "align": "left", "color": [255, 255, 255], "outline": [22, 4, 180, 2], "glow": [22, 4, 180, 3]},
+    "dim": {"size": 22, "align": "left", "color": [86, 93, 121]},
+    "corner": {"size": 26, "color": [255, 255, 255], "shadow": [0, 0, 0, 3, 3]}
+  },
+  "pictures": {
+    "0097": [
+      {"patch": [42, 0, 134, 96], "from": [42, 0], "tile": [134, 4]},
+      {"patch": [394, 0, 134, 96], "from": [394, 0], "tile": [134, 4]},
+      {"text": "Save", "box": [46, 0, 150, 32], "style": "lit"},
+      {"text": "Next Episode", "box": [46, 32, 150, 32], "style": "lit"},
+      {"text": "Quit", "box": [46, 64, 150, 32], "style": "lit"},
+      {"text": "Save", "box": [398, 0, 150, 32], "style": "dim"},
+      {"text": "Next Episode", "box": [398, 32, 150, 32], "style": "dim"},
+      {"text": "Quit", "box": [398, 64, 150, 32], "style": "dim"}
+    ],
+    "0098": [
+      {"clear": [142, 56, 10, 106]},
+      {"text": "Tenshou Gakuen Gensouroku", "box": [141, 56, 11, 108], "rotate": -90, "font": "BarlowCondensed-Bold.ttf", "size": 11, "narrow": 0.7, "color": [220, 222, 224], "shadow": [0, 0, 0, 1, 1]}
+    ],
+    "2156": [{"replace": "The End", "font": "KaushanScript-Regular.ttf", "size": 38, "color": [255, 0, 0]}],
+    "2157": [
+      {"patch": [8, 16, 86, 80], "from": [176, 0]},
+      {"patch": [94, 16, 86, 80], "from": [182, 0]},
+      {"text": "Tenshou Gakuen", "box": [14, 20, 170, 34], "style": "corner"},
+      {"text": "Gensouroku", "box": [30, 54, 150, 34], "style": "corner"}
+    ]
+  }
+}

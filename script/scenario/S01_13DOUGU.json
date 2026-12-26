@@ -6,7 +6,7 @@
    "id": "000078",
    "kind": "place",
    "jp": "菊宮堂",
-   "en": ""
+   "en": "Kikumiya-dou"
   },
   {
    "id": "0000b0",
@@ -14,63 +14,63 @@
    "speaker": "菊宮",
    "joined": "after",
    "jp": "いらっしゃい",
-   "en": ""
+   "en": "Whaddya want?"
   },
   {
    "id": "0000cd",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "おや、[c:ff340100]かい[w]胆力の行の最中だろ[n]こんな所で油売ってていいのかい？[w]他の連中は、もう買い出し済ませて[n]出ていったよ",
-   "en": ""
+   "en": "Oh, it's [c:ff340100].[w]Ain't ya in the middle of the Trial of Courage?[n]Should ya really be loafin' around in here?[w]All the others already did their shoppin' and[n]headed out."
   },
   {
    "id": "000148",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あの、[p:20]一之瀬さんは[n]ここに来ませんでした？",
-   "en": ""
+   "en": "Um,[p:20] has Ichinose-san been in here?"
   },
   {
    "id": "00018a",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ん、[p:20]伽月かい？[n]来てなかったねぇ……",
-   "en": ""
+   "en": "Hm?[p:20] Kazuki?[n]Nope, ain't seen her..."
   },
   {
    "id": "0001be",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "はは～ん、[p:20]また行方不明かい？",
-   "en": ""
+   "en": "Ahaaa...[p:20] She go missin' again?"
   },
   {
    "id": "0001e7",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ、[p:20]あの、[p:20]その……",
-   "en": ""
+   "en": "No,[p:20] um,[p:20] well..."
   },
   {
    "id": "00020c",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "隠さない、隠さない！　解ってるって！[w][c:ff69190103]さしずめ、同じ班なのに[n]ヤツがひとりで突っ走ったと……",
-   "en": ""
+   "en": "Don't bother hidin' it! I know, I know![w][c:ff69190103]Lemme guess. You're on the same team, and she[n]went tearin' off on her own..."
   },
   {
    "id": "000275",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20]そのう……[p:20]はい",
-   "en": ""
+   "en": "...[p:20]Well...[p:20] yes."
   },
   {
-   "id": "0002a1",
+   "id": "00029d",
    "kind": "dlg",
    "speaker": "菊宮",
-   "jp": "も、まあ運命だと思って[n]あきらめな[w]さて、[p:20]気を取り直して……",
-   "en": ""
+   "jp": "[c:ff340100]も、まあ運命だと思って[n]あきらめな[w]さて、[p:20]気を取り直して……",
+   "en": "[c:ff340100], guess that's just yer lot in life. Better[n]get used to it.[w]Now then,[p:20] chin up, and back to business..."
   }
  ]
 }

@@ -6,7 +6,7 @@
    "id": "00009a",
    "kind": "place",
    "jp": "興和苑",
-   "en": ""
+   "en": "Kouwaen Garden"
   },
   {
    "id": "0000c5",
@@ -31,7 +31,7 @@
    "id": "00016e",
    "kind": "place",
    "jp": "不動庵",
-   "en": ""
+   "en": "Fudou Hermitage"
   },
   {
    "id": "00018c",
@@ -105,7 +105,7 @@
    "id": "0004cf",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "000505",
@@ -118,7 +118,7 @@
    "id": "00063f",
    "kind": "place",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   },
   {
    "id": "00066f",
@@ -285,14 +285,14 @@
    "id": "001039",
    "kind": "dlg",
    "speaker": "那須乃",
-   "jp": "いいですこと？[w]しっかりと自分の成すべきことを見極め[n]行動するのです……",
+   "jp": "いいですこと？[w]しっかりと自分の成すべきことを見極め[n]行動するのです……[c:ff32030005000000][c:ff340300]",
    "en": ""
   },
   {
    "id": "0011f4",
    "kind": "place",
    "jp": "興和苑",
-   "en": ""
+   "en": "Kouwaen Garden"
   },
   {
    "id": "00120c",
@@ -310,7 +310,7 @@
    "id": "0013b9",
    "kind": "place",
    "jp": "書院",
-   "en": ""
+   "en": "Library"
   },
   {
    "id": "0013e0",
@@ -343,7 +343,7 @@
    "id": "0014b9",
    "kind": "choice",
    "jp": "断る",
-   "en": ""
+   "en": "Refuse"
   },
   {
    "id": "00152e",
@@ -667,7 +667,7 @@
    "id": "002eb3",
    "kind": "place",
    "jp": "東京・某所",
-   "en": ""
+   "en": "Somewhere in Tokyo"
   },
   {
    "id": "002ee0",
@@ -849,7 +849,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "急ぎましょう！",
-   "en": ""
+   "en": "Let us hurry!"
   },
   {
    "id": "0039a8",
@@ -1042,13 +1042,13 @@
    "id": "0045f9",
    "kind": "place",
    "jp": "不動庵",
-   "en": ""
+   "en": "Fudou Hermitage"
   },
   {
    "id": "004665",
    "kind": "place",
    "jp": "不動庵　内",
-   "en": ""
+   "en": "Inside the Hermitage"
   },
   {
    "id": "004697",

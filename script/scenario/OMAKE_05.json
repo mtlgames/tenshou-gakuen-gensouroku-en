@@ -7,7 +7,7 @@
    "kind": "dlg",
    "joined": "after",
    "jp": "　　　　　　　天照郷",
-   "en": ""
+   "en": "                             Tenshou Village."
   },
   {
    "id": "0000f7",
@@ -15,7 +15,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "　　　古より魔を討ち妖を退け",
-   "en": ""
+   "en": "   Slaying evil and repelling monsters since of old,"
   },
   {
    "id": "000135",
@@ -23,7 +23,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "　国を災厄から鎮守りし人々が棲む[p:50][n]　　　　　輪廻転生の故郷",
-   "en": ""
+   "en": "those who guard the land from calamity dwell here,[p:50][n]                  in the cradle of reincarnation."
   },
   {
    "id": "0001b8",
@@ -31,7 +31,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "　　天が遣わし天照の守護者たちは",
-   "en": ""
+   "en": "       The guardians of Tenshou, sent by Heaven,"
   },
   {
    "id": "0001fa",
@@ -39,7 +39,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "　　　　為政者から為政者へと",
-   "en": ""
+   "en": "                  have been spoken of in secret,"
   },
   {
    "id": "000235",
@@ -47,7 +47,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "　　　密やかに語り継がれ続け",
-   "en": ""
+   "en": "            whispered from one ruler to the next,"
   },
   {
    "id": "000273",
@@ -55,7 +55,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "　常に影として国の護符とされてきた",
-   "en": ""
+   "en": "   ever the nation's talisman, ever in the shadows."
   },
   {
    "id": "0002da",
@@ -63,7 +63,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "そして郷から派遣される『鎮守人』は[p:100][n]　　２１世紀の光満ちた現代でも",
-   "en": ""
+   "en": "And the shizumori sent forth from the village,[p:100][n]even now, in the bright light of the 21st century,"
   },
   {
    "id": "00035b",
@@ -71,7 +71,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "　各地で魔を討ち払う執行人として[p:100][n]　　　闇の世界を跋扈している",
-   "en": ""
+   "en": "      stride through a world of darkness, charged[p:100][n]    with driving evil from every corner of the land."
   },
   {
    "id": "0003e2",
@@ -79,7 +79,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "　　　特別公立天照館高等学校…",
-   "en": ""
+   "en": "        Tenshoukan Special Public High School..."
   },
   {
    "id": "000422",
@@ -87,7 +87,7 @@
    "speaker": "ナレーション男",
    "joined": "both",
    "jp": "彼ら『鎮守人』となるべき転生の者を[p:80][n]　開眼たらしめん宿命の学舎である",
-   "en": ""
+   "en": "the school destined to awaken those reborn[p:80][n]to become shizumori."
   }
  ]
 }

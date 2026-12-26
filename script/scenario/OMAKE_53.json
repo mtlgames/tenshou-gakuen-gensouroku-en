@@ -7,49 +7,49 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ようやく逢えたね……[p:40][n]待ってたんだ",
-   "en": ""
+   "en": "I finally get to see you again...[p:40][n]I've been waiting for you."
   },
   {
    "id": "0000f5",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "大丈夫、[p:50]取って喰おうってわけじゃ[n]ないから……",
-   "en": ""
+   "en": "It's all right.[p:50] I'm not going to[n]eat you or anything..."
   },
   {
    "id": "00014d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "何故？[p:60][n]何でそんな目でボクを見るんだい？",
-   "en": ""
+   "en": "Why?[p:60][n]Why are you looking at me like that?"
   },
   {
    "id": "00018c",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "キミだって気が付いてるんだろう？[p:80][n]身体の中から、[p:50]突き上げる何かを……",
-   "en": ""
+   "en": "You've noticed it, too, haven't you?[p:80] Something[n]pushing its way up[p:50] from inside your body..."
   },
   {
    "id": "0001fe",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そうだ、[p:60]童謡を伝えに来たんだ[p:120][n]そう、[p:50]「かごめ[p:10]かごめ」[p:10]ってヤツ……",
-   "en": ""
+   "en": "Oh, that's right.[p:60] I came to tell you about a nursery[n]rhyme.[p:120] You know,[p:50] \"Kagome,[p:10] kagome\"...[p:10] That one..."
   },
   {
    "id": "000265",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "思い出したんだ……",
-   "en": ""
+   "en": "I remembered, you see..."
   },
   {
    "id": "00028a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "篭の中の鳥って、[p:110][n]天照郷のコトじゃないんだね",
-   "en": ""
+   "en": "The bird in the cage...[p:110][n]It doesn't mean Tenshou Village, does it?"
   },
   {
    "id": "0002cd",
@@ -57,7 +57,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "だって、[p:60]郷が篭から出るなんて……",
-   "en": ""
+   "en": "I mean,[p:60] a village coming out of a cage..."
   },
   {
    "id": "000309",
@@ -65,77 +65,77 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "やっぱりヘンだもんね",
-   "en": ""
+   "en": "That would be strange, wouldn't it?"
   },
   {
    "id": "000330",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "隠された真実ってのは、[p:90][n]やっぱりあったんだ",
-   "en": ""
+   "en": "So there was[p:90][n]a hidden truth, after all."
   },
   {
    "id": "000384",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:30]まだ、[p:20]解ってないみたいだね",
-   "en": ""
+   "en": "...[p:30]You still[p:20] don't understand, do you?"
   },
   {
    "id": "0003bd",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "じゃあね、[p:70]ヒント……[p:70][n]それは、[p:90]この[p:10]郷の[p:5]下にあります",
-   "en": ""
+   "en": "Well then,[p:70] a hint...[p:70][n]It is[p:90] underneath[p:10] this[p:5] village."
   },
   {
    "id": "000416",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でね、[p:70]その鳥はね……[p:90][n]もうすぐ目覚めるかもしれないんだ",
-   "en": ""
+   "en": "And you know,[p:70] that bird...[p:90][n]It may be about to wake up."
   },
   {
    "id": "000467",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "鳥が目覚める予兆から、[p:90][n]ボクも出雲で目が覚めたんだ",
-   "en": ""
+   "en": "It was the first sign of the bird waking[p:90][n]that woke me up, too, in Izumo."
   },
   {
    "id": "0004bb",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "きっとね……[p:80]神子ってのは、[p:70][n]キミなんだと思うよ",
-   "en": ""
+   "en": "I'm sure of it...[p:80] The Divine Child...[p:70][n]I think that's you, you know?"
   },
   {
    "id": "000504",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でね、[p:70]ボクらは友達にもなれるし[p:120][n][c:ff7809002c0180]殺し合うこともできるんだって！",
-   "en": ""
+   "en": "And you know,[p:70] the two of us can be friends,[p:120][n][c:ff7809002c0180]or we can kill each other! So I'm told!"
   },
   {
    "id": "000564",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……人々が[p:20]願うようにね",
-   "en": ""
+   "en": "...Just as people[p:20] wish us to."
   },
   {
    "id": "000591",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でもね、[p:60]その前に……",
-   "en": ""
+   "en": "But, you know,[p:60] before that..."
   },
   {
    "id": "0005bc",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボク自身の意志で、[p:100][n]今、[p:20]キミを見極めさせてもらうよ！",
-   "en": ""
+   "en": "there's something I've decided for myself.[p:100][n]Right now,[p:20] I'm going to find out just what you are!"
   }
  ]
 }

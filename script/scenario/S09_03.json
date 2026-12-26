@@ -6,161 +6,161 @@
    "id": "0000ae",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "0000d9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ようやく、校内も落ち着いて[n]きましたが……[w]まだまだ緯脈の問題も[n]解決しておらず、[w]いつ何時、討魔の必要が[n]あるやもしれません",
-   "en": ""
+   "en": "The school has at last begun to settle down...[w]but the matter of the cross veins is still far from[n]resolved,[w]and a quelling may become necessary at any[n]moment."
   },
   {
    "id": "0001b9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですね、活動の謹慎中とはいえ[n]常に討魔に備えることには私も賛成です",
-   "en": ""
+   "en": "Yes.[w]Even though our activities are suspended, I, too,[n]agree that we should always be ready for a quelling."
   },
   {
    "id": "000222",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですね、謹慎中の身とはいえ[n]常に討魔に備えることには私も賛成です",
-   "en": ""
+   "en": "Yes. Even though we are confined, I, too, agree that[n]we should always be ready for a quelling."
   },
   {
    "id": "0002a9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "やはり、[c:ff32030001000000][c:ff340300]も[n]そう思われてましたか！",
-   "en": ""
+   "en": "So you thought so too, [c:ff32030001000000][c:ff340300]!"
   },
   {
    "id": "00031a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "やはり、[c:ff32030001000000][c:ff340300]も[n]同意見だったとは、うれしいです",
-   "en": ""
+   "en": "I am glad to know that you are of the same mind,[n][c:ff32030001000000][c:ff340300]."
   },
   {
    "id": "000373",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですね、活動の謹慎中とはいえ[n]常に討魔に備えることには私も賛成です",
-   "en": ""
+   "en": "Yes.[w]Even though our activities are suspended, I, too,[n]agree that we should always be ready for a quelling."
   },
   {
    "id": "0003dc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですね、謹慎中の身とはいえ[n]常に討魔に備えることには私も賛成です",
-   "en": ""
+   "en": "Yes. Even though we are confined, I, too, agree that[n]we should always be ready for a quelling."
   },
   {
    "id": "000463",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "浮かれてはいられませんよ、[n][c:ff32030001000000][c:ff340300]……",
-   "en": ""
+   "en": "This is no time to be lighthearted,[n][c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "0004d2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "おいそれと浮かれていては……ダメです[n][c:ff32030001000000][c:ff340300]……",
-   "en": ""
+   "en": "You must not... let yourself get carried away so[n]easily, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "00054b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……もちろん、取り越し苦労であれば[n]それが一番なのですが……",
-   "en": ""
+   "en": "...Of course, if I am worrying over nothing, that[n]would be best of all..."
   },
   {
    "id": "0005ca",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……もちろん、何も起こらないことが[n]一番大切なのですが……",
-   "en": ""
+   "en": "...Of course, what matters most is that nothing[n]happens at all..."
   },
   {
    "id": "000647",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そのお心は、解ります",
-   "en": ""
+   "en": "I understand how you feel."
   },
   {
    "id": "000667",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、我々の進む道は[n]決まったはずですよ",
-   "en": ""
+   "en": "But the path we are to take has already been[n]decided."
   },
   {
    "id": "0006d4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そのお心は、解ります",
-   "en": ""
+   "en": "I understand how you feel."
   },
   {
    "id": "0006f4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、我々の進む道は[n]決まったはずですよ",
-   "en": ""
+   "en": "But the path we are to take has already been[n]decided."
   },
   {
    "id": "000741",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すみません……[n]余計な心配でしたね……",
-   "en": ""
+   "en": "I am sorry... I worried needlessly, did I not...?"
   },
   {
    "id": "00078a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すみません……[n]余計な心配でしたね……",
-   "en": ""
+   "en": "I am sorry... I worried needlessly, did I not...?"
   },
   {
    "id": "0007d3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私の立場も心配して下さる気持ちは[n]ありがたいのですが、",
-   "en": ""
+   "en": "I am grateful that you are concerned for my[n]position as well,"
   },
   {
    "id": "000815",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "前向きに現在の危機に備えましょう",
-   "en": ""
+   "en": "but let us look ahead and prepare for the present[n]crisis."
   },
   {
    "id": "000858",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私の立場も心配して下さる気持ちは[n]ありがたいのですが、",
-   "en": ""
+   "en": "I am grateful that you are concerned for my[n]position as well,"
   },
   {
    "id": "00089a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "前向きに、次の一手を考えましょう！",
-   "en": ""
+   "en": "Let us look ahead and think about our next move!"
   },
   {
    "id": "0008ff",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……もちろん、取り越し苦労であれば[n]それが一番なのですが……",
-   "en": ""
+   "en": "...Of course, if I am worrying over nothing, that[n]would be best of all..."
   },
   {
    "id": "000947",
@@ -168,14 +168,14 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "悪しき波動は続いております……",
-   "en": ""
+   "en": "The evil waves have not ceased..."
   },
   {
    "id": "000976",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私も少しばかり状況を調べてみますので[w]とりあえずは気持ちを引き締めて[n]備えを万全にしておいてください",
-   "en": ""
+   "en": "I shall look into the situation a little myself.[w]For now, please stay alert and make sure that you[n]are fully prepared."
   }
  ]
 }

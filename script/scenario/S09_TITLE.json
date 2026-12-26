@@ -6,175 +6,175 @@
    "id": "000377",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "00039e",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "１２月に入りまして、[n]この学年での修練も佳境になってきます[w]体調の維持に留意し、各自、[n]一層の奮起を期待しております[w][c:ff79011b00][p:30]それでは、本日は……",
-   "en": ""
+   "en": "December is upon us, and your training for this[n]year is entering its critical stage.[w]Do take care of your health. I look forward to even[n]greater efforts from each of you.[w][c:ff79011b00][p:30]Now then, for today..."
   },
   {
    "id": "000438",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "起立！　[p:20]礼……",
-   "en": ""
+   "en": "All rise![p:20] Bow..."
   },
   {
    "id": "000458",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "はい、お疲れさん",
-   "en": ""
+   "en": "Yes, good work, everyone."
   },
   {
    "id": "000480",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20][c:ff6a170200][c:ff340000]くん、一之瀬さん[n]ちょっと……",
-   "en": ""
+   "en": "...[p:20][c:ff6a170200][c:ff340000]-kun, Ichinose-san, a moment, if you[n]would..."
   },
   {
    "id": "0004c9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何ですか、教官……[w]最近はあたし……[p:20]えっと……[n]多分、何もしでかしてないけど……",
-   "en": ""
+   "en": "What is it, Teach...?[w]Lately I've...[p:20] umm... I don't think I've gotten into[n]any trouble..."
   },
   {
    "id": "000525",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ははは……[p:20]違いますよ[n][r:ぎょう]行の事なんですけどね",
-   "en": ""
+   "en": "Hahaha...[p:20] No, no, it's nothing like that. It's about[n]your training."
   },
   {
    "id": "000571",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "は？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "00058f",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "２人とも、執行部の方はどうですか？[n]きちんとやれてますか？",
-   "en": ""
+   "en": "How are things going with the Committee, you two?[n]Are you managing all right?"
   },
   {
    "id": "0005d2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "！　[p:20]教官、やっぱ何か知ってんだね？",
-   "en": ""
+   "en": "!![p:20] Teach, so you DO know something, huh?"
   },
   {
    "id": "00060c",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "さあ、どうなんでしょう[n]私は、あくまで一介の教官ですからね",
-   "en": ""
+   "en": "My, I wonder. I am but a humble instructor, after[n]all."
   },
   {
    "id": "000661",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]それで、あたしらに何の話ですか？",
-   "en": ""
+   "en": "...[p:20]So what did you wanna talk to us about?"
   },
   {
    "id": "00069d",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "[r:つごもり]晦の[r:ぎょう]行というのは知っていますね",
-   "en": ""
+   "en": "You know of the Year-End Training, don't you?"
   },
   {
    "id": "0006da",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "来週から始まる、全クラブでやる[n]朝練のことだよね？　確か…",
-   "en": ""
+   "en": "That's the morning practice all the clubs do[n]together, starting next week, right? I think..."
   },
   {
    "id": "000728",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "執行部のみなさんには、[n]物足りないでしょ？[w]ねぇ、[c:ff340000]君？",
-   "en": ""
+   "en": "For all of you on the Committee, that would hardly[n]be enough, now, would it?[w]Don't you agree, [c:ff340000]-kun?"
   },
   {
    "id": "00076a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何かありそうな、口ぶりだね、教官！",
-   "en": ""
+   "en": "Sounds like you've got something up your sleeve,[n]Teach!"
   },
   {
    "id": "0007a0",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "食い付いてきましたね、[n]さすが験力使い……[w][c:ff6a170100]……[p:20][c:ff6a170200][r:れき]暦[r:めい]明[r:どう]洞の[r:れん]練を知っていますか？",
-   "en": ""
+   "en": "You took the bait. Trust a wielder of gen power to[n]do so...[w][c:ff6a170100]...[p:20][c:ff6a170200]Do you know of the trial held in Rekimei Cave?"
   },
   {
    "id": "000822",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "？　[p:20]れきめい……？",
-   "en": ""
+   "en": "?[p:20] Reki-what...?"
   },
   {
    "id": "000852",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "能力者が、精神修養や技術向上をする[n]修行の洞窟……ですよね？[w]あれは鎮守人の方のみ使用可では……",
-   "en": ""
+   "en": "The training cave where those with the gift[n]discipline their minds and hone their skills...[w]is it not?[w]I had understood that only the shizumori may use[n]it..."
   },
   {
    "id": "0008ba",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ゆい……[p:20]な！　聞いてたの？",
-   "en": ""
+   "en": "Yui...[p:20]na! You were listening?"
   },
   {
    "id": "0008f2",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "紫上さんのおっしゃるとおりです[w]さらなるランクアップを考えているなら[n]お奨めの場所ですよ[w]バーチャル・リアリティーって言葉……[n]知ってます？",
-   "en": ""
+   "en": "It is just as Shinokami-san says.[w]If you mean to climb to the next rank, it's a place I[n]can recommend.[w]Do you know the term \"virtual reality\"?"
   },
   {
    "id": "00098d",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "機械によって、仮想現実を[n]体験できるというものなんですが……",
-   "en": ""
+   "en": "It means that a machine lets you experience an[n]imaginary world as though it were real..."
   },
   {
    "id": "0009d2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へー、ウチの郷に[n]そんな近代的な[r:モ]施[r:ン]設がねぇ……[w]で、[p:20]どんな行なわけ？",
-   "en": ""
+   "en": "Huh, who'd have thought our village had a place[n]that high-tech...[w]So,[p:20] what kinda training is it?"
   },
   {
    "id": "000a3e",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それは、行ってのお楽しみです[w][c:ff69170103]鬼が出るか邪が出るか……[n]はたまた天魔か……",
-   "en": ""
+   "en": "You'll have the pleasure of finding out when you[n]get there.[w][c:ff69170103]What will come out? An ogre, or some evil spirit...[n]or perhaps even a tenma...?"
   },
   {
    "id": "000a95",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、鎮守人でもない私達が……",
-   "en": ""
+   "en": "But we are not even shizumori..."
   },
   {
    "id": "000ace",
@@ -182,35 +182,35 @@
    "speaker": "石見",
    "joined": "after",
    "jp": "新しい世紀に向かい……[w]郷が、これまでとは違った波動に[n]脅かされているのは私も知っています…[w][c:ff69170103]執行部が使えねば、未来はない……",
-   "en": ""
+   "en": "We are heading into a new century...[w]and I, too, know that the village is threatened by[n]waves unlike any before.[w][c:ff69170103]If the Committee cannot use the cave,[w]we have no future..."
   },
   {
    "id": "000b65",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "コレが、山吹先生と私の意見です",
-   "en": ""
+   "en": "That is the opinion of both Yamabuki-sensei and[n]myself."
   },
   {
    "id": "000b8c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ですが教官……[p:20]執行部は……",
-   "en": ""
+   "en": "But, Instructor...[p:20] the Committee is..."
   },
   {
    "id": "000bb8",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "解っています[w]しかしキミらの力は[n]近い将来、必ず必要とされます[w][c:ff69170103]謹慎の身で不自由な思いをさせますが[n]一層の備えで、耐えていてください[w][c:ff69170203]悪いようにはしませんから……",
-   "en": ""
+   "en": "I know.[w]But in the near future, your strength will be needed[n]without fail.[w][c:ff69170103]I'm sorry to make you put up with this[n]confinement,[w]but please bear it, and prepare yourselves all the[n]more.[w][c:ff69170203]I promise it won't turn out badly for you..."
   },
   {
    "id": "000c6a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "石見ちゃん……[p:20]あんた……",
-   "en": ""
+   "en": "Iwami-chan...[p:20] You..."
   },
   {
    "id": "000c94",
@@ -224,49 +224,49 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "いや～、少し説教くさくなりました",
-   "en": ""
+   "en": "Dear me, that came out a little preachy."
   },
   {
    "id": "000cef",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "でも、いいですか？　一時の感情に[n]流されず、修練して下さい[w]くれぐれも軽率な行動は[n]控えることです……[p:20][c:ff340000]君も……",
-   "en": ""
+   "en": "But listen well, please. Don't be swept away by the[n]feelings of the moment. Train.[w]And refrain from doing anything rash, whatever[n]you do...[p:20] You as well, [c:ff340000]-kun..."
   },
   {
    "id": "000d70",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "では……",
-   "en": ""
+   "en": "Well then..."
   },
   {
    "id": "000da6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "暦明洞ですか……[n]厳しい練になりそうですね",
-   "en": ""
+   "en": "Rekimei Cave... It seems this will be a severe trial."
   },
   {
    "id": "000dea",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "行か……[p:20][n]しかし石見ちゃん、事情通だね……[w][c:ff69030103]やっぱ、うさんくせーおっさんだよ[w][c:ff69030203][c:ff32030003000000][c:ff340300]、どうする？[n]大人しく言うこと聞く？",
-   "en": ""
+   "en": "Training, huh...[p:20] But man, Iwami-chan sure knows a[n]lot...[w][c:ff69030103]I'm telling you, that old guy's fishy.[w][c:ff69030203]What do we do, [c:ff32030003000000][c:ff340300]? Be good and[n]listen to him?"
   },
   {
    "id": "000ef8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうだね",
-   "en": ""
+   "en": "Yeah, you're right."
   },
   {
    "id": "000f43",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうだね、興味わいたしね～",
-   "en": ""
+   "en": "Yeah, you're right. I'm getting kinda curiouuus!"
   },
   {
    "id": "000f80",
@@ -274,49 +274,49 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "うーん……、まぁ、面白そうだし",
-   "en": ""
+   "en": "Hmmm... Well, it does sound fun."
   },
   {
    "id": "000fab",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "行ってみるか",
-   "en": ""
+   "en": "Let's check it out!"
   },
   {
    "id": "000fda",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うーん……、まぁ、面白そうだし[n]行ってみようよ",
-   "en": ""
+   "en": "Hmmm... Well, it does sound fun. C'mon, let's check[n]it out!"
   },
   {
    "id": "00104b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうだね[n]挑戦されたら引き下がれないよね",
-   "en": ""
+   "en": "Yeah! Somebody throws down a challenge, you[n]can't just back off!"
   },
   {
    "id": "0010b6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうだね[n]逃げるのは、シュミじゃないしね～",
-   "en": ""
+   "en": "Yeah! Running away's not my styyyle, either!"
   },
   {
    "id": "001123",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いい加減だな～[n]あんまし考えてないだろ？",
-   "en": ""
+   "en": "Jeez, you're just winging it... You're barely even[n]thinking, are you?"
   },
   {
    "id": "00118e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いい加減だな～[n]アホまるだしだぞ～",
-   "en": ""
+   "en": "Jeez, you're just winging it... Your dumb side's[n]showing, y'know!"
   },
   {
    "id": "0011d3",
@@ -324,14 +324,14 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "うーん……、でもまぁ、やろうよ",
-   "en": ""
+   "en": "Hmmm... But hey, let's do it!"
   },
   {
    "id": "0011fe",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "鬼が出るか、天魔が出るか！",
-   "en": ""
+   "en": "Ogre or tenma, let's see what pops out!"
   },
   {
    "id": "00123b",
@@ -339,77 +339,77 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "うーん……、でもまぁ、やろうよ",
-   "en": ""
+   "en": "Hmmm... But hey, let's do it!"
   },
   {
    "id": "001266",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "鬼が出るか、天魔が出るか！",
-   "en": ""
+   "en": "Ogre or tenma, let's see what pops out!"
   },
   {
    "id": "0012a3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まあ、話半分でも、修行が出来るって[n]いう話だしさ……",
-   "en": ""
+   "en": "Well, even if only half of it's true, he did say we[n]could train there..."
   },
   {
    "id": "0012fa",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まあ、話半分でも、修行のためなら[n]やってみようじゃん……",
-   "en": ""
+   "en": "Well, even if only half of it's true, if it's for[n]training, let's give it a shot..."
   },
   {
    "id": "001355",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁまぁ、とりあえずやってみようよ！[n]何か、楽しそうじゃん！",
-   "en": ""
+   "en": "C'mon, c'mon, let's just give it a try! It sounds kinda[n]fun!"
   },
   {
    "id": "0013b4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁまぁ、とりあえず行ってみようよ！[n]考えるのはその後で……",
-   "en": ""
+   "en": "C'mon, c'mon, let's just go! We can do the thinking[n]after that..."
   },
   {
    "id": "001433",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "今からビビって、どうすんのさ！",
-   "en": ""
+   "en": "What good's it gonna do to get cold feet now!"
   },
   {
    "id": "001494",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "泣き入れたって、ムシだかんね～！",
-   "en": ""
+   "en": "You can cry all you want, I'm not listeniiing!"
   },
   {
    "id": "0014d7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まあ、話半分でも、修行が出来るって[n]いう事だしさ……",
-   "en": ""
+   "en": "Well, even if only half of it's true, it does mean we[n]get to train..."
   },
   {
    "id": "001517",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "じゃああたし、いったん帰って[n]オヤツ食べてくるね！[w][c:ff6a030100]……[p:20][c:ff6a030200]ってことで、２時間後に[n]暦明洞に集合！",
-   "en": ""
+   "en": "Okay, I'm gonna run home and have a snack first![w][c:ff6a030100]...[p:20][c:ff6a030200]So, everybody meet up at Rekimei Cave in two[n]hours!"
   },
   {
-   "id": "00159a",
+   "id": "00158e",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "も結奈も、遅れんなよー！",
-   "en": ""
+   "jp": "[c:ff32030003000000][c:ff340300]も結奈も、遅れんなよー！",
+   "en": "[c:ff32030003000000][c:ff340300], Yuina, don't you two be late!"
   }
  ]
 }

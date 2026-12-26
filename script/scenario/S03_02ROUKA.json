@@ -6,124 +6,124 @@
    "id": "00008c",
    "kind": "place",
    "jp": "渡り廊下",
-   "en": ""
+   "en": "Covered Walkway"
   },
   {
    "id": "0000b4",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "へえー！　今日も明日も[n]鼎さんの稽古なんですか？[w]あの体格ですから……[n]相当、厳しいものなんでしょうね",
-   "en": ""
+   "en": "Oh, wow! You have training with Kanae-san today[n]and tomorrow, too?[w]With a build like his... it must be awfully tough."
   },
   {
    "id": "000147",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ごっ、ごめんなさい[n]大丈夫ですか？",
-   "en": ""
+   "en": "S-sorry! Are you all right?"
   },
   {
    "id": "000172",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ、大丈夫ですよ[n]そんなことより……[w]書類……拾わなくていいんですか？",
-   "en": ""
+   "en": "It's okay, I'm fine. Never mind me...[w]Your papers... Shouldn't you pick them up?"
   },
   {
    "id": "0001c8",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あ、あ、あ……",
-   "en": ""
+   "en": "Ah, ah, aah..."
   },
   {
    "id": "0001df",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボクも手伝いますよ",
-   "en": ""
+   "en": "Here, let me help you."
   },
   {
    "id": "0002aa",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも、どうしたんですか[p:30][n]１人でこんなに？",
-   "en": ""
+   "en": "But how did you end up[p:30] with so many, all by[n]yourself?"
   },
   {
    "id": "0002df",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "那須乃さんに……",
-   "en": ""
+   "en": "Um, Nasuno-san, she..."
   },
   {
    "id": "0002f8",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "はははは[w]もうわかりました[p:20][n]でも、大変ですね",
-   "en": ""
+   "en": "Hahaha.[w]Say no more, I understand.[p:20] That must be hard on[n]you, though."
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "はははは、",
-   "en": ""
+   "en": "Hahahaha..."
   },
   {
    "id": "00035a",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haaah..."
   },
   {
    "id": "00036b",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "どうもすみませんでした",
-   "en": ""
+   "en": "I-I'm really sorry about that."
   },
   {
    "id": "00038a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえいえ、どういたしまして[n]でも、気をつけてくださいね[w]あ、半分、持ちましょうか？",
-   "en": ""
+   "en": "No, no, don't mention it. But please be careful, all[n]right?[w]Oh, shall I carry half of them for you?"
   },
   {
    "id": "0003ef",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "えっ、でも……",
-   "en": ""
+   "en": "Huh? But..."
   },
   {
    "id": "000417",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "大丈夫ですよ",
-   "en": ""
+   "en": "I don't mind at all."
   },
   {
    "id": "00042f",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "じゃ、【榊原・・】さん[n]鼎先輩の修行、がんばってくださいね",
-   "en": ""
+   "en": "See you later, then. Good luck with Kanae-senpai's[n]training."
   },
   {
    "id": "0004e4",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "00064f",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "00067a",
@@ -131,95 +131,95 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "おう、[c:ff32030007000000][c:ff340300]！[n]今日は道場で待っちょるぞ[w][c:ff69070103]ワシは修行の準備があるので先に行くが",
-   "en": ""
+   "en": "Ho there, [c:ff32030007000000][c:ff340300]! Today I'll be waiting[n]for ye at the dojo![w][c:ff69070103]I've some preparing to do for the training,[w]so I'll be off ahead of ye..."
   },
   {
    "id": "0006e8",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "すぐに来いよ！",
-   "en": ""
+   "en": "Come right along, lad!"
   },
   {
    "id": "0007c9",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "0007f0",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "あれ～？[n][c:ff340000]くん、いま帰り？",
-   "en": ""
+   "en": "Oh myyy! [c:ff340000]-kun, are you only heading[n]home now?"
   },
   {
    "id": "00081a",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "走らないと門限、間に合わないわよ[n]ダッシュ、ダッシュ～！",
-   "en": ""
+   "en": "If you don't run, you'll never make curfew! Dash,[n]dash, daaash!"
   },
   {
    "id": "0008f7",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "000913",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "おーい、",
-   "en": ""
+   "jp": "おーい、[c:ff32030003000000][c:ff340300]",
+   "en": "Heeey, [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "00093a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタ、武道館にいなかったろ[n]先輩、鬼の形相で探してるぞ",
-   "en": ""
+   "en": "You weren't at the Martial Arts Hall, were ya?[w]Senpai's looking for you, and he looks like an angry[n]ogre."
   },
   {
    "id": "000988",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　[c:ff32030007000000][c:ff340300]！[n]何をしておる！！",
-   "en": ""
+   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're[n]doing!?"
   },
   {
    "id": "0009bc",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "稽古をつけてやろうと言っておるに[n]なぜ来んのだ！！[w]いまからでよい！[n]武道館まで、ちくと来んかい！！",
-   "en": ""
+   "en": "I offer to train ye, and ye don't even turn up!?[w]It's not too late! Get yourself over to the Martial[n]Arts Hall this instant!!"
   },
   {
    "id": "000a39",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははははは！[n][c:ff32030003000000][c:ff340300]～、がんばれよぉ～！",
-   "en": ""
+   "en": "Ahahahaha! Give it your aaall, [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "000aca",
    "kind": "place",
    "jp": "武道館",
-   "en": ""
+   "en": "Martial Arts Hall"
   },
   {
    "id": "000af8",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "……ったく、これからを担う勇士が…[w][c:ff69070203]いいか、早速始めるぞ！[w]今日は裏山まで持久走！[n]続いて、山中の大岩を使って体力作り！[w]逃げようなどと思うなよ[n]行くぞ！",
-   "en": ""
+   "en": "...Good grief, and this is one of the warriors our[n]future rests on...[w][c:ff69070203]Now listen, we start right away![w]Today's a long-distance run to the hill out back![w]After that, ye'll build your strength pushing the[n]great boulder up there![w]And don't even think of running away! Let's go!"
   },
   {
    "id": "000c63",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "どうじゃ！[n]少しは堪えたか？[w]明日は道場の方で待っておる！[n]忘れずに来るように！　いいな！！",
-   "en": ""
+   "en": "Well, lad!? Did ye feel that one a wee bit?[w]Tomorrow I'll be waiting for ye at the dojo! Don't ye[n]forget to come! Is that clear!?"
   }
  ]
 }

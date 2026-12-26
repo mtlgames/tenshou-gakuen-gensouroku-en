@@ -1,0 +1,171 @@
+{
+  "styles": {
+    "brush": {"font": "KaushanScript-Regular.ttf", "narrow": 0.7},
+    "serif": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7}
+  },
+  "SUMMON/024": {
+    "still": 100,
+    "erase": [
+      {"box": [58, 276, 316, 136], "from": 44, "at": 90, "ink": [[0, 0, 0], [50, 0, 0], [110, 0, 0], [180, 10, 10]], "near": 80, "grow": 4},
+      {"box": [58, 276, 316, 166], "from": 44, "to": 61, "at": "each", "ink": [[0, 0, 0], [50, 0, 0], [110, 0, 0], [180, 10, 10], [200, 40, 40]], "near": 90, "grow": 5},
+      {"box": [382, 380, 156, 30], "from": 60, "at": 90, "ink": [255, 255, 255], "near": 90, "grow": 4}
+    ],
+    "text": [
+      {"style": "brush", "text": "Mountain Lord", "size": 32, "box": [66, 280, 220, 44], "align": "left", "color": [10, 0, 0], "glow": [255, 255, 255, 4], "from": 46, "full": 54},
+      {"style": "brush", "text": "Shishitobi", "size": 92, "box": [60, 312, 312, 100], "color": [190, 10, 10], "color2": [10, 0, 0], "glow": [255, 255, 255, 5], "from": 50, "full": 58}
+    ]
+  },
+  "SUMMON/046": {
+    "still": 96,
+    "erase": [
+      {"box": [232, 36, 160, 378], "from": 48, "at": 90, "ink": [[255, 255, 255], [90, 200, 220], [20, 60, 80], [0, 20, 40]], "near": 65, "grow": 6}
+    ],
+    "text": [
+      {"style": "serif", "text": "Spirit Crane", "size": 34, "box": [226, 40, 60, 210], "rotate": -90, "color": [255, 255, 255], "outline": [10, 60, 80, 2], "from": 56, "full": 66},
+      {"style": "serif", "text": "Minazuru", "size": 84, "box": [270, 60, 100, 360], "rotate": -90, "color": [90, 200, 220], "outline": [10, 50, 70, 2], "from": 58, "full": 68}
+    ]
+  },
+  "SUMMON/065": {
+    "still": 100,
+    "erase": [
+      {"box": [30, 80, 200, 310], "from": 46, "to": 60, "at": "each", "ink": [255, 255, 255], "near": 120, "grow": 5},
+      {"box": [74, 54, 124, 26], "from": 52, "at": 90, "ink": [230, 0, 0], "near": 100, "grow": 3},
+      {"box": [72, 84, 20, 304], "from": 52, "at": 90, "ink": [255, 255, 255], "near": 90, "grow": 3},
+      {"box": [96, 86, 98, 98], "from": 50, "fill": [0, 0, 0]},
+      {"box": [96, 187, 98, 98], "from": 50, "fill": [0, 0, 0]},
+      {"box": [96, 289, 98, 97], "from": 50, "fill": [0, 0, 0]}
+    ],
+    "text": [
+      {"style": "serif", "text": "Divine Hound", "size": 24, "box": [60, 50, 170, 32], "color": [235, 10, 10], "outline": [0, 0, 0, 2], "from": 62, "full": 70},
+      {"style": "brush", "text": "Fuutenmaru", "size": 86, "box": [96, 88, 98, 296], "rotate": -90, "color": [255, 255, 255], "from": 50, "full": 56}
+    ]
+  },
+  "SUMMON/087": {
+    "still": 100,
+    "erase": [
+      {"box": [66, 336, 122, 72], "from": 52, "at": 90, "ink": [[255, 205, 50], [60, 20, 0]], "near": 70, "grow": 3},
+      {"box": [194, 306, 200, 106], "from": 60, "at": 90, "ink": [[255, 255, 255], [120, 90, 90]], "near": 60, "grow": 5},
+      {"box": [412, 372, 150, 28], "from": 60, "at": 90, "ink": [255, 255, 255], "near": 90, "grow": 4}
+    ],
+    "text": [
+      {"style": "serif", "text": "Horse\nKing", "size": 34, "leading": 34, "box": [66, 336, 118, 76], "color": [255, 205, 50], "outline": [60, 20, 0, 2], "from": 54, "full": 58},
+      {"style": "serif", "text": "Surusumi", "size": 84, "box": [190, 312, 350, 92], "color": [255, 255, 255], "shadow": [60, 0, 0, 3, 3], "from": 60, "full": 66}
+    ]
+  },
+  "SUMMON/109": {
+    "still": 105,
+    "erase": [
+      {"box": [134, 340, 376, 48], "from": 56, "at": 96, "ink": [[255, 75, 150], [200, 60, 140]], "near": 90, "grow": 5},
+      {"box": [228, 380, 188, 26], "from": 56, "at": 96, "ink": [255, 255, 255], "near": 100, "grow": 4}
+    ],
+    "text": [
+      {"style": "serif", "text": "Demon Wolf Yamato", "size": 46, "box": [80, 338, 480, 62], "color": [255, 85, 155], "outline": [40, 0, 60, 3], "from": 62, "full": 72}
+    ]
+  },
+  "SUMMON/128": {
+    "still": 100,
+    "erase": [
+      {"box": [62, 308, 224, 52], "from": 50, "at": 96, "ink": [255, 165, 25], "near": 70, "grow": 4},
+      {"box": [124, 334, 312, 72], "from": 50, "at": 96, "ink": [240, 15, 10], "near": 90, "grow": 5},
+      {"box": [426, 360, 148, 30], "from": 58, "at": 96, "ink": [255, 255, 255], "near": 100, "grow": 4}
+    ],
+    "text": [
+      {"style": "serif", "text": "Serpent Soul", "size": 36, "box": [66, 306, 250, 44], "align": "left", "color": [255, 165, 25], "outline": [50, 10, 10, 2], "from": 52, "full": 60},
+      {"style": "serif", "text": "Shiranami", "size": 80, "box": [100, 340, 400, 84], "color": [240, 15, 10], "outline": [40, 0, 10, 2], "from": 52, "full": 60}
+    ]
+  },
+  "SUMMON/147": {
+    "still": 105,
+    "erase": [
+      {"box": [470, 90, 140, 240], "from": 72, "to": 73, "at": "each", "ink": [0, 0, 0], "near": 75, "grow": 4},
+      {"box": [420, 100, 200, 180], "from": 74, "to": 75, "at": "each", "ink": [0, 0, 0], "near": 75, "grow": 4},
+      {"box": [420, 60, 170, 200], "from": 76, "to": 77, "at": "each", "ink": [0, 0, 0], "near": 75, "grow": 4},
+      {"box": [400, 100, 200, 190], "from": 78, "to": 79, "at": "each", "ink": [0, 0, 0], "near": 75, "grow": 4},
+      {"box": [410, 90, 170, 150], "from": 80, "to": 81, "at": "each", "ink": [0, 0, 0], "near": 75, "grow": 4},
+      {"box": [470, 70, 130, 170], "from": 82, "to": 83, "at": "each", "ink": [0, 0, 0], "near": 75, "grow": 4},
+      {"box": [498, 50, 60, 236], "from": 84, "at": 96, "ink": [[0, 0, 0], [60, 30, 10]], "near": 75, "grow": 3},
+      {"box": [494, 283, 70, 22], "from": 84, "at": 96, "ink": [190, 20, 20], "near": 80, "grow": 3}
+    ],
+    "text": [
+      {"style": "serif", "text": "Ape Ogre\nSasuke", "size": 34, "box": [496, 54, 64, 250], "rotate": -90, "color": [10, 0, 0], "from": 84, "full": 84}
+    ]
+  },
+  "SUMMON/166": {
+    "still": 105,
+    "erase": [
+      {"box": [0, 190, 640, 224], "from": 30, "to": 51, "at": "each", "ground": 29, "ink": [[250, 240, 100], [235, 45, 50], [80, 30, 150], [150, 40, 100]], "near": 70, "grow": 8},
+      {"box": [0, 300, 440, 110], "from": 52, "to": 64, "at": "each", "ink": [[250, 240, 100], [80, 30, 150], [150, 40, 100]], "near": 55, "grow": 7},
+      {"box": [92, 312, 336, 86], "from": 65, "at": "each", "ink": [[250, 240, 100], [80, 30, 150], [150, 40, 100]], "near": 55, "grow": 6},
+      {"box": [404, 340, 156, 42], "from": 60, "to": 83, "at": "each", "ink": [255, 255, 255], "near": 80, "grow": 4},
+      {"box": [404, 340, 122, 42], "from": 60, "at": 96, "ink": [255, 255, 255], "near": 80, "grow": 4}
+    ],
+    "text": [
+      {"style": "brush", "text": "Ghost Cat Koma", "size": 90, "box": [16, 220, 608, 130], "color": [250, 240, 100], "outline": [80, 30, 150, 5], "narrow": 0.6, "from": 33, "full": 35, "to": 42, "gone": 44},
+      {"style": "brush", "text": "Ghost Cat Koma", "size": 58, "box": [70, 318, 450, 76], "color": [250, 240, 100], "outline": [80, 30, 150, 4], "from": 52, "full": 58}
+    ]
+  },
+  "SUMMON/188": {
+    "still": 105,
+    "erase": [
+      {"box": [380, 376, 200, 30], "from": 64, "at": 90, "ink": [[255, 255, 255], [190, 190, 200]], "near": 75, "grow": 4}
+    ]
+  },
+  "SUMMON/213": {
+    "still": 90,
+    "erase": [
+      {"box": [404, 44, 176, 336], "from": 57, "at": 90, "ink": [[255, 255, 255], [25, 0, 0]], "near": 75, "grow": 5},
+      {"box": [414, 380, 172, 32], "from": 62, "at": 90, "ink": [255, 255, 255], "near": 90, "grow": 4}
+    ],
+    "text": [
+      {"style": "serif", "text": "Aguni", "size": 140, "box": [410, 40, 160, 360], "rotate": -90, "color": [255, 255, 255], "shadow": [20, 0, 0, 5, 5], "from": 57, "full": 64}
+    ]
+  },
+  "SUMMON/235": {
+    "still": 105,
+    "erase": [
+      {"box": [392, 372, 172, 30], "from": 66, "at": 90, "ink": [255, 255, 255], "near": 75, "grow": 4}
+    ]
+  },
+  "SUMMON/254": {
+    "still": 105,
+    "erase": [
+      {"box": [84, 363, 216, 34], "from": 52, "at": 90, "ink": [[255, 255, 255], [190, 190, 200]], "near": 75, "grow": 4}
+    ]
+  },
+  "SUMMON/273": {
+    "still": 90,
+    "erase": [
+      {"box": [356, 357, 172, 30], "from": 58, "at": 90, "ink": [[255, 255, 255], [190, 190, 200]], "near": 75, "grow": 4}
+    ]
+  },
+  "SUMMON/288": {
+    "still": 107,
+    "erase": [
+      {"box": [68, 48, 180, 92], "from": 53, "at": 96, "ink": [[255, 255, 255], [255, 245, 190], [10, 0, 0]], "near": 80, "grow": 4},
+      {"box": [72, 288, 334, 116], "from": 64, "at": 96, "ink": [[255, 255, 255], [255, 245, 190]], "near": 80, "grow": 6},
+      {"box": [416, 360, 152, 30], "from": 74, "at": 96, "ink": [255, 255, 255], "near": 90, "grow": 4}
+    ],
+    "text": [
+      {"style": "serif", "text": "Ill-Omened Bird", "size": 42, "box": [62, 56, 300, 62], "align": "left", "color": [255, 255, 255], "shadow": [10, 0, 0, 3, 3], "from": 56, "full": 68},
+      {"style": "serif", "text": "Shiranui", "size": 96, "box": [66, 294, 360, 108], "color": [255, 255, 255], "shadow": [10, 0, 0, 5, 5], "from": 66, "full": 78}
+    ]
+  },
+  "SUMMON/291": {
+    "still": 90,
+    "erase": [
+      {"box": [364, 328, 214, 30], "from": 52, "at": 90, "ink": [[255, 255, 255], [190, 190, 200]], "near": 75, "grow": 4}
+    ]
+  },
+  "SUMMON/302": {
+    "still": 105,
+    "erase": [
+      {"box": [400, 176, 166, 52], "from": 50, "at": 96, "ink": [220, 10, 10], "near": 80, "grow": 4},
+      {"box": [404, 224, 160, 152], "from": 50, "at": 96, "ink": [0, 0, 0], "near": 80, "grow": 4},
+      {"box": [416, 372, 140, 30], "from": 62, "at": 96, "ink": [255, 255, 255], "near": 70, "grow": 3}
+    ],
+    "text": [
+      {"style": "serif", "text": "Demon Fox", "size": 34, "box": [390, 178, 190, 48], "color": [225, 10, 10], "outline": [255, 255, 255, 2], "from": 50, "full": 60},
+      {"style": "serif", "text": "Matoi", "size": 76, "box": [388, 230, 196, 140], "color": [10, 0, 0], "outline": [255, 255, 255, 4], "from": 50, "full": 60}
+    ]
+  }
+}

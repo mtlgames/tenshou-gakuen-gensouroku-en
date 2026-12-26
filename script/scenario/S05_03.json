@@ -6,181 +6,181 @@
    "id": "000074",
    "kind": "place",
    "jp": "不動庵",
-   "en": ""
+   "en": "Fudou Hermitage"
   },
   {
    "id": "000092",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それでは郷司[n]若林の件、よろしくお願いいたします",
-   "en": ""
+   "en": "Then, Chief, I respectfully leave the matter of[n]Wakabayashi in your hands."
   },
   {
    "id": "0000cb",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "転生に目覚めた子なら[n]存分に働いてくれるだろうて",
-   "en": ""
+   "en": "Now then, a child awakened to his past life ought[n]to do fine work for us, I should think."
   },
   {
    "id": "000104",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はい[n]私も期待しております",
-   "en": ""
+   "en": "Yes, sir.[n]I expect great things of him as well."
   },
   {
-   "id": "000192",
+   "id": "000186",
    "kind": "dlg",
    "speaker": "九条",
-   "jp": "……聞いていたのか？",
-   "en": ""
+   "jp": "[c:ff32030002000000][c:ff340300]……聞いていたのか？",
+   "en": "[c:ff32030002000000][c:ff340300]... You were listening?"
   },
   {
    "id": "0001b2",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まあ、聞いてのとおりだ[n]誠が正式に執行部に加入した！[w][c:ff69020103]最近……[p:20]月詠周辺も騒がしいしな[n][c:ff69020203]よい時期に強力な使い手が見つかった",
-   "en": ""
+   "en": "Well, it's just as you heard. Makoto has officially[n]joined the Executive Committee![w][c:ff69020103]There's been quite a stir[p:20] around Tsukuyomi lately,[n]too.[w][c:ff69020203]We've found a powerful fighter at just the right[n]time."
   },
   {
-   "id": "00024f",
+   "id": "000243",
    "kind": "dlg",
    "speaker": "九条",
-   "jp": "も[n]誠のこと、よろしく頼むぞ",
-   "en": ""
+   "jp": "[c:ff32030002000000][c:ff340300]も[n]誠のこと、よろしく頼むぞ",
+   "en": "[c:ff32030002000000][c:ff340300], I'm counting on you to look[n]after Makoto, too."
   },
   {
    "id": "0002cf",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ああ、頼んだぞ",
-   "en": ""
+   "en": "Good, I'm counting on you."
   },
   {
    "id": "000300",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うまくやっていけそうだな",
-   "en": ""
+   "en": "Looks like you two will get on just fine."
   },
   {
    "id": "00035b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はははっ、仲良くやってくれ",
-   "en": ""
+   "en": "Hahaha! Get along, you two."
   },
   {
    "id": "0003b8",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はははっ、そりゃいい[n]うまくやっていってくれ",
-   "en": ""
+   "en": "Hahaha! That's what I like to hear.[n]I'm sure you'll make a good team."
   },
   {
    "id": "000407",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふむ、お前なら大丈夫だな",
-   "en": ""
+   "en": "Hmm. With you, I needn't worry."
   },
   {
    "id": "000442",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふむ、お前に任せておけば[n]安心できるな",
-   "en": ""
+   "en": "Hmm. If I leave it to you, I can rest easy."
   },
   {
    "id": "0004ab",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はははっ、仲良くやってくれ[n]活かすも殺すも、お前次第だぞ",
-   "en": ""
+   "en": "Hahaha! Get along, you two.[n]Whether his talent blooms or withers is up to you."
   },
   {
    "id": "000526",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はははっ、ありがたいな[n]活かすも殺すも、お前次第だ",
-   "en": ""
+   "en": "Hahaha! I appreciate it.[n]Whether his talent blooms or withers is up to you."
   },
   {
    "id": "00057b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "心配するな[n]あいつも、いい討魔をするさ",
-   "en": ""
+   "en": "Don't worry.[n]He'll do a fine job of quelling, too."
   },
   {
    "id": "0005c4",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "気をもむな[n]あいつも、いい討魔をするだろう",
-   "en": ""
+   "en": "Don't fret about it.[n]He'll do some fine quelling too, I'm sure."
   },
   {
    "id": "000611",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう考え込むな[n]いつものお前でいればいい",
-   "en": ""
+   "en": "Don't brood over it like that.[n]Just be your usual self."
   },
   {
    "id": "00065c",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう考え込むな[n]普段どおりやっていけ",
-   "en": ""
+   "en": "Don't brood over it like that.[n]Just carry on as you always do."
   },
   {
    "id": "0006c3",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なんだ？　仲が悪いのか？[n]チームワークは肝心だぞ",
-   "en": ""
+   "en": "What's this? Don't you two get along?[n]Teamwork is vital, you know."
   },
   {
    "id": "000736",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なんだ、その態度は？[n]お前らしくもない！",
-   "en": ""
+   "en": "What kind of attitude is that?[n]That's not like you at all!"
   },
   {
    "id": "000781",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "心配するな[n]あいつを信じるんだよ",
-   "en": ""
+   "en": "Don't worry.[n]Just believe in him."
   },
   {
    "id": "0007c4",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "心配するな[n]あいつの宿命を信じるんだよ",
-   "en": ""
+   "en": "Don't worry.[n]Believe in the destiny he carries."
   },
   {
    "id": "00082d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なんだ？　仲が悪いのか？[n]チームワークは肝心だぞ",
-   "en": ""
+   "en": "What's this? Don't you two get along?[n]Teamwork is vital, you know."
   },
   {
    "id": "000869",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "学年は一緒だが、執行部では[n][c:ff32030002000000][c:ff340300]、お前が先輩だ[w]頼んだぞ",
-   "en": ""
+   "en": "You're in the same year, but on the Executive[n]Committee, [c:ff32030002000000][c:ff340300], you're his senior.[w]I'm counting on you."
   },
   {
    "id": "000946",
    "kind": "place",
    "jp": "天照郷",
-   "en": ""
+   "en": "Tenshou Village"
   }
  ]
 }

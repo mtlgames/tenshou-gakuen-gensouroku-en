@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ぐッ……！！",
-   "en": ""
+   "en": "Ghh...!!"
   },
   {
    "id": "0000d7",
@@ -30,77 +30,77 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あっ　[c:ff32030004000000][c:ff340300][p:20]……",
-   "en": ""
+   "en": "Oh, [c:ff32030004000000][c:ff340300][p:20]..."
   },
   {
    "id": "00026b",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "今、[p:40]紫上さんに、[n]手当をしてもらうところなんです",
-   "en": ""
+   "en": "Um, Shinokami-san[p:40] was just about to see to my[n]wound."
   },
   {
    "id": "000334",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だいぶよくなりましたね",
-   "en": ""
+   "en": "It is much better now."
   },
   {
    "id": "00035d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも、[p:40]傷が思ったよりも深かったので、[p:40][n]痕が残ってしまうかもしれません……",
-   "en": ""
+   "en": "But[p:40] it was deeper than I thought,[p:40][n]so I am afraid it may leave a scar..."
   },
   {
    "id": "0003c8",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "いいんです",
-   "en": ""
+   "en": "That's all right."
   },
   {
    "id": "0003e5",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "今も熱を感じるこの傷が、[p:60][n]僕に勇気を与えてくれる",
-   "en": ""
+   "en": "This wound... I can still feel the heat of it.[p:60][n]It gives me courage."
   },
   {
    "id": "00042c",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "敵に背を向けたんじゃない……",
-   "en": ""
+   "en": "I didn't get it by turning my back on the enemy..."
   },
   {
    "id": "00045b",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "誰かを守って[p:60][n]できたものだから……",
-   "en": ""
+   "en": "I got it[p:60][n]protecting somebody..."
   },
   {
    "id": "00049c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "若林君……",
-   "en": ""
+   "en": "Wakabayashi-kun..."
   },
   {
    "id": "0004c1",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕も戦います[p:65][n]執行部の一員として……",
-   "en": ""
+   "en": "I'll fight, too.[p:65][n]As a member of the Committee..."
   },
   {
    "id": "0004fc",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……僕にも[p:55][n]やれることに気がついたから",
-   "en": ""
+   "en": "...Because I've realized[p:55][n]there's something even I can do."
   }
  ]
 }

@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "男(風間)",
    "jp": "久遠の眠りより目覚め[p:30][n]現世を彷徨いし鬼神らよ",
-   "en": ""
+   "en": "O fell gods, roused from slumber eternal,[p:30][n]who wander now the living world..."
   },
   {
    "id": "0000c5",
@@ -21,21 +21,21 @@
    "kind": "dlg",
    "speaker": "男(風間)",
    "jp": "オン　シチュリ　キャラ……[n][p:40]……[p:40]ウンケンソワカ",
-   "en": ""
+   "en": "On shichuri kyara...[n][p:40]...[p:40]Un ken sowaka!"
   },
   {
    "id": "0001a8",
    "kind": "dlg",
    "speaker": "男(風間)",
    "jp": "[r:じょ]除[r:ま]魔[r:ほう]封[r:じゃ]邪[r:いん]印！[n][p:40][r:はぁ]発ッ！",
-   "en": ""
+   "en": "Sign that banishes fiends and seals away evil![n][p:40]HAH!"
   },
   {
    "id": "00066d",
    "kind": "dlg",
    "speaker": "男(風間)",
    "jp": "[r:ばく]縛！",
-   "en": ""
+   "en": "Bind!"
   }
  ]
 }

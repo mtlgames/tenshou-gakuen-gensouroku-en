@@ -6,383 +6,383 @@
    "id": "0000a6",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "0000df",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それでは、女子の通知表を返します[n]一之瀬さん……",
-   "en": ""
+   "en": "Now then, I'll be handing back the girls' report[n]cards. Ichinose-san..."
   },
   {
    "id": "000130",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はいはーい！",
-   "en": ""
+   "en": "Yep, yep, here!"
   },
   {
    "id": "000166",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "体育と専攻武道は、抜群なんですけど[n]その他が……",
-   "en": ""
+   "en": "In physical education and your chosen martial art[n]you're outstanding, but as for the rest..."
   },
   {
    "id": "0001a2",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "来年は、文武ともに集中して[n]がんばってくださいね",
-   "en": ""
+   "en": "Next year, please do try to concentrate on both the[n]pen and the sword."
   },
   {
    "id": "0001db",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]ははは……",
-   "en": ""
+   "en": "...[p:20]Ahaha..."
   },
   {
    "id": "000208",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "えー、次のは……",
-   "en": ""
+   "en": "Let me see, the next one is..."
   },
   {
    "id": "00025f",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20][c:ff6a170200]さて、これで全員[n]配り終えましたね[w]それでは皆さん、本日を持ちまして[n]本年の課程は修了です[w][c:ff79023300]あ、それから本日、武道館にて[n]映画上映会が開かれる予定でしたね[w][c:ff69170103]確かタイトルは……",
-   "en": ""
+   "en": "...[p:20][c:ff6a170200]Well, that should be everyone's.[w]And with that, class, we have completed this year's[n]course of study.[w][c:ff79023300]Oh, and I believe there's to be a film screening at[n]the Martial Arts Hall today.[w][c:ff69170103]Now, what was the title again...?"
   },
   {
    "id": "00033b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "「十年の恋」でしょ？[n]あたし、楽しみにしてたんだ～！！",
-   "en": ""
+   "en": "\"Ten Years of Love,\" right?[n]Man, I've been so looking forward to it!!"
   },
   {
    "id": "00038b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おお、それやったら東京で見たで！[n]ええ映画やったなぁ～",
-   "en": ""
+   "en": "Hey, I saw that one in Tokyo![n]Now that was one fine movie!"
   },
   {
    "id": "0003cd",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "でも、ワイが見たのは、確か……[n]一年ぐらい前やったかな？",
-   "en": ""
+   "en": "But when I saw it, that was, lemme think...[n]about a year ago, maybe?"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "今更、言うのも何やけど……",
-   "en": ""
+   "en": "Kinda late in the day to be sayin' this, but..."
   },
   {
    "id": "000437",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "相変わらず、流行っちゅう路線から[n]脱線しっぱなしやなぁ、この郷……",
-   "en": ""
+   "en": "when it comes to stayin' on track with the trends,[n]this village is as far off the rails as ever..."
   },
   {
    "id": "000493",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "はい、静かに静かに～！[w][c:ff79012700][p:30][p:10][c:ff7902ffff]明日より冬休みとなりますが、[w]天照館の生徒らしい振る舞いを[n]忘れずに過ごしてくださいね[w]それでは、また来年お会いしましょう",
-   "en": ""
+   "en": "All right, quiet down, quiet down, please![w][c:ff79012700][p:30][p:10][c:ff7902ffff]Winter break starts tomorrow.[w]Please don't forget to conduct yourselves as befits[n]students of Tenshoukan.[w]Well then, I shall see you all next year."
   },
   {
    "id": "00057a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よっしゃ～！[n]待ちに待った冬休みだ～！！",
-   "en": ""
+   "en": "Woo-hoo![n]Winter break, finally!!"
   },
   {
    "id": "0005ab",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや～！　やっと終わったで！！",
-   "en": ""
+   "en": "Hoo boy! We're done at last!!"
   },
   {
    "id": "0005dd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁてっと……",
-   "en": ""
+   "en": "Now theeen..."
   },
   {
-   "id": "000603",
+   "id": "0005f7",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "、コーちゃん……[n]通信簿はどうだった？[w]ほらほら、隠してないで見せてみ？",
-   "en": ""
+   "jp": "[c:ff32030003000000][c:ff340300]、コーちゃん……[n]通信簿はどうだった？[w]ほらほら、隠してないで見せてみ？",
+   "en": "[c:ff32030003000000][c:ff340300], Kou-chan... How'd your report[n]cards turn out?[w]C'mon, c'mon, quit hiding 'em and show me!"
   },
   {
    "id": "000664",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おっ！　エエな、それ！[n]誰が一番のダメ男ちゃんか……勝負や！",
-   "en": ""
+   "en": "Ooh, I like it! Let's see who's the biggest loser of the[n]bunch... It's a showdown!"
   },
   {
    "id": "0006e9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "み、皆さん……[n]そんなことしちゃダメですよ",
-   "en": ""
+   "en": "E-everyone...[n]You must not do such a thing."
   },
   {
    "id": "00071c",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そうですよ[n]自分の評価は、自分で受け止め……",
-   "en": ""
+   "en": "She's right. Your own grades are something you[n]should face by yourself, and..."
   },
   {
    "id": "000768",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いい子ちゃんたちは、言うことが違うね[w]あたしら劣等生には、[n]競争意識ってモンが必要なんだって！！",
-   "en": ""
+   "en": "Listen to the goody-goodies talk.[w]Us dunces need a little thing called competitive[n]spirit!!"
   },
   {
    "id": "0007d0",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……[p:20]傷の舐め合いのような……",
-   "en": ""
+   "en": "...[p:20]More like licking each other's wounds..."
   },
   {
    "id": "00080a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ん？　ワカ、今なんか言うた？",
-   "en": ""
+   "en": "Hm? Waka, ya say somethin' just now?"
   },
   {
    "id": "000848",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "い、いえ、別に……[p:20]はははは……",
-   "en": ""
+   "en": "N-no, nothing at all...[p:20] Ahahaha..."
   },
   {
    "id": "000885",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、エエか！　さっ、[c:ff3203000a000000][c:ff340300]！[n]勝負や、勝負！！",
-   "en": ""
+   "en": "Ah, whatever! C'mon, [c:ff3203000a000000][c:ff340300]![n]Let's see whatcha got!!"
   },
   {
    "id": "0008be",
    "kind": "choice",
    "jp": "受けて立つ",
-   "en": ""
+   "en": "You're on."
   },
   {
    "id": "0008ce",
    "kind": "choice",
    "jp": "遠慮する",
-   "en": ""
+   "en": "I'll pass."
   },
   {
    "id": "0008f5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうこなくっちゃ！",
-   "en": ""
+   "en": "Now you're talking!"
   },
   {
    "id": "000910",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕は……遠慮しておきます",
-   "en": ""
+   "en": "I'll... um, I'll sit this one out."
   },
   {
    "id": "000931",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私も……",
-   "en": ""
+   "en": "So will I..."
   },
   {
    "id": "000942",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいよ、どうせ、勝負になんないし……",
-   "en": ""
+   "en": "Fine by me. It'd be no contest with you two[n]anyway..."
   },
   {
    "id": "000972",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんじゃ、[c:ff32030003000000][c:ff340300]、[n]コーちゃん、いくよ～！！",
-   "en": ""
+   "en": "All right, [c:ff32030003000000][c:ff340300], Kou-chan, here we[n]go!!"
   },
   {
    "id": "0009ab",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いっせーのー……[p:20]せ！！！",
-   "en": ""
+   "en": "Ready, set...[p:20] GO!!!"
   },
   {
    "id": "0009dc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]……[p:20]ななっ！？",
-   "en": ""
+   "en": "...[p:20] ...[p:20] Wha--!?"
   },
   {
    "id": "000a16",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]……[n][c:ff6a0a0200]揃いも揃って１５８位か……[w]ワイの下、二人はオノレらやと[n]思っとったんやが……",
-   "en": ""
+   "en": "...[p:20] ...[n][c:ff6a0a0200]All three of us, 158th place...?[w]And here I figured the two below me had to be you[n]guys..."
   },
   {
    "id": "000a82",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なかなかやるやないけ",
-   "en": ""
+   "en": "Ya ain't half bad."
   },
   {
    "id": "000ab0",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "二年の生徒が１６０人で……[n]１５８位が３人ってことは……",
-   "en": ""
+   "en": "There's 160 second-years... and three of 'em are in[n]158th place, so that means..."
   },
   {
    "id": "000af4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしら……[p:20]最下位！？",
-   "en": ""
+   "en": "We're...[p:20] dead last!?"
   },
   {
    "id": "000b28",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ふっふっふ……同志諸君！！[n]来年もがんばろうで！！",
-   "en": ""
+   "en": "Heh heh heh... Comrades!![n]Let's give it our all again next year!!"
   },
   {
    "id": "000b79",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]あたし、来年はちゃんと[n]勉強しようかな……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Next year, maybe I'll actually study..."
   },
   {
    "id": "000bb7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]……[p:20]へぇ～、意外……",
-   "en": ""
+   "en": "...[p:20] ...[p:20] Huuuh. Didn't see that coming..."
   },
   {
    "id": "000bf2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何や、そりゃ！？[w]はぁ～……[n]クラスに一人はおるんや、こういう奴",
-   "en": ""
+   "en": "What the heck is this!?[w]Haaah... There's one of 'em in every class."
   },
   {
    "id": "000c3d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まさかオノレが……[n]その隠れガリ勉君やったとはなぁ！",
-   "en": ""
+   "en": "Who'd have thought you, of all people...[n]were one of them closet study freaks!"
   },
   {
    "id": "000c8b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ダテに昇段演武で優勝してないってか？",
-   "en": ""
+   "en": "So winning the promotion bouts was no fluke, huh?"
   },
   {
-   "id": "000ced",
+   "id": "000ce1",
    "kind": "dlg",
    "speaker": "紫上",
-   "jp": "、さすがです",
-   "en": ""
+   "jp": "[c:ff32030001000000][c:ff340300]、さすがです",
+   "en": "Splendid work, [c:ff32030001000000][c:ff340300]."
   },
   {
    "id": "000d02",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そうですよ！　もう、やめましょう",
-   "en": ""
+   "en": "That's right! Now let's stop this, please."
   },
   {
    "id": "000d42",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何や、ノリ悪いなー",
-   "en": ""
+   "en": "Aw, you guys are no fun."
   },
   {
    "id": "000d6e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ああ、ドッチラケだね",
-   "en": ""
+   "en": "Yeah, total buzzkill."
   },
   {
    "id": "000daa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "さあ、伽月さん、これから[n]女子部員だけで部室の大掃除ですよ[w]一緒に行きましょう",
-   "en": ""
+   "en": "Now then, Kazuki-san, it is time for us girls to give[n]the Committee Room its year-end cleaning.[w]Let us go together."
   },
   {
    "id": "000e00",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、そうだった[n]でも、なんで女子だけ……",
-   "en": ""
+   "en": "Oh, yeah.[n]But how come it's just the girls...?"
   },
   {
    "id": "000e31",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "大きな部屋というわけじゃないから[n]女子だけでやろうって……[w]前回の会議で提案したの……[n]伽月さんですよ？",
-   "en": ""
+   "en": "\"It's not that big a room. Us girls can handle it[n]ourselves...\"[w]The one who proposed that at the last meeting...[n]was you, Kazuki-san."
   },
   {
    "id": "000eb3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、あたし！？[n]そんなこと言ったっけ？",
-   "en": ""
+   "en": "M-me!?[n]Did I say that?"
   },
   {
    "id": "000ef3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんや、忘れたんか？",
-   "en": ""
+   "en": "What, ya forgot?"
   },
   {
    "id": "000f13",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "「男子は作業も雑やし、[n]　いるだけジャマ～」[w]とか言っとったやろが！",
-   "en": ""
+   "en": "\"Boys do a sloppy job, and they're just in the[n]waaay.\"[w]That's what ya told us, ain't it!?"
   },
   {
    "id": "000f75",
@@ -396,14 +396,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ああ！！　そうだった！！[n]そう、ジャマジャマ！　結奈、行こ！",
-   "en": ""
+   "en": "Ohhh!! That's right!![n]Yeah, in the way, in the way! Yuina, let's go!"
   },
   {
    "id": "000fec",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何や、調子ええねーさんやで[w]今度ゆっくりと誰が一番大雑把か、[n]教えてやらんとアカンな！[w][p:20]ほな、ワイらも解散しよか",
-   "en": ""
+   "en": "Sheesh, that gal sure changes her tune quick.[w]One of these days I'm gonna have to sit her down[n]and teach her who the sloppiest one around here is![w][p:20]Well, guess we oughta split up, too."
   }
  ]
 }

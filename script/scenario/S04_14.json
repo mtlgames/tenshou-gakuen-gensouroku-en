@@ -6,7 +6,7 @@
    "id": "0000ac",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "0000e5",
@@ -14,7 +14,7 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "なぁ、",
-   "en": ""
+   "en": "Heeey,"
   },
   {
    "id": "0000fd",
@@ -22,21 +22,21 @@
    "speaker": "御神",
    "joined": "before",
    "jp": "美沙紀ちゃ～ん！",
-   "en": ""
+   "en": "Misaki-chaaan!"
   },
   {
    "id": "000120",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "プール掃除なんて、[p:40][n]ただでさえ、タルいんや……",
-   "en": ""
+   "en": "Scrubbin' out a pool[p:40][n]is enough of a drag as it is..."
   },
   {
    "id": "000165",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "気分だけでも[n]晴れやかにやろうやないか！！",
-   "en": ""
+   "en": "So let's at least do it with a smile on our faces!!"
   },
   {
    "id": "0001ba",
@@ -50,21 +50,21 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "こら完全に、[n]ご機嫌ナナメやで……",
-   "en": ""
+   "en": "Boy, is her mood goin' downhill..."
   },
   {
    "id": "000216",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "（…っちゅーか、ありゃ[p:20][n]ナナメどころか完全にぶっ倒れとる…）",
-   "en": ""
+   "en": "(...Downhill, nothin'.[p:20][n]It's gone clean off a cliff...)"
   },
   {
    "id": "000281",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……もういい……",
-   "en": ""
+   "en": "...Oh, enough..."
   },
   {
    "id": "0002a6",
@@ -72,7 +72,7 @@
    "speaker": "那須乃",
    "joined": "after",
    "jp": "……慰めは、もう結構ですわ[p:70][n]なぜ、この私がプール掃除など！[w]……",
-   "en": ""
+   "en": "...Spare me your words of comfort.[p:70][n]Why must I, of all people, clean a pool!?[w]..."
   },
   {
    "id": "0002fd",
@@ -80,154 +80,154 @@
    "speaker": "那須乃",
    "joined": "before",
    "jp": "デッキブラシなんて大嫌いですわ！[c:ff79012c00][p:20][n]プール掃除も！",
-   "en": ""
+   "en": "I loathe deck brushes![c:ff79012c00][p:20][n]And I loathe cleaning pools!"
   },
   {
    "id": "000353",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あなた方には、わかりませんわ！",
-   "en": ""
+   "en": "The likes of you could never understand!"
   },
   {
    "id": "0003b8",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "昇段演武で予選落ちした[p:60][n]プール磨き女の気持ちなど……",
-   "en": ""
+   "en": "How[w]it feels to fail the preliminaries of the promotion[n]bouts[p:60] and be reduced to a mere pool scrubber..."
   },
   {
    "id": "00040b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんな……",
-   "en": ""
+   "en": "Now, listen..."
   },
   {
    "id": "000428",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "こんな青い空に、[p:60]溢れる太陽光……[p:100][n]……そして、[p:30]いい男二人とプールや！",
-   "en": ""
+   "en": "We got a blue sky like this,[p:60] sunshine galore...[p:100][n]...and a pool,[p:30] with two handsome fellas in it!"
   },
   {
    "id": "00048b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "映画スターも言うとったやろ？[p:20][n]「考えずに、感じてみい」って！",
-   "en": ""
+   "en": "Ya know what the movie star said, right?[p:20][n]\"Don't think! Feeeel!\""
   },
   {
    "id": "0004de",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "夏はすぐそこや！！",
-   "en": ""
+   "en": "Summer's right around the corner!!"
   },
   {
    "id": "00050d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あのねえ……[p:100][n]もう、ほっといてくださる！？",
-   "en": ""
+   "en": "Listen, you...[p:100][n]Would you kindly leave me alone!?"
   },
   {
    "id": "000557",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……ほらそこ！[p:40][n]苔が残ってるじゃない！",
-   "en": ""
+   "en": "...You, over there![p:40][n]You missed a patch of moss!"
   },
   {
    "id": "0005a4",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "しっかりと……あっ！？",
-   "en": ""
+   "en": "Do it properly, or-- Aah!?"
   },
   {
    "id": "00063a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "わはははは、[p:60][n]苔で、コケおったー！",
-   "en": ""
+   "en": "Wahahahaha![p:60][n]The boss got tossed by the moss!"
   },
   {
    "id": "000673",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワレも、なかなかベタやな～",
-   "en": ""
+   "en": "Ya went for the oldest gag in the book, huh!"
   },
   {
    "id": "0006aa",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……もう…[p:60]イヤですわ……",
-   "en": ""
+   "en": "...I...[p:60] I simply cannot take any more..."
   },
   {
    "id": "0007f8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あーあ……[p:20]あっとゆう間に[n]昇段演武、終わってもうたな……[w]肝心なトコ出られんかったワイが[n]言うのもナンやけど……",
-   "en": ""
+   "en": "Aw, man...[p:20] The promotion bouts were over before[n]ya knew it, huh...[w]Not that I got any right to talk, seein' as I missed[n]the big part..."
   },
   {
    "id": "000877",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "結局、[p:20]なんじゃかんじゃあっても[n]フタを開けてみれば……[w]総代はんが[n]総合ポイントで首席やもんな",
-   "en": ""
+   "en": "So,[p:20] after all that fuss and bother, the results come[n]in and whaddya know...[w]President-han takes first place on total points."
   },
   {
    "id": "0008e4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ホンマ、スキのないお方やなぁ……",
-   "en": ""
+   "en": "There just ain't one chink in that man's armor..."
   },
   {
    "id": "00091e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しょうがないって！[p:20][n]アレはバケモノなんだからさっ！",
-   "en": ""
+   "en": "Well, whaddya expect![p:20][n]The guy's a monster, after all!"
   },
   {
    "id": "000960",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なっ、[c:ff32030003000000][c:ff340300]！",
-   "en": ""
+   "en": "Right, [c:ff32030003000000][c:ff340300]!?"
   },
   {
    "id": "00098e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "完全無欠のエースか[p:20][n]かっこええのー！！",
-   "en": ""
+   "en": "The ace without a flaw, huh?[p:20][n]Man, that's cool!!"
   },
   {
    "id": "0009c4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ありゃ、[p:20]月詠の飛河と互角か[n]それ以上やで！",
-   "en": ""
+   "en": "I tell ya,[p:20] he's a match for our Hikawa over at[n]Tsukuyomi, maybe even better!"
   },
   {
    "id": "000a0c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人の本気は[n]誰も見たコトないからね……",
-   "en": ""
+   "en": "Nobody's ever seen that guy get serious, though..."
   },
   {
    "id": "000a42",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "一度くらい本気にさせてみたいよ！",
-   "en": ""
+   "en": "I'd love to make him get serious, just once!"
   },
   {
    "id": "000a73",
@@ -235,132 +235,132 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "演武など、[p:20]しょせん“演”だから……",
-   "en": ""
+   "en": "\"Exhibition bouts[p:20] are only an exhibition,[w]after all...\""
   },
   {
    "id": "000aaf",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なーんて余裕、カマしてたからなぁ[w][c:ff69030103]ちえーっ、来年の演武こそ……",
-   "en": ""
+   "en": "he goes, all cool and smug about it.[w][c:ff69030103]Tch, just you wait till next year's bouts..."
   },
   {
    "id": "000b0b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんだかんだで、[n]あんさんは、ポジティヴやなぁ",
-   "en": ""
+   "en": "Say what ya like, you're one positive gal, ya know[n]that?"
   },
   {
    "id": "000b45",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "エライもんやで……[p:20][n]ワイなんか……",
-   "en": ""
+   "en": "That's really somethin'...[p:20][n]Now me, on the other hand..."
   },
   {
    "id": "000b85",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "気にしない、気にしない！[p:20][n]そのうち、調子出るって！",
-   "en": ""
+   "en": "Don't sweat it, don't sweat it![p:20][n]You'll hit your stride before you know it!"
   },
   {
    "id": "000bd5",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうやなっ！　がんばるわ！",
-   "en": ""
+   "en": "You're right! I'll give it all I got!"
   },
   {
    "id": "000bfb",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なぁ、[c:ff3203000a000000][c:ff340300][p:20][n]ワイらも強くなって……",
-   "en": ""
+   "en": "Hey, [c:ff3203000a000000][c:ff340300],[p:20][n]let's you and me get strong, too..."
   },
   {
    "id": "000c35",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[r:じょ]女[r:し]子にキャーキャー言われたいのー！",
-   "en": ""
+   "en": "and have all the girls squealin' over us!"
   },
   {
    "id": "000c7f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "動機が不純すぎて、期待薄だよ……[p:20][n][c:ff69030103]ありえへん、ありえへん…",
-   "en": ""
+   "en": "With a motive that impure, I'm not holding my[n]breath...[p:20] [c:ff69030103]Ain't happenin', pal. Ain't happenin'..."
   },
   {
    "id": "000e64",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": ""
+   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
   },
   {
    "id": "000ebf",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "俺は……[p:60]ほう……[p:120][n]これが俺に与えた肉体か……",
-   "en": ""
+   "en": "I am...[p:60] Ahh...[p:120][n]So this is the flesh I have been given..."
   },
   {
    "id": "000f0c",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "感じるぞ……[p:65]神なる力を……",
-   "en": ""
+   "en": "I feel it...[p:65] the power of a god..."
   },
   {
    "id": "000f45",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そうですよ[p:70][n]これであんたは使命を果たせるんだ",
-   "en": ""
+   "en": "That's right.[p:70][n]Now you can fulfill your mission."
   },
   {
    "id": "000fb0",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "小僧……[p:60]何をほざく？[p:60][n]……[p:40]喰らうぞ！！",
-   "en": ""
+   "en": "Whelp...[p:60] What are you babbling about?[p:60][n]...[p:40]I shall devour you!!"
   },
   {
    "id": "000ffd",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "やめた方がいいよ[p:70][n]アンタの望みも終わっちゃうよ？",
-   "en": ""
+   "en": "I wouldn't, if I were you.[p:70][n]You'd never get your wish then, you know?"
   },
   {
    "id": "001052",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……貴様、[p:40]まさか……",
-   "en": ""
+   "en": "...You...[p:40] It cannot be..."
   },
   {
    "id": "001085",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": ""
+   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "001102",
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "くくくくっ……",
-   "en": ""
+   "en": "Heheheheh..."
   },
   {
    "id": "0012db",
    "kind": "dlg",
    "jp": "　　　　　第四話　災厄な男[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 4: A Disaster of a Man[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   }
  ]
 }

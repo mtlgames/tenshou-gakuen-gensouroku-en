@@ -6,14 +6,14 @@
    "id": "000092",
    "kind": "place",
    "jp": "小道",
-   "en": ""
+   "en": "Path"
   },
   {
    "id": "0000ae",
    "kind": "dlg",
    "speaker": "？",
    "jp": "あっ！　キミ！！[n]ちょっといい？",
-   "en": ""
+   "en": "Ah! Hey, you!![n]Got a second?"
   },
   {
    "id": "0000e2",
@@ -27,49 +27,49 @@
    "kind": "dlg",
    "speaker": "中学生",
    "jp": "やっぱり！",
-   "en": ""
+   "en": "I knew it!"
   },
   {
    "id": "000116",
    "kind": "dlg",
    "speaker": "中学生",
    "jp": "キミ、とても数奇な星回りの[n]持ち主だよ！",
-   "en": ""
+   "en": "You were born under one seriously strange star,[n]you know that!?"
   },
   {
    "id": "000158",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あっ！　あんた、スーパー中学生！！[p:20][n]戸部……[p:20]だっけ！？",
-   "en": ""
+   "en": "Ah! You're that super junior high kid!![p:20][n]Tobe...[p:20] was it!?"
   },
   {
    "id": "0001b5",
    "kind": "dlg",
    "speaker": "中学生",
    "jp": "安倍！[n]安倍　晴秋っつーんだ！",
-   "en": ""
+   "en": "It's Abe![n]The name's Haruaki Abe!"
   },
   {
    "id": "000213",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "執行部の一之瀬さんでしょ？[n]よろしく、先輩！",
-   "en": ""
+   "en": "You're Ichinose-san from the Committee, right?[n]Nice to meetcha, senpai!"
   },
   {
    "id": "000250",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "……[p:20][c:ff6a130200]あれ？　キミも……[n]ウチの高等部の[r:ひ]生[r:と]徒？",
-   "en": ""
+   "en": "...[p:20][c:ff6a130200]Huh? And you... You go to our high school, too?"
   },
   {
    "id": "0002ab",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ええ、一応……",
-   "en": ""
+   "en": "Yes, more or less..."
   },
   {
    "id": "0002d8",
@@ -83,49 +83,49 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "ああ！！[n]綾人さんが言ってた人ってキミかぁ！！",
-   "en": ""
+   "en": "Ahh!![n]So you're the one Ayahito-san was talking about!!"
   },
   {
    "id": "00032a",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "なるほど……[p:20]綾人さんも[n]上の人達を相手に、がんばるわけだ！！",
-   "en": ""
+   "en": "I get it...[p:20] No wonder Ayahito-san's going all out[n]against the bigwigs!!"
   },
   {
    "id": "000376",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "じゃあ、俺はこれで！",
-   "en": ""
+   "en": "Well, I'm outta here!"
   },
   {
    "id": "0003b3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ナマイキさもスーパーだね、[n]ありゃ……",
-   "en": ""
+   "en": "He's super, all right.[n]Super cheeky..."
   },
   {
    "id": "0003e5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "で、数奇な星回り……って何？",
-   "en": ""
+   "en": "So, born under a strange star... What's that[n]supposed to mean?"
   },
   {
    "id": "00040a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "さぁ……[p:20]ボクにもさっぱり……",
-   "en": ""
+   "en": "Who knows...?[p:20] I haven't the faintest idea..."
   },
   {
    "id": "00043e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ま、いっか！",
-   "en": ""
+   "en": "Eh, who cares!"
   }
  ]
 }

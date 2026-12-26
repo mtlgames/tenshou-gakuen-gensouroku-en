@@ -7,105 +7,105 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……い……き……か～……",
-   "en": ""
+   "en": "...you... a... live...?"
   },
   {
    "id": "000151",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "やっと、目が覚めましたね[p:40][n]これで、ひと安心です　[p:30]よかった……",
-   "en": ""
+   "en": "You are awake at last.[p:40][n]Now we can rest easy.[p:30] I am so glad..."
   },
   {
    "id": "0001b0",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……[p:50]大丈夫ですか？",
-   "en": ""
+   "en": "Um...[p:50] are you all right?"
   },
   {
    "id": "0001e1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "びっくりしたよ！[p:50][n]身内が行き倒れてんだもん",
-   "en": ""
+   "en": "You scared the heck outta me![p:50][n]I mean, one of our own, lying there out cold!"
   },
   {
    "id": "000222",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……ホント、[p:10]心配したんだぞ！",
-   "en": ""
+   "en": "...Seriously,[p:10] I was worried about you!"
   },
   {
    "id": "00025d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "強い日差しに[n]やられてしまったようですね",
-   "en": ""
+   "en": "The strong sun seems to have gotten the better of[n]you."
   },
   {
    "id": "000298",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "少し[p:20]横になっていたほうが、[n]いいですよ",
-   "en": ""
+   "en": "It would be best to stay[p:20] lying down for a little[n]while."
   },
   {
    "id": "0002dd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ホント、ドジだね～……",
-   "en": ""
+   "en": "Jeez, what a klutz..."
   },
   {
    "id": "000306",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "結奈に感謝しなよ、[p:50][n]看病してくれたんだからさ",
-   "en": ""
+   "en": "You better thank Yuina.[p:50][n]She's the one who nursed you."
   },
   {
    "id": "000351",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "冷たいジュースです……[p:55]どうぞ",
-   "en": ""
+   "en": "Um, here's some cold juice...[p:55] Please."
   },
   {
    "id": "00038c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私が看てますから……",
-   "en": ""
+   "en": "I will stay and look after him..."
   },
   {
    "id": "0003b3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "伽月さんと若林くんは、[p:40][n]皆さんと合流していて[p:10]いいですよ",
-   "en": ""
+   "en": "Kazuki-san, Wakabayashi-kun,[p:40] please go ahead[p:10][n]and join the others."
   },
   {
    "id": "00040c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいの？[p:30][n]じゃあ、[p:10]先に行ってるね！",
-   "en": ""
+   "en": "You sure?[p:30][n]Okay,[p:10] we'll go on ahead, then!"
   },
   {
    "id": "000451",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕も[p:20]那須乃さんに[n]怒られますから……",
-   "en": ""
+   "en": "And I'll[p:20] get scolded by Nasuno-san if I don't..."
   },
   {
    "id": "00048c",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "すみません、[p:40]お先に",
-   "en": ""
+   "en": "S-sorry,[p:40] I'll be going."
   }
  ]
 }

@@ -6,77 +6,77 @@
    "id": "000056",
    "kind": "place",
    "jp": "路地裏",
-   "en": ""
+   "en": "Back Alley"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "すっかり日が暮れてしまったな",
-   "en": ""
+   "en": "The sun's gone down completely."
   },
   {
    "id": "0000b3",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はっ！！　[c:ff6a020100]……[p:20][c:ff6a020200][c:ff32030002000000][c:ff340300]、感じるか！？[p:20][n][c:ff69020103]な、なぜだ？　こんなところに……",
-   "en": ""
+   "en": "What...!! [c:ff6a020100]...[p:20][c:ff6a020200][c:ff32030002000000][c:ff340300], do you feel that!?[p:20][n][c:ff69020103]B-But why? In a place like this..."
   },
   {
    "id": "00012c",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "くそっ、考えてる暇はない[n]行くぞ、[c:ff32030002000000][c:ff340300]！！",
-   "en": ""
+   "en": "Damn, there's no time to think. Let's go,[n][c:ff32030002000000][c:ff340300]!!"
   },
   {
    "id": "0002a3",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20][c:ff6a020200]郷の天魔よりも格段に強い[n]そして……[p:20]邪だ……[w][c:ff69020103]これでは、祓うことなど……[n]月詠は、こんな奴らと……？",
-   "en": ""
+   "en": "...[p:20][c:ff6a020200]Far stronger than any tenma in the village. And...[p:20][n]wicked...[w][c:ff69020103]How could anyone cleanse a thing like this...? Is[n]this what Tsukuyomi fights...?"
   },
   {
    "id": "00032d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "し、しかし、なぜだ……[n]なぜ殲滅を目的とした討魔をしている？[w]印を使えんのか！",
-   "en": ""
+   "en": "B-But why...? Why make annihilation the goal of[n]your quelling?[w]Can't you use the sealing signs!?"
   },
   {
    "id": "0003a6",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あら～ん、あたしたちはぁ[n]いっつもこんな感じィ～みたいな……[w]身体、張ってんのよん",
-   "en": ""
+   "en": "Oh myyy, for us it's, like, aaalways kinda like this...[w]We're putting our bodies on the line, y'knooow?"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それでは、いくらお前らがタフでも[n]もたんだろう[w]お前らの任務は、[n]もはや討魔とは呼べんぞ",
-   "en": ""
+   "en": "Then however tough you people are, you won't last.[w]What you're doing can't even be called quelling[n]anymore."
   },
   {
    "id": "000482",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "では、自分の目で確かめてみることだ[w][c:ff690d0103]あなた方の討魔とやらと[n]我々の背負った任務が違うことを……[w][c:ff690d0203][r:　じ]天[r:ぶん]照[r:たち]館の信じている世界観が[w]いかに狭小であるかを[n]少しでも理解できるだろう",
-   "en": ""
+   "en": "Then see for yourselves[w][c:ff690d0103]how your so-called quelling differs from the[n]mission we bear...[w][c:ff690d0203]Perhaps then you will begin to understand[w]just how narrow a view of the world you of[n]Tenshoukan hold."
   },
   {
    "id": "000578",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そこのビルの地下室に行ってみな[n]いいモノが見られるから……",
-   "en": ""
+   "en": "Go check out the basement of that building there.[n]You'll see something reeeal nice..."
   },
   {
    "id": "0005d0",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "じゃあね……[p:20]帰ろう、凛ちゃん",
-   "en": ""
+   "en": "See ya, then...[p:20] Let's go home, Rin-chan."
   },
   {
    "id": "000601",
@@ -84,14 +84,14 @@
    "speaker": "姫宮",
    "joined": "after",
    "jp": "クンクン……",
-   "en": ""
+   "en": "*sniff, sniff*..."
   },
   {
    "id": "000627",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あーん、また[r:しし]匂[r:ゅう]いがついちゃった……",
-   "en": ""
+   "en": "Awww, that stink of death's, like, all over me[n]again..."
   },
   {
    "id": "000681",
@@ -104,105 +104,105 @@
    "id": "000752",
    "kind": "place",
    "jp": "下水道",
-   "en": ""
+   "en": "Sewers"
   },
   {
    "id": "00078b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ここか……？",
-   "en": ""
+   "en": "Is this the place...?"
   },
   {
    "id": "0007b4",
    "kind": "dlg",
    "speaker": "？(京羅樹)",
    "jp": "ハロー、[p:60][n]ユーたちも来てたんだ",
-   "en": ""
+   "en": "Hello, hello.[p:60] So you guys came, too, huh?"
   },
   {
    "id": "0007eb",
    "kind": "dlg",
    "speaker": "？(京羅樹)",
    "jp": "立てるかい？[p:10]　ナギ……",
-   "en": ""
+   "en": "Can you stand?[p:10] Nagi..."
   },
   {
    "id": "000820",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "深手はない……",
-   "en": ""
+   "en": "No deep wounds..."
   },
   {
    "id": "0008b3",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うっ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "0008d8",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "あ、[p:30]これね……",
-   "en": ""
+   "en": "Oh,[p:30] this stuff..."
   },
   {
    "id": "0008ff",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ああ、そうか、[p:15]九条ちゃんは、[p:10][n]こういうの見慣れてないか",
-   "en": ""
+   "en": "Ah, right.[p:15] You're not used to seeing[p:10] this kinda[n]thing, are you, Kujou-chan?"
   },
   {
    "id": "000952",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "オレっちらは、日常だからなぁ",
-   "en": ""
+   "en": "For guys like us, it's just another day."
   },
   {
    "id": "000989",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "説明してもムダだ[p:80][n][r:コイ]天[r:ツら]照の討魔に、血は出ない……",
-   "en": ""
+   "en": "No use explaining.[p:80] When this Tenshou lot quell, no[n]blood is shed..."
   },
   {
    "id": "0009e6",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "護符や呪を使えば……",
-   "en": ""
+   "en": "If you used talismans and incantations..."
   },
   {
    "id": "000a17",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "この際だから、ちょっとだけ[n]レクチャーしてあげちゃおっかな……",
-   "en": ""
+   "en": "Well, since we're here, maybe I'll give you a little[n]lecture..."
   },
   {
    "id": "000a6a",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "コイツらの残留霊気、見てよ[p:60][n]アンタなら解るっしょ？",
-   "en": ""
+   "en": "Check out the spirit energy left on these things.[p:60][n]You of all people can tell, right?"
   },
   {
    "id": "000ab5",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "思念とか怨念とか、[p:60][n]いろいろ混じり合ってるのがさぁ",
-   "en": ""
+   "en": "Lingering thoughts, grudges,[p:60] all kinds of stuff, all[n]mixed up together."
   },
   {
    "id": "000b00",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ここまで歪んだ奴らに[p:70][n]普通の[r:す]呪[r:そ]詛なんて通用しないのよ",
-   "en": ""
+   "en": "When they're twisted this bad,[p:70] no ordinary[n]incantation's gonna work on them."
   },
   {
    "id": "000b5f",
@@ -216,35 +216,35 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ユーたちは古い神さん相手に[p:70][n][r:はら]祓いだの[r:しず]鎮めだのって言って、",
-   "en": ""
+   "en": "You guys are dealing with ancient gods.[p:70] You go on[n]about cleansing them and quelling them,"
   },
   {
    "id": "000be1",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "御封地に[r:まつ]祀ってりゃいいかも[n]しれないけど……",
-   "en": ""
+   "en": "and maybe it's enough to enshrine them at some[n]Seal Site, but..."
   },
   {
    "id": "000c2a",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "都会じゃ、こういう[r:えん]怨[r:こん]恨[r:れい]霊ってのが、[p:60][n]満載なわけよ",
-   "en": ""
+   "en": "in the big city, baby, we've got vengeful spirits like[n]these[p:60] coming out of our ears."
   },
   {
    "id": "000c8b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "コイツらの対処は、至ってシンプル[p:50][n]キッチリと[r:めっ]滅してやればいいのさ",
-   "en": ""
+   "en": "The way to handle them is super simple.[p:50] You just[n]wipe them out, good and proper."
   },
   {
    "id": "000cf2",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": ""
+   "en": "That[p:70] is how we of Tsukuyomi, the shadows, fight..."
   },
   {
    "id": "000d33",
@@ -258,13 +258,13 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "さてと……[p:70]お家に[r:かえ]還っかね[p:95][n]ナギ、[p:30]ちゃんとまっすぐ歩けよ",
-   "en": ""
+   "en": "Now then...[p:70] Shall we head on home?[p:95] Nagi,[p:30] walk[n]straight, okay?"
   },
   {
    "id": "000e9f",
    "kind": "place",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   },
   {
    "id": "000ebd",
@@ -278,91 +278,91 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なあ、[c:ff32030002000000][c:ff340300]……[p:20][n][c:ff69020103][c:ff6a020100][p:20]……[p:20][c:ff6a020200]いや……[p:20]いい……",
-   "en": ""
+   "en": "Say, [c:ff32030002000000][c:ff340300]...[p:20] [c:ff69020103][c:ff6a020100][p:20]...[p:20][c:ff6a020200]No...[p:20] Never mind..."
   },
   {
    "id": "000ff2",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ユーたちは古い神さん相手に[p:70][n][r:はら]祓いだの[r:しず]鎮めだのって言って、",
-   "en": ""
+   "en": "You guys are dealing with ancient gods.[p:70] You go on[n]about cleansing them and quelling them,"
   },
   {
    "id": "001054",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "御封地に[r:まつ]祀ってりゃいいかも[n]しれないけど……",
-   "en": ""
+   "en": "and maybe it's enough to enshrine them at some[n]Seal Site, but..."
   },
   {
    "id": "00109e",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "都会じゃ、こういう[r:えん]怨[r:こん]恨[r:れい]霊ってのが、[p:60][n]満載なわけよ",
-   "en": ""
+   "en": "in the big city, baby, we've got vengeful spirits like[n]these[p:60] coming out of our ears."
   },
   {
    "id": "001100",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "コイツらの対処は、至ってシンプル[p:50][n]キッチリと[r:めっ]滅してやればいいのさ",
-   "en": ""
+   "en": "The way to handle them is super simple.[p:50] You just[n]wipe them out, good and proper."
   },
   {
    "id": "001168",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": ""
+   "en": "That[p:70] is how we of Tsukuyomi, the shadows, fight..."
   },
   {
    "id": "00123d",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "綾人……[p:20]お前は性急すぎた……[n]そう気を張るでない[w][c:ff69160103]しばらく休んでおれ……",
-   "en": ""
+   "en": "Ayahito...[p:20] You were far too hasty... Don't wind[n]yourself so tight, my boy.[w][c:ff69160103]Take a rest for a while..."
   },
   {
    "id": "00134a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんだよぉ、総代！　水臭いぞぉ[n]こっそり出入り行ってただなんて！",
-   "en": ""
+   "en": "C'mon, President! Why're you being such a[n]stranger? Sneaking off to raid their turf without us!"
   },
   {
    "id": "00139e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その発言はいくらなんでも…！[n][p:20]我々の状況を理解して下さい[w][c:ff69010103]郷司から直に、[n]謹慎の命が下ったということは…",
-   "en": ""
+   "en": "Really, that is no way to put it...! [p:20]Please try to[n]understand the situation we are in.[w][c:ff69010103]If the Village Chief himself has ordered us[n]confined, it means..."
   },
   {
    "id": "001417",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "結奈ぁ、あたしだって[w]総代と[c:ff32030003000000][c:ff340300]が火中の栗を[n]拾いに行ったのはわかってるよ[w]だからこそ[n]今退いたら負けなんじゃないの？",
-   "en": ""
+   "en": "Yuina, I get it, okay?[w]I know the President and [c:ff32030003000000][c:ff340300] went[n]and stuck their necks out for the rest of us.[w]That's exactly why we lose if we back down now,[n]right?"
   },
   {
    "id": "0014a1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お気持ちは、お察しします[w]ですが、宗家の立場も考えて欲しい……[n]九条の名をこれ以上汚すワケには…",
-   "en": ""
+   "en": "I do understand how you feel.[w]But I ask you to think of the position of the main[n]house as well...[w]We cannot let the name of Kujou be tarnished any[n]further..."
   },
   {
    "id": "001514",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははっ、やっぱそうだよね[n]そりゃ、あたしらとは…",
-   "en": ""
+   "en": "Haha, yeah, figures. I mean, you guys and us are[n]just..."
   },
   {
-   "id": "0018b2",
+   "id": "0018a6",
    "kind": "dlg",
    "speaker": "九条",
-   "jp": "よ……[p:20][n]俺たちはいったい……",
-   "en": ""
+   "jp": "[c:ff32030002000000][c:ff340300]よ……[p:20][n]俺たちはいったい……",
+   "en": "[c:ff32030002000000][c:ff340300]...[p:20] What in the world are we..."
   }
  ]
 }

@@ -1,0 +1,134 @@
+{
+  "styles": {
+    "cap": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7, "size": 30, "box": [40, 398, 560, 42], "color": [255, 255, 255], "outline": [10, 0, 10, 2]},
+    "top": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7, "size": 30, "box": [40, 10, 560, 42], "color": [255, 255, 255], "outline": [10, 0, 10, 2]},
+    "serif": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7}
+  },
+  "COMBINATION/501": {
+    "still": 270,
+    "text": [
+      {"style": "cap", "text": "Smite Evil, Reveal the Right", "from": 146, "full": 152, "to": 184, "gone": 192},
+      {"style": "cap", "text": "Gale Lightblade", "from": 228, "full": 240}
+    ]
+  },
+  "COMBINATION/502": {
+    "still": 323,
+    "text": [
+      {"style": "cap", "text": "Smite Evil, Reveal the Right", "from": 146, "full": 152, "to": 188, "gone": 198},
+      {"style": "cap", "text": "Gale Lightblade", "from": 288, "full": 300}
+    ]
+  },
+  "COMBINATION/503": {
+    "still": 370,
+    "text": [
+      {"style": "cap", "text": "Wailing of Lost Souls", "from": 262, "full": 270, "to": 282, "gone": 288},
+      {"style": "top", "text": "Twin Tiger Dance", "from": 328, "full": 338}
+    ]
+  },
+  "COMBINATION/504": {
+    "still": 440,
+    "text": [
+      {"style": "cap", "text": "Dragon and Tiger Clash", "from": 330, "full": 336, "to": 350, "gone": 360},
+      {"style": "top", "text": "Black Fire Dragon", "from": 396, "full": 408}
+    ]
+  },
+  "COMBINATION/507": {
+    "still": 506,
+    "text": [
+      {"style": "cap", "text": "Suzaku Gate, Open", "from": 394, "full": 408, "to": 456, "gone": 466},
+      {"style": "cap", "text": "Demon Parade", "from": 468, "full": 480}
+    ]
+  },
+  "COMBINATION/508": {
+    "still": 323,
+    "text": [
+      {"style": "cap", "text": "Peerless Beauty", "from": 224, "full": 234, "to": 250, "gone": 260},
+      {"style": "cap", "text": "Paradise Dream", "from": 290, "full": 300}
+    ]
+  },
+  "COMBINATION/509": {
+    "still": 518,
+    "text": [
+      {"style": "cap", "text": "Weird and Wondrous", "from": 426, "full": 434, "to": 474, "gone": 482},
+      {"style": "top", "text": "Electric Brolly", "from": 484, "full": 492}
+    ]
+  },
+  "COMBINATION/510": {
+    "still": 420,
+    "text": [
+      {"style": "cap", "text": "Unprecedented Release", "from": 308, "full": 314, "to": 336, "gone": 342},
+      {"style": "cap", "text": "War God Trinity", "from": 343, "full": 353}
+    ]
+  },
+  "COMBINATION/511": {
+    "still": 270,
+    "text": [
+      {"style": "cap", "text": "A Hundred Flowers in Riot", "from": 172, "full": 176, "to": 188, "gone": 194},
+      {"style": "top", "text": "Sakura Rock Keep", "from": 238, "full": 250}
+    ]
+  },
+  "COMBINATION/512": {
+    "still": 248,
+    "text": [
+      {"style": "cap", "text": "The Keen Blade Cuts the Knot", "from": 136, "full": 146, "to": 180, "gone": 190},
+      {"style": "top", "text": "Rising Water God", "from": 222, "full": 232}
+    ]
+  },
+  "COMBINATION/513": {
+    "still": 520,
+    "text": [
+      {"style": "cap", "text": "The Benevolent Have No Enemies", "from": 300, "full": 310, "to": 338, "gone": 346},
+      {"style": "cap", "text": "Cosmic Will", "from": 362, "full": 374, "to": 468, "gone": 482}
+    ]
+  },
+  "COMBINATION/514": {"keep": "Latin letters"},
+  "COMBINATION/515": {
+    "still": 274,
+    "text": [
+      {"style": "top", "text": "Pandemonium", "from": 142, "full": 150, "to": 188, "gone": 196},
+      {"style": "top", "text": "Burn Baby Hell", "from": 200, "full": 208}
+    ]
+  },
+  "COMBINATION/516": {"keep": "Latin letters"},
+  "COMBINATION/517": {"keep": "Latin letters"},
+  "COMBINATION/518": {
+    "still": 188,
+    "erase": [
+      {"box": [448, 148, 116, 222], "from": 148, "at": 176, "ink": [[255, 255, 255], [15, 10, 20]], "near": 70, "grow": 5},
+      {"box": [444, 372, 118, 28], "from": 152, "at": 176, "ink": [255, 255, 255], "near": 90, "grow": 4}
+    ],
+    "text": [
+      {"style": "serif", "text": "Seiryuu", "size": 80, "box": [454, 140, 100, 256], "rotate": -90, "color": [255, 255, 255], "shadow": [10, 10, 40, 4, 4], "from": 150, "full": 164}
+    ]
+  },
+  "COMBINATION/519": {
+    "still": 164,
+    "erase": [
+      {"box": [64, 292, 214, 114], "from": 102, "at": 144, "ink": [[250, 0, 0], [10, 0, 0]], "near": 70, "grow": 5},
+      {"box": [298, 368, 136, 30], "from": 102, "at": 144, "ink": [255, 255, 255], "near": 90, "grow": 4}
+    ],
+    "text": [
+      {"style": "serif", "text": "Byakko", "size": 90, "box": [58, 298, 300, 108], "align": "left", "color": [250, 0, 0], "shadow": [20, 0, 0, 4, 4], "from": 104, "full": 118}
+    ]
+  },
+  "COMBINATION/520": {
+    "still": 164,
+    "erase": [
+      {"box": [68, 282, 236, 124], "from": 110, "at": 144, "ink": [[255, 255, 255], [10, 0, 0]], "near": 70, "grow": 5},
+      {"box": [294, 362, 118, 28], "from": 110, "at": 144, "ink": [255, 255, 255], "near": 90, "grow": 4}
+    ],
+    "text": [
+      {"style": "serif", "text": "Suzaku", "size": 90, "box": [68, 284, 320, 108], "align": "left", "color": [255, 255, 255], "shadow": [20, 0, 0, 4, 4], "from": 110, "full": 120}
+    ]
+  },
+  "COMBINATION/521": {
+    "still": 164,
+    "erase": [
+      {"box": [354, 66, 204, 100], "from": 122, "at": 156, "ink": [[255, 255, 255], [20, 40, 30]], "near": 60, "grow": 4},
+      {"box": [438, 166, 122, 28], "from": 122, "at": 156, "ink": [255, 255, 255], "near": 80, "grow": 3}
+    ],
+    "text": [
+      {"style": "serif", "text": "Genbu", "size": 80, "box": [320, 70, 260, 100], "color": [255, 255, 255], "shadow": [20, 40, 30, 4, 4], "from": 124, "full": 134}
+    ]
+  }
+}

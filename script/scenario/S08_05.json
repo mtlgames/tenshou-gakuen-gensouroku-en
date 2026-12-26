@@ -6,28 +6,28 @@
    "id": "00006e",
    "kind": "place",
    "jp": "菊宮堂",
-   "en": ""
+   "en": "Kikumiya-dou"
   },
   {
    "id": "0000a1",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "……[p:20][c:ff6a190200]来たね",
-   "en": ""
+   "en": "...[p:20][c:ff6a190200]So ya came."
   },
   {
    "id": "0000ce",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "0000df",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "なあ、隼人……[p:20]止められなかったのか？",
-   "en": ""
+   "en": "Say, Hayato...[p:20] Couldn't ya have stopped it?"
   },
   {
    "id": "000110",
@@ -35,42 +35,42 @@
    "speaker": "石見",
    "joined": "after",
    "jp": "大層なバケモノだったらしい",
-   "en": ""
+   "en": "I hear it was one hell of a monster."
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ははは……あの時と同じだ",
-   "en": ""
+   "en": "Hahaha... It's the same as back then."
   },
   {
    "id": "000172",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "笑わせるな！[n]お前は、なぜ教官になった？[w][c:ff69190103]あのような……[p:20]あのような悲劇から[n][r:アイ]学[r:ツら]生を守るために……",
-   "en": ""
+   "en": "Don't make me laugh![n]What'd ya become a teacher for?[w][c:ff69190103]Wasn't it to protect these kids...[p:20] from a tragedy[n]like... like that one...?"
   },
   {
    "id": "000204",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "そうだったな……[w][c:ff69170103]俺も、もう老いたかな……[n]あいつらのようには“験”を発露できん",
-   "en": ""
+   "en": "Yeah, it was...[w][c:ff69170103]Maybe I've gotten old, too...[n]I can't bring out my gen the way they do."
   },
   {
    "id": "000261",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "フン、[p:20]そうやって爺さんたちと[n]コソコソ[r:たわむ]戯れて、枯れていけばいいさね",
-   "en": ""
+   "en": "Hmph.[p:20] Then go on sneakin' around, playin' games[n]with those old geezers, till ya wither up."
   },
   {
    "id": "0002bf",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "今、再び神子に関われというのか？[n]オマエのその目はどうだ？[w]最強の術者とまで[r:うた]謳われた風間は[n]どうなった？",
-   "en": ""
+   "en": "You're telling me to get involved with a Divine[n]Child again, now? What about that eye of yours?[w]And Kazama? They hailed him as the strongest[n]master of the arts there was. What became of him?"
   },
   {
    "id": "000337",
@@ -84,140 +84,140 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "わかっていたろ、彩女……[n]いつかこんな日が来ることは……[w][c:ff69170203]そして、それに[n]関わってはいけないこともな…",
-   "en": ""
+   "en": "You knew it, Ayame...[n]You knew a day like this would come...[w][c:ff69170203]And that we mustn't get involved when it did..."
   },
   {
    "id": "0003d4",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "でも……",
-   "en": ""
+   "en": "But still..."
   },
   {
    "id": "0003f0",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "まぁ、解っちゃいるが、[n]ケリはつけねば……ってな[w]だから、ここに来た",
-   "en": ""
+   "en": "Well, I know all that. But it's got to be settled, one[n]way or another...[w]That's why I came here."
   },
   {
    "id": "00044d",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ふっ……[p:20][c:ff69190103]……待ってな",
-   "en": ""
+   "en": "Heh...[p:20] [c:ff69190103]...Wait there."
   },
   {
    "id": "0004aa",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "よく手入れしてくれている…",
-   "en": ""
+   "en": "You've taken good care of it..."
   },
   {
    "id": "0004cd",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "で、状況は？",
-   "en": ""
+   "en": "So, how do things stand?"
   },
   {
    "id": "0004ed",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "やはり風間の様子が、おかしい……[n]法眼なる[r:ばけ]怪[r:もの]人とも繋がりがありそうだ",
-   "en": ""
+   "en": "There's something wrong with Kazama, all right...[w]And it looks like he's got ties to that monster[n]Hougen."
   },
   {
    "id": "00055b",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まさか……[p:20]降臨したのか…？[w]ならば、なぜ邪心を討つべき九条は[n]逝った？",
-   "en": ""
+   "en": "It can't be...[p:20] Has it descended...?[w]Then why's Kujou gone? He's the one who was[n]meant to strike down that wicked heart."
   },
   {
    "id": "0005be",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "九条　綾人は、天が遣わし神子では[n]なかったのかもしれない……[w][c:ff69170103]風間の元へ、あの子を送っては[n]いけなかったのかもなぁ",
-   "en": ""
+   "en": "Ayahito Kujou may not have been the Divine Child[n]sent by heaven...[w][c:ff69170103]Maybe we should never have sent that boy to[n]Kazama."
   },
   {
    "id": "00064e",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "あの時と同じ……[p:20]陽の道を？",
-   "en": ""
+   "en": "Same as back then...[p:20] The yang path?"
   },
   {
    "id": "000686",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "さぁな……[p:20]だが……[n][c:ff6a170100]……[p:20][c:ff6a170200][c:ff69170103]月詠が揺れ出している[w][c:ff69170203]ウチにもやがて、その波は[n]押し寄せるだろうよ",
-   "en": ""
+   "en": "Who knows...[p:20] But...[n][c:ff6a170100]...[p:20][c:ff6a170200][c:ff69170103]Tsukuyomi's starting to shake.[w][c:ff69170203]Sooner or later, that wave will come crashing in on[n]us, too."
   },
   {
    "id": "000704",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "……[p:20]忙しくなりそうだな",
-   "en": ""
+   "en": "...[p:20]Looks like we're gonna be busy."
   },
   {
    "id": "000732",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "イキがったところで、残念ながら、[n]験を錆付かせてる今の俺達の実力は、[w]推して知るべしだ……",
-   "en": ""
+   "en": "We can talk as big as we like, but sad to say, we've[n]let our gen get rusty.[w]You can guess what we're good for now..."
   },
   {
    "id": "0007a5",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "気は短いが、その位の現実は[n]心得ているつもりさ",
-   "en": ""
+   "en": "I got a short temper, but I know that much about[n]how things are."
   },
   {
    "id": "0007dc",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "だが、一太刀なら……[n]一撃必殺の仕事なら、まだやれる……",
-   "en": ""
+   "en": "But a single stroke...[n]If it's one blow, one kill, I can still do the job..."
   },
   {
    "id": "000828",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まったく……[n]人のこと言えた義理じゃないね[w][c:ff6a190100]……",
-   "en": ""
+   "en": "Good grief...[n]You're a fine one to talk about other people.[w][c:ff6a190100]..."
   },
   {
    "id": "000870",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "しかし、康胤とは、今、一度[n]話は出来ないんだろうか……[w][c:ff69170103]あいつは何を考えているんだ…",
-   "en": ""
+   "en": "But I wonder, couldn't we talk to Yasutane, just[n]once more...?[w][c:ff69170103]What's goin' on in that head of his...?"
   },
   {
    "id": "0008e7",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20][c:ff6a170200][c:ff69170103]…アイツの思考を[n]俺達、常人が考えるだけ無駄さ[w]天のみぞ知る、ってやつだ",
-   "en": ""
+   "en": "...[p:20][c:ff6a170200][c:ff69170103]...No use ordinary people like us trying to work[n]out how he thinks.[w]Heaven only knows, as they say."
   },
   {
    "id": "000964",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "……[p:20][c:ff6a190200][c:ff69190103]そうだな",
-   "en": ""
+   "en": "...[p:20][c:ff6a190200][c:ff69190103]Yeah, true enough."
   },
   {
    "id": "000a6a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "総代不在のまま、明日の追悼式を[n]迎えようとしている[w]これが、事実上の執行部の[n]葬式にもなるのか……[w]うんにゃ、そうではあるまい？[n]のう、[c:ff32030007000000][c:ff340300]……",
-   "en": ""
+   "en": "Still no President, and tomorrow the memorial's[n]upon us.[w]Is it to be the Committee's own funeral, too, when[n]all's said and done...?[w]Nay, that it'll not be, will it?[n]Eh, [c:ff32030007000000][c:ff340300]...?"
   }
  ]
 }

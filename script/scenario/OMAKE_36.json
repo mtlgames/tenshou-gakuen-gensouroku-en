@@ -7,98 +7,98 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ここか……？",
-   "en": ""
+   "en": "Is this the place...?"
   },
   {
    "id": "0000ab",
    "kind": "dlg",
    "speaker": "？(京羅樹)",
    "jp": "ハロー、[p:60][n]ユーたちも来てたんだ",
-   "en": ""
+   "en": "Hello, hello.[p:60] So you guys came, too, huh?"
   },
   {
    "id": "0000e2",
    "kind": "dlg",
    "speaker": "？(京羅樹)",
    "jp": "立てるかい？[p:10]　ナギ……",
-   "en": ""
+   "en": "Can you stand?[p:10] Nagi..."
   },
   {
    "id": "000117",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "深手はない……",
-   "en": ""
+   "en": "No deep wounds..."
   },
   {
    "id": "0001aa",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うっ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "0001cf",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "あ、[p:30]これね……",
-   "en": ""
+   "en": "Oh,[p:30] this stuff..."
   },
   {
    "id": "0001f6",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ああ、そうか、[p:15]九条ちゃんは、[p:10][n]こういうの見慣れてないか",
-   "en": ""
+   "en": "Ah, right.[p:15] You're not used to seeing[p:10] this kinda[n]thing, are you, Kujou-chan?"
   },
   {
    "id": "000249",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "オレっちらは、日常だからなぁ",
-   "en": ""
+   "en": "For guys like us, it's just another day."
   },
   {
    "id": "000280",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "説明してもムダだ[p:80][n][r:コイ]天[r:ツら]照の討魔に、血は出ない……",
-   "en": ""
+   "en": "No use explaining.[p:80] When this Tenshou lot quell, no[n]blood is shed..."
   },
   {
    "id": "0002dd",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "護符や呪を使えば……",
-   "en": ""
+   "en": "If you used talismans and incantations..."
   },
   {
    "id": "00030e",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "この際だから、ちょっとだけ[n]レクチャーしてあげちゃおっかな……",
-   "en": ""
+   "en": "Well, since we're here, maybe I'll give you a little[n]lecture..."
   },
   {
    "id": "000361",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "コイツらの残留霊気、見てよ[p:60][n]アンタなら解るっしょ？",
-   "en": ""
+   "en": "Check out the spirit energy left on these things.[p:60][n]You of all people can tell, right?"
   },
   {
    "id": "0003ac",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "思念とか怨念とか、[p:60][n]いろいろ混じり合ってるのがさぁ",
-   "en": ""
+   "en": "Lingering thoughts, grudges,[p:60] all kinds of stuff, all[n]mixed up together."
   },
   {
    "id": "0003f7",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ここまで歪んだ奴らに[p:70][n]普通の[r:す]呪[r:そ]詛なんて通用しないのよ",
-   "en": ""
+   "en": "When they're twisted this bad,[p:70] no ordinary[n]incantation's gonna work on them."
   },
   {
    "id": "000456",
@@ -112,35 +112,35 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ユーたちは古い神さん相手に[p:70][n][r:はら]祓いだの[r:しず]鎮めだのって言って、",
-   "en": ""
+   "en": "You guys are dealing with ancient gods.[p:70] You go on[n]about cleansing them and quelling them,"
   },
   {
    "id": "0004d8",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "御封地に[r:まつ]祀ってりゃいいかも[n]しれないけど……",
-   "en": ""
+   "en": "and maybe it's enough to enshrine them at some[n]Seal Site, but..."
   },
   {
    "id": "000521",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "都会じゃ、こういう[r:えん]怨[r:こん]恨[r:れい]霊ってのが、[p:60][n]満載なわけよ",
-   "en": ""
+   "en": "in the big city, baby, we've got vengeful spirits like[n]these[p:60] coming out of our ears."
   },
   {
    "id": "000582",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "コイツらの対処は、至ってシンプル[p:50][n]キッチリと[r:めっ]滅してやればいいのさ",
-   "en": ""
+   "en": "The way to handle them is super simple.[p:50] You just[n]wipe them out, good and proper."
   },
   {
    "id": "0005e9",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": ""
+   "en": "That[p:70] is how we of Tsukuyomi, the shadows, fight..."
   },
   {
    "id": "00062a",
@@ -154,7 +154,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "さてと……[p:70]お家に[r:かえ]還っかね[p:95][n]ナギ、[p:30]ちゃんとまっすぐ歩けよ",
-   "en": ""
+   "en": "Now then...[p:70] Shall we head on home?[p:95] Nagi,[p:30] walk[n]straight, okay?"
   }
  ]
 }

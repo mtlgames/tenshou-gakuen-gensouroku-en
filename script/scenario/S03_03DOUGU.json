@@ -6,200 +6,200 @@
    "id": "000089",
    "kind": "place",
    "jp": "菊宮堂",
-   "en": ""
+   "en": "Kikumiya-dou"
   },
   {
-   "id": "0000c6",
+   "id": "0000ba",
    "kind": "dlg",
    "speaker": "若林",
-   "jp": "、こんにちは[n]お買い物ですか？",
-   "en": ""
+   "jp": "[c:ff32030004000000][c:ff340300]、こんにちは[n]お買い物ですか？",
+   "en": "Oh, [c:ff32030004000000][c:ff340300], hello. Are you here to[n]shop?"
   },
   {
    "id": "0000e7",
    "kind": "choice",
    "jp": "買い物にきた",
-   "en": ""
+   "en": "I came to buy something"
   },
   {
    "id": "0000f9",
    "kind": "choice",
    "jp": "別に用はない",
-   "en": ""
+   "en": "Nothing in particular"
   },
   {
    "id": "00010b",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕はもう終わったので失礼しますね[n]それでは……",
-   "en": ""
+   "en": "I'm already done, so, um, I'll be going now.[n]Goodbye..."
   },
   {
    "id": "000192",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕はもう終わったので失礼しますね[n]それでは……",
-   "en": ""
+   "en": "I'm already done, so, um, I'll be going now.[n]Goodbye..."
   },
   {
    "id": "000200",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ここは溜まり場じゃないんだ[p:40][n]用がないんだったら出てお行き",
-   "en": ""
+   "en": "This ain't no hangout.[p:40] If ya got no business here,[n]get goin'."
   },
   {
    "id": "00025a",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "そうさね……[p:60]あんた、暇なら[p:30][n]誠の手伝いでもしておやりよ",
-   "en": ""
+   "en": "Lemme see...[p:60] If ya got time to kill,[p:30] why don'tcha go[n]give Makoto a hand?"
   },
   {
    "id": "0002ab",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "園芸用の殺菌剤買ってったから[p:40][n]人手がほしいんじゃないかねぇ",
-   "en": ""
+   "en": "He bought fungicide for his garden,[p:40] so I figure he[n]could use some help."
   },
   {
    "id": "000307",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ほら、ほら！　[p:30]商売の邪魔だよ！[p:50][n]行った行った！",
-   "en": ""
+   "en": "C'mon, c'mon![p:30] Yer bad for business![p:50] Shoo, shoo!"
   },
   {
    "id": "0003c3",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "0003fc",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あっ、[p:10]あれ？　[c:ff32030004000000][c:ff340300][p:50][n]どうしたんですか？",
-   "en": ""
+   "en": "Oh...[p:10] Huh? [c:ff32030004000000][c:ff340300]?[p:50] Wh-what is it?"
   },
   {
    "id": "000445",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "えっ？[p:20]　手伝ってくれるんですか？[p:50][n]すいません",
-   "en": ""
+   "en": "Huh?[p:20] You'll help me?[p:50] Th-thank you, I'm sorry to[n]trouble you."
   },
   {
    "id": "000497",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あの……[p:30]うれしいです……",
-   "en": ""
+   "en": "Um...[p:30] That makes me really happy..."
   },
   {
    "id": "000553",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "梅雨時は高温多湿なので[p:30][n]よく[p:10]灰色カビ病とかにかかるんです",
-   "en": ""
+   "en": "The rainy season is so hot and humid[p:30] that they[n]often[p:10] come down with gray mold and the like."
   },
   {
    "id": "0005a6",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ほとんどの場合、[p:30][n]根本の花がらや[p:30]枯葉が原因ですから、",
-   "en": ""
+   "en": "In most cases,[p:30] it comes from the spent blooms[p:30] and[n]dead leaves around the roots,"
   },
   {
    "id": "0005f5",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "土の上は、[p:40]いつも綺麗にしておかないと[n]ダメなんですよ",
-   "en": ""
+   "en": "so you always have to[p:40] keep the top of the soil nice[n]and clean!"
   },
   {
    "id": "000640",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ちなみにこの花……[p:40][n]なんだかわかります？",
-   "en": ""
+   "en": "By the way, this flower...[p:40] Do you know what it is?"
   },
   {
    "id": "00067f",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "和名は、[r:さん　]三[r:　しき　]色[r:　すみれ]菫……[p:60][n]パンジーの方が、わかりやすいですね",
-   "en": ""
+   "en": "Its Japanese name is sanshiki-sumire, the[n]three-colored violet...[p:60][w]Though \"pansy\" is easier, isn't it?"
   },
   {
    "id": "0006ee",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "原産国は[p:30]北ヨーロッパなんです",
-   "en": ""
+   "en": "It's originally[p:30] from northern Europe!"
   },
   {
    "id": "000721",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "花言葉は[p:30]「思慮深い」……[p:80][n]１月９日の誕生花で……",
-   "en": ""
+   "en": "In the language of flowers,[p:30] it means \"thoughtful\"...[p:80][n]It's the birth flower for January 9th, and..."
   },
   {
    "id": "0007f9",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あっ、[n]な、長くなってごめんなさい",
-   "en": ""
+   "en": "Oh! I-I'm sorry for going on and on."
   },
   {
    "id": "000876",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "よかった……[n][c:ff32030004000000][c:ff340300]も花が好きなんですね",
-   "en": ""
+   "en": "I'm so glad... [c:ff32030004000000][c:ff340300], you like flowers,[n]too."
   },
   {
    "id": "0008b5",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "でも、",
-   "en": ""
+   "en": "But still..."
   },
   {
-   "id": "0008de",
+   "id": "0008d2",
    "kind": "dlg",
    "speaker": "若林",
-   "jp": "……[n]ありがとうございます",
-   "en": ""
+   "jp": "[c:ff32030004000000][c:ff340300]……[n]ありがとうございます",
+   "en": "[c:ff32030004000000][c:ff340300]... Thank you very much."
   },
   {
    "id": "000909",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "でも、",
-   "en": ""
+   "en": "But still..."
   },
   {
-   "id": "00093a",
+   "id": "00092e",
    "kind": "dlg",
    "speaker": "若林",
-   "jp": "……[n]ありがとうございます",
-   "en": ""
+   "jp": "[c:ff32030004000000][c:ff340300]……[n]ありがとうございます",
+   "en": "[c:ff32030004000000][c:ff340300]... Thank you very much."
   },
   {
    "id": "000965",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "でも、",
-   "en": ""
+   "en": "But still..."
   },
   {
    "id": "00098a",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "よかった……[n][c:ff32030004000000][c:ff340300]も花が好きなんですね",
-   "en": ""
+   "en": "I'm so glad... [c:ff32030004000000][c:ff340300], you like flowers,[n]too."
   },
   {
    "id": "0009c9",
@@ -207,7 +207,7 @@
    "speaker": "若林",
    "joined": "after",
    "jp": "でも、",
-   "en": ""
+   "en": "But still..."
   },
   {
    "id": "0009e8",
@@ -215,7 +215,7 @@
    "speaker": "若林",
    "joined": "before",
    "jp": "……[p:20][c:ff6a040200][c:ff69040103]いや、その……",
-   "en": ""
+   "en": "...[p:20][c:ff6a040200][c:ff69040103]No, um, I mean..."
   },
   {
    "id": "000a15",
@@ -223,7 +223,7 @@
    "speaker": "若林",
    "joined": "after",
    "jp": "あっ、あの……",
-   "en": ""
+   "en": "Oh, u-um..."
   },
   {
    "id": "000a3c",
@@ -231,14 +231,14 @@
    "speaker": "若林",
    "joined": "before",
    "jp": "……[p:20][c:ff6a040200][c:ff69040103]いや、その……",
-   "en": ""
+   "en": "...[p:20][c:ff6a040200][c:ff69040103]No, um, I mean..."
   },
   {
    "id": "000a76",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……[p:20][c:ff6a040200][c:ff69040103]いや、その……",
-   "en": ""
+   "en": "...[p:20][c:ff6a040200][c:ff69040103]No, um, I mean..."
   },
   {
    "id": "000aa3",
@@ -246,7 +246,7 @@
    "speaker": "若林",
    "joined": "after",
    "jp": "あっ、あの……",
-   "en": ""
+   "en": "Oh, u-um..."
   },
   {
    "id": "000ab1",
@@ -254,14 +254,14 @@
    "speaker": "若林",
    "joined": "before",
    "jp": "本当にごめんなさい[n]花のことになるとつい……[w][c:ff69040203]今日は那須乃さんのお世話がないし、[n]自由だなぁって思っ……",
-   "en": ""
+   "en": "I'm really sorry. When it comes to flowers, I just[n]can't...[w][c:ff69040203]I don't have to look after Nasuno-san today, so I[n]was just thinking how nice it is to be free--"
   },
   {
    "id": "000b29",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "はっ！？　[p:20][c:ff32030004000000][c:ff340300]！[w]今、言ったこと、那須乃さんには[n]内緒にしといてくださいね[w]おっ、[p:20]お願いします！",
-   "en": ""
+   "en": "Ack!?[p:20] [c:ff32030004000000][c:ff340300]![w]Wh-what I just said, please keep it a secret from[n]Nasuno-san, okay?[w]P-[p:20]please, I'm begging you!"
   },
   {
    "id": "000ba8",
@@ -275,88 +275,88 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "じゃあ僕、そろそろ戻ります……[n]それでは……",
-   "en": ""
+   "en": "Um, I should be getting back now... Goodbye, then..."
   },
   {
    "id": "000da3",
    "kind": "place",
    "jp": "渡り廊下",
-   "en": ""
+   "en": "Covered Walkway"
   },
   {
    "id": "000dca",
    "kind": "dlg",
    "speaker": "？",
    "jp": "おーい！　[c:ff32030003000000][c:ff340300]！",
-   "en": ""
+   "en": "Heeey! [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "000e19",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "今日も宝蔵院先輩のとこ、行くだろ？[n]楽しみだなぁ",
-   "en": ""
+   "en": "You're going to Houzouin-senpai's place again[n]today, right? Man, I can't wait!"
   },
   {
    "id": "000e55",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おろ、噂をすればなんとやら……",
-   "en": ""
+   "en": "Oh ho, speak of the devil and whatever..."
   },
   {
    "id": "000e8d",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "！！　[p:20]お、[p:20]お主たち……",
-   "en": ""
+   "en": "!![p:20] Y-[p:20]ye two..."
   },
   {
    "id": "000eb4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょうど道場に行こうと[n]思ってたとこなんです[w]さ、さ、行きましょう",
-   "en": ""
+   "en": "We were just on our way to the dojo![w]C'mon, c'mon, let's go!"
   },
   {
    "id": "000f03",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ふぅ……[n]あきらめるとするか……",
-   "en": ""
+   "en": "Phew... Suppose I'd best resign meself to it..."
   },
   {
    "id": "000f8b",
    "kind": "place",
    "jp": "宝蔵院道場",
-   "en": ""
+   "en": "Houzouin Dojo"
   },
   {
    "id": "001019",
    "kind": "place",
    "jp": "宝蔵院道場　内",
-   "en": ""
+   "en": "Inside Houzouin Dojo"
   },
   {
    "id": "001051",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "あ～、[p:20]今日の稽古はぁ～[n]その～[p:20]、なんだ～……",
-   "en": ""
+   "en": "Errr,[p:20] today's training, it's, uhhh...[p:20] how do I say[n]this..."
   },
   {
    "id": "00108e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "先輩、どうしたの？[n]歯切れ悪いよ？",
-   "en": ""
+   "en": "Senpai, what's up? What's with all the hemming[n]and hawing?"
   },
   {
    "id": "0010c4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "今日の稽古は頭を使うんだ！[n]頭脳だ、頭脳！",
-   "en": ""
+   "en": "Today we train with our heads! Brains, I tell ye,[n]brains!"
   },
   {
    "id": "00110d",
@@ -370,158 +370,158 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、用事思い出した！[n]すいませんが失礼しま～す！",
-   "en": ""
+   "en": "Oh, I just remembered I got a thing! Sorry, gotta[n]ruuun!"
   },
   {
    "id": "001174",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい、こら待てい！[n]お主が言ったのだぞ！！　お主が！",
-   "en": ""
+   "en": "Hey, hold it right there! It was your idea, lass!![n]Yours!"
   },
   {
    "id": "0011b1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "えー、[p:20]だって先輩……",
-   "en": ""
+   "en": "Awww,[p:20] but senpai..."
   },
   {
    "id": "0011d7",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "だからワシは昨日……[p:20]……[c:ff6a070103][w][c:ff6a070203][c:ff69070203]ただ、これも定めぞ！[n]ワシは腹をくくった！[w]久々にやる！[n]やるといったらやるぞい！！",
-   "en": ""
+   "en": "That's why yesterday I...[p:20] ...[c:ff6a070103][w][c:ff6a070203][c:ff69070203]But this, too, is fate! I've steeled meself for it![w]It's been a long while, but I'll do it! When I say I'll[n]do it, by thunder, I'll do it!!"
   },
   {
    "id": "001270",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はぁ……[p:20]ねぇ、[c:ff32030003000000][c:ff340300]……[n]あんたからやってよ",
-   "en": ""
+   "en": "Haaah...[p:20] Hey, [c:ff32030003000000][c:ff340300]... You go first."
   },
   {
    "id": "0012c0",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おお！　それはよい考えだ！[n][c:ff32030007000000][c:ff340300]のお手並み、拝見といこう",
-   "en": ""
+   "en": "Ooh! Now there's a fine idea! Let's see what[n][c:ff32030007000000][c:ff340300] is made of!"
   },
   {
    "id": "0013a4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "joined": "after",
-   "jp": "よし、終わりだ、",
-   "en": ""
+   "jp": "よし、終わりだ、[c:ff32030007000000][c:ff340300]",
+   "en": "Right, that's it, [c:ff32030007000000][c:ff340300]!"
   },
   {
    "id": "0013d1",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "次は伽月、お主だ！",
-   "en": ""
+   "en": "Kazuki, ye're next!"
   },
   {
    "id": "0013ec",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はぁーい……",
-   "en": ""
+   "en": "Yeees, sir..."
   },
   {
-   "id": "001418",
+   "id": "00140c",
    "kind": "dlg",
    "speaker": "宝蔵院",
-   "jp": "よ、[n]お主に我が道場を開放しよう[w]これからは、いつでも[n]遠慮なく稽古しに来るがよい[w]ワシも、時間があれば[n]付き合ってやるでな",
-   "en": ""
+   "jp": "[c:ff32030007000000][c:ff340300]よ、[n]お主に我が道場を開放しよう[w]これからは、いつでも[n]遠慮なく稽古しに来るがよい[w]ワシも、時間があれば[n]付き合ってやるでな",
+   "en": "[c:ff32030007000000][c:ff340300], I hereby open my dojo to ye![w]From now on, come and train whenever ye like,[n]and don't be shy about it![w]When I've time to spare, I'll train along with ye."
   },
   {
    "id": "00149e",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ただし、一度、鍛錬した後は、[n]しばらくは道場の敷居を跨がせんぞ",
-   "en": ""
+   "en": "Mind ye, once ye've had a session, I'll not let ye[n]over the dojo's threshold again for a good while!"
   },
   {
    "id": "0014e8",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "あまり根を詰めるのも体に毒だからの[n]がっはっはっは！",
-   "en": ""
+   "en": "Work yourself too hard, and ye'll only do yourself[n]harm! Gahahaha!"
   },
   {
    "id": "001545",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんだよ、[c:ff32030003000000][c:ff340300]！　帰るのか？[n]待っててくれないのかよ～！！",
-   "en": ""
+   "en": "What the heck, [c:ff32030003000000][c:ff340300]! You're leaving?[n]You're not even gonna wait for me!?"
   },
   {
    "id": "001645",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "00166e",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "あれ～？　[c:ff340000]クン、[n]今日もこんな時間？",
-   "en": ""
+   "en": "Oh myyy! [c:ff340000]-kun, this late again today?"
   },
   {
    "id": "0016a2",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "はい、寮までダッシュ～！！",
-   "en": ""
+   "en": "Okaaay, dash all the way to the dooorm!!"
   },
   {
    "id": "001774",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
-   "id": "0017b0",
+   "id": "0017a4",
    "kind": "dlg",
    "speaker": "宝蔵院",
-   "jp": "よ、ようやく見つけたぞ！[w][c:ff69070103]ったく、うろちょろしおって……[p:20][n][c:ff69070203]いい加減に観念せい！！",
-   "en": ""
+   "jp": "[c:ff32030007000000][c:ff340300]よ、ようやく見つけたぞ！[w][c:ff69070103]ったく、うろちょろしおって……[p:20][n][c:ff69070203]いい加減に観念せい！！",
+   "en": "[c:ff32030007000000][c:ff340300], I've found ye at last![w][c:ff69070103]Good grief, gadding about all over the place...[p:20][n][c:ff69070203]It's high time ye gave in, lad!!"
   },
   {
    "id": "001874",
    "kind": "place",
    "jp": "宝蔵院道場",
-   "en": ""
+   "en": "Houzouin Dojo"
   },
   {
    "id": "0018f4",
    "kind": "place",
    "jp": "宝蔵院道場　内",
-   "en": ""
+   "en": "Inside Houzouin Dojo"
   },
   {
    "id": "001925",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "今日は技の修練だ！[n]とりあえずはランニングからだの！[w]修行場のある森まで[n]ワシについてこい！",
-   "en": ""
+   "en": "Today we work on techniques! We'll start with a[n]run, for now![w]Follow me to the training ground in the forest!"
   },
   {
    "id": "001a2a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "これで、本日の修行は終了だ[n]明日も必ず……",
-   "en": ""
+   "en": "That concludes today's training! Tomorrow, too, be[n]sure to..."
   },
   {
    "id": "001a60",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "いや、明日は道場にくる必要はない[n]いいな！　絶対にだ！！",
-   "en": ""
+   "en": "No, ye needn't come to the dojo tomorrow. Hear[n]me, lad!? Whatever ye do, don't come!!"
   }
  ]
 }

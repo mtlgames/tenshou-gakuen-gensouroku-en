@@ -14,42 +14,42 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ、[p:40]今日のお役目……[p:60][n]何だかとても不安で……",
-   "en": ""
+   "en": "Oh, it's just...[p:40] today's duty...[p:60][n]Somehow I feel terribly uneasy..."
   },
   {
    "id": "0001c0",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "我ら裏執行部……",
-   "en": ""
+   "en": "We of the shadow Committee..."
   },
   {
    "id": "0001e3",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "つまり[p:40]討魔の力に目覚めた者たちは[p:40][n]いずれ鎮守人となって",
-   "en": ""
+   "en": "in other words,[p:40] those who have awakened to the[n]power of quelling,[p:40] will in time become shizumori"
   },
   {
    "id": "000234",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "天魔と闘う日々を[n]過ごさなければならない",
-   "en": ""
+   "en": "and must spend our days in battle against the[n]tenma."
   },
   {
    "id": "00026f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "これは、[p:30]天照郷が創立された[p:20][n]平安の世より続く理…[p:90]例外はない",
-   "en": ""
+   "en": "This[p:30] has been the law since the Heian era,[p:20] when[n]Tenshou Village was founded...[p:90][w]There are no exceptions."
   },
   {
    "id": "0002d0",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "じゃあ、[p:40][n]僕たちもいずれ[p:10]鎮守人に……",
-   "en": ""
+   "en": "Then[p:40] we, too, will someday[p:10][n]be shizumori..."
   },
   {
    "id": "000317",
@@ -63,56 +63,56 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まぁ、[p:40]由緒正しき天照館高校の[n]一般生徒からしてみれば、",
-   "en": ""
+   "en": "Well,[p:40] to the ordinary students of venerable[n]Tenshoukan High School,"
   },
   {
    "id": "00038d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "華々しい歴史の裏舞台に隠された[p:40][n]驚愕の事実といったところか",
-   "en": ""
+   "en": "I suppose it would be the shocking truth hidden[p:40][n]behind the scenes of our glorious history."
   },
   {
    "id": "0003de",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "だが……[p:60][n]俺はこのままじゃいけないと思っている",
-   "en": ""
+   "en": "But...[p:60][n]I don't believe things should stay this way."
   },
   {
    "id": "000423",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "やりたいことを[n]自由に選択できる世の中[p:40]……",
-   "en": ""
+   "en": "A world where you're free to choose[p:40] what you want[n]to do..."
   },
   {
    "id": "000464",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺にとっての討魔活動は[p:40]、[n]そんな当たり前のように思える",
-   "en": ""
+   "en": "For me, quelling[p:40] may be the fight[n]to win back a right"
   },
   {
    "id": "0004b1",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "権利を取り戻す闘いなのかもしれないな",
-   "en": ""
+   "en": "that ought to be the most natural thing in the[n]world."
   },
   {
    "id": "0004f0",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "九条さん……[p:40]そこまで考えて…[p:90][n]……総代って、[p:20]大変なんですね",
-   "en": ""
+   "en": "Kujou-san...[p:40] You've thought that far ahead...[p:90][n]...It must be hard,[p:20] being President."
   },
   {
    "id": "00054d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "僕なんか、[p:40]とてもマネ出来そうもないや",
-   "en": ""
+   "en": "Someone like me[p:40] could never do what you do."
   }
  ]
 }

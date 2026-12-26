@@ -7,462 +7,462 @@
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "ほう……[p:60]私の邪気を浴びて、[p:60][n]気を失わない者が……[p:55]３人……",
-   "en": ""
+   "en": "Oh...?[p:60] Even bathed in my malice,[p:60] some of you[n]remain conscious...[p:55] Three of you..."
   },
   {
    "id": "0001ba",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "少しは、[p:50]まともなヤツがいるようだ",
-   "en": ""
+   "en": "So there are[p:50] a few halfway decent ones among you."
   },
   {
    "id": "0001f1",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "オマエが、[p:40]九条　綾人だな……[p:60][n]問いに答えろ……",
-   "en": ""
+   "en": "You[p:40] would be Ayahito Kujou...[p:60] Answer my[n]question..."
   },
   {
    "id": "00023a",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "今、[p:10]神と言われている者どもが[p:50][n]なぜ天にある存在なのか……？",
-   "en": ""
+   "en": "Why is it[p:10] that those now called gods[p:50] dwell in the[n]heavens...?"
   },
   {
    "id": "000297",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……秩序のため……[p:60][n]この大地が、安らかであるように……",
-   "en": ""
+   "en": "...For the sake of order...[p:60] So that this land may be at[n]peace..."
   },
   {
    "id": "0002ec",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "フッフッフッフ……[p:40][n]そう……[p:40]秩序だ！",
-   "en": ""
+   "en": "Heh heh heh heh...[p:40] Yes...[p:40] Order!"
   },
   {
    "id": "00032b",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "貴様らの都合のためのな……",
-   "en": ""
+   "en": "An order that suits the likes of you..."
   },
   {
    "id": "000360",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……我らもまた、国為す者！",
-   "en": ""
+   "en": "...We, too, are builders of this nation!"
   },
   {
    "id": "000395",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "ハッハッハッハ！",
-   "en": ""
+   "en": "Hahahaha!"
   },
   {
    "id": "0003b8",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "なるほど、[p:40]模範的な回答だ……[p:60][n]なかなか教育が行き届いているな……",
-   "en": ""
+   "en": "I see.[p:40] A model answer...[p:60] You have been very well[n]schooled..."
   },
   {
    "id": "00041b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……何が言いたい！？",
-   "en": ""
+   "en": "...What are you getting at!?"
   },
   {
    "id": "00044a",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "……まだ気づかんのか？",
-   "en": ""
+   "en": "...You still do not see?"
   },
   {
    "id": "000473",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "その心意気をオマエに[n]伝えた者がいただろう……",
-   "en": ""
+   "en": "Someone instilled that noble spirit in you, did they[n]not..."
   },
   {
    "id": "0004b4",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "私は、[p:30]その者の使者として[p:30][n]今、[p:10]ここにいる……",
-   "en": ""
+   "en": "I[p:30] am that very person's envoy.[p:30] That is why[p:10] I stand[n]here now..."
   },
   {
    "id": "000507",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……なっ！？　[p:40]ま……まさか……！？",
-   "en": ""
+   "en": "...What!?[p:40] You... You can't mean...!?"
   },
   {
    "id": "000548",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "天照郷は支配者か？[p:70][n]それとも[r:い]為[r:せい]政[r:しゃ]者なのか？",
-   "en": ""
+   "en": "Is Tenshou Village an overlord?[p:70] Or a steward of the[n]state?"
   },
   {
    "id": "00059f",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "かつての朝廷や幕府を[p:10][n]超越する存在だったのか？",
-   "en": ""
+   "en": "Did it stand[p:10] above the courts and shogunates of[n]old?"
   },
   {
    "id": "0005e4",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "……否！",
-   "en": ""
+   "en": "...Nay!"
   },
   {
    "id": "0005ff",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "では、[p:40][r:よ]黄[r:もつ]泉[r:くに]國とは何だ……[p:60][n][r:く]久[r:おん]遠の流刑の地か？",
-   "en": ""
+   "en": "What, then,[p:40] is Yomi...?[p:60] A place of eternal exile?"
   },
   {
    "id": "00066a",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "……そうではあるまい",
-   "en": ""
+   "en": "...Surely not."
   },
   {
    "id": "000699",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……何者か知らんが、[p:40][n]貴様は、危険すぎる……",
-   "en": ""
+   "en": "...I don't know what you are,[p:40] but you're far too[n]dangerous..."
   },
   {
    "id": "0006dc",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この九条　綾人の名にかけて、[p:70][n]お前をここで止めてみせる！",
-   "en": ""
+   "en": "I swear on the name of Ayahito Kujou,[p:70] I will stop[n]you here!"
   },
   {
    "id": "000733",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "フン……[p:60]オマエとは、[p:60][n]解り合えると思ったのだが……",
-   "en": ""
+   "en": "Hmph...[p:60] I had thought[p:60] that you and I might[n]understand each other..."
   },
   {
    "id": "000780",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "まぁ、いい……[p:70][n]余興はこれまでだ",
-   "en": ""
+   "en": "Well, no matter...[p:70] The entertainment ends here."
   },
   {
    "id": "00083a",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "私の名は、[p:30][r:ほう]法[r:げん]眼……[p:70][n]オマエの命をもらい受ける者だ",
-   "en": ""
+   "en": "My name[p:30] is Hougen...[p:70] and I am the one who will[n]claim your life."
   },
   {
    "id": "0008ea",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……結、動け！！",
-   "en": ""
+   "en": "...Yui, move!!"
   },
   {
    "id": "00090d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "お前が動ければ、[p:30]周りの者達を[n]呪縛している邪気もかき消せる！",
-   "en": ""
+   "en": "If you can move,[p:30] you can scatter the malice that's[n]binding the others, too!"
   },
   {
    "id": "00096b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺が時を稼ぐ……",
-   "en": ""
+   "en": "I'll buy you time..."
   },
   {
    "id": "000999",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "呪縛を解き、[p:30]皆を位相結界で[n]撤退させるんだ！！",
-   "en": ""
+   "en": "Break the binding,[p:30] and get everyone out through a[n]phase barrier!!"
   },
   {
    "id": "0009e6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "し……[p:20]しかし……[p:30]総代……",
-   "en": ""
+   "en": "B-[p:20]But...[p:30] President..."
   },
   {
    "id": "000a38",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……どうした、[p:40]相談は終わったか？",
-   "en": ""
+   "en": "...Well?[p:40] Is your little council over?"
   },
   {
    "id": "000a6f",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "安心しろ……[p:60][n]私は、中途半端な仕事はしない",
-   "en": ""
+   "en": "Rest easy...[p:60] I do not leave a job half done."
   },
   {
    "id": "000ab0",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "九条　綾人……[p:50]オマエも黄泉國への道中[p:60][n][r:さみ]寂しむことはないだろう",
-   "en": ""
+   "en": "Ayahito Kujou...[p:50] On the road to Yomi,[p:60] you will not[n]want for company."
   },
   {
    "id": "000b28",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "くっ！[p:30]　させるかぁ！！",
-   "en": ""
+   "en": "Ngh![p:30] Not if I can help it!!"
   },
   {
    "id": "000c9e",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "くっ[p:5]くっ[p:5]くっ[p:5]くっ[p:5]く…[p:5]…！",
-   "en": ""
+   "en": "Heh[p:5] heh[p:5] heh[p:5] heh[p:5] heh...[p:5]!"
   },
   {
    "id": "000ce8",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "オマエ、いいよ……[p:40][n]もっと楽しませてくれ！！",
-   "en": ""
+   "en": "Oh, you are good...[p:40] Amuse me more!!"
   },
   {
    "id": "000d33",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "くっ……！[p:15][n]コイツ……[p:30]ケタが違う……[p:40]結！！",
-   "en": ""
+   "en": "Ngh...![p:15] He's...[p:30] on another level entirely...[p:40] Yui!!"
   },
   {
    "id": "000d84",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "綾……[p:20]人……[p:15]様……[p:60][n]もう……[p:40]少しで……",
-   "en": ""
+   "en": "Aya...[p:20]hito...[p:15]-sama...[p:60] Just...[p:40] a little more..."
   },
   {
    "id": "000e45",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……かっ……！！",
-   "en": ""
+   "en": "...Gah...!!"
   },
   {
    "id": "000e70",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ……[p:40]綾人様ぁ！",
-   "en": ""
+   "en": "Ah...[p:40] Ayahito-samaaa!"
   },
   {
    "id": "000ea1",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "フン……",
-   "en": ""
+   "en": "Hmph..."
   },
   {
    "id": "000ebc",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "後ろの女に気を取られてるとは[p:40][n]……まだまだ若い……",
-   "en": ""
+   "en": "Distracted by the woman behind you...[p:40] How very[n]young you still are..."
   },
   {
    "id": "000f8d",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……[p:60]怒りで呪縛を[n]解き放つ者がいたか……",
-   "en": ""
+   "en": "...[p:60]So there is one who can break the binding by rage[n]alone..."
   },
   {
    "id": "000fcc",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ん！？[p:90][n]…オマエ、その力……[p:45]まさか！？",
-   "en": ""
+   "en": "Hm!?[p:90] ...You... That power...[p:45] It cannot be!?"
   },
   {
    "id": "00100d",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ふふふ……[p:70]アッハッハッハ！！[p:70][n]今日は、実に良き日だな！！",
-   "en": ""
+   "en": "Heh heh heh...[p:70] AHAHAHAHA!![p:70] What a truly[n]glorious day this is!!"
   },
   {
    "id": "001060",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "だが……惜しいことに……[p:60][n]私と[r:あい]相[r:たい]対するには……[p:65]１０年早い！！",
-   "en": ""
+   "en": "But... alas...[p:60] before you can stand against me...[p:65] you[n]will need another TEN YEARS!!"
   },
   {
    "id": "00114a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……アンタも若いな",
-   "en": ""
+   "en": "...You're pretty young yourself."
   },
   {
    "id": "00116f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "トドメも刺さず、[p:40][n]敵に背中を許すとは……",
-   "en": ""
+   "en": "Turning your back on an enemy[p:40] you haven't[n]finished off..."
   },
   {
    "id": "0011b6",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "なっ！？[p:60][n]……くたばりぞこないが！！",
-   "en": ""
+   "en": "What!?[p:60] ...Why won't you just DIE!!"
   },
   {
    "id": "001202",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "法眼……[p:40]お前も気づいたか[p:90][n]奴がウチの切り札だよ",
-   "en": ""
+   "en": "Hougen...[p:40] So you've noticed, too.[p:90] That one there is[n]our trump card."
   },
   {
    "id": "00125c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ……綾人様！[p:40]　今、参ります！！",
-   "en": ""
+   "en": "Ah... Ayahito-sama![p:40] I am coming!!"
   },
   {
    "id": "00129d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "来るな、結！[p:30][n]お前には、お前の役目があるだろう！",
-   "en": ""
+   "en": "Stay back, Yui![p:30] You have a duty of your own!"
   },
   {
    "id": "0012f0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……気を失った者たちを連れて[p:60][n]安全な場所へ退避……[p:30]です",
-   "en": ""
+   "en": "...To take those who have fallen unconscious[p:60] and[n]withdraw to a safe place...[p:30] That is my duty."
   },
   {
    "id": "001349",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだ！",
-   "en": ""
+   "en": "That's right!"
   },
   {
    "id": "001364",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "長くはもたん！！[p:40][n]二人とも急げっ！！",
-   "en": ""
+   "en": "I can't hold him for long!![p:40] Hurry, both of you!!"
   },
   {
    "id": "0013b2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……あとで……[p:50]あとで必ず戻ります！！",
-   "en": ""
+   "en": "...I will come back...[p:50] I swear I will come back for[n]you!!"
   },
   {
    "id": "0013ed",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それまで、[p:45]ご辛抱ください！",
-   "en": ""
+   "en": "Until then,[p:45] please, hold on!"
   },
   {
    "id": "001448",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "みんなを……[p:40]後を頼むぞ",
-   "en": ""
+   "en": "Look after them all...[p:40] The rest is in your hands."
   },
   {
    "id": "00147d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……そうけえええ！",
-   "en": ""
+   "en": "...My looooord!!"
   },
   {
    "id": "00152b",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……ほう、[p:80][r:い]位[r:そう]相[r:けっ]結[r:かい]界から[n]飛び出してくるとはな……",
-   "en": ""
+   "en": "...Oh?[p:80] So you come leaping back out of the phase[n]barrier..."
   },
   {
    "id": "001607",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どうやら、イズナが断った[r:い]緯[r:みゃく]脈が[n]暴れ出しているな",
-   "en": ""
+   "en": "Looks like the cross vein Izuna cut has begun to run[n]wild."
   },
   {
    "id": "00165a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ここも、もう持つまい……[p:60][n]どうする、法眼さん……",
-   "en": ""
+   "en": "This place won't last much longer, either...[p:60] So[n]what'll it be, Hougen-san...?"
   },
   {
    "id": "0016a1",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ここで大社からの脈に触れて[p:40][n]一緒に[r:しず]鎮められてみるか？",
-   "en": ""
+   "en": "Shall we touch the vein from the Grand Shrine,[w]right here,[p:40] and see if it'll quell the two of us[n]together?"
   },
   {
    "id": "0016f4",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それとも、黄泉までお供しようか？",
-   "en": ""
+   "en": "Or shall I keep you company all the way to Yomi?"
   },
   {
    "id": "001736",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ぐぐぅっ！[p:30][n]離せ！　[p:40]離さんかー！",
-   "en": ""
+   "en": "Grrrgh![p:30] Let go![p:40] Let go of meee!"
   },
   {
    "id": "00177e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そんなに[r:せ]急くなよ……[p:60][n]あっちへの旅路は長いんだ",
-   "en": ""
+   "en": "Don't be in such a hurry...[p:60] It's a long road to the[n]other side."
   },
   {
    "id": "0017d1",
@@ -470,7 +470,7 @@
    "speaker": "法眼",
    "joined": "after",
    "jp": "は……[p:10]離せー！！",
-   "en": ""
+   "en": "L-[p:10]Let GOOO!!"
   },
   {
    "id": "0017f1",
@@ -478,15 +478,15 @@
    "speaker": "法眼",
    "joined": "before",
    "jp": "……人間がっ！！",
-   "en": ""
+   "en": "...You mere HUMAN!!"
   },
   {
-   "id": "001822",
+   "id": "001816",
    "kind": "dlg",
    "speaker": "九条",
    "joined": "after",
-   "jp": "、",
-   "en": ","
+   "jp": "[c:ff32030002000000][c:ff340300]、",
+   "en": "[c:ff32030002000000][c:ff340300],"
   },
   {
    "id": "001838",
@@ -494,70 +494,70 @@
    "speaker": "九条",
    "joined": "before",
    "jp": "最後にお前と話せて良かった",
-   "en": ""
+   "en": "I'm glad I got to talk to you one last time."
   },
   {
    "id": "001865",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "偶然とはいえ、[p:40][n]お前の能力に気づいた時……",
-   "en": ""
+   "en": "It was only by chance,[p:40] but when I realized what you[n]had in you..."
   },
   {
    "id": "0018a6",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺はな、[p:60]ガラにもなく狂喜したんだ",
-   "en": ""
+   "en": "You know,[p:60] I was wild with joy. Not like me at all."
   },
   {
    "id": "0018dd",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ついに俺を超える圧倒的な存在が[p:20][n]現れたコトに……",
-   "en": ""
+   "en": "At last, someone had come along[p:20] who would leave[n]me far behind..."
   },
   {
    "id": "001924",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "お前は、その期待に応えてくれた……",
-   "en": ""
+   "en": "And you've lived up to every hope I had..."
   },
   {
    "id": "001973",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "九条　綾人、最後の命令だ[p:60][n]その手で俺らを貫け！",
-   "en": ""
+   "en": "This is Ayahito Kujou's final order.[p:60] With your own[n]hand, run us through!"
   },
   {
    "id": "0019b8",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そして、[r:てん]転[r:い]位[r:じん]陣へ入るんだ！[p:40][n]結が探っているはず……",
-   "en": ""
+   "en": "Then get into the transfer circle![p:40] Yui should be[n]searching for you..."
   },
   {
    "id": "001a1f",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "はなせ……[p:30]離さんかー！！",
-   "en": ""
+   "en": "Let go...[p:30] Let go of MEEE!!"
   },
   {
    "id": "001a61",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "くっ……[p:30]何を躊躇してる？[p:40][n]……俺もげんかい、だ……",
-   "en": ""
+   "en": "Ngh...[p:30] What are you waiting for?[p:40] ...I'm... at my[n]limit, too..."
   },
   {
    "id": "001aae",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……はやくしろっ！[p:5][n]俺ごと……[p:15]討てーっ！",
-   "en": ""
+   "en": "...Do it, now![p:5] Right through me...[p:15] STRIIIKE!"
   },
   {
    "id": "001af9",
@@ -565,7 +565,7 @@
    "speaker": "法眼",
    "joined": "after",
    "jp": "う[p:5]お[p:5]ぉ[p:5]ぉ[p:5]ぉ[p:5]ぉ[p:5]ぉ[p:5]！",
-   "en": ""
+   "en": "Rrr[p:5]aaa[p:5]aaa[p:5]aaa[p:5]aaa[p:5]aaa[p:5]aaa[p:5]gh!"
   },
   {
    "id": "001b31",
@@ -573,42 +573,42 @@
    "speaker": "法眼",
    "joined": "before",
    "jp": "貴様ら、[p:60]皆殺しだぁぁぁ！！",
-   "en": ""
+   "en": "You curs...[p:60] I'll slaughter you AAALL!!"
   },
   {
    "id": "001c92",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……か……[p:30]かふ……",
-   "en": ""
+   "en": "...Gh...[p:30] Khah..."
   },
   {
    "id": "001cc3",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう……だ……[p:50]よくやった[p:70][n]それでこそ……",
-   "en": ""
+   "en": "That's...[p:50] it... Well done...[p:70] That's exactly..."
   },
   {
    "id": "001d06",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺の……[p:60]見い出した……[p:60][n]……男だ……",
-   "en": ""
+   "en": "the man...[p:60] I saw...[p:60] ...in you..."
   },
   {
    "id": "001d4d",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……うぉおおおおおお！",
-   "en": ""
+   "en": "...UOOOOOOOOOH!"
   },
   {
    "id": "001d76",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "俺は[p:60][r:い]逝かぬ！[p:85][n]あのような場所に[p:35]戻らんぞ！！",
-   "en": ""
+   "en": "I[p:60] WON'T die![p:85] I'm not going back[p:35] to that place!!"
   },
   {
    "id": "001dc6",
@@ -624,13 +624,13 @@
    "speaker": "九条",
    "joined": "before",
    "jp": "じゃあな",
-   "en": ""
+   "en": "So long."
   },
   {
    "id": "00201b",
    "kind": "dlg",
    "jp": "　　　　　　第七話　暗雲[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                        Episode 7: Dark Clouds[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   }
  ]
 }

@@ -6,129 +6,129 @@
    "id": "00007c",
    "kind": "place",
    "jp": "不動庵",
-   "en": ""
+   "en": "Fudou Hermitage"
   },
   {
    "id": "0000b4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……ったく！　大津のじいちゃん、[n]肝心なときにいないんだから！",
-   "en": ""
+   "en": "...Jeez! Old man Ootsu's never around when you[n]actually need him!"
   },
   {
    "id": "0000fb",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "誰だ！？",
-   "en": ""
+   "en": "Who goes there!?"
   },
   {
    "id": "000114",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……ん？　[c:ff3203000d000000][c:ff340300]か[p:20][n][c:ff6a0d0100]……[p:20][c:ff690d0103][c:ff6a0d0203]ふう、思わず気を入れてしまった",
-   "en": ""
+   "en": "...Hm? [c:ff3203000d000000][c:ff340300], is it?[p:20][n][c:ff6a0d0100]...[p:20][c:ff690d0103][c:ff6a0d0203]Phew. I readied myself to strike without thinking."
   },
   {
    "id": "000181",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "凛ちゃん、さっきから[n]気合い入れすぎだってば[w]いつもクールなのに、ヘンだよ！",
-   "en": ""
+   "en": "Rin-chan, you've been wound up way too tight this[n]whole time![w]You're always so cool. This isn't like you!"
   },
   {
    "id": "0001e6",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "すまん……[p:20][c:ff690d0103]しかし、いくら冷静でいても[n]迫り来る、この切迫感……[w][c:ff690d0203]災厄を想像してしまってね",
-   "en": ""
+   "en": "Forgive me...[p:20][c:ff690d0103] But however calm I remain, this sense[n]of dread closing in on us...[w][c:ff690d0203]I cannot help but picture a calamity."
   },
   {
    "id": "000254",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "平気だって、[r:　う]執行[r:ち　]部の連中も[n]きっと来訪者を[r:トレ]追[r:ース]尾してるしさ[w]飛河君たちだって……",
-   "en": ""
+   "en": "It'll be fine, I'm telling you! I bet the others on the[n]Committee are tracking the visitor right now.[w]And Hikawa-kun and the others are, too..."
   },
   {
    "id": "0002d5",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "だが、こう[r:　ジ]撹[r:ャミ]乱[r:ン]結[r:グ　]界的な[n]波動が続くと危険だ[w][c:ff6a0d0100]……[p:20][c:ff6a0d0200]同士討ちもあり得る",
-   "en": ""
+   "en": "But if these waves go on like this, as if from a[n]jamming barrier, it is dangerous.[w][c:ff6a0d0100]...[p:20][c:ff6a0d0200]We might even strike down our own."
   },
   {
    "id": "00034b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そっか、それで緊張感ね……[n]さすが凛ちゃん！",
-   "en": ""
+   "en": "Ohhh, so that's why you're so tense...[n]Good thinking, Rin-chan!"
   },
   {
    "id": "000385",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "それに、今、流れている切迫感……[w]なぜか、[c:ff3203000d000000][c:ff340300]から感じるモノと[n]似ている気がするのだが……[p:20][c:ff690d0203]どう思う？",
-   "en": ""
+   "en": "And there is this sense of dread flowing around us[n]now...[w]For some reason, it feels to me like what I sense[n]from [c:ff3203000d000000][c:ff340300]...[p:20][c:ff690d0203] What do you think?"
   },
   {
    "id": "000413",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "う～ん、そうかな……[w][c:ff69030103]結奈みたいな、優しいモノの方が[n]強く感じるんだけど……[w][c:ff69030203]でもさ、よく考えると、[n]結奈は、同種の気に[r:さら]曝されたから[w]験力酔いしたと思うんだ……[n]そうだよね、",
-   "en": ""
+   "jp": "う～ん、そうかな……[w][c:ff69030103]結奈みたいな、優しいモノの方が[n]強く感じるんだけど……[w][c:ff69030203]でもさ、よく考えると、[n]結奈は、同種の気に[r:さら]曝されたから[w]験力酔いしたと思うんだ……[n]そうだよね、[c:ff32030003000000][c:ff340300]",
+   "en": "Hmmm, I dunno...[w][c:ff69030103]I'm getting more of a gentle something, like[n]Yuina...[w][c:ff69030203]But, y'know, when I really think about it, Yuina got[n]exposed to the same kind of aura as her own,[w]and I think that's why the gen power sent her[n]reeling... Right, [c:ff32030003000000][c:ff340300]?"
   },
   {
    "id": "0004de",
    "kind": "choice",
    "jp": "鳳翔の分析に同意",
-   "en": ""
+   "en": "Agree with Houshou's analysis."
   },
   {
    "id": "0004f4",
    "kind": "choice",
    "jp": "一之瀬の話に同意",
-   "en": ""
+   "en": "Agree with Ichinose's idea."
   },
   {
    "id": "000587",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "では、一致した意見としては、[n]天魔の気ではないということだな",
-   "en": ""
+   "en": "Then we are agreed on this much: it is not the aura[n]of a tenma."
   },
   {
    "id": "0005d4",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "そう、[p:20]邪の気が覆い尽くすまでの刹那、[n]私は見た……緋色を……[w][c:ff690d0203]あれは邪を[r:はら]孕む男の姿だった……はずだ",
-   "en": ""
+   "en": "Yes.[p:20] In the instant before the evil aura covered[n]everything, I saw it... a deep scarlet...[w][c:ff690d0203]It was the figure of a man harboring evil... I am[n]almost certain."
   },
   {
    "id": "000660",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "矛盾するけどさ、あたしも……[w]とても良くない霊気は感じるよ[n]まちがいない……",
-   "en": ""
+   "en": "I know this doesn't add up, but I feel it, too...[w]a really bad kind of spirit energy.[n]No doubt about it..."
   },
   {
    "id": "00073c",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "000881",
    "kind": "dlg",
    "speaker": "？",
    "jp": "早く……[p:20]顔が見たいなあ……",
-   "en": ""
+   "en": "I want to see your face...[p:20] soon..."
   },
   {
    "id": "000988",
    "kind": "place",
    "jp": "校門",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0009bc",
@@ -136,201 +136,201 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "みんな、揃ったね！",
-   "en": ""
+   "en": "Okay, everybody's here!"
   },
   {
    "id": "0009df",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]って、集まったの、これだけ？",
-   "en": ""
+   "en": "...[p:20]Wait, this is it? Just us?"
   },
   {
    "id": "000a2f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "さっきの霊圧の高い験力を浴びたなら[n]しばらくは行動不能かもな[w]で、[c:ff340000]は中か？[n]急ぐぞ",
-   "en": ""
+   "en": "Anyone hit by gen power with spiritual pressure[n]that high may be unable to move for a while.[w]Is [c:ff340000] inside?[n]Move."
   },
   {
    "id": "000a9e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "みんな、揃ったね！",
-   "en": ""
+   "en": "Okay, everybody's here!"
   },
   {
    "id": "000abc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ん？　結奈は？[n]まだ固まってんのかな……",
-   "en": ""
+   "en": "Huh? Where's Yuina?[n]Is she still frozen up...?"
   },
   {
-   "id": "000b0a",
+   "id": "000afe",
    "kind": "dlg",
    "speaker": "飛河",
-   "jp": "は中か？　急ごう",
-   "en": ""
+   "jp": "[c:ff32030009000000][c:ff340300]は中か？　急ごう",
+   "en": "Is [c:ff32030009000000][c:ff340300] inside? Let's move."
   },
   {
    "id": "000b87",
    "kind": "place",
    "jp": "渡り廊下",
-   "en": ""
+   "en": "Covered Walkway"
   },
   {
    "id": "000bb2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "どこにも見当たらんちゅうことは……[w][c:ff3203000a000000][c:ff340300]は釣り出されて[n]しまったようやな……",
-   "en": ""
+   "en": "If there's no sign of him anywhere, that means...[w][c:ff3203000a000000][c:ff340300] went and got lured out..."
   },
   {
    "id": "000c11",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "結奈はんもおらんし、ワイらだけで[n]いてこますしかなさそうやな！",
-   "en": ""
+   "en": "Yuina-han ain't here, either, so looks like we gotta[n]beat the tar outta 'em all by ourselves!"
   },
   {
    "id": "000c69",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "結奈は敏感だから[n]この強い験力にやられちゃってたしね～[w][c:ff69030103]いても戦闘不能かもよ",
-   "en": ""
+   "en": "Yuina's super sensitive, so gen power this strong[n]really knocked her flat...[w][c:ff69030103]Even if she was here, she might not be able to fight."
   },
   {
    "id": "000cd3",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく、深窓のご令嬢ぶって……[p:20][n][c:ff69050103]仕方ありませんわね",
-   "en": ""
+   "en": "Honestly, playing the sheltered young lady...[p:20][n][c:ff69050103]It seems there is nothing for it."
   },
   {
    "id": "000d21",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "伝統ある我が天照館を汚す者に[n]正義の鉄槌を下すのは、[w]やっぱり、この那須乃美沙紀ですわね[n]皆さん、ついてらっしゃい！",
-   "en": ""
+   "en": "The one to bring the hammer of justice down on[n]those who defile our venerable Tenshoukan[w]must, of course, be I, Misaki Nasuno![n]Everyone, you may follow me!"
   },
   {
    "id": "000dae",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "晃、コマンドＤだ……",
-   "en": ""
+   "en": "Kou. Command D..."
   },
   {
    "id": "000dcb",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]内部の状況は読めんし……[n]せやな……それで行こか！",
-   "en": ""
+   "en": "...[p:20]We can't tell what's goin' on in there...[n]Yeah... let's go with that!"
   },
   {
    "id": "000e0e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へっ、コマンド……？",
-   "en": ""
+   "en": "Huh? Command...?"
   },
   {
    "id": "000e3c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ペンタファングの編成コードなんやけど[n]封鎖された環境で、何班かに分けて……[w]誰かがターゲットに近づく[n]フォーメーションやね[w]状況がわからんで、全員の一点突破は[n]共倒れもあるやろ？",
-   "en": ""
+   "en": "It's one of the Penta Fang's formation codes. In a[n]sealed-off place, ya split into a few teams...[w]so that somebody gets close to the target.[w]When ya don't know what's in there,[w]everybody chargin' in at one spot could get us all[n]taken down together, right?"
   },
   {
    "id": "000ef8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "この人数を割ってしまうんはキツいが[n]どうしても、[c:ff3203000a000000][c:ff340300]を助けな[w]それでよろしいな、美沙紀ちゃん？",
-   "en": ""
+   "en": "Splittin' up when there's this few of us is rough, but[n]we gotta save [c:ff3203000a000000][c:ff340300], no matter what.[w]That okay with you, Misaki-chan?"
   },
   {
    "id": "000f77",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あなたじゃなくて、[n]飛河薙の意見に乗りますわ",
-   "en": ""
+   "en": "It is not you I am agreeing with.[n]It is Nagi Hikawa's proposal."
   },
   {
    "id": "000fbd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "じゃあ、みんな武道館で合流ね！",
-   "en": ""
+   "en": "Okay, everybody, we meet up at the Martial Arts[n]Hall!"
   },
   {
    "id": "000ff5",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いいか、これだけの力の持ち主だ[n]どんなトラップがあるか……",
-   "en": ""
+   "en": "Listen. With an enemy this powerful,[n]there could be any kind of trap..."
   },
   {
    "id": "00103b",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "用心してくれ",
-   "en": ""
+   "en": "Stay alert."
   },
   {
    "id": "001258",
    "kind": "place",
    "jp": "武道館　内",
-   "en": ""
+   "en": "Martial Arts Hall"
   },
   {
    "id": "0012f6",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ようやく逢えたね……[p:40][n]待ってたんだ",
-   "en": ""
+   "en": "I finally get to see you again...[p:40][n]I've been waiting for you."
   },
   {
    "id": "00132f",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "大丈夫、[p:50]取って喰おうってわけじゃ[n]ないから……",
-   "en": ""
+   "en": "It's all right.[p:50] I'm not going to[n]eat you or anything..."
   },
   {
    "id": "001387",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "何故？[p:60][n]何でそんな目でボクを見るんだい？",
-   "en": ""
+   "en": "Why?[p:60][n]Why are you looking at me like that?"
   },
   {
    "id": "0013c6",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "キミだって気が付いてるんだろう？[p:80][n]身体の中から、[p:50]突き上げる何かを……",
-   "en": ""
+   "en": "You've noticed it, too, haven't you?[p:80] Something[n]pushing its way up[p:50] from inside your body..."
   },
   {
    "id": "001438",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そうだ、[p:60]童謡を伝えに来たんだ[p:120][n]そう、[p:50]「かごめ[p:10]かごめ」[p:10]ってヤツ……",
-   "en": ""
+   "en": "Oh, that's right.[p:60] I came to tell you about a nursery[n]rhyme.[p:120] You know,[p:50] \"Kagome,[p:10] kagome\"...[p:10] That one..."
   },
   {
    "id": "00149f",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "思い出したんだ……",
-   "en": ""
+   "en": "I remembered, you see..."
   },
   {
    "id": "0014c4",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "篭の中の鳥って、[p:110][n]天照郷のコトじゃないんだね",
-   "en": ""
+   "en": "The bird in the cage...[p:110][n]It doesn't mean Tenshou Village, does it?"
   },
   {
    "id": "001507",
@@ -338,7 +338,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "だって、[p:60]郷が篭から出るなんて……",
-   "en": ""
+   "en": "I mean,[p:60] a village coming out of a cage..."
   },
   {
    "id": "001543",
@@ -346,201 +346,201 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "やっぱりヘンだもんね",
-   "en": ""
+   "en": "That would be strange, wouldn't it?"
   },
   {
    "id": "00156a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "隠された真実ってのは、[p:90][n]やっぱりあったんだ",
-   "en": ""
+   "en": "So there was[p:90][n]a hidden truth, after all."
   },
   {
    "id": "0015be",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:30]まだ、[p:20]解ってないみたいだね",
-   "en": ""
+   "en": "...[p:30]You still[p:20] don't understand, do you?"
   },
   {
    "id": "0015f7",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "じゃあね、[p:70]ヒント……[p:70][n]それは、[p:90]この[p:10]郷の[p:5]下にあります",
-   "en": ""
+   "en": "Well then,[p:70] a hint...[p:70][n]It is[p:90] underneath[p:10] this[p:5] village."
   },
   {
    "id": "001650",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でね、[p:70]その鳥はね……[p:90][n]もうすぐ目覚めるかもしれないんだ",
-   "en": ""
+   "en": "And you know,[p:70] that bird...[p:90][n]It may be about to wake up."
   },
   {
    "id": "0016a1",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "鳥が目覚める予兆から、[p:90][n]ボクも出雲で目が覚めたんだ",
-   "en": ""
+   "en": "It was the first sign of the bird waking[p:90][n]that woke me up, too, in Izumo."
   },
   {
    "id": "0016f5",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "きっとね……[p:80]神子ってのは、[p:70][n]キミなんだと思うよ",
-   "en": ""
+   "en": "I'm sure of it...[p:80] The Divine Child...[p:70][n]I think that's you, you know?"
   },
   {
    "id": "00173e",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でね、[p:70]ボクらは友達にもなれるし[p:120][n][c:ff7809002c0180]殺し合うこともできるんだって！",
-   "en": ""
+   "en": "And you know,[p:70] the two of us can be friends,[p:120][n][c:ff7809002c0180]or we can kill each other! So I'm told!"
   },
   {
    "id": "00179e",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……人々が[p:20]願うようにね",
-   "en": ""
+   "en": "...Just as people[p:20] wish us to."
   },
   {
    "id": "0017cb",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でもね、[p:60]その前に……",
-   "en": ""
+   "en": "But, you know,[p:60] before that..."
   },
   {
    "id": "0017f6",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボク自身の意志で、[p:100][n]今、[p:20]キミを見極めさせてもらうよ！",
-   "en": ""
+   "en": "there's something I've decided for myself.[p:100][n]Right now,[p:20] I'm going to find out just what you are!"
   },
   {
-   "id": "0018e8",
+   "id": "0018dc",
    "kind": "dlg",
    "speaker": "紫上",
-   "jp": "！[n]彼と触れ合ってはいけない！",
-   "en": ""
+   "jp": "[c:ff32030001000000][c:ff340300]！[n]彼と触れ合ってはいけない！",
+   "en": "[c:ff32030001000000][c:ff340300]![n]You must not let him touch you!"
   },
   {
    "id": "001a0c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ばらっち！[n]悪ノリは、そこまでだよ！",
-   "en": ""
+   "en": "Baracchi![n]This joke's gone far enough!"
   },
   {
    "id": "001a7f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "待たせたな、真打ち登場や！",
-   "en": ""
+   "en": "Sorry to keep ya waitin'! The star of the show is[n]here!"
   },
   {
    "id": "001afa",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "拓実君の皮を被った邪心の塊め、[n]天の怒り喰らうがいい",
-   "en": ""
+   "en": "Thou mass of wickedness in Takumi-kun's skin,[n]taste the wrath of heaven!"
   },
   {
    "id": "001bab",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "何ということだ！[n][c:ff32030007000000][c:ff340300]！　ワシにやらせろ！",
-   "en": ""
+   "en": "What in blazes is this![n][c:ff32030007000000][c:ff340300]! Leave him to me!"
   },
   {
    "id": "001c3e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "[r:ガ]榊[r:キ]原のゲームにしては[n]ずいぶんと、大がかりだ……",
-   "en": ""
+   "en": "For one of that brat Sakakibara's games,[n]this is quite the production..."
   },
   {
    "id": "001cc9",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "コラ……[c:ff3203000b000000][c:ff340300]に手ェ出したな[n]あんまり調子に乗ってると、ツブすよ？",
-   "en": ""
+   "en": "Hey...[w]You laid a hand on [c:ff3203000b000000][c:ff340300], didn't ya?[n]Keep getting cocky and I'll crush ya, got it?"
   },
   {
    "id": "001d74",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ほう、なんだか楽しそうな[n]シチュエーションじゃないの、任せろ！",
-   "en": ""
+   "en": "Well, well, now this looks like a fun situation, baby![n]Leave it to me!"
   },
   {
    "id": "001e13",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "キミ、何のつもりか知らんが[n]退かねば……[p:20]斬る！",
-   "en": ""
+   "en": "You there.[w]I do not know what you are playing at, but if you[n]will not stand aside...[p:20] I will cut you down!"
   },
   {
    "id": "001ea6",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "たっくん、わるいこになっちゃったの？[n][c:ff32030006000000][c:ff340300]いじめるの、ゆるさないぞ",
-   "en": ""
+   "en": "Takkun, did you turn into a bad boyyy?[n]Koto won't let you be mean to [c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "001f5b",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "昨日の友は今日の敵ですの？[n]ずいぶんお下品な方ですわね！",
-   "en": ""
+   "en": "Yesterday's friend is today's foe, is it?[n]What a terribly vulgar person you are!"
   },
   {
    "id": "00202e",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "何だ、邪魔が入っちゃったのか……[n]じゃあ、もういいや[w][c:ff340100]くん、ここに転位界を[n]張っていくからね[w]……[p:20]紫上さんが使うような[n]小さい結界じゃないよ[w]この学校自体が[n]どっかへ消えちゃうような規模さ[w]さて、なんとか逆転写できるといいね[n]キミならなんとかできるだろ[w]じゃあ、また……[n]それとも、さようなら天照館かな[w]うふふふふふふっ",
-   "en": ""
+   "en": "Oh, we've been interrupted...[n]Never mind, then.[w][c:ff340100]-kun, I'm going to leave a transfer[n]barrier here.[w]...[p:20]Not a little one like the barriers Shinokami-san[n]uses.[w]This one's big enough to make the whole school[n]disappear.[w]Now, I do hope you can reverse the transfer.[n]You'll manage somehow, won't you?[w]Well, see you again...[n]Or should I say, farewell, Tenshoukan?[w]Hehehehehe..."
   },
   {
-   "id": "002216",
+   "id": "00220a",
    "kind": "dlg",
    "speaker": "紫上",
-   "jp": "、来ます！",
-   "en": ""
+   "jp": "[c:ff32030001000000][c:ff340300]、来ます！",
+   "en": "[c:ff32030001000000][c:ff340300], here it comes!"
   },
   {
    "id": "002735",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　　　　　第十話　寵児襲来[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "             Episode 10: The Chosen One Strikes[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   },
   {
    "id": "00282f",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "002854",
    "kind": "dlg",
    "speaker": "？",
    "jp": "どうしたんだい？[n]ボクだよ、ボク……[w]まさか、忘れられちゃったのかい？[n]もう学校にいるんだよ……[w]武道館までおいでよ[n]２人きりで話がしたいなあ……[w]そうか、[p:20]暗いから見えないか……[n]じゃあ、足下を照らしてあげるよ",
-   "en": ""
+   "en": "What's the matter?[n]It's me. Me...[w]Don't tell me you've forgotten me?[n]I'm already at the school, you know...[w]Come to the Martial Arts Hall.[n]I'd like to talk, just the two of us...[w]Oh, I see.[p:20] It's too dark for you to see...[n]Then let me light up the ground at your feet."
   },
   {
    "id": "0029f9",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   },
   {
    "id": "002a1c",
    "kind": "dlg",
    "speaker": "？",
    "jp": "ただいま……[c:ff340100]くん[n]早かったね、やっぱり一番乗りはキミだ[w]今、明るくしてあげるよ",
-   "en": ""
+   "en": "I'm back... [c:ff340100]-kun.[n]That was quick. I knew you'd be the first one here.[w]I'll make it nice and bright for you now."
   }
  ]
 }

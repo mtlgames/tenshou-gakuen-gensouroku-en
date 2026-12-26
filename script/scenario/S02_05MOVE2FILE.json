@@ -6,7 +6,7 @@
    "id": "00004d",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "000070",
@@ -14,7 +14,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ほっほっほ……",
-   "en": ""
+   "en": "Huff, huff, huff..."
   },
   {
    "id": "000091",
@@ -22,14 +22,14 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "おわっ！？",
-   "en": ""
+   "en": "Whoa!?"
   },
   {
    "id": "0000a4",
    "kind": "dlg",
    "speaker": "？",
    "jp": "い、[p:20]痛～……[c:ff78ffff780080][n]なんなんですの！！",
-   "en": ""
+   "en": "O-[p:20]owww...[c:ff78ffff780080][n]What is the meaning of this!!"
   },
   {
    "id": "0000d8",
@@ -37,42 +37,42 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ごっ、ごめんなさい！！",
-   "en": ""
+   "en": "S-sorry!!"
   },
   {
    "id": "0000ff",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、あれ？　[p:20]あなた、確か壱組の……",
-   "en": ""
+   "en": "H-huh?[p:20] Hey, aren't you from Class One...?"
   },
   {
    "id": "000181",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ああ、“落”伍組のお猿……[p:20][n]某だったかしら[w][c:ff69050103]いずれにしても[n]わたくしに対するこの所行[w][c:ff78ffff780080][c:ff69050203]礼節をわきまえないあたりは、[n]俗人らしい立ち振る舞いですこと",
-   "en": ""
+   "en": "Ah, the monkey from \"fifth-rate\" Class Five...[p:20][n]Something-or-other, was it?[w][c:ff69050103]Be that as it may, such conduct toward my person...[w][c:ff78ffff780080][c:ff69050203]and such ignorance of the proprieties. How[n]perfectly befitting a commoner."
   },
   {
    "id": "000236",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なっ！？[p:20][n]お前、何時代の何様のつもり！！",
-   "en": ""
+   "en": "Wha--!?[p:20] What century are you from, and who do[n]you think you are!!"
   },
   {
    "id": "000270",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "“俗”の方が、わたくしに[n]軽々しく話しかけないでくださいな！",
-   "en": ""
+   "en": "I will thank you \"commoners\" not to address me so[n]casually!"
   },
   {
    "id": "0002f1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "か～！　なっ、何よ、あいつ！[w]良家の娘だかなんだか知らないけど[p:20][n][c:ff69030103]なんって、感じ悪いヤツなんだ！",
-   "en": ""
+   "en": "Grrr! Wh-what is WITH her!?[w]I don't care if she's from some fancy family or[n]whatever,[p:20] [c:ff69030103]she's just plain nasty!"
   }
  ]
 }

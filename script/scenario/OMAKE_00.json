@@ -8,7 +8,7 @@
    "speaker": "謎の男",
    "joined": "after",
    "jp": "手こずらせおって、[p:30]このはぐれ天魔め…",
-   "en": ""
+   "en": "A fine chase ye led me,[p:30] ye stray tenma..."
   },
   {
    "id": "000477",
@@ -16,14 +16,14 @@
    "speaker": "謎の男(宝蔵院)",
    "joined": "before",
    "jp": "だが、これで詰みじゃのー…",
-   "en": ""
+   "en": "But that's checkmate for ye..."
   },
   {
    "id": "0004aa",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "[r:めい]冥[p:50][r:どう]導[p:50][r:こう]光[p:50][r:は]把[p:50][r:かい]界[p:50][r:いん]印！[n][p:50]うおりゃ！",
-   "en": ""
+   "en": "Mei...[p:50] Dou...[p:50] Kou...[p:50] Ha...[p:50] Kai...[p:50] IN![n][p:50]HRRAAAH!"
   },
   {
    "id": "000554",
@@ -31,7 +31,7 @@
    "speaker": "謎の男(宝蔵院)",
    "joined": "after",
    "jp": "はああああっ！[p:60]　",
-   "en": ""
+   "en": "HAAAAAAAH--[p:60]"
   },
   {
    "id": "00057c",
@@ -39,14 +39,14 @@
    "speaker": "謎の男(宝蔵院)",
    "joined": "before",
    "jp": "滅！",
-   "en": ""
+   "en": "Begone!"
   },
   {
    "id": "0005f4",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "ヒュー……[p:20]ふうぅぅ",
-   "en": ""
+   "en": "Phew...[p:20] Hoooo..."
   },
   {
    "id": "00061f",
@@ -54,7 +54,7 @@
    "speaker": "謎の男(宝蔵院)",
    "joined": "after",
    "jp": "何十年も平安だったと聞いていた",
-   "en": ""
+   "en": "Peaceful for decades, or so I'd heard."
   },
   {
    "id": "0006c1",
@@ -62,56 +62,56 @@
    "speaker": "謎の男(宝蔵院)",
    "joined": "before",
    "jp": "こン場所まで[p:10][r:は]破[r:ぼう]封しておるとはなあ",
-   "en": ""
+   "en": "Yet even here,[p:10] the seal's been broken..."
   },
   {
    "id": "000709",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "何か[p:60]力が動き出しておるのか？[p:80][n]鎮守人の方々も難儀なことだ",
-   "en": ""
+   "en": "Is something...[p:60] some power on the move?[p:80][n]A hard lot the shizumori have, too."
   },
   {
    "id": "000763",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "戻らば、[p:30]何かわかるんだろうが……[p:70][n][p:10]ワシも……[p:30]まだまだ未熟……",
-   "en": ""
+   "en": "I might learn more if I went back,[p:30] but...[p:70][n][p:10]I'm...[p:30] still green meself..."
   },
   {
    "id": "0008c4",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "あの天魔…[p:60][n]最後に[p:60]蜂の一刺しを喰らわせおって……",
-   "en": ""
+   "en": "That tenma...[p:60][n]It got one last[p:60] wasp's sting into me..."
   },
   {
    "id": "000911",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "フン……[p:60]気は進まんが仕方ねェ……",
-   "en": ""
+   "en": "Hmph...[p:60] I don't much care for it, but there's naught[n]else to do..."
   },
   {
    "id": "0009c8",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "あやつめの邪気が回る前に[p:55][n]ちくと長い眠りにつくかの…",
-   "en": ""
+   "en": "Before the beast's malice spreads through me,[p:55][n]I'd best lie down for a wee long sleep..."
   },
   {
    "id": "000a15",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "抜魂！！",
-   "en": ""
+   "en": "Soul, I draw thee forth!!"
   },
   {
    "id": "000a69",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "[r:こ]己[r:ま]魔……[p:45]後は頼んだぞ…",
-   "en": ""
+   "en": "Koma...[p:45] I leave the rest to ye..."
   },
   {
    "id": "000c34",

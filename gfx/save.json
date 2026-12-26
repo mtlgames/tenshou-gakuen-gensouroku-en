@@ -1,0 +1,9 @@
+{
+  "styles": {
+    "plate": {"size": 22, "color": [255, 255, 255], "outline": [0, 0, 0, 1], "shadow": [0, 0, 0, 2, 2]}
+  },
+  "pictures": {
+    "0000": [{"inpaint": [28, 11, 94, 28], "ink": [255, 255, 255], "near": 75, "grow": 4}, {"text": "Save", "box": [22, 8, 104, 32], "style": "plate"}],
+    "0001": [{"inpaint": [28, 11, 94, 28], "ink": [255, 255, 255], "near": 75, "grow": 4}, {"text": "Load", "box": [22, 8, 104, 32], "style": "plate"}]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "styles": {
+    "key": {"font": "BarlowCondensed-Bold.ttf", "size": 20, "color": [237, 105, 105], "color2": [197, 89, 77], "outline": [89, 46, 1, 2]},
+    "off": {"size": 20, "color": [55, 190, 175], "color2": [60, 100, 155], "outline": [0, 0, 0, 2]},
+    "on": {"size": 20, "color": [255, 210, 107], "color2": [250, 75, 115], "outline": [0, 0, 0, 2]}
+  },
+  "pictures": {
+    "2131": [{"replace": "Delete", "style": "key"}],
+    "2132": [{"replace": "OK", "style": "key"}],
+    "2133": [
+      {"inpaint": [16, 9, 104, 9], "ink": [[55, 180, 170], [60, 135, 160]], "near": 45, "grow": 2},
+      {"stretch": [16, 17, 23, 22], "column": 15},
+      {"stretch": [42, 17, 76, 22], "column": 87},
+      {"text": "Letters", "box": [14, 8, 108, 30], "style": "off"}
+    ],
+    "2134": [
+      {"inpaint": [16, 9, 104, 9], "ink": [[255, 205, 107], [251, 132, 109]], "near": 45, "grow": 2},
+      {"stretch": [16, 17, 23, 22], "column": 15},
+      {"stretch": [42, 17, 76, 22], "column": 89},
+      {"text": "Letters", "box": [14, 8, 108, 30], "style": "on"}
+    ],
+    "2135": [
+      {"inpaint": [16, 9, 106, 9], "ink": [[55, 180, 170], [60, 135, 160]], "near": 45, "grow": 2},
+      {"stretch": [16, 17, 23, 22], "column": 15},
+      {"stretch": [42, 17, 79, 22], "column": 87},
+      {"text": "Symbols", "box": [14, 8, 108, 30], "style": "off"}
+    ],
+    "2136": [
+      {"inpaint": [16, 9, 104, 9], "ink": [[255, 205, 107], [251, 132, 109]], "near": 45, "grow": 2},
+      {"stretch": [16, 17, 23, 22], "column": 15},
+      {"stretch": [42, 17, 76, 22], "column": 89},
+      {"text": "Symbols", "box": [14, 8, 108, 30], "style": "on"}
+    ],
+    "2137": [{"inpaint": [38, 8, 52, 28], "ink": [[55, 180, 170], [60, 135, 160], [60, 100, 150]], "near": 45, "grow": 2}, {"text": "Kanji", "box": [14, 8, 100, 30], "style": "off"}],
+    "2138": [{"inpaint": [38, 8, 52, 28], "ink": [[255, 205, 107], [251, 132, 109], [250, 80, 112]], "near": 45, "grow": 2}, {"text": "Kanji", "box": [14, 8, 100, 30], "style": "on"}]
+  }
+}

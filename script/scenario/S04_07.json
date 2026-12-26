@@ -6,7 +6,7 @@
    "id": "000061",
    "kind": "place",
    "jp": "渡り廊下",
-   "en": ""
+   "en": "Covered Walkway"
   },
   {
    "id": "000081",
@@ -14,7 +14,7 @@
    "speaker": "？",
    "joined": "after",
    "jp": "二年伍組……[p:20]ここかいな",
-   "en": ""
+   "en": "Class 2-5...[p:20] This the place?"
   },
   {
    "id": "0000af",
@@ -22,232 +22,232 @@
    "speaker": "？(御神)",
    "joined": "before",
    "jp": "おいーっす！",
-   "en": ""
+   "en": "Howdy-dooo!"
   },
   {
    "id": "0000dd",
    "kind": "dlg",
    "speaker": "？",
    "jp": "……[p:20]何ボケとんのや、[c:ff3203000a000000][c:ff340300]！[n]こっちや、こっち！",
-   "en": ""
+   "en": "...[p:20]What're ya gawkin' at, [c:ff3203000a000000][c:ff340300]!?[n]Over here, pal, over here!"
   },
   {
    "id": "00014e",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "この教室から出てきたっちゅうことは[n]オノレと同じクラスかいな",
-   "en": ""
+   "en": "Ya came outta this classroom, so I guess that makes[n]us classmates, huh?"
   },
   {
    "id": "000196",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ワイや、ワイ！[n]まさか忘れたわけやないやろな？",
-   "en": ""
+   "en": "It's me, pal! Me![n]Don't tell me ya went and forgot!"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ホンマかー？　そのワリには[n]鳩が豆鉄砲喰らったみたいやったで",
-   "en": ""
+   "en": "That so? 'Cause ya sure looked like a pigeon that[n]got popped with a peashooter."
   },
   {
    "id": "00027b",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ホンマかー？　そのワリには[n]なんか驚いてたやんか？",
-   "en": ""
+   "en": "That so? 'Cause ya sure looked surprised to me."
   },
   {
    "id": "0002cd",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "白々しいなぁー……[n]お愛想なら、お断りやで！",
-   "en": ""
+   "en": "Aw, who're ya kiddin', pal...[n]If ya just wanna butter me up, no thanks!"
   },
   {
    "id": "000316",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "なんや、[n]エラい陽気なニイちゃんやな！",
-   "en": ""
+   "en": "Well, well,[n]ain't you a cheerful fella!"
   },
   {
    "id": "000364",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "カルシウム足りんとちゃうか？",
-   "en": ""
+   "en": "Ya sure you're gettin' enough calcium?"
   },
   {
    "id": "000398",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "おいおい、たのむで、ニイさん！",
-   "en": ""
+   "en": "Hey, hey, gimme a break here, pal!"
   },
   {
    "id": "0003de",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ハァ……[p:20]知らぬ存ぜぬとは……[n]やっぱ冷たいトコやね、天照館",
-   "en": ""
+   "en": "Haaah...[p:20] Never saw me before in your life, huh...[n]Tenshoukan's a chilly place, just like I figured."
   },
   {
    "id": "000434",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "なんや、記憶喪失かいな……[n]そんなら、そう言うてや",
-   "en": ""
+   "en": "What, ya got amnesia?[n]Well, why didn't ya say so?"
   },
   {
    "id": "00047e",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "あかん……リアクションできな[n]立派な芸人にはなれへんでぇ",
-   "en": ""
+   "en": "Nope, nope, nope... Ya gotta gimme a reaction, or[n]you'll never make it in comedy!"
   },
   {
    "id": "0004cf",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ほなら、ワイの名前、覚えとるか？",
-   "en": ""
+   "en": "All right then, ya remember my name?"
   },
   {
    "id": "0004f1",
    "kind": "choice",
    "jp": "三神　令",
-   "en": ""
+   "en": "Rei Mikami"
   },
   {
    "id": "0004ff",
    "kind": "choice",
    "jp": "御神　晃",
-   "en": ""
+   "en": "Kou Mikami"
   },
   {
    "id": "00050d",
    "kind": "choice",
    "jp": "御船　仁",
-   "en": ""
+   "en": "Jin Mifune"
   },
   {
    "id": "000526",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "なんや……[n]人の名前も、よう覚えとらんのか？",
-   "en": ""
+   "en": "Aw, man...[n]Can't even keep a fella's name straight?"
   },
   {
    "id": "00055e",
    "kind": "dlg",
    "speaker": "月詠生",
    "jp": "ペンタファングの赤い一番星！[n][r:み]御[r:かみ]神　[r:こう]晃や！！",
-   "en": ""
+   "en": "The Penta Fang's Number One Red Star![n]Kou Mikami, that's who!!"
   },
   {
    "id": "0005ba",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "もう名乗らんで！　覚えときや！",
-   "en": ""
+   "en": "I ain't gonna say it again! So don't ya forget it!"
   },
   {
    "id": "0005f8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おお！　そのとおりや！！[n]なんやエエ感じやね",
-   "en": ""
+   "en": "Ooh! Right on the money!![n]Now we're cookin'!"
   },
   {
    "id": "000630",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ほなら、ワイとどこで[r:お]会うたんか[n]思い出せるか？",
-   "en": ""
+   "en": "Then can ya remember where it was you and me[n]met?"
   },
   {
    "id": "000666",
    "kind": "choice",
    "jp": "動物園",
-   "en": ""
+   "en": "The zoo"
   },
   {
    "id": "000672",
    "kind": "choice",
    "jp": "博物館",
-   "en": ""
+   "en": "The museum"
   },
   {
    "id": "00067e",
    "kind": "choice",
    "jp": "美術館",
-   "en": ""
+   "en": "The art gallery"
   },
   {
    "id": "000695",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "かー！　冷たいやっちゃな",
-   "en": ""
+   "en": "Yeesh! You're one cold fish, ya know that?"
   },
   {
    "id": "0006c7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんや覚えててくれたんかー！[n]オノレは今日からマブダチや！",
-   "en": ""
+   "en": "Aw, ya did remember![n]From today on, you and me are best buds!"
   },
   {
    "id": "000718",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しゃあない……[n]忘れとるようやから教えちゃろ",
-   "en": ""
+   "en": "No help for it...[n]Looks like ya forgot, so lemme tell ya."
   },
   {
    "id": "000755",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ペンタファングの赤い一番星！[n][r:み]御[r:かみ]神　[r:こう]晃くんやで！",
-   "en": ""
+   "en": "The Penta Fang's Number One Red Star![n]It's lil' ol' Kou Mikami-kun!"
   },
   {
    "id": "0007c0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "とまあ、お遊びはココまでや[n]早速、案内してんかー",
-   "en": ""
+   "en": "Well, that's enough foolin' around.[n]How's about ya show me the place?"
   },
   {
    "id": "0007fc",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイとオノレの仲や！[n]よろしゅう頼むで！！",
-   "en": ""
+   "en": "You and me, we go way back![n]I'm countin' on ya, pal!!"
   },
   {
    "id": "000832",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんでこない時間に来たかやて？[w][c:ff690a0103]そら、海よりも深～い[r:わ]理[r:け]由が[n]あんねん[w][c:ff690a0203]話せば長くなるんやが…",
-   "en": ""
+   "en": "Why'd I turn up at a time like this, ya ask?[w][c:ff690a0103]Well, there's a reason, and it's deeper than the[n]deep blue seeea.[w][c:ff690a0203]It's a long story, but..."
   },
   {
    "id": "0008ae",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、早い話が[n]今朝から迷っとったんや、ナハハ！[w]おかげで、ええ観光になったで～[w]ええかげん、くたびれて[n]木陰で、うたた寝しとったらな…[w]こない時間になっとったんや！",
-   "en": ""
+   "en": "Aw, long story short, I been lost since this mornin',[n]nahaha![w]Got some real nice sightseein' outta it, though![w]Then I got good and pooped, so I grabbed me a[n]little snooze under a tree...[w]and whaddya know, it was already this late!"
   },
   {
    "id": "00095d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、さすがに初日から休みは[n]シャレにならん思ってなぁ[w]とりあえず来たっちゅうわけや",
-   "en": ""
+   "en": "Well, I figured skippin' my very first day would be[n]pushin' the joke too far.[w]So here I am, better late than never."
   },
   {
    "id": "0009bc",
@@ -255,14 +255,14 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "ささ、こまっちい話はおいといて",
-   "en": ""
+   "en": "Anyhow, enough about the little stuff..."
   },
   {
    "id": "0009e7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "レッツラ・ゴーや！",
-   "en": ""
+   "en": "Let's-a gooo!"
   }
  ]
 }

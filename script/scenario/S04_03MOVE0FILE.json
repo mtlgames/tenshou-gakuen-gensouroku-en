@@ -6,21 +6,21 @@
    "id": "00005a",
    "kind": "place",
    "jp": "小道",
-   "en": ""
+   "en": "Path"
   },
   {
    "id": "000081",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ねえねえ……[n]いろいろ考えてたら疲れちゃったよ",
-   "en": ""
+   "en": "Hey, listen...[n]All this thinking's got me wiped out."
   },
   {
    "id": "0000bb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "紫陽花で休憩しない？",
-   "en": ""
+   "en": "Wanna take a break at Ajisai?"
   },
   {
    "id": "0000e9",
@@ -28,14 +28,14 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "ええ、そうしましょう",
-   "en": ""
+   "en": "Yes, let's do that."
   },
   {
    "id": "00010e",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ね、[c:ff340000]さん",
-   "en": ""
+   "en": "All right, [c:ff340000]-san?"
   }
  ]
 }

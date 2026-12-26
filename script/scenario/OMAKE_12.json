@@ -7,14 +7,14 @@
    "kind": "dlg",
    "speaker": "？(琴音)",
    "jp": "あの、おっきいのめ……[p:60][n]あの、おっきいのめ……",
-   "en": ""
+   "en": "That big meanie...[p:60] That big meanie..."
   },
   {
    "id": "000137",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "？　[p:50]この声……",
-   "en": ""
+   "en": "?[p:50] That voice..."
   },
   {
    "id": "000197",
@@ -22,14 +22,14 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "誰か泣いてませんか？",
-   "en": ""
+   "en": "Isn't somebody crying?"
   },
   {
    "id": "0001b7",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あっ、[c:ff340000]さん、[p:30]校庭の真ん中！",
-   "en": ""
+   "en": "Oh, [c:ff340000]-san,[p:30] there, in the middle of the[n]schoolyard!"
   },
   {
    "id": "000258",
@@ -45,49 +45,49 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "琴音ちゃん",
-   "en": ""
+   "en": "Kotone-chan!"
   },
   {
    "id": "000293",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "アルがね、[p:40]アルがね……[p:50]ひっくひっく[p:40][n]もうね、[p:30]なんにちもいないの[p:40]……ひっく",
-   "en": ""
+   "en": "Al, he...[p:40] Al, he...[p:50] *hic* *hic*[p:40] He's been gone[p:30] for days[n]and days...[p:40] *hic*"
   },
   {
    "id": "000302",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あの、おっきいのがね……[p:40]ひっく[n]おどかしたからね……[p:40]ひっく",
-   "en": ""
+   "en": "That big meanie...[p:40] *hic* He scared him, so...[p:40] *hic*"
   },
   {
    "id": "000357",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ど……[p:40]どっかにいっちゃったの～！[p:60][n]どこにもいないの～！",
-   "en": ""
+   "en": "S-[p:40]so he went awaaay![p:60] He's not anywheeere!"
   },
   {
    "id": "0003a8",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "アルいないよ～！[p:50][n]いなくなっちゃったよ～！[p:40]　わ～ん！",
-   "en": ""
+   "en": "Al's not here![p:50] He's gooone![p:40] Waaaah!"
   },
   {
    "id": "0003ff",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もう泣かなくてもいいのよ[p:40][n]さあ、[p:30]傘を差して",
-   "en": ""
+   "en": "You do not need to cry anymore.[p:40] Come now,[p:30] get[n]under the umbrella."
   },
   {
    "id": "00044c",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "大丈夫ですよ[p:60][n]ボクも一緒に[p:20]探してあげますから……",
-   "en": ""
+   "en": "It'll be all right.[p:60] I'll[p:20] help you look for him, too..."
   }
  ]
 }

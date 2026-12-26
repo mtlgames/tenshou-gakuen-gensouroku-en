@@ -6,105 +6,105 @@
    "id": "000067",
    "kind": "place",
    "jp": "月詠学院長室",
-   "en": ""
+   "en": "Headmaster's Office"
   },
   {
    "id": "00011a",
    "kind": "dlg",
    "speaker": "森",
    "jp": "あなたのお陰で、[p:40][n]何もかも美しき方向で流れ始めた",
-   "en": ""
+   "en": "Thanks to you,[p:40] everything is beginning to fall[n]beautifully into place."
   },
   {
    "id": "000169",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "いえ、[p:50]天のお導きこそが[p:50][n]我々の歩むべき道を決めています",
-   "en": ""
+   "en": "No.[p:50] It is Heaven's guidance alone[p:50][n]that decides the path we are to walk."
   },
   {
    "id": "0001ba",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "後は学院長どのの力量と決断次第……",
-   "en": ""
+   "en": "The rest depends upon your ability and your[n]resolve, Headmaster..."
   },
   {
    "id": "0001f5",
    "kind": "dlg",
    "speaker": "森",
    "jp": "無論、承知しているよ",
-   "en": ""
+   "en": "Naturally. I'm well aware of that."
   },
   {
    "id": "00021a",
    "kind": "dlg",
    "speaker": "森",
    "jp": "だからこそ、[p:30]こちらも無理を押して[n]急ピッチで動かしているんだ",
-   "en": ""
+   "en": "That is precisely why[p:30] we are straining our resources[n]to move this ahead at full speed."
   },
   {
    "id": "000275",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "例の件では、[p:50]尽力いただき[r:きょう]恐[r:　えつ]悦[r:し]至[r:ごく]極",
-   "en": ""
+   "en": "As to that certain matter,[p:50] I am most humbly obliged[n]to you for your efforts."
   },
   {
    "id": "0002d4",
    "kind": "dlg",
    "speaker": "森",
    "jp": "だが、[p:50]本当にこれでいいのか？[p:90][n]私は、あの[r:にん　]傀[r:ぎょう]儡があれば充分なのだが",
-   "en": ""
+   "en": "But[p:50] is this truly the right course?[p:90][n]That puppet is all I would ever need."
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "森",
    "jp": "ましてや、[p:75]本学院の陣容を崩してまで[n]妥協すべき人事なのか？",
-   "en": ""
+   "en": "And what's more,[p:75][w]is this appointment worth compromising the[n]strength of my academy's own team?"
   },
   {
    "id": "000390",
    "kind": "dlg",
    "speaker": "森",
    "jp": "……私にはまるで理解できん",
-   "en": ""
+   "en": "...It's quite beyond my comprehension."
   },
   {
    "id": "0003c5",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "何をおっしゃるのです",
-   "en": ""
+   "en": "Come now, what are you saying?"
   },
   {
    "id": "0003ec",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "前にもお話したとおり、[p:60]覇王たる[n]殺傷力が必要なわけではありませぬ",
-   "en": ""
+   "en": "As I have told you before,[p:60] it is not the killing power[n]of a conqueror that we require."
   },
   {
    "id": "000443",
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "くれぐれも[p:50]見誤ることなきよう……",
-   "en": ""
+   "en": "I pray you,[p:50] do not lose sight of that..."
   },
   {
    "id": "000480",
    "kind": "dlg",
    "speaker": "森",
    "jp": "……ふむ",
-   "en": ""
+   "en": "...Hmm."
   },
   {
    "id": "000499",
    "kind": "dlg",
    "speaker": "森",
    "jp": "あなたを信じることが[p:60][n]この学院の命運だったな",
-   "en": ""
+   "en": "The fate of this academy[p:60] rests on my putting my[n]faith in you, doesn't it?"
   },
   {
    "id": "0004d2",
@@ -120,236 +120,236 @@
    "speaker": "？(風間)",
    "joined": "before",
    "jp": "恐縮です",
-   "en": ""
+   "en": "You honor me."
   },
   {
    "id": "0008c8",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "000908",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "えー、お早うございます[n]本日は特に連絡事項はありません[w]えー、まあ昇段演武が近いとはいえ[n]稽古のやりすぎで体調を崩さないように[w]それから、もうひとつだけ……[w]以前から募集しておりました[n]東京の月詠学院との交歓学生の件ですが[w]希望者がいなかったので[n]学校側で指名することになりました",
-   "en": ""
+   "en": "Ahem, good morning, everyone. There are no[n]particular announcements today.[w]Ahem, well, I do know the promotion bouts are[n]coming up,[w]but please don't ruin your health by overdoing your[n]training.[w]Oh, and just one more thing...[w]It concerns the exchange student we are to send to[n]Tsukuyomi Academy in Tokyo,[w]for which we have been seeking volunteers.[w]As nobody came forward, it has been decided that[n]the school will name someone."
   },
   {
    "id": "000a3b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（さすがの総代様も、力及ばず……[p:20]か）[w][c:ff6a030200][c:ff69030103]質問です！[n]指名の選定基準はなんでしょう",
-   "en": ""
+   "en": "(So it was too much even for our mighty[n]President-sama...[p:20] huh?)[w][c:ff6a030200][c:ff69030103]Question![n]How do you decide who gets picked?"
   },
   {
    "id": "000ab0",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "もちろん、各教科の成績についても[n]考査されますが[w]本人の資質が大きな評価になります",
-   "en": ""
+   "en": "Your grades in each subject will be considered, of[n]course,[w]but the greatest weight will be given to your[n]individual qualities."
   },
   {
    "id": "000b20",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（どうせ、執行部の誰かが飛ばされる[n]　デキレースなんでしょうが……）[w][c:ff6a030200][c:ff69030103]評価というと、優秀な生徒か、または[n]いらない生徒が行くって事ですか？[w]片道切符ですよね……[p:20]確か今回は",
-   "en": ""
+   "en": "(Bet the whole thing's rigged, and somebody from[n]the Committee's getting shipped off...)[w][c:ff6a030200][c:ff69030103]So how's that gonna work? Do you send your best[n]student, or somebody you can do without?[w]It's a one-way ticket, right...?[p:20] This time around, I[n]mean."
   },
   {
    "id": "000bf0",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "一之瀬さん……[p:20][c:ff69170103]解ってください[n]私だってつらいんです……[w]この郷で生活する皆さんであれば、[n]お解りでしょうが……[w][c:ff69170203]決定事項は、絶対です……[w]この件に関しましては、後ほど、改めて[n]みなさんにご報告することになります[w][c:ff6a170100]……",
-   "en": ""
+   "en": "Ichinose-san...[p:20] [c:ff69170103]Please understand.[n]This is painful for me, too...[w]I'm sure all of you who live in this village are well[n]aware...[w][c:ff69170203]that what has been decided is absolute...[w]I shall be reporting to you all on this matter again[n]at a later time.[w][c:ff6a170100]..."
   },
   {
    "id": "000ceb",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それでは、ＨＲ終わります",
-   "en": ""
+   "en": "That concludes homeroom, then."
   },
   {
    "id": "000d2c",
    "kind": "dlg",
    "speaker": "伽月",
-   "jp": "石見教官のあの態度、[n]なんだか雲行きがあやしいぞ……[w][c:ff69030103]執行部のいらないメンツといえば……[n]あたしか……[p:20][c:ff69030203]アンタだよ、",
-   "en": ""
+   "jp": "石見教官のあの態度、[n]なんだか雲行きがあやしいぞ……[w][c:ff69030103]執行部のいらないメンツといえば……[n]あたしか……[p:20][c:ff69030203]アンタだよ、[c:ff32030003000000][c:ff340300]",
+   "en": "The way Teach was acting...[n]I smell trouble.[w][c:ff69030103]If we're talking Committee members nobody[n]needs...[w]that's gotta be me...[p:20] [c:ff69030203]or you, [c:ff32030003000000][c:ff340300]."
   },
   {
    "id": "000e2b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うん、いやな予感がするよ……",
-   "en": ""
+   "en": "Yeah, I've got a bad feeling about this..."
   },
   {
    "id": "000e7a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "う～ん、苦しい状況だね～",
-   "en": ""
+   "en": "Hmmm, things are looking pretty grim, huh?"
   },
   {
    "id": "000eb5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしにも[n]どうすればいいか解らない……",
-   "en": ""
+   "en": "I don't know what we oughta do, either..."
   },
   {
    "id": "000f00",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ゴメン……あたしも[n]なんて言っていいか解らない……",
-   "en": ""
+   "en": "Sorry... I don't know what to say, either..."
   },
   {
    "id": "000f55",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんなこと言っても[n]解らないよ……",
-   "en": ""
+   "en": "You can say that,[n]but I've got no clue..."
   },
   {
    "id": "000f9a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしが……何か……[n]これ以上、出来るわけじゃないもん……",
-   "en": ""
+   "en": "It's not like... there's anything more... I can do[n]about it..."
   },
   {
    "id": "000ff7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もう！　ピクニックに行くんじゃ[n]ないんだぞ！",
-   "en": ""
+   "en": "Jeez! This isn't some picnic we're going on!"
   },
   {
    "id": "001046",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もう！　遠足気分じゃ困るんだぞ！",
-   "en": ""
+   "en": "Jeez! Quit acting like it's a field trip!"
   },
   {
    "id": "00108e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]そんなこと言ったってさ……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]Easy for you to say..."
   },
   {
    "id": "0010dd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]だって、あたしだって……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]I mean, it's not like I..."
   },
   {
    "id": "001125",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしだって[n]急に言われたら……解らない……",
-   "en": ""
+   "en": "You spring that on me all of a sudden...[n]I don't know, either..."
   },
   {
    "id": "001174",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしにも解らない……[p:20][n][c:ff69030103]まして……アンタが……",
-   "en": ""
+   "en": "I don't know, either...[p:20][n][c:ff69030103]And if it turned out... to be you..."
   },
   {
    "id": "0011de",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタねぇ……[n][r:ひ]他[r:と]人[r:ごと]事じゃないんだよ！！",
-   "en": ""
+   "en": "Look, you...[n]This isn't somebody else's problem!!"
   },
   {
    "id": "00124d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタねぇ……わかってる？[n][r:ひ]他[r:と]人[r:ごと]事じゃないんだよ！！",
-   "en": ""
+   "en": "Look, you... Do you even get it?[n]This isn't somebody else's problem!!"
   },
   {
    "id": "0012b8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんな顔されたって[n]あたしだって……",
-   "en": ""
+   "en": "Don't give me that face.[n]It's not like I..."
   },
   {
    "id": "0012ff",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんなこと言われたって……[p:20][n][c:ff69030103]どうしていいか、解んないよ……",
-   "en": ""
+   "en": "You can say that, but...[p:20][n][c:ff69030103]I don't know what to do..."
   },
   {
    "id": "001375",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタねぇ……[p:20][c:ff69030103]まったく！[p:20][c:ff69030203][n][r:ひ]他[r:と]人[r:ごと]事じゃないんだよ！！",
-   "en": ""
+   "en": "Look, you...[p:20] [c:ff69030103]Honestly![p:20][c:ff69030203][n]This isn't somebody else's problem!!"
   },
   {
    "id": "0014da",
    "kind": "place",
    "jp": "教室",
-   "en": ""
+   "en": "Classroom"
   },
   {
    "id": "001508",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ～……[p:20][n][c:ff69030103]あ～あ、なんか気が重いなぁ……[w]明日は学校休みだけど、[n]今日はおとなしく……",
-   "en": ""
+   "en": "Phewww...[p:20][n][c:ff69030103]Maaan, this is really weighing on me...[w]No school tomorrow, but I guess today I'll just take[n]it easy and..."
   },
   {
-   "id": "001598",
+   "id": "001594",
    "kind": "dlg",
    "speaker": "榊原",
-   "jp": "さん、一之瀬さん、[n]これから街にでも行きませんか？",
-   "en": ""
+   "jp": "[c:ff340000]さん、一之瀬さん、[n]これから街にでも行きませんか？",
+   "en": "[c:ff340000]-san, Ichinose-san, would you like to go[n]into town with me?"
   },
   {
    "id": "0015e4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ん？　[p:20]いや、別にいいけど……",
-   "en": ""
+   "en": "Hm?[p:20] Well, sure, I don't mind..."
   },
   {
    "id": "001610",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "しかし、ばらっちからのお誘いとは[n]めずらしいね",
-   "en": ""
+   "en": "But an invite from you, Baracchi? That's a rare one."
   },
   {
    "id": "00165d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:20][c:ff6a080200]そうでしたっけ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a080200]Oh... Is it really?"
   },
   {
    "id": "001694",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁ、いっか！",
-   "en": ""
+   "en": "Eh, who cares!"
   },
   {
    "id": "0016ae",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よし、気持ち切り替えて[n]街に繰り出そう！！",
-   "en": ""
+   "en": "All right, shake it off, and let's hit the town!!"
   }
  ]
 }

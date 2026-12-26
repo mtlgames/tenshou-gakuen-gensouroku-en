@@ -6,42 +6,42 @@
    "id": "000081",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "0000aa",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっと、薬、薬っと……[n]菊宮堂は行っとかなくちゃ",
-   "en": ""
+   "en": "Whoops, medicine, medicine... We gotta hit[n]Kikumiya-dou!"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もしかしたら、向こうで[n]喧嘩とかするかもしれないし",
-   "en": ""
+   "en": "I mean, we might get into a fight over there or[n]something."
   },
   {
    "id": "000132",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そんな物騒な……",
-   "en": ""
+   "en": "Please don't say such alarming things..."
   },
   {
    "id": "00015c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんたって「備えあれば無礼なし」[n]だもんね！",
-   "en": ""
+   "en": "Like they always say, \"Better safe than surly\"!"
   },
   {
    "id": "000191",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "一之瀬さん、それを言うなら[n]「備えあれば憂いなし」ですよ",
-   "en": ""
+   "en": "Ichinose-san, I think the saying is \"Better safe than[n]sorry.\""
   },
   {
    "id": "0001da",
@@ -56,34 +56,34 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "レッツゴー！",
-   "en": ""
+   "en": "Let's gooo!"
   },
   {
    "id": "000299",
    "kind": "place",
    "jp": "菊宮堂",
-   "en": ""
+   "en": "Kikumiya-dou"
   },
   {
    "id": "0002be",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "おっ、来たな[n]お前ら、研修の準備だろ？",
-   "en": ""
+   "en": "Oh, there ya are. Gettin' ready for that field study,[n]are ya?"
   },
   {
    "id": "0002ed",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうでーす",
-   "en": ""
+   "en": "Sure aaare!"
   },
   {
    "id": "000310",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "……[p:20]……[n][c:ff6a190200]伽月、浮かれてるな[w]おい、[c:ff340100]、お前だけでもいい[n]しっかり必要な物を買ってけよ[w]東京で何があるかわからんからな[n]いいな",
-   "en": ""
+   "en": "...[p:20]...[n][c:ff6a190200]Kazuki's got her head in the clouds.[w]Hey, [c:ff340100], even if it's only you, make sure ya[n]buy everythin' ya need.[w]There's no tellin' what might happen in Tokyo. Got[n]that?"
   }
  ]
 }

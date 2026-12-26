@@ -6,7 +6,7 @@
    "id": "000049",
    "kind": "place",
    "jp": "都内某所",
-   "en": ""
+   "en": "Somewhere in Tokyo"
   },
   {
    "id": "000084",
@@ -82,14 +82,14 @@
    "id": "000565",
    "kind": "place",
    "jp": "書院",
-   "en": ""
+   "en": "Library"
   },
   {
-   "id": "000598",
+   "id": "00058c",
    "kind": "dlg",
    "speaker": "鳳翔",
    "joined": "after",
-   "jp": "か[n]そういえば、この前",
+   "jp": "[c:ff3203000d000000][c:ff340300]か[n]そういえば、この前",
    "en": ""
   },
   {
@@ -153,7 +153,7 @@
    "id": "000818",
    "kind": "place",
    "jp": "渡り廊下",
-   "en": ""
+   "en": "Covered Walkway"
   },
   {
    "id": "000838",

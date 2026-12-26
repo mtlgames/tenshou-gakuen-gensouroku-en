@@ -2,7 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate: not started.
+- **Phase:** 6. Translate: in progress. What remains, in order (delete lines as they finish):
+  1. Translate: batches `work/tl/bNNN.tsv` -> `.out.tsv` (translator agents, `docs/translator-brief.md`); names and menus are done
+     (`docs/names.tsv` + `tools/names.py`), the pilot (episode 1's opening) and b006-b011 (extras) are merged.
+  2. Review each with `tools/review.py b012+b013 ...` (codex) -> `work/tl/review/*.md`; fix Critical and Important in the `.out.tsv`,
+     Minor to `docs/polish.md`; then `tools/batches.py merge bNNN`.
+  3. Story pass per chapter: `batches.py chapters`, `qa_gate.py` in `work/qa/story`, codex with `docs/story-reviewer-brief.md`.
+  4. Pictures: recipes `gfx/*.json` (`tools/gfx.py`), rows in `gfx/rows.tsv`; movies: `gfx/movies/*.json` (`tools/movies.py`).
+  5. Wire `gfx.patches()` and `movies.made()` into `tools/build.py` (phase 7), build, smoke.
 - **Phase 5 passed (2026-12-26):** `tools/width_gate.py --marker`: 58 text groups, each with a measured width and a shot
   (`docs/boxes.tsv`; shots in `work/qa/shots/boxes/`, gitignored: without them the check fails, `docs/re/debug.md` says
   how to remake them). Rarely seen texts (soul god page, battle banners, bonus effects) were forced with `warp.lua`.
@@ -18,9 +25,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done:** phase 0 (setup); phase 1 (recon, 2026-12-26): see `docs/re/`. `IMAGE.BIN` is an uncompressed ARC
   (`tools/arc.py x work/arc`), text is plain Shift-JIS, scripts are bytecode with relative jumps (interpreter at
   0x1407E0), fonts are `RES/FONT/*.GF`, graphics text is listed in `docs/re/graphics.md` (`tools/tim2.py`).
-- **Next:** phase 6: set its `check` in `docs/status.json`, copy the skill's `batches.py` and the briefs, write the adapter
-  between `script/` and the batches (unique texts, budgets from `tools/boxes_px.py`), fill `glossary.md`, then translate
-  and redraw the graphics text.
 - **Facts for later phases:**
   - Put English in the `en` fields of `script/`; `tools/build.py` inserts it, `tools/width_gate.py` lints it (pixel
     widths, lines per page, `%`-codes, line ends that must stay). Budgets: `tools/boxes_px.py`.
@@ -33,8 +37,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Name entry still has two Japanese buttons drawn as graphics (delete, confirm): phase 6 graphics.
   - Title is up by frame 600 with no input; it waits for Start (circle alone does nothing).
   - `SLPM_655.98` copy: `work/orig/`. Redump also lists v1.04 (SLPM-65598); not supported.
-  - Burned-in Japanese in 43 movies (opening, ending, attack and summon names): video replacement is unproven,
-    spike it early in phase 6.
+  - Movies: `tools/pss.py` puts new pictures into a PSS at the same size and timing (played in PCSX2 in place of BUMPER.PSS).
+    Only the changed GOPs are new, stuffed with zeros, so the patch stays small.
 - **Open bugs:** none in the game. Tooling: pcsx2-headless hung at launch once (`docs/skill-gotchas.md`);
   `tools/smoke.py` retries that case, direct `emu.py` runs should pass a short `--timeout`.
 - **Waiting on the user:** nothing.

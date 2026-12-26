@@ -6,119 +6,119 @@
    "id": "00006f",
    "kind": "place",
    "jp": "蛍雪寮",
-   "en": ""
+   "en": "Keisetsu Dorm"
   },
   {
-   "id": "0000ac",
+   "id": "0000a0",
    "kind": "dlg",
    "speaker": "御神",
-   "jp": "……",
-   "en": "......"
+   "jp": "[c:ff3203000a000000][c:ff340300]……",
+   "en": "[c:ff3203000a000000][c:ff340300]......"
   },
   {
    "id": "0000ce",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おっ、せやせや！[n]押し掛け女房みたいやけどな、[w]ワイの連れも、[n]こっちの世話になることになったで！",
-   "en": ""
+   "en": "Oh yeah, that's right![n]Kinda like a bride movin' in uninvited, I know,[w]but these pals of mine are gonna be stayin' here,[n]too!"
   },
   {
    "id": "00013b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[r:ウ]月[r:チ]詠もドタバタ続きやったさかいな……",
-   "en": ""
+   "en": "Things've been one big mess over at Tsukuyomi,[n]too, see..."
   },
   {
    "id": "000199",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ハロー！　自己紹介はいらないよな",
-   "en": ""
+   "en": "Hello! No introductions needed, right?"
   },
   {
    "id": "0001d3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、ワイはこっちにおったから[n]ラッキーやったけどな[w]みんな、いろいろあったみたいなんや",
-   "en": ""
+   "en": "Well, me, I was already over here, so I lucked out.[w]Sounds like everybody's been through a whole lot."
   },
   {
    "id": "000244",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "当座は、こっちのお世話になるから[n][c:ff3203000c000000][c:ff340300]も仲良くしようぜ？",
-   "en": ""
+   "en": "Looks like we'll be crashing with you guys for a[n]while, so let's be friends, [c:ff3203000c000000][c:ff340300]. Cool?"
   },
   {
    "id": "0002cc",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "サンクス！　そう言ってくれると、[n]気が楽だぜ！！",
-   "en": ""
+   "en": "Thanks! Hearing you say that takes a load off,[n]baby!!"
   },
   {
    "id": "000303",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "サンクス！！[n]うまくいくぜ、きっとな！",
-   "en": ""
+   "en": "Thanks!![n]It's gonna work out great, you'll see!"
   },
   {
    "id": "000330",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "歓迎、恩に着るぜ！！",
-   "en": ""
+   "en": "What a welcome! I owe you one, baby!!"
   },
   {
    "id": "00034b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ラブ、天照郷！！",
-   "en": ""
+   "en": "Love you, Tenshou Village!!"
   },
   {
    "id": "000362",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "悪いな、感謝するぜ！",
-   "en": ""
+   "en": "Sorry for the trouble, and thanks, man!"
   },
   {
    "id": "00037d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "うれしいぜ！[n]ラブ　＆　ピース！",
-   "en": ""
+   "en": "Now that's what I like to hear![n]Love & peace!"
   },
   {
    "id": "0003b4",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "そうそう、人生エンジョイしないとね！[n]これからもヨロシク！！",
-   "en": ""
+   "en": "That's right, you gotta enjoy life![n]Here's to you and me, baby!!"
   },
   {
    "id": "000407",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "そうそう、エンジョイしないとね！[n]気軽に行こうぜ、バディ！！",
-   "en": ""
+   "en": "That's right, you gotta enjoy it![n]Let's take it easy, buddy!!"
   },
   {
    "id": "000455",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ヒュー……まぁ、気持ちはわかっけどさ[n]もっと力抜いてよ",
-   "en": ""
+   "en": "Phew... Well, I get how you feel, but come on,[n]loosen up a little."
   },
   {
    "id": "00049d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ヒュー……まぁ、気持ちはわかっけどさ[n]笑ってくれって！",
-   "en": ""
+   "en": "Phew... Well, I get how you feel, but come on,[n]gimme a smile!"
   },
   {
    "id": "0004df",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ちゃんと聞いてたかい？",
-   "en": ""
+   "en": "Were you even listening, baby?"
   },
   {
    "id": "000519",
@@ -146,35 +146,35 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "頼むわ……",
-   "en": ""
+   "en": "Gimme a break, man..."
   },
   {
    "id": "00054d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ほー、ドライなのね～！",
-   "en": ""
+   "en": "Whoa, talk about cold, baby!"
   },
   {
    "id": "00056a",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "いや～、そんなに怖い顔すんなって！",
-   "en": ""
+   "en": "Hey, hey, no need for such a scary face!"
   },
   {
    "id": "0005ae",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "あれれ？　どうしちゃったの？",
-   "en": ""
+   "en": "Uh-oh? What's the matter, baby?"
   },
   {
    "id": "0005ec",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "なんだよ、同情はいらねーぜ？",
-   "en": ""
+   "en": "What's this? I don't need your sympathy, man."
   },
   {
    "id": "000614",
@@ -188,42 +188,42 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "起きてるか、ベイベー！",
-   "en": ""
+   "en": "You awake in there, baby!?"
   },
   {
    "id": "000673",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]借りにしておく",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]I owe you one."
   },
   {
    "id": "0006a8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、仲良うしたってや！",
-   "en": ""
+   "en": "Anyway, be nice to 'em, will ya!"
   },
   {
    "id": "0006ee",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "しかし、こんなにスンナリと[n]こちらを受け入れるとはね……",
-   "en": ""
+   "en": "Still, I didn't figure you'd take us in this easy..."
   },
   {
    "id": "000732",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ケッコー、いいトコじゃない！[n]ちょっと、聞いてたイメージと違うけど",
-   "en": ""
+   "en": "This is a pretty nice place, baby![n]Not quite the image I got from the stories, though."
   },
   {
    "id": "000793",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]そら、総代はんのおかげや[w][c:ff690a0103]あん人が、いろいろと手ぇ回して[n]くれとったから……[w][c:ff690a0203]こんな事態になっても、[n]それが効いてるんや",
-   "en": ""
+   "en": "...[p:20][c:ff6a0a0200]Well, that's all thanks to President-han.[w][c:ff690a0103]He'd been pullin' strings for us, here, there and[n]everywhere...[w][c:ff690a0203]Even with things turnin' out like this, it's still[n]payin' off."
   },
   {
    "id": "000829",
@@ -237,27 +237,27 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……[p:20]見つかるかね……",
-   "en": ""
+   "en": "...[p:20]Think they'll find him...?"
   },
   {
    "id": "00086a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あったりまえや！　人間、そう簡単に[n]くたばるもんやないで！",
-   "en": ""
+   "en": "'Course they will! It takes more than that to make a[n]man kick the bucket!"
   },
   {
    "id": "0008c3",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……[p:20][c:ff6a0c0200]そうだよな",
-   "en": ""
+   "en": "...[p:20][c:ff6a0c0200]Yeah, you're right."
   },
   {
    "id": "00094d",
    "kind": "dlg",
    "jp": "そこはすでに行っている",
-   "en": ""
+   "en": "I've already been there."
   },
   {
    "id": "000a69",
@@ -273,105 +273,105 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "そして、[p:60]九条総代は[p:30]常に光輝き[p:80][n]　全校生徒の天として、",
-   "en": ""
+   "en": "And[p:60] President Kujou[p:30] was ever radiant,[p:80][n]like the heavens above every student here."
   },
   {
    "id": "000ad4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　また、[p:40]絶え間ない精進は[p:45]月として[n]　我が校を照らし、[p:55]支えていました",
-   "en": ""
+   "en": " And[p:40] in his ceaseless devotion[p:45] he was as the moon,[n]       shining upon our school[p:55] and sustaining it."
   },
   {
    "id": "000b35",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　その中で、[p:55]使命を全うすることにより[p:55][n]　最高の責務を…………』",
-   "en": ""
+   "en": "           Amid all this,[p:55] in fulfilling his mission,[p:55][n]          he took upon himself the highest of......'"
   },
   {
    "id": "000bc8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "郷を代表するお歴々……[p:55][n]鎮守人の先輩方……",
-   "en": ""
+   "en": "The dignitaries of the village...[p:55][n]Our elders among the shizumori..."
   },
   {
    "id": "000c3b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そして、[p:50]執行部員たちで行われた[p:60][n]追悼式第二幕……",
-   "en": ""
+   "en": "And[p:50] the members of the Committee. Together[p:60][n]we held the second part of the memorial..."
   },
   {
    "id": "000c86",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "泣き崩れる部員もいる中、[p:70][n]私は[p:35]お[r:ざ]座なりな[r:ちょう]弔[r:じ]辞を読むことで、",
-   "en": ""
+   "en": "While some of our members broke down in tears,[p:70][n]I[p:35] read out an empty eulogy."
   },
   {
    "id": "000cf1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "参事としての責任を[p:60][n]果たそうとだけしていました",
-   "en": ""
+   "en": "All I was trying to do[p:60][n]was discharge my duty as Councilor."
   },
   {
    "id": "000d68",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "口先だけの[r:セリ]言[r:フ]葉を述べることが、[p:60][n]いったい、[p:30]何になるのでしょうか？",
-   "en": ""
+   "en": "To recite words that come only from the lips...[p:60][n]What good[p:30] could that possibly do?"
   },
   {
    "id": "000e17",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "誰かの満足感を充足させるだけで、[p:70][n]何の意味があるのでしょうか…？",
-   "en": ""
+   "en": "If it does no more than leave somebody satisfied,[p:70][n]what meaning can it have...?"
   },
   {
    "id": "000e6e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "特に……[p:90][n]あの方の命を奪ってまで、",
-   "en": ""
+   "en": "And above all...[p:90][n]for the one who had to protect the peace,"
   },
   {
    "id": "000ea7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "安寧を護らねばならなかった彼にとって[p:85][n]何の慰めになるのでしょう……",
-   "en": ""
+   "en": "even if it meant taking that man's life,[p:85][n]what comfort could it be...?"
   },
   {
    "id": "001006",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "『顧みますれば……[p:50][n]　総代が健在であった日々が",
-   "en": ""
+   "en": "'When I look back...[p:50][n]the days when our President was with us"
   },
   {
    "id": "001091",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　　昨日のことのように……』",
-   "en": ""
+   "en": "       seem as though they were only yesterday...'"
   },
   {
    "id": "001181",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "悲嘆にくれる間もなく、天照の連中には[n]謹慎の沙汰が下りようとしている[w]２日後の追悼式は、[n]その決定打にもなるのだろう……[w]執行部がなくなっちゃうんだったら、[n]あたしらも行き場がないしな～[w][c:ff3203000b000000][c:ff340300]、どうしたらいい？",
-   "en": ""
+   "en": "There's not even time to grieve. The Tenshou guys[n]are about to be officially confined to quarters.[w]And the memorial in two days will probably settle it[n]for good...[w]If the Committee goes poof, then, like, we've got[n]nowhere to go either...[w][c:ff3203000b000000][c:ff340300], what are we supposed to do?"
   },
   {
    "id": "0012ef",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "法眼という謎の人物の追跡に失敗し、[n]天照執行部の張った転位陣で、[w]まさに這々の体で“逃げ帰ってきた”[n]我らＢＩＴ室退魔班メンバーは、[w]状況を考慮され、天照館高校に[n]留め置かれている[w]命を張り、私たちを脱出させた[n]九条　綾人[r:ロ]失[r:スト]踪の現実は、[w]日を追うごとに、この郷に[n]我々でさえ、かつて感じたことのない[w]重苦しい空気を充満させていく……",
-   "en": ""
+   "en": "We of the BIT Room's exorcism squad failed in our[n]pursuit of the mysterious man called Hougen.[w]Through the transfer circle that the Tenshou[n]Committee had set up,[w]we \"turned tail and ran,\" with barely our lives.[w]In view of the situation, we are being kept at[n]Tenshoukan High School.[w]Ayahito Kujou staked his life to let us escape. The[n]reality of his loss[w]fills this village, more with each passing day, with a[n]heavy air such as even we have never felt before..."
   }
  ]
 }

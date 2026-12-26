@@ -6,517 +6,517 @@
    "id": "000016",
    "kind": "name",
    "jp": "カーソル移動",
-   "en": ""
+   "en": "Cursor Movement"
   },
   {
    "id": "000029",
    "kind": "name",
    "jp": "決定",
-   "en": ""
+   "en": "Confirm"
   },
   {
    "id": "000034",
    "kind": "name",
    "jp": "キャンセル",
-   "en": ""
+   "en": "Cancel"
   },
   {
    "id": "000045",
    "kind": "name",
    "jp": "警告音",
-   "en": ""
+   "en": "Warning Sound"
   },
   {
    "id": "000052",
    "kind": "name",
    "jp": "ＰＣオープン",
-   "en": ""
+   "en": "PC Open"
   },
   {
    "id": "000065",
    "kind": "name",
    "jp": "ＰＣクローズ",
-   "en": ""
+   "en": "PC Close"
   },
   {
    "id": "000078",
    "kind": "name",
    "jp": "太鼓１",
-   "en": ""
+   "en": "Taiko Drum 1"
   },
   {
    "id": "000085",
    "kind": "name",
    "jp": "太鼓２",
-   "en": ""
+   "en": "Taiko Drum 2"
   },
   {
    "id": "000092",
    "kind": "name",
    "jp": "拍子木１",
-   "en": ""
+   "en": "Wooden Clappers 1"
   },
   {
    "id": "0000a1",
    "kind": "name",
    "jp": "拍子木２",
-   "en": ""
+   "en": "Wooden Clappers 2"
   },
   {
    "id": "0000be",
    "kind": "name",
    "jp": "ＬＶアップ",
-   "en": ""
+   "en": "Level Up"
   },
   {
    "id": "0000d0",
    "kind": "name",
    "jp": "仲間入り",
-   "en": ""
+   "en": "New Ally"
   },
   {
    "id": "0000e0",
    "kind": "name",
    "jp": "岩ずるずる",
-   "en": ""
+   "en": "Boulder Dragging"
   },
   {
    "id": "0000f2",
    "kind": "name",
    "jp": "能力鍛錬式神出現／消滅",
-   "en": ""
+   "en": "Ability Training: Shikigami Appears/Vanishes"
   },
   {
    "id": "000110",
    "kind": "name",
    "jp": "技鍛錬○ボタン",
-   "en": ""
+   "en": "Skill Training: ○ Button"
   },
   {
    "id": "000126",
    "kind": "name",
    "jp": "技鍛錬×ボタン",
-   "en": ""
+   "en": "Skill Training: × Button"
   },
   {
    "id": "00013c",
    "kind": "name",
    "jp": "技鍛錬△ボタン",
-   "en": ""
+   "en": "Skill Training: △ Button"
   },
   {
    "id": "000152",
    "kind": "name",
    "jp": "技鍛錬□ボタン",
-   "en": ""
+   "en": "Skill Training: □ Button"
   },
   {
    "id": "000168",
    "kind": "name",
    "jp": "おみくじ回転",
-   "en": ""
+   "en": "Fortune Slip Spinning"
   },
   {
    "id": "00017c",
    "kind": "name",
    "jp": "水晶光る",
-   "en": ""
+   "en": "Crystal Shining"
   },
   {
    "id": "00018c",
    "kind": "name",
    "jp": "ドラム回転",
-   "en": ""
+   "en": "Drum Spinning"
   },
   {
    "id": "00019e",
    "kind": "name",
    "jp": "光",
-   "en": ""
+   "en": "Light"
   },
   {
    "id": "0001a8",
    "kind": "name",
    "jp": "戦闘勝利",
-   "en": ""
+   "en": "Battle Won"
   },
   {
    "id": "0001b8",
    "kind": "name",
    "jp": "戦闘敗北",
-   "en": ""
+   "en": "Battle Lost"
   },
   {
    "id": "0001c8",
    "kind": "name",
    "jp": "戦闘前後演出",
-   "en": ""
+   "en": "Before and After Battle"
   },
   {
    "id": "0001dc",
    "kind": "name",
    "jp": "オーラ解放",
-   "en": ""
+   "en": "Aura Release"
   },
   {
    "id": "0001ee",
    "kind": "name",
    "jp": "やられ消滅",
-   "en": ""
+   "en": "Defeated and Vanishing"
   },
   {
    "id": "000200",
    "kind": "name",
    "jp": "防御",
-   "en": ""
+   "en": "Guard"
   },
   {
    "id": "00020c",
    "kind": "name",
    "jp": "ジェネレート",
-   "en": ""
+   "en": "Generate"
   },
   {
    "id": "000220",
    "kind": "name",
    "jp": "風きり音１",
-   "en": ""
+   "en": "Swish 1"
   },
   {
    "id": "000232",
    "kind": "name",
    "jp": "風きり音２",
-   "en": ""
+   "en": "Swish 2"
   },
   {
    "id": "000244",
    "kind": "name",
    "jp": "風きり音３",
-   "en": ""
+   "en": "Swish 3"
   },
   {
    "id": "000256",
    "kind": "name",
    "jp": "地面を叩きつける",
-   "en": ""
+   "en": "Pounding the Ground"
   },
   {
    "id": "00026e",
    "kind": "name",
    "jp": "弓を射る",
-   "en": ""
+   "en": "Loosing an Arrow"
   },
   {
    "id": "00027e",
    "kind": "name",
    "jp": "残像",
-   "en": ""
+   "en": "Afterimage"
   },
   {
    "id": "00028a",
    "kind": "name",
    "jp": "ジャンプ",
-   "en": ""
+   "en": "Jump"
   },
   {
    "id": "00029a",
    "kind": "name",
    "jp": "傘を振る",
-   "en": ""
+   "en": "Swinging an Umbrella"
   },
   {
    "id": "0002aa",
    "kind": "name",
    "jp": "剣をサヤに納める",
-   "en": ""
+   "en": "Sheathing a Sword"
   },
   {
    "id": "0002c2",
    "kind": "name",
    "jp": "リボンを振る",
-   "en": ""
+   "en": "Twirling a Ribbon"
   },
   {
    "id": "0002d6",
    "kind": "name",
    "jp": "土を踏みしめる",
-   "en": ""
+   "en": "Treading on Earth"
   },
   {
    "id": "0002ec",
    "kind": "name",
    "jp": "ソニックウェーブ",
-   "en": ""
+   "en": "Sonic Wave"
   },
   {
    "id": "000304",
    "kind": "name",
    "jp": "無属性　球",
-   "en": ""
+   "en": "Non-Elemental: Sphere"
   },
   {
    "id": "000316",
    "kind": "name",
    "jp": "水柱",
-   "en": ""
+   "en": "Water Pillar"
   },
   {
    "id": "000322",
    "kind": "name",
    "jp": "カマイタチ",
-   "en": ""
+   "en": "Wind Blades"
   },
   {
    "id": "000334",
    "kind": "name",
    "jp": "岩が飛び出す",
-   "en": ""
+   "en": "Rocks Bursting Out"
   },
   {
    "id": "000348",
    "kind": "name",
    "jp": "イズミ",
-   "en": ""
+   "en": "Spring Water"
   },
   {
    "id": "000356",
    "kind": "name",
    "jp": "氷柱",
-   "en": ""
+   "en": "Ice Pillar"
   },
   {
    "id": "000362",
    "kind": "name",
    "jp": "雷",
-   "en": ""
+   "en": "Lightning"
   },
   {
    "id": "00036c",
    "kind": "name",
    "jp": "雷２",
-   "en": ""
+   "en": "Lightning 2"
   },
   {
    "id": "000378",
    "kind": "name",
    "jp": "火の玉出現",
-   "en": ""
+   "en": "Fireball Appearing"
   },
   {
    "id": "00038a",
    "kind": "name",
    "jp": "火の玉消滅",
-   "en": ""
+   "en": "Fireball Vanishing"
   },
   {
    "id": "00039c",
    "kind": "name",
    "jp": "炎",
-   "en": ""
+   "en": "Flames"
   },
   {
    "id": "0003a6",
    "kind": "name",
    "jp": "鬼人",
-   "en": ""
+   "en": "Ogre"
   },
   {
    "id": "0003b2",
    "kind": "name",
    "jp": "竜巻",
-   "en": ""
+   "en": "Tornado"
   },
   {
    "id": "0003be",
    "kind": "name",
    "jp": "爆発１",
-   "en": ""
+   "en": "Explosion 1"
   },
   {
    "id": "0003cc",
    "kind": "name",
    "jp": "爆発２",
-   "en": ""
+   "en": "Explosion 2"
   },
   {
    "id": "0003da",
    "kind": "name",
    "jp": "地響き",
-   "en": ""
+   "en": "Earth Rumbling"
   },
   {
    "id": "0003e8",
    "kind": "name",
    "jp": "砂１",
-   "en": ""
+   "en": "Sand 1"
   },
   {
    "id": "0003f4",
    "kind": "name",
    "jp": "砂２",
-   "en": ""
+   "en": "Sand 2"
   },
   {
    "id": "000400",
    "kind": "name",
    "jp": "ブレイクショット",
-   "en": ""
+   "en": "Break Shot"
   },
   {
    "id": "000418",
    "kind": "name",
    "jp": "帯電",
-   "en": ""
+   "en": "Electric Charge"
   },
   {
    "id": "000424",
    "kind": "name",
    "jp": "吹雪",
-   "en": ""
+   "en": "Blizzard"
   },
   {
    "id": "000430",
    "kind": "name",
    "jp": "氷雨",
-   "en": ""
+   "en": "Freezing Rain"
   },
   {
    "id": "00043c",
    "kind": "name",
    "jp": "気弾",
-   "en": ""
+   "en": "Energy Bullet"
   },
   {
    "id": "000448",
    "kind": "name",
    "jp": "波動砲",
-   "en": ""
+   "en": "Wave Cannon"
   },
   {
    "id": "000456",
    "kind": "name",
    "jp": "法眼の攻撃",
-   "en": ""
+   "en": "Hougen's Attack"
   },
   {
    "id": "000468",
    "kind": "name",
    "jp": "聖なる光",
-   "en": ""
+   "en": "Holy Light"
   },
   {
    "id": "000478",
    "kind": "name",
    "jp": "斬るヒット１",
-   "en": ""
+   "en": "Slash Hit 1"
   },
   {
    "id": "00048c",
    "kind": "name",
    "jp": "斬るヒット２",
-   "en": ""
+   "en": "Slash Hit 2"
   },
   {
    "id": "0004a0",
    "kind": "name",
    "jp": "斬るヒット３",
-   "en": ""
+   "en": "Slash Hit 3"
   },
   {
    "id": "0004b4",
    "kind": "name",
    "jp": "殴るヒット１",
-   "en": ""
+   "en": "Punch Hit 1"
   },
   {
    "id": "0004c8",
    "kind": "name",
    "jp": "殴るヒット２",
-   "en": ""
+   "en": "Punch Hit 2"
   },
   {
    "id": "0004dc",
    "kind": "name",
    "jp": "殴るヒット３",
-   "en": ""
+   "en": "Punch Hit 3"
   },
   {
    "id": "0004f0",
    "kind": "name",
    "jp": "弓ヒット",
-   "en": ""
+   "en": "Arrow Hit"
   },
   {
    "id": "000500",
    "kind": "name",
    "jp": "毒ヒット",
-   "en": ""
+   "en": "Poison Hit"
   },
   {
    "id": "000510",
    "kind": "name",
    "jp": "麻痺ヒット",
-   "en": ""
+   "en": "Paralysis Hit"
   },
   {
    "id": "000522",
    "kind": "name",
    "jp": "混乱ヒット",
-   "en": ""
+   "en": "Confusion Hit"
   },
   {
    "id": "000534",
    "kind": "name",
    "jp": "眠りヒット",
-   "en": ""
+   "en": "Sleep Hit"
   },
   {
    "id": "000546",
    "kind": "name",
    "jp": "能力ＵＰ",
-   "en": ""
+   "en": "Stats Up"
   },
   {
    "id": "000556",
    "kind": "name",
    "jp": "能力ＤＯＷＮ",
-   "en": ""
+   "en": "Stats Down"
   },
   {
    "id": "00056a",
    "kind": "name",
    "jp": "ＨＰ回復系",
-   "en": ""
+   "en": "HP Recovery"
   },
   {
    "id": "00057c",
    "kind": "name",
    "jp": "験力回復系",
-   "en": ""
+   "en": "Gen Power Recovery"
   },
   {
    "id": "00058e",
    "kind": "name",
    "jp": "状態回復系",
-   "en": ""
+   "en": "Status Recovery"
   },
   {
    "id": "0005a0",
    "kind": "name",
    "jp": "ＯＢＪ破壊　岩など",
-   "en": ""
+   "en": "Object Destroyed: Rock and Such"
   },
   {
    "id": "0005ba",
    "kind": "name",
    "jp": "ＯＢＪ破壊　木など",
-   "en": ""
+   "en": "Object Destroyed: Wood and Such"
   },
   {
    "id": "0005d4",
    "kind": "name",
    "jp": "ＯＢＪ破壊　ガラスなど",
-   "en": ""
+   "en": "Object Destroyed: Glass and Such"
   }
  ]
 }

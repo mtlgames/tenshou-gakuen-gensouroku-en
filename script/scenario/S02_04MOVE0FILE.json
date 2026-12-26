@@ -6,77 +6,77 @@
    "id": "00004a",
    "kind": "place",
    "jp": "小道",
-   "en": ""
+   "en": "Path"
   },
   {
    "id": "000071",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そろそろ寮の門限が近いですね……",
-   "en": ""
+   "en": "It is almost curfew at the dorm..."
   },
   {
    "id": "00009d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "今日は、お付き合いさせてしまって[n]すみませんでした[w]とても楽しかったです",
-   "en": ""
+   "en": "I am sorry for making you keep me company today.[w]I enjoyed myself very much."
   },
   {
    "id": "0000ed",
    "kind": "dlg",
    "speaker": "？",
    "jp": "んん？　[p:20]よう！",
-   "en": ""
+   "en": "Hm?[p:20] Hey there!"
   },
   {
    "id": "000152",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "やっぱり、[c:ff32030002000000][c:ff340300]と結か",
-   "en": ""
+   "en": "So it is you, [c:ff32030002000000][c:ff340300]. And Yui."
   },
   {
    "id": "00017a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ほほ～う……[n]なるほどなるほど……",
-   "en": ""
+   "en": "Oho...[n]I see, I see..."
   },
   {
    "id": "0001a5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そっ、総代！？[p:20][n]何を納得されているんですか！？[w]ところで、綾人様はどちらへ？",
-   "en": ""
+   "en": "P-President!?[p:20][n]What exactly do you see!?[w]More to the point, where are you going,[n]Ayahito-sama?"
   },
   {
    "id": "000208",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺か？[w]俺はこれから神社で、次の作戦の[n][r:ぼく]卜[r:せん]占をしてもらいに行くところだ",
-   "en": ""
+   "en": "Me?[w]I'm on my way to the shrine, to have our next[n]operation divined."
   },
   {
    "id": "000277",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お役目ですね？",
-   "en": ""
+   "en": "On duty, then?"
   },
   {
    "id": "000291",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "総代……[p:20]お役目に関する卜占を[n]玉依さんにしていただく時には……[w][c:ff69010103]私も同行するということに[n]なっていたはずですが……",
-   "en": ""
+   "en": "President...[p:20] When you have Tamayori-san perform[n]a divination concerning our duties...[w][c:ff69010103]I believe we agreed that I would accompany you..."
   },
   {
    "id": "000325",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ん？　[p:20]ああ、そうだったな……[n]連絡しようとは、思っていたのだ",
-   "en": ""
+   "en": "Hm?[p:20] Oh, yes, so we did...[n]I did mean to let you know."
   },
   {
    "id": "000371",
@@ -84,14 +84,14 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "ははっ、そう怖い顔するな",
-   "en": ""
+   "en": "Haha, don't give me such a scary look."
   },
   {
    "id": "00039a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだ、[c:ff32030002000000][c:ff340300]も一緒に行こう！[p:20]　な？",
-   "en": ""
+   "en": "I know! [c:ff32030002000000][c:ff340300], you come along, too![p:20][n]All right?"
   }
  ]
 }

@@ -6,14 +6,14 @@
    "id": "000041",
    "kind": "place",
    "jp": "朱雀大門",
-   "en": ""
+   "en": "Suzaku Gate"
   },
   {
    "id": "00006d",
    "kind": "dlg",
    "speaker": "？",
    "jp": "おおぃ～、[c:ff32030003000000][c:ff340300]！",
-   "en": ""
+   "en": "Heeeey, [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "0000d5",
@@ -21,35 +21,35 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "聞いたぞ、聞いたぞ！",
-   "en": ""
+   "en": "I heard, I heard!"
   },
   {
    "id": "0000ff",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "海だな、海ぃいいいい！",
-   "en": ""
+   "en": "It's the sea! The seaaaaa!"
   },
   {
    "id": "000121",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "楽しみだなぁ～！",
-   "en": ""
+   "en": "Man, I can't waaait!"
   },
   {
    "id": "000142",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしさ、今から買い出しに行くんだ！[p:20][n]じゃあねぇ！",
-   "en": ""
+   "en": "I'm off to go shopping for the trip right now![p:20][n]See yaaa!"
   },
   {
    "id": "00017f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "海ぃ～！　海ぃ～！[c:ff79011700][n]広い広い、海ぃ～！",
-   "en": ""
+   "en": "The seaaa! The seaaa![c:ff79011700][n]The great big, wide, wide seaaa!"
   }
  ]
 }

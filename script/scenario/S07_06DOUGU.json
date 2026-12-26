@@ -6,28 +6,28 @@
    "id": "000066",
    "kind": "place",
    "jp": "菊宮堂",
-   "en": ""
+   "en": "Kikumiya-dou"
   },
   {
    "id": "00009e",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "おや、[c:ff340100]じゃないか[w]何やら、とんでもないことを[n]やらかしたそうだね、はははははは",
-   "en": ""
+   "en": "Well, if it ain't [c:ff340100].[w]I hear ya went and pulled somethin' downright[n]outrageous. Hahahahaha!"
   },
   {
    "id": "00010d",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "しかし、謹慎処分とはねえ……",
-   "en": ""
+   "en": "Still, they went and confined ya, huh..."
   },
   {
    "id": "000135",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まあ、道具は売るなと言われてないから[n]買っておいきよ[w]どんなときでも、備えあれば憂いなしさ",
-   "en": ""
+   "en": "Well, nobody told me not to sell ya anythin', so buy[n]somethin' while yer here.[w]Whatever's comin', ya got nothin' to fear if yer[n]ready for it."
   }
  ]
 }

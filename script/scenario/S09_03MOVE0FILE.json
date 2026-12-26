@@ -6,77 +6,76 @@
    "id": "00006a",
    "kind": "place",
    "jp": "蛍雪寮",
-   "en": ""
+   "en": "Keisetsu Dorm"
   },
   {
-   "id": "0000ba",
+   "id": "0000ac",
    "kind": "dlg",
    "speaker": "紫上",
-   "joined": "before",
-   "jp": "こんな時間に申し訳ありません[w]ちょっと、お話が……",
-   "en": ""
+   "jp": "[c:ff32030001000000][c:ff340300][n]こんな時間に申し訳ありません[w]ちょっと、お話が……",
+   "en": "[c:ff32030001000000][c:ff340300], I am sorry to disturb you at[n]such an hour.[w]There is something I would like to talk about..."
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私、嘉瀬さんから聞きました、[n]月詠のこと……[w]その際、[p:20]くわしいことは、[n][c:ff32030001000000][c:ff340300]から聞くようにと…[w][c:ff69010103]それで、今日中にどうしても話が[n]しておきたくて……",
-   "en": ""
+   "en": "I heard from Kaze-san about what is happening at[n]Tsukuyomi...[w]She said[p:20] that I should ask you for the details,[n][c:ff32030001000000][c:ff340300]...[w][c:ff69010103]And so I very much wanted to speak with you[n]before the day is over..."
   },
   {
    "id": "0001bc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すでに伽月さんと御神君には[n]声をかけてあります[w]紫陽花まで、来ていただけますか？",
-   "en": ""
+   "en": "I have already sent word to Kazuki-san and[n]Mikami-kun.[w]Would you come to Ajisai?"
   },
   {
    "id": "000284",
    "kind": "place",
    "jp": "紫陽花",
-   "en": ""
+   "en": "Ajisai"
   },
   {
    "id": "0002b2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]とまあ、[n]こんな感じや",
-   "en": ""
+   "en": "...[p:20][c:ff6a0a0200]So, yeah, that's about the size of it."
   },
   {
    "id": "0002e1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "月詠にやっかいごとが起きとるのは[n]間違いあらへんな",
-   "en": ""
+   "en": "There ain't no doubt about it, Tsukuyomi's got[n]trouble on its hands."
   },
   {
    "id": "00032d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "なるほど…[p:20][n]事態は呑み込めました[w]皆さんがよろしければ、[n]いつでも動きましょう！",
-   "en": ""
+   "en": "I see...[p:20] Now I understand the situation.[w]If everyone is willing, we can set out at any time!"
   },
   {
    "id": "0003a1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "今のあんたの耳に入ったら[n]必ずそう言ってくれると思っとった…",
-   "en": ""
+   "en": "The way ya are now, I just knew that's what you'd[n]say once ya heard..."
   },
   {
    "id": "0003f0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "その気持ち…[p:20]ゴッツうれしいで[n]ホンマ、ありがとう",
-   "en": ""
+   "en": "It makes me...[p:20] real happy that ya feel that way.[n]Thank you. I mean it."
   },
   {
    "id": "000430",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しかしや…[p:20]正直なところ[n]今の執行部の立場を考えると…[w]それが、得策とは思えんのや[w]ワイらが勝手に動く分には、[w]郷のお偉いさんたちにも[n]文句言われへんやろ？",
-   "en": ""
+   "en": "But look...[p:20] To be honest, when I think about where[n]the Committee stands right now...[w]I can't see it bein' the smart move.[w]If it's just us goin' off on our own,[w]the bigwigs in the village can't complain, right?"
   },
   {
    "id": "0004d4",
@@ -90,210 +89,210 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイらとアンタら、[p:20][n]ホンマ色々あったけど…[w]今は、一つ屋根の下、[p:20][n]ワイらを迎え入れてくれた…[w]今、[p:20]ワイらは、[n]ペンタファングであるとともに[w]天照館執行部員の一員や",
-   "en": ""
+   "en": "You folks and us,[p:20] we've really been through a whole[n]lot...[w]But now ya took us in,[p:20] and we're all livin' under[n]one roof...[w]Right now,[p:20] we're the Penta Fang,[w]but we're members of Tenshoukan's Executive[n]Committee, too."
   },
   {
    "id": "00059a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "これ以上、[p:20][n]帰る場所を失いたくないんや！",
-   "en": ""
+   "en": "I don't wanna lose[p:20] another place to come home to!"
   },
   {
    "id": "0005d2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ウチの他の連中も、いろんなこと[n]好き勝手言っとるがな…[w]結局、[p:20]これにつきるんや",
-   "en": ""
+   "en": "The rest of my bunch say all kindsa things,[n]whatever they please...[w]but in the end,[p:20] that's what it comes down to."
   },
   {
    "id": "00063d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "確かに……[w]軽率な行動は、裏執行部を[n]解散に追いやるかもしれませんね",
-   "en": ""
+   "en": "That is true...[w]A rash act might well lead to the shadow[n]Committee being disbanded."
   },
   {
    "id": "00068c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし…[p:20]今後、執行部は、[w]そのようなことを気にしながらの[n]活動をするつもりはありません",
-   "en": ""
+   "en": "However...[p:20] from now on, the Committee has no[n]intention[w]of carrying out its activities while worrying about[n]such things."
   },
   {
    "id": "0006ee",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "な…なんやて！？",
-   "en": ""
+   "en": "Wh... What'd ya say!?"
   },
   {
    "id": "000707",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その時々で、最善と思われることを[n]私たち自身が考え、[p:20]行動する…[w][c:ff69010103]もし仮に、[p:20]郷の長老衆によって[n]解散という結論に達したならば…[w]その結果を謹んで承り[n]私設的に活動するまで…[w][c:ff69010203]形はどうあれ、[p:20]討魔活動を[n]やめるつもりもありません",
-   "en": ""
+   "en": "At each moment, we ourselves shall consider what[n]seems best,[p:20] and act on it...[w][c:ff69010103]And if,[p:20] by chance, the village Elders should come to[n]the conclusion that we must disband...[w]then we shall respectfully accept that outcome, and[n]carry on independently...[w][c:ff69010203]Whatever form it may take,[p:20] we have no intention of[n]giving up our quelling, either."
   },
   {
    "id": "000801",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "結奈はん…",
-   "en": ""
+   "en": "Yuina-han..."
   },
   {
    "id": "00081f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ましてや、[p:20]今あなたが言ったように[n]もはやあなた達は、執行部の一員…",
-   "en": ""
+   "en": "Not to mention that,[p:20] as you just said yourself, all of[n]you are now part of the Committee..."
   },
   {
    "id": "000871",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "今の部員たちに、[p:20]仲間を気遣わない[n]人間がいると思いますか？",
-   "en": ""
+   "en": "Do you believe there is a single person[p:20] among our[n]members who does not care about their friends?"
   },
   {
    "id": "0008c9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へへっ、[p:20]そういうこと！[w]コーちゃんもさ、[p:20]ウチらの大将が、[n]こう見えても頑固だってこと…",
-   "en": ""
+   "en": "Heheh,[p:20] that's how it is![w]C'mon, Kou-chan,[p:20] our boss may not look it, but[n]she's stubborn as a mule..."
   },
   {
    "id": "000932",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "知ってるでしょ？",
-   "en": ""
+   "en": "You knew that, right?"
   },
   {
    "id": "00095c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "結奈はん…[p:20]カヅはん…[p:20][n]ワイ……",
-   "en": ""
+   "en": "Yuina-han...[p:20] Kazu-han...[p:20] I..."
   },
   {
    "id": "0009b8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふ、[c:ff32030001000000][c:ff340300]もそんなこと、[n]心配してたんですか？",
-   "en": ""
+   "en": "Hehe, were you worried about such a thing, too,[n][c:ff32030001000000][c:ff340300]?"
   },
   {
    "id": "000a6c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね？　義を見てせざるは[n]何とやら、ですからね！",
-   "en": ""
+   "en": "That is right, is it not? \"To see what is right and not[n]do it is...\" and so on, as the saying goes!"
   },
   {
    "id": "000ae1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね？　義を見てせざるは[n]何とやら、ですからね！",
-   "en": ""
+   "en": "That is right, is it not? \"To see what is right and not[n]do it is...\" and so on, as the saying goes!"
   },
   {
    "id": "000b36",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "大丈夫ですよ！　あなたが[n]決断なさるなら、それも道でしょう！",
-   "en": ""
+   "en": "It will be all right! If that is what you decide, then[n]that, too, is a path to take!"
   },
   {
    "id": "000b8f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "大丈夫ですよ！　あなたが[n]決断なさるなら、それも道でしょう！",
-   "en": ""
+   "en": "It will be all right! If that is what you decide, then[n]that, too, is a path to take!"
   },
   {
    "id": "000be3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ？　私の心配ですか？[p:20][n][c:ff69010103]これでも私、やれるんですから！",
-   "en": ""
+   "en": "Pardon? You are worried about me?[p:20] [c:ff69010103]I am more[n]capable than I look, you know!"
   },
   {
    "id": "000c3c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ？　私の心配ですか？[p:20][n][c:ff69010103]これでも私、やれるんですから！",
-   "en": ""
+   "en": "Pardon? You are worried about me?[p:20] [c:ff69010103]I am more[n]capable than I look, you know!"
   },
   {
    "id": "000cc0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……いえ……",
-   "en": ""
+   "en": "Um... No, it is nothing..."
   },
   {
    "id": "000d13",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……いえ……",
-   "en": ""
+   "en": "Um... No, it is nothing..."
   },
   {
    "id": "000d60",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね？　虎穴に入らずんば[n]虎児を得ずの精神ですね！",
-   "en": ""
+   "en": "That is right, is it not? One must enter the tiger's[n]den to catch the tiger's cub! That is the idea!"
   },
   {
    "id": "000dd7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね？　天に代わって鬼退治！[n]ひとぉつ……、ですよね！",
-   "en": ""
+   "en": "That is right, is it not?[w]\"In heaven's name, I shall slay the ogres! Ooone...!\"[n]That is how it goes, is it not!"
   },
   {
    "id": "000e2d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ？　私の心配ですか？[p:20][n][c:ff69010103]実は私、アツい[r:タイプ]方ですから！",
-   "en": ""
+   "en": "Pardon? You are worried about me?[p:20] [c:ff69010103]To tell the[n]truth, I am the hot-blooded type!"
   },
   {
    "id": "000e8c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ？　私の心配ですか？[p:20][n][c:ff69010103]実は私、燃える[r:タイプ]方ですから！",
-   "en": ""
+   "en": "Pardon? You are worried about me?[p:20] [c:ff69010103]To tell the[n]truth, I am the type who burns with passion!"
   },
   {
    "id": "000f16",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……いえ……[n]それでは、行きましょう",
-   "en": ""
+   "en": "Um... No, it is nothing... Well then, let us go."
   },
   {
    "id": "000f81",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "余計な一言でした[n]行きましょう……",
-   "en": ""
+   "en": "I said more than I needed to. Let us go..."
   },
   {
    "id": "000fe6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……いえ……[n]そう簡単に、執行部は潰させませんよ",
-   "en": ""
+   "en": "Um... No, it is nothing... I will not let the[n]Committee be crushed that easily."
   },
   {
    "id": "00105d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……いえ……[n]大丈夫です、執行部は不滅です！",
-   "en": ""
+   "en": "Um... No, it is nothing... It will be all right. The[n]Committee is forever!"
   },
   {
    "id": "0010e5",
@@ -307,28 +306,28 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "聞くまでもありませんね[n]執行部、発動です！",
-   "en": ""
+   "en": "There is no need even to ask. Executive Committee,[n]move out!"
   },
   {
    "id": "001159",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よっ、待ってました次期総代！[n]そうこなくっちゃね",
-   "en": ""
+   "en": "Woo! That's what I've been waiting for, next[n]President! Now you're talking!"
   },
   {
    "id": "0011a3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんな…[p:20][n]解散する前に、一言だけいわせて…",
-   "en": ""
+   "en": "Listen...[p:20] Before we call it a night, lemme say just[n]one thing..."
   },
   {
    "id": "0011dd",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんたら、ホンマにエエ！！[p:20][n]カッコエエ女や！！",
-   "en": ""
+   "en": "You two are the BEST!![p:20] The coolest ladies there[n]are!!"
   }
  ]
 }

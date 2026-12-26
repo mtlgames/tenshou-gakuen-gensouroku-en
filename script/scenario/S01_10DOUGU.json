@@ -6,28 +6,28 @@
    "id": "00006a",
    "kind": "place",
    "jp": "菊宮堂",
-   "en": ""
+   "en": "Kikumiya-dou"
   },
   {
    "id": "000088",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "いらっしゃい[n][p:20]おや、[c:ff340100]かい[w]そういや石見に、この店で「行」に[n]備えるようにと言われたらしいね[w][c:ff69190103]アイツも憎いこと言うじゃないか……[p:20][n][c:ff69190203]まぁ、アタイに任せりゃ間違いないよ[w]ウチは、宗近家秘伝の仙丹や守護札、[n]品物の売買から朱砂の交換まで……[w]幅広く商いをしている萬屋だ",
-   "en": ""
+   "en": "Whaddya want?[n][p:20]Oh, it's [c:ff340100].[w]Come to think of it, Iwami told ya to come get[n]ready for the trial at my place, didn't he?[w][c:ff69190103]Well, ain't he a charmer...[p:20][n][c:ff69190203]Anyway, leave it to me and ya can't go wrong.[w]We got the Kikumiya family's secret elixirs and[n]charms,[w]we buy and sell goods, we even trade for cinnabar...[w]We're a general store with a finger in every pie."
   },
   {
    "id": "0001aa",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "アンタら確か「胆力の行」だったね……[n]「体復薬丸」くらいは、持っておきな",
-   "en": ""
+   "en": "You lot got that Trial of Courage comin' up,[n]right...? At least bring some Healing Pills along."
   },
   {
    "id": "0001fe",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "さ、御託はこれくらいにして[n]じっくり品定めしてっとくれ",
-   "en": ""
+   "en": "Now, enough jabberin'.[n]Take yer time and look the wares over."
   }
  ]
 }

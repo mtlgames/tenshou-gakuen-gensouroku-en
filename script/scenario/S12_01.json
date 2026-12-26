@@ -33,13 +33,13 @@
    "id": "0006c5",
    "kind": "place",
    "jp": "執行部室　前",
-   "en": ""
+   "en": "Committee Room Door"
   },
   {
-   "id": "000708",
+   "id": "000704",
    "kind": "dlg",
    "speaker": "紫上",
-   "jp": "、紫上、入ります",
+   "jp": "[c:ff340000]、紫上、入ります",
    "en": ""
   },
   {
@@ -53,7 +53,7 @@
    "id": "0007af",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "0007cf",

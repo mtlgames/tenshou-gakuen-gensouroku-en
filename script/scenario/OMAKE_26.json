@@ -7,35 +7,35 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いい風……[p:90][n]海は[p:40]不思議ですね……",
-   "en": ""
+   "en": "What a lovely breeze...[p:90][n]The sea[p:40] is a mysterious thing, is it not..."
   },
   {
    "id": "0000c5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "荒々しい顔があったり[p:70][n]こんな穏やかな波紋を生み出したり",
-   "en": ""
+   "en": "At times it shows a violent face,[p:70] and at times it[n]makes such gentle ripples as these."
   },
   {
    "id": "000129",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "なぜ、[p:5]この海が[p:5]御封地になっているか、[p:35][n]ご存じでしたか？",
-   "en": ""
+   "en": "Did you know[p:5] why this sea[p:5] has been made a Sealed[n]Ground?[p:35]"
   },
   {
    "id": "00017e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "御封地の中でも、[p:50]特にここは、[p:55][n]天照１３連座と呼ばれる[p:30]重要な地……",
-   "en": ""
+   "en": "Even among the Sealed Grounds,[p:50] this one is special.[p:55][w]It is one of the vital sites[p:30] known together as[n]Tenshou's Thirteen Linked Seals..."
   },
   {
    "id": "0001dd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "感じますか？[p:70][n]この[p:30]親不知の海に響く[p:40]悲しい[r:うた]詩……",
-   "en": ""
+   "en": "Can you feel it?[p:70] The sorrowful poem[p:30] that echoes[p:40][n]across the sea of Oyashirazu..."
   },
   {
    "id": "000249",
@@ -51,126 +51,126 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "親不知[p:80][n]　　　子は[p:20]この浦の[p:40]　波まくら",
-   "en": ""
+   "en": "Oyashirazu...[p:80] Unknown to its parents,[n]the child[p:20] lies pillowed[p:40] on the waves of this bay,"
   },
   {
    "id": "0002a4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　　　[r:こし]越[r:じ]路の磯の[p:30]　あわと消えゆく",
-   "en": ""
+   "en": "   and on Koshiji's shore,[p:30] like foam, it fades away."
   },
   {
    "id": "000307",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "壇ノ浦で破れ、[p:40][r:おの]己が領地であるこの地へ[p:40][n]逃げるように移り住んだ[p:40][r:たいらの]平　[r:より]頼[r:もり]盛……",
-   "en": ""
+   "en": "Defeated at Dan-no-ura,[p:40] Taira no Yorimori fled to[n]this land,[p:40] his own domain,[p:40] and settled here..."
   },
   {
    "id": "000392",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "離ればなれだった妻子が[p:40]頼盛を慕って[p:50][n]この海岸を越えようとしたとき、",
-   "en": ""
+   "en": "The wife and child he had been parted from[p:40] longed[n]for Yorimori.[p:50][w]When they tried to cross this shore to reach him,"
   },
   {
    "id": "0003ef",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "後から歩いていた子が[p:30]波に呑まれ、[p:65][n]海へ消えてしまった……",
-   "en": ""
+   "en": "the child, walking behind,[p:30] was swallowed by the[n]waves[p:65] and vanished into the sea..."
   },
   {
    "id": "000442",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その時の思いが、[p:50][n]この[r:うた]詩には、込められています",
-   "en": ""
+   "en": "The feelings of that moment[p:50] are held within this[n]poem."
   },
   {
    "id": "00048f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それ以来……[p:60][n]このあたりでは、",
-   "en": ""
+   "en": "Ever since...[p:60][n]in these parts,"
   },
   {
    "id": "0004c4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "難所である海岸を歩く家族や、[p:60][n]恋人達が引き裂かれるのは、",
-   "en": ""
+   "en": "whenever families or lovers walking this perilous[n]shore[p:60] were torn from each other,"
   },
   {
    "id": "000513",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "龍神の仕業だと[p:40]噂されてきました……",
-   "en": ""
+   "en": "it was rumored[p:40] to be the work of the dragon god..."
   },
   {
    "id": "00054c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その龍神を[p:10]神として鎮めたのが、",
-   "en": ""
+   "en": "The one who quelled that dragon[p:10] and enshrined it[n]as a god"
   },
   {
    "id": "000581",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "九条宗家の祖先にあたる方と[p:60][n]伝えられております",
-   "en": ""
+   "en": "was, according to tradition,[p:60] an ancestor of the[n]Kujou main house."
   },
   {
    "id": "0005e4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もちろん、[p:20]現在ではトンネルもできて、[p:40][n]安全に[p:5]通れるようにはなっていますが…",
-   "en": ""
+   "en": "Of course,[p:20] there is a tunnel nowadays,[p:40] and people[n]can pass through[p:5] in safety..."
   },
   {
    "id": "00064d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "この崖の上には、",
-   "en": ""
+   "en": "On top of this cliff,"
   },
   {
    "id": "000670",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そういった[p:10]海の災いを治める海神も[p:65][n][r:ごう]合[r:し]祀されているんです",
-   "en": ""
+   "en": "a god of the sea who calms[p:10] such disasters[p:65] is[n]enshrined along with the others."
   },
   {
    "id": "0006cf",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そもそも[p:40][r:あ]愛[r:たご]宕[r:だい]大[r:ごん]権[r:げん]現の神は、[p:50][n]火事などの災害から、",
-   "en": ""
+   "en": "To begin with,[p:40] the god Atago Daigongen is said[p:50] to[n]protect people"
   },
   {
    "id": "000740",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "人々を守ってくれると[n]されているようですね",
-   "en": ""
+   "en": "from fires and other such disasters."
   },
   {
    "id": "00077d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あとは、[p:70]そうですね……",
-   "en": ""
+   "en": "And besides that,[p:70] let me see..."
   },
   {
    "id": "0007aa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ヒスイの原石が[p:5]多く埋蔵されることでも[p:35][n]知られている地なんです",
-   "en": ""
+   "en": "This land is also known[p:5] for the large amount of raw[n]jade[p:35] that lies buried here."
   }
  ]
 }

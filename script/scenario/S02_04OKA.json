@@ -6,56 +6,56 @@
    "id": "00005b",
    "kind": "place",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   },
   {
    "id": "00008c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "総代も、ここがとてもお気に入りで……[n]よく足を運んでいるみたいです[w]ここから景色を見ていると[n]とても心が落ち着きますね",
-   "en": ""
+   "en": "The President is very fond of this place, too...[n]It seems he comes here often.[w]It calms the heart to look at the view from here,[n]does it not?"
   },
   {
-   "id": "000119",
+   "id": "00010d",
    "kind": "dlg",
    "speaker": "紫上",
-   "jp": "は、どうですか？",
-   "en": ""
+   "jp": "[c:ff32030001000000][c:ff340300]は、どうですか？",
+   "en": "How do you like it, [c:ff32030001000000][c:ff340300]?"
   },
   {
    "id": "00017c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ……[n]私もここが大好きなんです",
-   "en": ""
+   "en": "Hehe...[n]I love it here, too."
   },
   {
    "id": "0001b8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ……[n]私にとっても世界一の景色です",
-   "en": ""
+   "en": "Hehe...[n]I, too, think it is the finest view in the world."
   },
   {
    "id": "0001f8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ……[n]故郷の景色って癒やされますよね",
-   "en": ""
+   "en": "Hehe... There is something healing about the sight[n]of home, is there not?"
   },
   {
    "id": "00024f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "本当ですか？",
-   "en": ""
+   "en": "Do you mean it?"
   },
   {
    "id": "00026c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]よかった[n]私も心が軽くなりました",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]I am glad.[n]Now my heart feels lighter, too."
   },
   {
    "id": "0002c6",
@@ -63,21 +63,21 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "そ……そうですか",
-   "en": ""
+   "en": "O-oh... I see."
   },
   {
    "id": "0002ec",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ごめんなさい……",
-   "en": ""
+   "en": "I am sorry..."
   },
   {
    "id": "000314",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ……[n]あまりお気にめしませんか？",
-   "en": ""
+   "en": "Hehe...[n]Is it not quite to your liking?"
   },
   {
    "id": "000367",
@@ -85,21 +85,21 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "そ……そうですか",
-   "en": ""
+   "en": "O-oh... I see."
   },
   {
    "id": "00038d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ごめんなさい……",
-   "en": ""
+   "en": "I am sorry..."
   },
   {
    "id": "0003aa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "大丈夫ですか？[n]高いところは苦手ですか……？",
-   "en": ""
+   "en": "Are you all right?[n]Do heights bother you...?"
   },
   {
    "id": "0003e3",
@@ -107,14 +107,14 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "000401",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いえ、何でもありません……",
-   "en": ""
+   "en": "No, it is nothing..."
   },
   {
    "id": "00043f",
@@ -122,187 +122,187 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "やっぱり、まだ風が冷たい……",
-   "en": ""
+   "en": "The wind is still cold, after all..."
   },
   {
    "id": "00046c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そろそろ行きましょうか",
-   "en": ""
+   "en": "Shall we be going?"
   },
   {
-   "id": "00051d",
+   "id": "000511",
    "kind": "dlg",
    "speaker": "紫上",
-   "jp": "、[n]そちらは先ほど行きましたよね…",
-   "en": ""
+   "jp": "[c:ff32030001000000][c:ff340300]、[n]そちらは先ほど行きましたよね…",
+   "en": "[c:ff32030001000000][c:ff340300],[n]we were there just a little while ago..."
   },
   {
    "id": "0005c2",
    "kind": "place",
    "jp": "弁天橋",
-   "en": ""
+   "en": "Benten Bridge"
   },
   {
    "id": "0005eb",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でね、私が困っていたら[n]その時、総代がこう言ったんです……",
-   "en": ""
+   "en": "And then, just when I was at a loss,[n]the President said this to me..."
   },
   {
    "id": "000638",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あら？　那須乃？",
-   "en": ""
+   "en": "Oh? Nasuno?"
   },
   {
    "id": "0006ae",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あら、紫上じゃありませんか[p:20][n][c:ff6a050100]……[p:20][c:ff6a050200]そちらの方は？",
-   "en": ""
+   "en": "Why, if it isn't Shinokami.[p:20][n][c:ff6a050100]...[p:20][c:ff6a050200]And who might this be?"
   },
   {
    "id": "0006fc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私と同じ組の、[c:ff32030001000000][c:ff340300]です",
-   "en": ""
+   "en": "This is [c:ff32030001000000][c:ff340300], from my class."
   },
   {
-   "id": "00072c",
+   "id": "000728",
    "kind": "dlg",
    "speaker": "那須乃",
-   "jp": "さん……？[p:20][n]失礼ですが、どちらのお家柄？",
-   "en": ""
+   "jp": "[c:ff340000]さん……？[p:20][n]失礼ですが、どちらのお家柄？",
+   "en": "[c:ff340000]-san...?[p:20][n]Pardon me, but of which house might you be?"
   },
   {
    "id": "000766",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "那須乃、そういうのは……",
-   "en": ""
+   "en": "Nasuno, please do not..."
   },
   {
    "id": "000797",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まさか！[p:20][n]血統ではなく、“俗”の者！？",
-   "en": ""
+   "en": "It cannot be![p:20] Not of the bloodlines at all, but a[n]\"commoner\"!?"
   },
   {
    "id": "0007db",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そういう言い方は失礼ですよ！",
-   "en": ""
+   "en": "That is a very rude thing to say!"
   },
   {
    "id": "000816",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050200][c:ff69050103]ひとつ、ご忠告さしあげますわ[w][c:ff69050203]お友達は、ご自分の立場を考えて[n]きちんと選ぶことですわ",
-   "en": ""
+   "en": "...[p:20][c:ff6a050200][c:ff69050103]I shall favor you with one piece of advice.[w][c:ff69050203]One ought to consider one's own standing, and[n]choose one's friends accordingly."
   },
   {
    "id": "0008a3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "那須乃！",
-   "en": ""
+   "en": "Nasuno!"
   },
   {
    "id": "0008dd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]……[w][c:ff6a010200][c:ff69010103]ごめんなさい……[n]悪い人じゃないんですけど……",
-   "en": ""
+   "en": "...[p:20]...[w][c:ff6a010200][c:ff69010103]I am sorry...[n]She is not a bad person, but..."
   },
   {
    "id": "000933",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "さぁ、行きましょうか……",
-   "en": ""
+   "en": "Come, shall we go...?"
   },
   {
    "id": "0009ef",
    "kind": "place",
    "jp": "小道",
-   "en": ""
+   "en": "Path"
   },
   {
    "id": "000a16",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そろそろ寮の門限が近いですね……",
-   "en": ""
+   "en": "It is almost curfew at the dorm..."
   },
   {
    "id": "000a42",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "今日は、お付き合いさせてしまって[n]すみませんでした[w]とても楽しかったです",
-   "en": ""
+   "en": "I am sorry for making you keep me company today.[w]I enjoyed myself very much."
   },
   {
    "id": "000a92",
    "kind": "dlg",
    "speaker": "？",
    "jp": "んん？　[p:20]よう！",
-   "en": ""
+   "en": "Hm?[p:20] Hey there!"
   },
   {
    "id": "000af7",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "やっぱり、[c:ff32030002000000][c:ff340300]と結か",
-   "en": ""
+   "en": "So it is you, [c:ff32030002000000][c:ff340300]. And Yui."
   },
   {
    "id": "000b1f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ほほ～う……[n]なるほどなるほど……",
-   "en": ""
+   "en": "Oho...[n]I see, I see..."
   },
   {
    "id": "000b4a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そっ、総代！？[p:20][n]何を納得されているんですか！？[w]ところで、綾人様はどちらへ？",
-   "en": ""
+   "en": "P-President!?[p:20][n]What exactly do you see!?[w]More to the point, where are you going,[n]Ayahito-sama?"
   },
   {
    "id": "000bad",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺か？[w]俺はこれから神社で、次の作戦の[n][r:ぼく]卜[r:せん]占をしてもらいに行くところだ",
-   "en": ""
+   "en": "Me?[w]I'm on my way to the shrine, to have our next[n]operation divined."
   },
   {
    "id": "000c1c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お役目ですね？",
-   "en": ""
+   "en": "On duty, then?"
   },
   {
    "id": "000c36",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "総代……[p:20]お役目に関する卜占を[n]玉依さんにしていただく時には……[w][c:ff69010103]私も同行するということに[n]なっていたはずですが……",
-   "en": ""
+   "en": "President...[p:20] When you have Tamayori-san perform[n]a divination concerning our duties...[w][c:ff69010103]I believe we agreed that I would accompany you..."
   },
   {
    "id": "000cca",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ん？　[p:20]ああ、そうだったな……[n]連絡しようとは、思っていたのだ",
-   "en": ""
+   "en": "Hm?[p:20] Oh, yes, so we did...[n]I did mean to let you know."
   },
   {
    "id": "000d16",
@@ -310,14 +310,14 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "ははっ、そう怖い顔するな",
-   "en": ""
+   "en": "Haha, don't give me such a scary look."
   },
   {
    "id": "000d3f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだ、[c:ff32030002000000][c:ff340300]も一緒に行こう！[p:20]　な？",
-   "en": ""
+   "en": "I know! [c:ff32030002000000][c:ff340300], you come along, too![p:20][n]All right?"
   }
  ]
 }
