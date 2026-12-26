@@ -18,6 +18,19 @@ CAVE_END    equ 0x1C2800
 LONG_BASE   equ 0x2044C     ; tools/fields.py
 BUFFER_SIZE equ 256        ; buffer for one string with its long texts
 
+; names (asm/name_entry.asm)
+NAME_SLOT   equ -0x6040     ; gp: slot being typed: 0-5 family, 6-11 given, 12-21 nickname, one past the last = full
+NAME_ALONE  equ -0x6018     ; gp: not 0 = the ranking's name, in the buffer RANK_NAME
+NAME_ACTOR  equ -0x6014     ; gp: names of the hero: +8 given, +0x10 family, +0x18 nickname
+RANK_NAME   equ 0x1ABC90
+; Pixels each name may take (tools/width_gate.py reads these): up to the given name, the label "Nickname", the
+; panel's edge; the ranking's ten boxes; a row of the ranking list.
+NAME_FAMILY_PX equ 76
+NAME_GIVEN_PX  equ 100
+NAME_NICK_PX   equ 148
+NAME_RANK_PX   equ 240
+NAME_LIST_PX   equ 320
+
 ; ---- the general text routine 0x109A18(x, y, z, size, string, colour) ----------------------------------------------
 .org 0x109ACC
     jal     begin_general       ; was jal 0x179B80 with a0 = 1
@@ -951,6 +964,112 @@ name_signs:                     ; rows of the name-entry page
     .sjis   "０１２３４５６７８９．－’　　　　　　　"
 name_blank:
     .sjis   "　　　　　　　　　　　　　　　　　　　　"
+
+.align 4
+name_cursor:                    ; -> a0 = x of the slot being typed, in the size its name is drawn at. Keeps a3.
+    addiu   sp, sp, -0x20
+    sd      ra, 0(sp)
+    sd      a3, 8(sp)
+    jal     name_field
+    lw      t0, NAME_SLOT(gp)
+    subu    a2, t0, t2          ; letters before the cursor
+    addiu   t9, zero, NAME_RANK_PX
+    lw      t7, NAME_ALONE(gp)
+    bnez    t7, @@fit
+    nop
+    addiu   t9, zero, NAME_FAMILY_PX
+    beqz    t2, @@fit
+    nop
+    addiu   t9, zero, NAME_GIVEN_PX
+    sltiu   t7, t2, 12
+    bnez    t7, @@fit
+    nop
+    addiu   t9, zero, NAME_NICK_PX
+@@fit:
+    move    t0, t1
+    jal     name_fit
+    addiu   a3, zero, 24
+    lw      t7, NAME_ALONE(gp)
+    bnez    t7, @@measure
+    move    t4, zero
+    li      t4, 0x1C4010        ; x of the boxes: two slots each
+    sll     t5, t2, 1
+    addu    t4, t4, t5
+    lw      t4, 0(t4)
+@@measure:
+    move    a1, a3
+@@next:
+    beqz    a2, @@done
+    lbu     a0, 0(t1)
+    jal     vwf_scale_always
+    addiu   t1, t1, 1
+    addu    t4, t4, v1
+    b       @@next
+    addiu   a2, a2, -1
+@@done:
+    ld      a3, 8(sp)
+    ld      ra, 0(sp)
+    addiu   sp, sp, 0x20
+    jr      ra
+    move    a0, t4
+
+; t0 = a name, a3 = a size, t9 = the most pixels it may take -> a3 = the size at which it fits. Changes only at, v1,
+; a0, a1, a3, hi, lo and t3 to t8.
+.align 4
+name_fit:
+    move    t8, ra
+@@size:
+    move    a1, a3
+    move    t4, t0
+    move    t3, zero
+@@next:
+    lbu     a0, 0(t4)
+    addiu   t4, t4, 1
+    beqz    a0, @@measured
+    nop
+    jal     vwf_scale_always
+    nop
+    addu    t3, t3, v1
+    b       @@next
+    nop
+@@measured:
+    sltu    t5, t9, t3
+    beqz    t5, @@fits
+    nop
+    b       @@size
+    addiu   a3, a3, -1
+@@fits:
+    jr      t8
+    nop
+
+; The name draws of name entry and of the ranking list: the arguments of 0x139520 (x, y, z, size, string, colour);
+; a name drawn smaller stays in the middle of its line.
+name_draw_family:
+    b       name_draw
+    addiu   t9, zero, NAME_FAMILY_PX
+name_draw_given:
+    b       name_draw
+    addiu   t9, zero, NAME_GIVEN_PX
+name_draw_box:                  ; the nickname, or the ranking's name
+    lw      t7, NAME_ALONE(gp)
+    addiu   t9, zero, NAME_NICK_PX
+    addiu   t6, zero, NAME_RANK_PX
+    b       name_draw
+    movn    t9, t6, t7
+name_draw_list:
+    addiu   t9, zero, NAME_LIST_PX
+name_draw:
+    move    t2, ra
+    move    t6, a0
+    move    t7, a1
+    jal     name_fit
+    move    v0, a3
+    subu    v0, v0, a3
+    sra     v0, v0, 1
+    addu    a1, t7, v0
+    move    a0, t6
+    j       0x139520
+    move    ra, t2
 .endarea
 
 .include "asm/name_entry.asm"

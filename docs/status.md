@@ -15,8 +15,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     between strings (`width_gate.windows`, 9 lines reworded, `14_battles` re-reviewed); the audit wants an exact
     text or three-byte long-text code in every fixed field; battle "family given" is built as given, family
     (`extract.name_swaps`, map 33). Phase 8 to see these battles in the emulator.
-  - Open Minor findings: the pre-commit hook does not lint the script; short last lines are not flagged; the hook
-    check ignores branches into replaced blocks.
+  - Harness review of 2026-12-27 (2 Important) fixed: `width_gate.row_problems` walks every path of a scenario script
+    and checks rows several strings share (width, 64 characters, no third row): 88 distinct lines got a break or a new
+    page where they join (D23). Typed names wider than their field are drawn smaller (D22: name entry, ranking list).
+  - Open Minor findings (both reviews): the pre-commit hook does not lint the script; short last lines are not
+    flagged; the hook check ignores branches into replaced blocks; the disc audit skips padding after a file's end.
+  - For phase 8: the ranking list with a typed 20-letter name has not been seen in the game.
 - **Phase 6 passed (2026-12-26):** every line is English (12678 unique), reviewed per batch and per chapter by codex (reports and
   verdicts in `work/qa/story/`, gitignored; findings turned down, with reasons: `reports/*.settled.txt`). A changed line re-opens its
   chapter: `batches.py check` compares the script as it is now with the reviewed chapters and says when to run

@@ -95,7 +95,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "今や、今や！[p:20]　つっこまんかい！！[w][c:ff690a0103]ええか、[c:ff3203000a000000][c:ff340300]よ……",
-   "en": "Now! Right now![p:20] That's your cue! Hit me with a[n]comeback!![w][c:ff690a0103]Listen up, [c:ff3203000a000000][c:ff340300]..."
+   "en": "[w]Now! Right now![p:20] That's your cue! Hit me with a[n]comeback!![w][c:ff690a0103]Listen up, [c:ff3203000a000000][c:ff340300]..."
   },
   {
    "id": "0006d8",
@@ -183,7 +183,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "って、ノリツッコミかい",
-   "en": "Hey, now ya got ME playin' along before the[n]comeback!"
+   "en": "[w]Hey, now ya got ME playin' along before the[n]comeback!"
   },
   {
    "id": "00091c",
@@ -243,7 +243,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そこでスカシてどうすんねん",
-   "en": "What's the big idea, lettin' that setup go right by[n]ya!?"
+   "en": "[w]What's the big idea, lettin' that setup go right by[n]ya!?"
   },
   {
    "id": "000ada",
@@ -435,7 +435,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ではなく[n]強化合宿だぞ",
-   "en": "or rather, our intensive training camp."
+   "en": "[n]or rather, our intensive training camp."
   },
   {
    "id": "00131a",
@@ -1525,7 +1525,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "[c:ff3203000b000000][c:ff340300]には[n]教えたげてもイイかな～[w]でも、ヒ・ミ・ツ……",
-   "en": "Maybe I could, like, tell [c:ff3203000b000000][c:ff340300]...[w]But it's a se-cret..."
+   "en": "[n]Maybe I could, like, tell [c:ff3203000b000000][c:ff340300]...[w]But it's a se-cret..."
   },
   {
    "id": "004a55",
@@ -2464,7 +2464,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "そっ、そんな気遣いは[n]なさらなくとも、け、結構……",
-   "en": "Th-there is no need for you to trouble yourself so. I[n]am q-quite all right..."
+   "en": "[w]Th-there is no need for you to trouble yourself so. I[n]am q-quite all right..."
   },
   {
    "id": "00813c",
@@ -2492,7 +2492,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほほほ、この那須乃　美沙紀、[n]少しばかり余裕を見せましたのよ",
-   "en": "Ohohoho! I, Misaki Nasuno, merely allowed myself[n]to relax a little."
+   "en": "[w]Ohohoho! I, Misaki Nasuno, merely allowed myself[n]to relax a little."
   },
   {
    "id": "008219",

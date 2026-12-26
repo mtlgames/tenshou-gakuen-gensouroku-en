@@ -384,7 +384,7 @@
    "speaker": "呉",
    "joined": "before",
    "jp": "撤退？[p:80]　いつから冗談が[n]言えるようになったの？",
-   "en": "Withdraw?[p:80] Since when do you know how to make[n]jokes?"
+   "en": "Withdraw?[p:80] Since when do you make jokes?"
   },
   {
    "id": "00125b",
@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "コレが、山吹先生と私の意見です",
-   "en": "That is the opinion of both Yamabuki-sensei and[n]myself."
+   "en": "[w]That is the opinion of both Yamabuki-sensei and[n]myself."
   },
   {
    "id": "001f81",

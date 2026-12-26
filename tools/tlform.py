@@ -171,6 +171,9 @@ def layout(en, stem, e):
     if box.group not in WRAPPED:
         return expand(en, jp)
     body = en.strip().removesuffix("[n]")
+    join = boxes_px.join_break(e)
+    join = join if join and body.startswith(join) else ""
+    body = body.removeprefix(join)
     calls = iter([raw for _, _, raw in pieces(jp) if CALL.fullmatch(raw)])
     body = body.replace("{CALL}", "\0").split("\0")  # measured by who says it: wrap with the commands themselves
     body = body[0] + "".join(next(calls, "{CALL}") + part for part in body[1:])
@@ -192,7 +195,7 @@ def layout(en, stem, e):
         space = font.measure(" ", font.CELL)
         out = [[" " * ((box.units - units(line)[0]) // 2 // space) + line for line in page] for page in out]
         out = [[line[-box.chars:] if len(line) > box.chars and line.startswith(" ") else line for line in page] for page in out]
-    text = "[w]".join("[n]".join(page) for page in out)
+    text = join + "[w]".join("[n]".join(page) for page in out)
     return expand(text, jp) + ("[n]" if jp.endswith("[n]") else "")
 
 

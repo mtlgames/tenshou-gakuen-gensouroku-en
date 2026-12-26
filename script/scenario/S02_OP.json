@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何よ！　[p:20][c:ff69030103]ふん！！　あっそっ！[n]アンタも、ホントはそう思ってんだ",
-   "en": "What's that supposed to mean!?[p:20] [c:ff69030103]Hmph!! Oh, is that[n]so! You think the same thing deep down, don't you!"
+   "en": "[w]What's that supposed to mean!?[p:20] [c:ff69030103]Hmph!! Oh, is that[n]so! You think the same thing deep down, don't you!"
   },
   {
    "id": "000934",
@@ -588,7 +588,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも、[p:20]高校一年生には見えないなぁ……",
-   "en": "But...[p:20] she really doesn't look like a first-year high[n]school student..."
+   "en": "[w]But...[p:20] she really doesn't look like a first-year high[n]school student..."
   },
   {
    "id": "001a3e",

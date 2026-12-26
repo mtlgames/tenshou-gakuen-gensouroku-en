@@ -463,7 +463,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "でな、オレら５人の能力に[n]秘密っていうか、トラブルがあってね[w]まあ、ユーと似たようなもんよ",
-   "en": "So, the five of us, our abilities... There's a secret. Or[n]call it trouble.[w]Pretty much the same deal as you, really."
+   "en": "[w]So, the five of us, our abilities... There's a secret. Or[n]call it trouble.[w]Pretty much the same deal as you, really."
   },
   {
    "id": "00150f",
@@ -614,70 +614,70 @@
    "speaker": "飛河",
    "joined": "before",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
+   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
   },
   {
    "id": "001c34",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
+   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
   },
   {
    "id": "001c83",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ならば、僕らも[n]キミを受け入れられる……",
-   "en": "Then we can accept you, too..."
+   "en": "[n]Then we can accept you, too..."
   },
   {
    "id": "001cc8",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ならば、僕らも[n]キミを受け入れられる……",
-   "en": "Then we can accept you, too..."
+   "en": "[n]Then we can accept you, too..."
   },
   {
    "id": "001d0d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
+   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
   },
   {
    "id": "001d5c",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
+   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
   },
   {
    "id": "001dab",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ならば、僕らも[n]キミを受け入れられる……",
-   "en": "Then we can accept you, too..."
+   "en": "[n]Then we can accept you, too..."
   },
   {
    "id": "001df0",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ならば、僕らも[n]キミを受け入れられる……",
-   "en": "Then we can accept you, too..."
+   "en": "[n]Then we can accept you, too..."
   },
   {
    "id": "001e4d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミの正義は分かっている……[n]共に行こう",
-   "en": "I know what you stand for... Come with us."
+   "en": "[n]I know what you stand for... Come with us."
   },
   {
    "id": "001eaa",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミの正義は分かっている……[n]共に行こう",
-   "en": "I know what you stand for... Come with us."
+   "en": "[n]I know what you stand for... Come with us."
   },
   {
    "id": "001f07",
@@ -698,14 +698,14 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミの正義は分かっている……[n]共に行こう",
-   "en": "I know what you stand for... Come with us."
+   "en": "[n]I know what you stand for... Come with us."
   },
   {
    "id": "001fba",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミの正義は分かっている……[n]共に行こう",
-   "en": "I know what you stand for... Come with us."
+   "en": "[n]I know what you stand for... Come with us."
   },
   {
    "id": "002017",
@@ -726,7 +726,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミの正義は分かっている……[n]共に行こう",
-   "en": "I know what you stand for... Come with us."
+   "en": "[n]I know what you stand for... Come with us."
   },
   {
    "id": "0020df",
@@ -817,7 +817,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ガッカリさせるくらいだったら[n]最初っから、首突っ込むな！[w][c:ff690b0103]バカはバカでも、[n]そんなカスだとは思わなかったよ！！",
-   "en": "If you were just gonna let us down, you shoulda[n]kept your damn nose out of it from the start![w][c:ff690b0103]You're an idiot, fine, but I never figured you for[n]that kinda trash!!"
+   "en": "[w]If you were just gonna let us down, you shoulda[n]kept your damn nose out of it from the start![w][c:ff690b0103]You're an idiot, fine, but I never figured you for[n]that kinda trash!!"
   },
   {
    "id": "00254a",
@@ -1435,7 +1435,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それが、今、法眼と名乗る男……",
-   "en": "And that is the man who now calls himself[n]Hougen..."
+   "en": "[w]And that is the man who now calls himself[n]Hougen..."
   },
   {
    "id": "004ac3",

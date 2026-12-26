@@ -215,6 +215,28 @@ def test_every_battle_window_fits_with_the_widest_names():
 
 
 @needs_disc
+@pytest.mark.parametrize("stem, at, broken, cut", [
+    ("scenario/S04_13SATOOSA", "000484", "00043c", "[w]"),  # follows its row's first half after a voice command
+    ("scenario/S03_03DOUGU", "000ab1", "000ab1", "[w]"),    # shared text that other branches jump to
+])
+def test_a_row_shared_by_several_strings_fits(stem, at, broken, cut):
+    data = next(d for _, _, s, d in extract.sources() if s == stem)
+    english = {e["id"]: e["en"] for e in json.loads((ROOT / f"script/{stem}.json").read_text(encoding="utf-8"))["entries"]}
+    assert not list(width_gate.row_problems(data, english))
+    english[broken] = english[broken].removeprefix(cut).removesuffix(cut)  # without the new page between them
+    found = {f"{offset:06x}" for offset, message in width_gate.row_problems(data, english) if "a row holds" in message}
+    assert at in found
+
+
+def test_widest_typed_names_are_drawn_small_enough():
+    assert not list(width_gate.name_problems())
+    for letters, pixels, size in width_gate.NAME_FIELDS.values():
+        name = width_gate.FAMILY[0] * letters
+        fitted = width_gate.name_size(name, pixels, size)
+        assert font.measure(name, fitted) <= pixels < font.measure(name, size)
+
+
+@needs_disc
 def test_battle_full_name_puts_the_given_name_first():
     _, layout, _, data = next(s for s in extract.sources() if s[2] == "battle/map_33")
     texts = build.script_texts()["battle/map_33"]

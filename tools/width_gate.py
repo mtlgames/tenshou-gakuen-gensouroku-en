@@ -13,6 +13,7 @@ import batl
 import boxes_px
 import extract
 import font
+import scr
 
 ROOT = boxes_px.ROOT
 TEXT, BOXES = "work/text.tsv", "docs/boxes.tsv"
@@ -91,6 +92,7 @@ def problems(stem, e):
     if codes != jp_codes or not set(names) <= set(jp_names):
         yield f"{where}: [c:..] codes differ from the Japanese: {codes + names}, not {jp_codes + jp_names}"
     allowed, pages = boxes_px.pages(e, box), e["en"].removesuffix("[n]").split("[w]")
+    pages[0] = pages[0].removeprefix(boxes_px.join_break(e))
     if len(pages) != len(allowed):  # more pages may be added: the first and last keep the limits they had
         allowed = [allowed[0], *[box.lines or 1] * (len(pages) - 2), allowed[-1]] if len(pages) > 1 else [min(allowed)]
     for page, most in zip(pages, allowed):
@@ -167,8 +169,110 @@ def battle_problems():
                 yield from (f"{stem} {at:06x}: {p}" for p in window_problems(pieces))
 
 
+# Commands after which the next character starts a row: line break, new window, choice list. Every other command
+# (pause, voice, jump, portrait, ...) leaves the cursor where it is.
+ROW_ENDS = {0x16, 0x17, 0x18, 0x4C, 0x56}
+BREAK = re.compile(r"\[([nw])\]")
+
+
+def successors(i):
+    """Where the scenario script goes after an instruction."""
+    if i.kind == "end":
+        return []
+    targets = [target for _, target in i.jumps]
+    return targets if i.op == 0x00 and i.kind == "cmd" else [*targets, i.end]
+
+
+def walk_rows(ins, spans, english, measure, most):
+    """Every row of the scenario window along every path through the script: a string goes on in the row the one
+    before it left unless a row ends in between. -> ({offset of a string: (width, row) widest row it makes with the
+    strings before it that is over most}, {offset of a string that draws a third row: the row})."""
+    wide, third = {}, {}
+    widest_row, todo = {}, []  # (offset, row number) -> (width, text) of the widest row that reaches it
+
+    def reach(at, number, row):
+        key, width = (at, number), measure(shown(row))
+        # ponytail: a loop that prints without a row end stops at 4 rows' width, it is reported by then
+        if at in ins and (key not in widest_row or widest_row[key][0] < width <= most * 4):
+            widest_row[key] = width, row
+            todo.append(key)
+
+    for start in ins:
+        if (start, 0) in widest_row:
+            continue
+        reach(start, 0, "")
+        while todo:
+            at, number = todo.pop()
+            i, row = ins[at], widest_row[at, number][1]
+            if span := spans.get(at):
+                parts = BREAK.split(english.get(extract.ident(span)) or span.jp)
+                if row and parts[0] and measure(shown(row + parts[0])) > most:
+                    wide[at] = max(wide.get(at, (0, "")), (measure(shown(row + parts[0])), shown(row + parts[0])))
+                for k in range(0, len(parts), 2):
+                    if k:
+                        row, number = "", 0 if parts[k - 1] == "w" else min(number + 1, 4)
+                    row += parts[k]
+                    if parts[k] and number > 1:
+                        third[at] = shown(row)
+                reach(span.end, number, row)
+                continue
+            if i.kind == "nl" or (i.kind == "cmd" and i.op in ROW_ENDS):
+                row, number = "", min(number + 1, 4) if i.op == 0x4C and i.kind == "cmd" else 0
+            for target in successors(i):
+                reach(target, number, row)
+    return wide, third
+
+
+def row_problems(data, english):
+    """Rows that several translated strings share and are too long, and translated strings that draw a third row
+    where the Japanese draws two (the first scrolls away unread). Yields (offset of the string, message)."""
+    ins = {i.at: i for i in scr.parse(data)}
+    spans = {s.start: s for s in extract.scenario(data)[0] if s.form == "scn"}
+    found = []
+    for measure, most, unit in ((len, boxes_px.DIALOGUE.chars, "characters"),
+                                (lambda s: font.measure(s, font.CELL), boxes_px.DIALOGUE.units, "units")):
+        wide, third = walk_rows(ins, spans, english, measure, most)
+        found += [(at, f"{width} {unit}, a row holds {most}: {row}") for at, (width, row) in wide.items()]
+    japanese = walk_rows(ins, spans, {}, len, 10 ** 6)[1]
+    found += [(at, f"a third row, the window holds 2: {row}") for at, row in third.items() if at not in japanese]
+    yield from sorted((at, m) for at, m in found if extract.ident(spans[at]) in english)
+
+
+def scenario_problems():
+    """row_problems of every translated scenario script."""
+    for _, layout, stem, data in extract.sources():
+        if layout != "scenario" or not (ROOT / f"script/{stem}.json").exists():
+            continue
+        doc = json.loads((ROOT / f"script/{stem}.json").read_text(encoding="utf-8"))
+        english = {e["id"]: e["en"] for e in doc["entries"] if e["en"]}
+        yield from (f"{stem} {at:06x}: {message}" for at, message in row_problems(data, english))
+
+
+# Fields of a typed name: (most letters, the pixels of asm/name_entry.asm, the size it is drawn at when it fits).
+NAME_PX = {k: int(v) for k, v in re.findall(r"^NAME_(\w+)_PX\s+equ\s+(\d+)",
+                                            (ROOT / "asm/vwf.asm").read_text(encoding="utf-8"), re.M)}
+NAME_FIELDS = {"family name": (6, NAME_PX["FAMILY"], 24), "given name": (6, NAME_PX["GIVEN"], 24),
+               "nickname": (10, NAME_PX["NICK"], 24), "ranking name": (20, NAME_PX["RANK"], 24),
+               "ranking list": (20, NAME_PX["LIST"], 26)}
+SMALLEST_NAME = 12  # a size still read on a TV
+
+
+def name_size(name, pixels, size):
+    """The size a name is drawn at (name_fit of asm/vwf.asm)."""
+    while font.measure(name, size) > pixels:
+        size -= 1
+    return size
+
+
+def name_problems():
+    """The widest names the player can type, in the fields that draw them."""
+    for field, (letters, pixels, size) in NAME_FIELDS.items():
+        if (fitted := name_size(FAMILY[0] * letters, pixels, size)) < SMALLEST_NAME:
+            yield f"{field}: {letters} of {FAMILY[0]!r} need size {fitted} to fit {pixels} pixels"
+
+
 def main(marker=False):
-    rows, bad = [], list(battle_problems())
+    rows, bad = [], [*battle_problems(), *scenario_problems(), *name_problems()]
     for stem, e in boxes_px.entries():
         bad += problems(stem, e)
         if box := boxes_px.box(stem, e):

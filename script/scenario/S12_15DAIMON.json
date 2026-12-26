@@ -809,7 +809,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "だからさ、[p:30]今度は、[p:10]あたしが守るんだ",
-   "en": "So[p:30] this time,[p:10] I'm gonna be the one who does the[n]protecting."
+   "en": "[w]So[p:30] this time,[p:10] I'm gonna be the one who does the[n]protecting."
   },
   {
    "id": "0039fe",
@@ -2403,7 +2403,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……隙あらばあなたを斬る！",
-   "en": "...look for openings! Show me one, and I will cut[n]you down!"
+   "en": "[w]...look for openings! Show me one, and I will cut[n]you down!"
   },
   {
    "id": "00874e",

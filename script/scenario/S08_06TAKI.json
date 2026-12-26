@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "総代には及ばぬが、[n]粉骨砕身の決意で、臨もう",
-   "en": "I am no match for your President, but I shall give[n]this every ounce of my strength."
+   "en": "[w]I am no match for your President, but I shall give[n]this every ounce of my strength."
   },
   {
    "id": "000921",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "確かに、そちらからみれば[n]ムシの良すぎる話だな……[w][c:ff690d0103]すまない……[p:20]今の言葉、忘れてくれ……",
-   "en": "Indeed, from where you stand, it must sound much[n]too selfish...[w][c:ff690d0103]I am sorry...[p:20] Forget what I just said..."
+   "en": "[w]Indeed, from where you stand, it must sound much[n]too selfish...[w][c:ff690d0103]I am sorry...[p:20] Forget what I just said..."
   },
   {
    "id": "0009aa",
@@ -645,7 +645,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]、少し解った事があります",
-   "en": "[c:ff32030001000000][c:ff340300], there is something I have come[n]to understand."
+   "en": "[w][c:ff32030001000000][c:ff340300], there is something I have come[n]to understand."
   },
   {
    "id": "001f69",

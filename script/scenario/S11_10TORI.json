@@ -115,7 +115,7 @@
    "kind": "dlg",
    "speaker": "橘",
    "jp": "その後ろの人……[n]ちょっと、はずしてほしいんですけど",
-   "en": "That person behind you... Could he, um, leave us[n]alone for a little while?"
+   "en": "[w]That person behind you... Could he, um, leave us[n]alone for a little while?"
   },
   {
    "id": "0004c5",
@@ -241,7 +241,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何や、[c:ff3203000a000000][c:ff340300][n]まさかオノレ……今の見とったんか！？",
-   "en": "Hey, [c:ff3203000a000000][c:ff340300]! Don't tell me ya... Were[n]ya watchin' that just now!?"
+   "en": "[w]Hey, [c:ff3203000a000000][c:ff340300]! Don't tell me ya... Were[n]ya watchin' that just now!?"
   },
   {
    "id": "0009f6",
@@ -332,7 +332,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "わけないやろ！[n]こないなこと、東京では毎日のことや",
-   "en": "As if! Back in Tokyo this kinda thing happened[n]every single day!"
+   "en": "[w]As if! Back in Tokyo this kinda thing happened[n]every single day!"
   },
   {
    "id": "000e38",
@@ -353,7 +353,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "わけないやろ！[n]こないなこと、東京では毎日のことや",
-   "en": "As if! Back in Tokyo this kinda thing happened[n]every single day!"
+   "en": "[w]As if! Back in Tokyo this kinda thing happened[n]every single day!"
   },
   {
    "id": "000eff",

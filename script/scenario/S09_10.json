@@ -226,7 +226,7 @@
    "speaker": "イズナ",
    "joined": "after",
    "jp": "ずいぶんと真っ直ぐな子だねぇ……[w]そうさ…[p:20]あんたの言うとおり、わたし…[p:20][n][r:わらわ]妾は黄泉路を迷う者……[w]遠い記憶に縛られる転生……[n]天照郷の柱として、この世を去った……[w]八鬼王が一人の魂を封ずるために……",
-   "en": "What an awfully straightforward girl you are, my[n]dear...[w]That's right...[p:20] It's just as you say. I...[p:20] Mine is a soul[n]astray upon the road to Yomi...[w]Reborn, yet bound by memories of long ago...[w]As a human pillar for Tenshou Village, I departed[n]this life...[w]That the soul[w]of one of the Eight Demon Kings might be sealed..."
+   "en": "[w]What an awfully straightforward girl you are, my[n]dear...[w]That's right...[p:20] It's just as you say. I...[p:20] Mine is a soul[n]astray upon the road to Yomi...[w]Reborn, yet bound by memories of long ago...[w]As a human pillar for Tenshou Village, I departed[n]this life...[w]That the soul[w]of one of the Eight Demon Kings might be sealed..."
   },
   {
    "id": "000c41",
@@ -438,7 +438,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": "No. I'm sorry."
+   "en": "[w]No. I'm sorry."
   },
   {
    "id": "0014dd",
@@ -452,7 +452,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": "No. I'm sorry."
+   "en": "[w]No. I'm sorry."
   },
   {
    "id": "001533",
@@ -494,7 +494,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": "No. I'm sorry."
+   "en": "[w]No. I'm sorry."
   },
   {
    "id": "001637",
@@ -508,7 +508,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いや、すまない",
-   "en": "No. I'm sorry."
+   "en": "[w]No. I'm sorry."
   },
   {
    "id": "00169b",

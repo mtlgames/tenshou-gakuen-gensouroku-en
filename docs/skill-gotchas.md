@@ -20,3 +20,4 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md`: parallel translators drift apart on dialect details (dropped g's, "me/my"): fix them in the style reference before the first batch and count them per episode before the story pass.
 - `assets/batches.py`: importing a name list by Japanese overwrites places where the same word is something else (森: a person and a place). Allow a row per kind of box.
 - Agents that share a scratchpad overwrite each other's helper files: tell each to prefix its own.
+- `references/pipeline.md` §Width gate: a width check per string misses rows that several strings share (a pause, voice or jump between them leaves the cursor). Walk every script path and carry the row's width and number (`width_gate.walk_rows`).

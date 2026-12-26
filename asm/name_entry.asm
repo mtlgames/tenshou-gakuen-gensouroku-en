@@ -2,11 +2,6 @@
 ; 10 for the nickname, 20 for the ranking. The fields keep their size; a slot is now one byte.
 ; Included by vwf.asm. Runs from the root of the repo.
 
-NAME_SLOT   equ -0x6040     ; gp: slot being typed: 0-5 family, 6-11 given, 12-21 nickname, one past the last = full
-NAME_ALONE  equ -0x6018     ; gp: not 0 = the ranking's name, in the buffer RANK_NAME
-NAME_ACTOR  equ -0x6014     ; gp: names of the hero: +8 given, +0x10 family, +0x18 nickname
-RANK_NAME   equ 0x1ABC90
-
 ; ---- one page --------------------------------------------------------------------------------------------------
 .org 0x1AB6F0                   ; its ten rows
     .word 0x1C1900, 0x1C1930, 0x1C1960, name_signs
@@ -195,32 +190,17 @@ name_length:                    ; a0 = name -> v0 = length + 1, for the half tha
     jr      ra
     nop
 
-name_cursor:                    ; -> a0 = x of the slot being typed
-    move    t9, ra
-    jal     name_field
-    lw      t0, NAME_SLOT(gp)
-    lw      t7, NAME_ALONE(gp)
-    bnez    t7, @@measure
-    move    t4, zero
-    li      t4, 0x1C4010        ; x of the boxes: two slots each
-    sll     t5, t2, 1
-    addu    t4, t4, t5
-    lw      t4, 0(t4)
-@@measure:
-    subu    t0, t0, t2
-@@next:
-    beqz    t0, @@done
-    lbu     a0, 0(t1)
-    jal     vwf_scale_always
-    addiu   a1, zero, 24
-    addu    t4, t4, v1
-    addiu   t0, t0, -1
-    b       @@next
-    addiu   t1, t1, 1
-@@done:
-    jr      t9
-    move    a0, t4
 .endarea
+
+; ---- a name wider than its field is drawn smaller ----------------------------------------------------------------
+.org 0x13E990                   ; name entry: the family name
+    jal     name_draw_family
+.org 0x13E9B0                   ; the given name
+    jal     name_draw_given
+.org 0x13DF98                   ; the nickname, or the ranking's name
+    jal     name_draw_box
+.org 0x15DC70                   ; a name in the ranking list (a tail call)
+    j       name_draw_list
 .org 0x13E9C4                   ; the nickname's label, 80 pixels before its box: size 20
     addiu   a1, zero, 0x1A
 .org 0x13E9D4

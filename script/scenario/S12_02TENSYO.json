@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "頼むね！",
-   "en": "I'm counting on you!"
+   "en": "[n]I'm counting on you!"
   },
   {
    "id": "000afa",
@@ -424,7 +424,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんなあ、こういう時に燃えんで[n]いつ……",
-   "en": "Lemme tell ya something. If ya don't get fired up at[n]a time like this, then when the heck..."
+   "en": "Lemme tell ya something. If ya don't get fired up at[n]a time like this, then when the heck...[w]"
   },
   {
    "id": "0016df",

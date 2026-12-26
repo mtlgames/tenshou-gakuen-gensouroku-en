@@ -1072,7 +1072,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "皆さんに[n]負けないようにがんばります……",
-   "en": "I shall do my best not to lose to the others..."
+   "en": "[n]I shall do my best not to lose to the others..."
   },
   {
    "id": "0032ee",
@@ -1226,7 +1226,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "ダメ～！！[n]連帯責任だから、３人でやるの！[w]わかったわね？　美沙紀ちゃん",
-   "en": "No can dooo!! You're all in this together, so all[n]three of you are doing it![w]Got that, Misaki-chan?"
+   "en": "[w]No can dooo!! You're all in this together, so all[n]three of you are doing it![w]Got that, Misaki-chan?"
   },
   {
    "id": "003983",

@@ -92,7 +92,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あっ、[c:ff340000]さん、[p:30]校庭の真ん中！",
-   "en": "Oh, [c:ff340000]-san,[p:30] there, in the middle of the[n]schoolyard!"
+   "en": "[w]Oh, [c:ff340000]-san,[p:30] there, in the middle of the[n]schoolyard!"
   },
   {
    "id": "0004b4",
@@ -602,7 +602,7 @@
    "speaker": "宝蔵院",
    "joined": "before",
    "jp": "いざ！",
-   "en": "Have at ye!"
+   "en": "[w]Have at ye!"
   },
   {
    "id": "001ed5",

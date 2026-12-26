@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まあそう言うな[n]義を見てせざるは、勇なきなりだぜ",
-   "en": "Now, don't be like that. To see what is right and not[n]do it is cowardice."
+   "en": "[w]Now, don't be like that. To see what is right and not[n]do it is cowardice."
   },
   {
    "id": "0004b2",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まあそう言うな[n]義を見てせざるは、勇なきなりだぜ",
-   "en": "Now, don't be like that. To see what is right and not[n]do it is cowardice."
+   "en": "[w]Now, don't be like that. To see what is right and not[n]do it is cowardice."
   },
   {
    "id": "00050c",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まあそう言うな[n]義を見てせざるは、勇なきなりだぜ",
-   "en": "Now, don't be like that. To see what is right and not[n]do it is cowardice."
+   "en": "[w]Now, don't be like that. To see what is right and not[n]do it is cowardice."
   },
   {
    "id": "00057c",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "お忙しそうですね",
-   "en": "must keep you very busy."
+   "en": "[n]must keep you very busy."
   },
   {
    "id": "000656",

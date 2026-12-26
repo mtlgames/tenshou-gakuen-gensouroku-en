@@ -950,7 +950,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "[c:ff3203000b000000][c:ff340300]には[n]教えたげてもイイかな～[w]でも、ヒ・ミ・ツ……",
-   "en": "Maybe I could, like, tell [c:ff3203000b000000][c:ff340300]...[w]But it's a se-cret..."
+   "en": "[n]Maybe I could, like, tell [c:ff3203000b000000][c:ff340300]...[w]But it's a se-cret..."
   },
   {
    "id": "003078",
@@ -1889,7 +1889,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "そっ、そんな気遣いは[n]なさらなくとも、け、結構……",
-   "en": "Th-there is no need for you to trouble yourself so. I[n]am q-quite all right..."
+   "en": "[w]Th-there is no need for you to trouble yourself so. I[n]am q-quite all right..."
   },
   {
    "id": "00675f",
@@ -1917,7 +1917,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほほほ、この那須乃　美沙紀、[n]少しばかり余裕を見せましたのよ",
-   "en": "Ohohoho! I, Misaki Nasuno, merely allowed myself[n]to relax a little."
+   "en": "[w]Ohohoho! I, Misaki Nasuno, merely allowed myself[n]to relax a little."
   },
   {
    "id": "00683c",

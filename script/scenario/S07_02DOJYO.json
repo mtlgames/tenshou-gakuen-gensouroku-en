@@ -642,7 +642,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ご苦労様、帰り道は解るわね？",
-   "en": "Thank you for coming. You do know the way home,[n]I trust?"
+   "en": "[w]Thank you for coming. You do know the way home,[n]I trust?"
   },
   {
    "id": "001ed1",
@@ -775,7 +775,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "でも、彼女は彼女よ[n]私にも役目があってね……",
-   "en": "But that's her, and this is me. I have a role of my[n]own to play, you see..."
+   "en": "[w]But that's her, and this is me. I have a role of my[n]own to play, you see..."
   },
   {
    "id": "0022e2",
@@ -920,7 +920,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ねえねえ、[c:ff3203000b000000][c:ff340300]、どう思う？",
-   "en": "Hey, hey, [c:ff3203000b000000][c:ff340300], like, what do you[n]think?"
+   "en": "[w]Hey, hey, [c:ff3203000b000000][c:ff340300], like, what do you[n]think?"
   },
   {
    "id": "002826",
@@ -1361,7 +1361,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだな[n]初めからうまくいきはしない[w]一度、郷に戻って上を説得してみよう[n]直接よりも話が早いかも知れないな",
-   "en": "You're right. Things rarely go well on the first try.[w]Let's head back to the village and try persuading[n]the people at the top.[w]That might be quicker than going direct."
+   "en": "[n]You're right. Things rarely go well on the first try.[w]Let's head back to the village and try persuading[n]the people at the top.[w]That might be quicker than going direct."
   },
   {
    "id": "0036af",
@@ -1459,7 +1459,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あーん、また[r:しし]匂[r:ゅう]いがついちゃった……",
-   "en": "Awww, that stink of death's, like, all over me[n]again..."
+   "en": "[w]Awww, that stink of death's, like, all over me[n]again..."
   },
   {
    "id": "003e24",

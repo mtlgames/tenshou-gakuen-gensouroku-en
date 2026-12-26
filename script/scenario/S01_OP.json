@@ -425,7 +425,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ひょっとして彼氏か？",
-   "en": "Is he your boyfriend, by any chance?"
+   "en": "[n]Is he your boyfriend, by any chance?"
   },
   {
    "id": "00247e",
@@ -488,7 +488,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "こんな所に……困ります！",
-   "en": "So this is where you were... This will not do!"
+   "en": "[n]So this is where you were... This will not do!"
   },
   {
    "id": "002700",
@@ -614,7 +614,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "だったらコレ、[c:ff69020203][p:20]早く持ち帰ってよ[n]あたしらの邪魔すんなって！",
-   "en": "Then take THIS[c:ff69020203][p:20] and haul it home already![n]Quit getting in our way!"
+   "en": "[w]Then take THIS[c:ff69020203][p:20] and haul it home already! Quit[n]getting in our way!"
   },
   {
    "id": "002bc8",

@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ、ちょっと学校の行事で[n]疲れてるだけですよ",
-   "en": "Oh, no, we're just a little tired from some school[n]events."
+   "en": "[w]Oh, no, we're just a little tired from some school[n]events."
   },
   {
    "id": "000314",
@@ -970,7 +970,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっと[r:あ]落[r:た]伍[r:しら]組と一緒にしたら悪いか……",
-   "en": "Oops, guess it's not fair to lump her in with us[n]fifth-raters..."
+   "en": "[w]Oops, guess it's not fair to lump her in with us[n]fifth-raters..."
   },
   {
    "id": "002d23",

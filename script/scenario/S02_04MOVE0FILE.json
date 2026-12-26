@@ -91,7 +91,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだ、[c:ff32030002000000][c:ff340300]も一緒に行こう！[p:20]　な？",
-   "en": "I know! [c:ff32030002000000][c:ff340300], you come along, too![p:20][n]All right?"
+   "en": "[w]I know! [c:ff32030002000000][c:ff340300], you come along, too![p:20] All[n]right?"
   }
  ]
 }

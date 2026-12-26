@@ -738,7 +738,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "他に洩れては一大事です[n]くれぐれも慎重に……",
-   "en": "If word of this got out, it would be a serious matter.[n]Please, be extremely careful..."
+   "en": "[w]If word of this got out, it would be a serious matter.[n]Please, be extremely careful..."
   },
   {
    "id": "002148",
@@ -760,7 +760,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "次は美沙紀ちゃんと組んでもらうからね",
-   "en": "Next time, you'll be teaming up with Misaki-chan,[n]okay?"
+   "en": "[w]Next time, you'll be teaming up with Misaki-chan,[n]okay?"
   },
   {
    "id": "002210",

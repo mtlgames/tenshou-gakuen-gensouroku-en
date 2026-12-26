@@ -190,6 +190,12 @@ def pages(e, b):
     return out
 
 
+def join_break(e):
+    """The break a dialogue string may start with although the Japanese has none: it ends the row the string before it
+    is in, so it adds no row of its own (width_gate.row_problems counts the window's rows)."""
+    return "[n]" if e["kind"] == "dlg" and e.get("joined") in ("before", "both") else ""
+
+
 def frame(text, b):
     """The parts English must keep. A last [n] (another string follows on the next line); in the extras' profiles, "/"
     ends a line, a line without it ends the page, and an empty line starts the next section."""
