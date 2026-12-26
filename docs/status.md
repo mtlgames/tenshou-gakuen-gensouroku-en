@@ -12,5 +12,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `SLPM_655.98` is copied to `work/orig/` only if you extract it: `tools/run_skill.py iso9660.py x ISO OUTDIR`.
   - Title is up by frame 600 with no input; it waits for Start (pressing only circle does nothing).
   - Redump also lists v1.04 (SLPM-65598); not supported here.
-- **Open bugs:** none.
+- **Open bugs:** none in the game. Tooling: pcsx2-headless hung at launch once (`docs/skill-gotchas.md`);
+  `tools/smoke.py` retries that case, direct `emu.py` runs should pass a short `--timeout`.
 - **Waiting on the user:** nothing.
