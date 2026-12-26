@@ -248,7 +248,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "マコっちゃん！　ダメダメ！！[n]先行って、",
-   "en": "Makocchan! No, no, no!![n]You go on ahead--"
+   "en": "Makocchan! No, no, no!![n]Go on, help "
   },
   {
    "id": "133d38",
@@ -256,7 +256,7 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "を助けてやって！！",
-   "en": "'s waiting on your help!!"
+   "en": "!!"
   },
   {
    "id": "133da1",
@@ -487,7 +487,7 @@
    "speaker": "若林",
    "joined": "after",
    "jp": "姫宮さん！[n]早く、",
-   "en": "Himemiya-san![n]Hurry--"
+   "en": "Himemiya-san![n]Hurry, go after "
   },
   {
    "id": "134bd0",
@@ -495,7 +495,7 @@
    "speaker": "若林",
    "joined": "before",
    "jp": "を追ってください！",
-   "en": "'s up ahead! Go after him!"
+   "en": "!"
   },
   {
    "id": "134c2b",

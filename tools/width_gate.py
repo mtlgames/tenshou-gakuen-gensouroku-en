@@ -4,11 +4,14 @@
     python -X utf8 tools/width_gate.py --marker   also build build/marker.iso and boot it (~1 min)
 
 The groups and widths are in tools/boxes_px.py; docs/boxes.tsv has one row and one shot for each group."""
+import json
 import re
 import subprocess
 import sys
 
+import batl
 import boxes_px
+import extract
 import font
 
 ROOT = boxes_px.ROOT
@@ -107,8 +110,65 @@ def problems(stem, e):
                 yield f"{where}: {len(line)} characters, {box.group} holds {box.chars}: {line}"
 
 
+def windows(data, english):
+    """Each battle message window of a script as [(offset, pieces)]. A piece is a string of script/ (english: {id: text})
+    or a name command ff66 as (type, speaker): the game prints the hero's name there, outside every string."""
+    spans = {s.start: s for s in extract.battle(data)[0] if s.form == "btl"}
+    pieces, where, speaker, skip = [], 0, None, 0
+    for i in batl.parse(data):
+        if i.at < skip:
+            continue
+        if i.at in spans:
+            span, skip = spans[i.at], spans[i.at].end
+            where = where or span.start
+            pieces.append(english.get(extract.ident(span)) or span.jp)
+        elif i.kind == "end" or i.kind == "cmd" and i.op in (0x14, 0x84):
+            if pieces:
+                yield where, pieces
+            pieces, where = [], 0
+        elif i.kind == "nl":
+            pieces.append("[n]")
+        elif i.kind == "cmd" and i.op == 0x64 and data[i.at + 6] == 3:  # whose form of address the next name is
+            speaker = data[i.at + 8]
+        elif i.kind == "cmd" and i.op == 0x66:
+            pieces.append((data[i.at + 6], speaker))
+    if pieces:
+        yield where, pieces
+
+
+def window_problems(pieces):
+    """A message as the battle window draws it: 2 rows, each of 36 bytes and 520 units, with the widest names. A row
+    that is too long wraps in mid-word and pushes the rest down."""
+    for measure, most, unit in ((lambda s: len(s.encode("cp932")), boxes_px.BATTLE.chars, "bytes"),
+                                (lambda s: font.measure(s, font.CELL), boxes_px.BATTLE.units, "units")):
+        def name(kind, speaker):
+            found = {0: (FAMILY,), 1: (GIVEN,), 2: (NICK,)}.get(kind) or CALLS.get(speaker) or (call(),)
+            return max(found, key=measure)
+
+        text = "".join(p if isinstance(p, str) else name(*p) for p in pieces)
+        for window in text.removesuffix("[w]").split("[w]"):
+            lines = COMMAND.sub("", window.replace("[n]", "\n")).removesuffix("\n").split("\n")
+            if len(lines) > boxes_px.BATTLE.lines:
+                yield f"{len(lines)} rows, the window holds {boxes_px.BATTLE.lines}: {lines}"
+            for line in lines:
+                if measure(line) > most:
+                    yield f"{measure(line)} {unit}, a row holds {most}: {line}"
+
+
+def battle_problems():
+    """window_problems of every translated battle window, names included."""
+    for _, layout, stem, data in extract.sources():
+        if layout != "battle":
+            continue
+        doc = json.loads((ROOT / f"script/{stem}.json").read_text(encoding="utf-8"))
+        english = {e["id"]: e["en"] for e in doc["entries"] if e["en"]}
+        for at, pieces in windows(data, english):
+            if any(p in english.values() for p in pieces if isinstance(p, str)):
+                yield from (f"{stem} {at:06x}: {p}" for p in window_problems(pieces))
+
+
 def main(marker=False):
-    rows, bad = [], []
+    rows, bad = [], list(battle_problems())
     for stem, e in boxes_px.entries():
         bad += problems(stem, e)
         if box := boxes_px.box(stem, e):

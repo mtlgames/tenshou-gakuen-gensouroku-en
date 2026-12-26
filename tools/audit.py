@@ -17,6 +17,7 @@ from pathlib import Path
 
 import arc
 import batl
+import boxes_px
 import build
 import exe
 import extract
@@ -78,17 +79,24 @@ def follow(raw, system, used):
     """The text a field stands for (long_text of asm/vwf.asm); used collects the long texts read."""
     if raw[:1] != b"\x01":
         return raw
+    if len(raw) != 3 or not raw[1] & raw[2] & 0x80:  # not a long-text code: it stands for itself and matches nothing
+        return raw
     at = fields.LONG_BASE + 4 * ((raw[1] & 0x7F) | (raw[2] & 0x7F) << 7)
     used.add(at)
     return system[at:system.index(b"\0", at)]
 
 
-def field_log(original, new, system, start, room, text, used, errors, where):
-    """One fixed field of room + 1 bytes holds text, itself or through a long text."""
+def field_log(original, new, system, start, room, text, used, errors, where, small=False):
+    """One fixed field of room + 1 bytes holds text: itself when it fits, else the three-byte code of a long text;
+    zeros fill the rest. small: the recipe draws it in the small font (a long text that starts with 02)."""
     got, want = new[start:start + room + 1], textfmt.encode(text, "exe")
     held = got.split(b"\0")[0]
-    said = follow(held, system, used)
-    fail(errors, said in (want, b"\x02" + want) and got == held.ljust(room + 1, b"\0"), f"{where}: field holds {got!r}")
+    if small:
+        want = b"\x02" + want
+    coded = small or len(want) > room
+    said = follow(held, system, used) if coded else held
+    ok = said == want and (held[:1] == b"\x01") == coded and got == held.ljust(room + 1, b"\0")
+    fail(errors, ok, f"{where}: field holds {got!r}")
     return start, original[start:start + room + 1], got, f"{where} field"
 
 
@@ -124,7 +132,10 @@ def audit_system(original, new, texts, work, used):
             pool[s.start] = textfmt.encode(text, "exe") if text else original[s.start:s.end]
         elif text:
             room = fields.system_room(s.start, s.end - s.start)
-            log.append(field_log(original, new, new, s.start, room, text, used, errors, f"SYSTEM.DAT {s.start:#x}"))
+            box = boxes_px.box("system", {"id": f"{s.start:06x}", "kind": "system", "jp": ""})
+            small = box is not None and box.group in boxes_px.SMALL and font.measure(text, font.CELL) > box.units
+            log.append(field_log(original, new, new, s.start, room, text, used, errors, f"SYSTEM.DAT {s.start:#x}",
+                                 small))
     first, at = None, {}
     for table, step, count, field in fields.POINTERS:
         for slot in range(table + field, table + step * count, step):
@@ -163,6 +174,11 @@ def audit_rebuilt(layout, original, new, texts, system, used, name):
         edits += [(start, start, None) for start in starts]
         edits.sort(key=lambda e: e[:2])
     slots = {where for where, _, _ in refs}
+    if layout == "battle":  # "family given" asks for the given name first: the two type words trade places
+        original = bytearray(original)
+        for start, end, new_bytes in extract.name_swaps(bytes(original), spans, texts):
+            original[start:end] = new_bytes
+        original = bytes(original)
     errors, grown, moved, old, at = [], 0, [], 0, 0
 
     def between(start):

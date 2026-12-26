@@ -11,7 +11,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     The one full-name address (Nasuno, low affinity) now reads "Asuka Inami" (seen in a message; the battle-message
     path has the same patch, not seen).
   - `tools/leftover.py` scans the built disc for Japanese; ruled hits in `tools/japanese_left.tsv`.
-  - Open Minor findings: the pre-commit hook does not lint the script; short last lines are not flagged.
+  - Second review (3 Important) fixed: the width gate rebuilds each battle window with the names the game prints
+    between strings (`width_gate.windows`, 9 lines reworded, `14_battles` re-reviewed); the audit wants an exact
+    text or three-byte long-text code in every fixed field; battle "family given" is built as given, family
+    (`extract.name_swaps`, map 33). Phase 8 to see these battles in the emulator.
+  - Open Minor findings: the pre-commit hook does not lint the script; short last lines are not flagged; the hook
+    check ignores branches into replaced blocks.
 - **Phase 6 passed (2026-12-26):** every line is English (12678 unique), reviewed per batch and per chapter by codex (reports and
   verdicts in `work/qa/story/`, gitignored; findings turned down, with reasons: `reports/*.settled.txt`). A changed line re-opens its
   chapter: `batches.py check` compares the script as it is now with the reviewed chapters and says when to run

@@ -327,6 +327,19 @@ def stored(span, text):
     return raw
 
 
+# ff 66 prints one of the hero's names in a battle message: type 0 the family name, 1 the given name
+FAMILY_NAME, GIVEN_NAME = bytes.fromhex("ff66060001000000"), bytes.fromhex("ff66060001000100")
+
+
+def name_swaps(data, spans, texts):
+    """[(start, end, new)] that put the given name first (D1) where a battle prints family, a space, given."""
+    out = []
+    for s in spans:
+        if texts.get(ident(s), s.jp) != s.jp and data[s.start - 8:s.start] == FAMILY_NAME and data[s.end:s.end + 8] == GIVEN_NAME:
+            out += [(s.start - 2, s.start, GIVEN_NAME[6:]), (s.end + 6, s.end + 8, FAMILY_NAME[6:])]
+    return out
+
+
 def rebuild(layout, data, texts):
     """data with each span named in texts ({id: text}) replaced, and every pointer across a change updated."""
     spans, refs = LAYOUT[layout](data)
@@ -338,6 +351,7 @@ def rebuild(layout, data, texts):
         for start in sorted({batl.header(data, batl.END), *(target for _, target in batl.events(data))}):
             grown = sum(len(new) - (b - a) for a, b, new in edits if b <= start)
             edits.append((start, start, bytes(-grown % 64)))
+        edits += name_swaps(data, spans, texts)
         edits.sort(key=lambda e: e[:2])
     out, at = bytearray(), 0
     for start, end, new in edits:

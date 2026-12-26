@@ -192,6 +192,39 @@ def test_audit_refuses_one_extra_byte(originals, tmp_path):
 
 
 @needs_disc
+@needs_armips
+def test_audit_refuses_a_byte_inside_a_long_text_field(originals, tmp_path):
+    texts = build.script_texts()["exe"]
+    replace, elf = build.english({"exe": texts}, tmp_path)
+    system = next(v for n, v in replace.items() if n.upper().endswith("SYSTEM.DAT"))
+    bad = bytearray(elf)
+    assert bad[0xBF858] == 1 and bad[0xBF85B] == 0  # the save prompt is a long text
+    bad[0xBF85B] = 0x58
+    errors = audit.audit_exe(originals["exe"], bytes(bad), system, texts, tmp_path, set())
+    assert any("0xbf858" in e for e in errors)
+
+
+@needs_disc
+def test_every_battle_window_fits_with_the_widest_names():
+    assert not list(width_gate.battle_problems())
+    for stem, at in (("battle/map_10", "1e197a"), ("battle/map_25", "133cfe")):
+        data = next(d for _, _, s, d in extract.sources() if s == stem)
+        english = {e["id"]: e["en"] for e in json.loads((ROOT / f"script/{stem}.json").read_text(encoding="utf-8"))["entries"]}
+        english[at] = "Long enough to overflow once the name is in. " + english[at]
+        assert any(list(width_gate.window_problems(p)) for _, p in width_gate.windows(data, english))
+
+
+@needs_disc
+def test_battle_full_name_puts_the_given_name_first():
+    _, layout, _, data = next(s for s in extract.sources() if s[2] == "battle/map_33")
+    texts = build.script_texts()["battle/map_33"]
+    new = extract.rebuild(layout, data, texts)
+    given, family = new.index(extract.GIVEN_NAME + b" "), new.index(b" " + extract.FAMILY_NAME)
+    assert family == given + len(extract.GIVEN_NAME)
+    assert not audit.audit_rebuilt(layout, data, new, texts, b"", set(), "map_33")
+
+
+@needs_disc
 def test_audit_follows_a_rebuilt_script():
     name, layout, stem, data = next(s for s in extract.sources() if s[1] == "scenario")
     span = next(s for s in extract.scenario(data)[0] if s.kind == "dlg")
