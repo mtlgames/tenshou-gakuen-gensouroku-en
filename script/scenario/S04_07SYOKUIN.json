@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、色気と縁のない娘は[n]置いといて、次、行こかー！",
-   "en": "[c:ff3203000a000000][c:ff340300], forget the gal who never heard[n]of sex appeal. Next stop, let's gooo!"
+   "en": "[c:ff3203000a000000][c:ff340300], forget the gal who never[n]heard of sex appeal. Next stop, let's gooo!"
   },
   {
    "id": "0003a6",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、そこはさっき[n]案内してもらったで",
-   "en": "[c:ff3203000a000000][c:ff340300], ya already showed me around[n]there."
+   "en": "[c:ff3203000a000000][c:ff340300], ya already showed me[n]around there."
   },
   {
    "id": "0006dc",
@@ -664,7 +664,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[n]あんたとチーム組んでやろうか？",
-   "en": "[c:ff32030003000000][c:ff340300], want me to team up with you?"
+   "en": "[c:ff32030003000000][c:ff340300], want me to team up[n]with you?"
   },
   {
    "id": "001f1e",

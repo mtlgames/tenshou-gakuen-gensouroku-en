@@ -252,7 +252,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "行か……[p:20][n]しかし石見ちゃん、事情通だね……[w][c:ff69030103]やっぱ、うさんくせーおっさんだよ[w][c:ff69030203][c:ff32030003000000][c:ff340300]、どうする？[n]大人しく言うこと聞く？",
-   "en": "Training, huh...[p:20] But man, Iwami-chan sure knows a[n]lot...[w][c:ff69030103]I'm telling you, that old guy's fishy.[w][c:ff69030203]What do we do, [c:ff32030003000000][c:ff340300]? Be good and[n]listen to him?"
+   "en": "Training, huh...[p:20] But man, Iwami-chan sure knows[n]a lot...[w][c:ff69030103]I'm telling you, that old guy's fishy.[w][c:ff69030203]What do we do, [c:ff32030003000000][c:ff340300]? Be good[n]and listen to him?"
   },
   {
    "id": "000bf2",
@@ -409,7 +409,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]も結奈も、遅れんなよー！",
-   "en": "[c:ff32030003000000][c:ff340300], Yuina, don't you two be late!"
+   "en": "[c:ff32030003000000][c:ff340300], Yuina, don't you two[n]be late!"
   }
  ]
 }

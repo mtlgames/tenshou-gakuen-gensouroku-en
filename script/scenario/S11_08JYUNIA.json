@@ -247,7 +247,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ねえねえ、[c:ff32030006000000][c:ff340300]、[n]あれって、ここだよね？",
-   "en": "Hey, hey, [c:ff32030006000000][c:ff340300], that was here, right?"
+   "en": "Hey, hey, [c:ff32030006000000][c:ff340300], that was[n]here, right?"
   },
   {
    "id": "000cd6",
@@ -444,7 +444,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　わ～い！[n][c:ff32030006000000][c:ff340300]のきょうしつだ～！[w]ゆ～ちゃんも、かづぅも、ワカも[n]おんなじくらすなんだよねっ！",
-   "en": "Yaaay! Yaaay! It's [c:ff32030006000000][c:ff340300]'s classrooom![w]Yuu-chan and Kazuu and Waka are all in the same[n]class, right?"
+   "en": "Yaaay! Yaaay! It's[n][c:ff32030006000000][c:ff340300]'s classrooom![w]Yuu-chan and Kazuu and Waka are all in the same[n]class, right?"
   },
   {
    "id": "0016cc",
@@ -593,7 +593,7 @@
    "speaker": "琴音",
    "joined": "before",
    "jp": "……？？　[p:20][c:ff6a060200]琴、わかんない[w][c:ff32030006000000][c:ff340300]が、かなえちゃんになると[n]琴、おんなじくらす？",
-   "en": "...??[p:20] [c:ff6a060200]Koto doesn't get it.[w]If [c:ff32030006000000][c:ff340300] turns into Kanae-chan, can[n]Koto be in the same class?"
+   "en": "...??[p:20] [c:ff6a060200]Koto doesn't get it.[w]If [c:ff32030006000000][c:ff340300] turns into Kanae-chan,[n]can Koto be in the same class?"
   },
   {
    "id": "001d6d",
@@ -679,7 +679,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "[c:ff32030006000000][c:ff340300]、[c:ff32030006000000][c:ff340300][n]おてて、おててっ！[w]おてて、さわってみてっ！",
-   "en": "[c:ff32030006000000][c:ff340300], [c:ff32030006000000][c:ff340300]! Hands,[n]hands![w]Feel Koto's hands!"
+   "en": "[c:ff32030006000000][c:ff340300], [c:ff32030006000000][c:ff340300]![n]Hands, hands![w]Feel Koto's hands!"
   },
   {
    "id": "0021ac",
@@ -847,7 +847,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "[c:ff32030006000000][c:ff340300]、琴ね、といれに[n]いきたくなったから、さきかえるね！",
-   "en": "[c:ff32030006000000][c:ff340300], Koto needs to go potty now, so[n]Koto's going home first!"
+   "en": "[c:ff32030006000000][c:ff340300], Koto needs to go potty now,[n]so Koto's going home first!"
   },
   {
    "id": "00294b",
@@ -867,7 +867,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　[c:ff32030006000000][c:ff340300]～！[n]やっぱし琴と、いっしょする？",
-   "en": "Yaaay! [c:ff32030006000000][c:ff340300]! So you do wanna come[n]with Koto?"
+   "en": "Yaaay! [c:ff32030006000000][c:ff340300]! So you do wanna[n]come with Koto?"
   },
   {
    "id": "002bd4",

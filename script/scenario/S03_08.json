@@ -1020,7 +1020,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "なんですの？　[c:ff32030005000000][c:ff340300]……[n]何か恵んでほしいのかしら？",
-   "en": "What is it, [c:ff32030005000000][c:ff340300]...? Are you hoping I[n]might take pity on you and spare you a morsel?"
+   "en": "What is it, [c:ff32030005000000][c:ff340300]...?[w]Are you hoping I might take pity on you and spare[n]you a morsel?"
   },
   {
    "id": "002d7a",
@@ -2356,7 +2356,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "マコっちゃん！[n]肩の力抜いて、自信持って！[w][c:ff32030003000000][c:ff340300]と結奈がついてるんだから[n]絶対、大丈夫！！",
-   "en": "Makocchan! Loosen up and believe in yourself![w]You've got [c:ff32030003000000][c:ff340300] and Yuina with you,[n]so you're gonna be totally fine!!"
+   "en": "Makocchan! Loosen up and believe in yourself![w]You've got [c:ff32030003000000][c:ff340300] and Yuina with[n]you, so you're gonna be totally fine!!"
   },
   {
    "id": "0070ef",

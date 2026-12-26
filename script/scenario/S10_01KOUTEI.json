@@ -790,7 +790,7 @@
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "今回の卦につきましては…[p:20][n]少々、戸惑いを感じておりまする[w]事の大事を図りきれず[n]郷司にもご報告しておりませぬ故…[w][c:ff69140103]これは……[p:20]恐らく…[w][c:ff340000]様にも[n]関わることかと……",
-   "en": "As to the present sign...[p:20][n]I must own to some bewilderment.[w]I cannot take the full measure of its gravity,[w]and so I have not yet reported it even to the Village[n]Chief...[w][c:ff69140103]This is...[p:20] It may well be...[w]a matter that touches upon [c:ff340000]-sama also..."
+   "en": "As to the present sign...[p:20] I must own to[n]some bewilderment.[w]I cannot take the full measure of its gravity,[w]and so I have not yet reported it even to the[n]Village Chief...[w][c:ff69140103]This is...[p:20] It may well be...[w]a matter that touches upon[n][c:ff340000]-sama also..."
   },
   {
    "id": "00275d",
@@ -1272,14 +1272,14 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ぬぬ……[c:ff32030006000000][c:ff340300]は[n]ぼーぼーいんの、みかたであったか！",
-   "en": "Grrr... So [c:ff32030006000000][c:ff340300] was on Bozo-in's side[n]all alooong!"
+   "en": "Grrr... So [c:ff32030006000000][c:ff340300] was on Bozo-in's[n]side all alooong!"
   },
   {
    "id": "00431f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ぬぬ……[c:ff32030006000000][c:ff340300]は[n]ぼーぼーいんの、みかたであったか！",
-   "en": "Grrr... So [c:ff32030006000000][c:ff340300] was on Bozo-in's side[n]all alooong!"
+   "en": "Grrr... So [c:ff32030006000000][c:ff340300] was on Bozo-in's[n]side all alooong!"
   },
   {
    "id": "004371",
@@ -1300,14 +1300,14 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ぬぬ……[c:ff32030006000000][c:ff340300]は[n]ぼーぼーいんの、みかたであったか！",
-   "en": "Grrr... So [c:ff32030006000000][c:ff340300] was on Bozo-in's side[n]all alooong!"
+   "en": "Grrr... So [c:ff32030006000000][c:ff340300] was on Bozo-in's[n]side all alooong!"
   },
   {
    "id": "0044a1",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ぬぬ……[c:ff32030006000000][c:ff340300]は[n]ぼーぼーいんの、みかたであったか！",
-   "en": "Grrr... So [c:ff32030006000000][c:ff340300] was on Bozo-in's side[n]all alooong!"
+   "en": "Grrr... So [c:ff32030006000000][c:ff340300] was on Bozo-in's[n]side all alooong!"
   },
   {
    "id": "0044fe",

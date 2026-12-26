@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "罰ゲームの心配なぞすんなや！！[n]そんな[c:ff3203000a000000][c:ff340300]、見たないで！",
-   "en": "Quit frettin' over the penalty game!![n]I don't wanna see ya like that, [c:ff3203000a000000][c:ff340300]!"
+   "en": "Quit frettin' over the penalty game!! I don't wanna[n]see ya like that, [c:ff3203000a000000][c:ff340300]!"
   },
   {
    "id": "000c81",
@@ -382,7 +382,7 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "[c:ff340100]さん、期待してるからね！",
-   "en": "I'm expecting big things from you, [c:ff340100]-san!"
+   "en": "I'm expecting big things from[n]you, [c:ff340100]-san!"
   },
   {
    "id": "0012d0",

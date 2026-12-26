@@ -87,7 +87,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "たいしたことじゃないよ[w]アイツ、[c:ff3203000c000000][c:ff340300]に[n]興味持ってたみたいだし……[w][c:ff6a0c0100]……",
-   "en": "It's no big deal.[w]He seemed pretty interested in [c:ff3203000c000000][c:ff340300],[n]so...[w][c:ff6a0c0100]..."
+   "en": "It's no big deal.[w]He seemed pretty interested in[n][c:ff3203000c000000][c:ff340300], so...[w][c:ff6a0c0100]..."
   },
   {
    "id": "0002d3",
@@ -249,7 +249,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ねぇ、[c:ff3203000c000000][c:ff340300]、コウちゃんの[n]女の子関係……よーく解った？",
-   "en": "So, [c:ff3203000c000000][c:ff340300], got the whole picture now...[n]about Kou-chan's love life?"
+   "en": "So, [c:ff3203000c000000][c:ff340300], got the whole picture[n]now... about Kou-chan's love life?"
   },
   {
    "id": "000a90",

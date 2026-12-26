@@ -660,7 +660,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "[c:ff340000]君も、今は……[n]ゆっくり休みなさい",
-   "en": "You too, [c:ff340000]-kun. For now... get some rest."
+   "en": "You too, [c:ff340000]-kun. For now... get[n]some rest."
   },
   {
    "id": "002668",
@@ -751,7 +751,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "選ばれし神子、[n][c:ff340000]　[c:ff340100]くん……[p:20][w]頼んだわよ",
-   "en": "Chosen Divine Child, [c:ff340100] [c:ff340000]-kun...[p:20][w]I'm counting on you."
+   "en": "Chosen Divine Child,[n][c:ff340100] [c:ff340000]-kun...[p:20][w]I'm counting on you."
   }
  ]
 }

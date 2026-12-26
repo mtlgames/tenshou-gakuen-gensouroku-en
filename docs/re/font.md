@@ -43,6 +43,8 @@ The screen is 640x448.
   then draw it at three quarters of the size (`begin_general`, `begin_clipped`), `vwf_cells` measures it so. Inside a
   sentence ("Learned %s") the byte is dropped and the name has full size.
 - **Long texts:** `text.md`, "Text that grows".
+- **Full name as a form of address:** the two composers (0x144194 messages, 0x12923C battle) print `%s %s%s` with
+  given and family swapped (D1: Western order).
 - **Name entry:** one page of Latin letters; 6 letters for the family and the given name, 10 for the nickname,
   20 for the ranking. L1/R1 and the page tabs are off.
 - **Room:** code and buffers sit in the old kanji page of name entry, 0x1C1CE0-0x1C2800; 0x1C2800-0x1C3DFF is

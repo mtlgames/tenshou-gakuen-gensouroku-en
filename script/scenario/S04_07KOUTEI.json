@@ -299,7 +299,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、そこはさっき[n]案内してもらったで",
-   "en": "[c:ff3203000a000000][c:ff340300], ya already showed me around[n]there."
+   "en": "[c:ff3203000a000000][c:ff340300], ya already showed me[n]around there."
   },
   {
    "id": "000c3b",
@@ -845,7 +845,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[n]あんたとチーム組んでやろうか？",
-   "en": "[c:ff32030003000000][c:ff340300], want me to team up with you?"
+   "en": "[c:ff32030003000000][c:ff340300], want me to team up[n]with you?"
   },
   {
    "id": "00247d",

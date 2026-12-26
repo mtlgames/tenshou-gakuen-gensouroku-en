@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]は、いいとこ２５Ｍだね",
-   "en": "[c:ff32030003000000][c:ff340300], you'd manage 25 meters, tops."
+   "en": "[c:ff32030003000000][c:ff340300], you'd manage 25[n]meters, tops."
   },
   {
    "id": "00035b",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしはココで待っててやるよ[n][c:ff32030003000000][c:ff340300]～、くたばるなよぉ～～",
-   "en": "I'll be waiting right here for ya. [c:ff32030003000000][c:ff340300],[n]don't you go dropping deeead!"
+   "en": "I'll be waiting right here for ya.[w][c:ff32030003000000][c:ff340300], don't you go[n]dropping deeead!"
   },
   {
    "id": "0004f3",
@@ -192,7 +192,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははははは！[n][c:ff32030003000000][c:ff340300]～、がんばれよぉ～！",
-   "en": "Ahahahaha! Give it your aaall, [c:ff32030003000000][c:ff340300]!"
+   "en": "Ahahahaha! Give it your[n]aaall, [c:ff32030003000000][c:ff340300]!"
   },
   {
    "id": "000c0b",

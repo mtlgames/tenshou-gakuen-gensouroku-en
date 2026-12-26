@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ええ、[p:20]実は今、[c:ff340000]さんに学内を[n]案内してもらっているところなんです",
-   "en": "Yes.[p:20] In fact, [c:ff340000]-san is showing me around[n]the school right now."
+   "en": "Yes.[p:20] In fact, [c:ff340000]-san is showing me[n]around the school right now."
   },
   {
    "id": "0002b9",
@@ -264,7 +264,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ところで、[c:ff32030003000000][c:ff340300]の案内で満足できた？[n][p:20]こいつ、昔っから愛想ないからさー",
-   "en": "So, did [c:ff32030003000000][c:ff340300] do an okay job showing[n]you around? [p:20]This guy's never been Mr. Friendly."
+   "en": "So, did [c:ff32030003000000][c:ff340300] do an okay job[n]showing you around?[w][p:20]This guy's never been Mr. Friendly."
   },
   {
    "id": "000c24",

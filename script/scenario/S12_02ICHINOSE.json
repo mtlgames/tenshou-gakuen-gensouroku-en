@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ねえ、[c:ff32030003000000][c:ff340300]も説得、手伝って！[w][c:ff69030103]このまま郷に残ってちゃ、[n]また詩月が、あの時と同じ……[w][c:ff69030203]おかしな波動にやられちゃうよ！",
-   "en": "C'mon, [c:ff32030003000000][c:ff340300], help me talk some sense[n]into him![w][c:ff69030103]If Shizuki stays in the village, it'll be just like that[n]other time...[w][c:ff69030203]Those freaky waves are gonna get him again!"
+   "en": "C'mon, [c:ff32030003000000][c:ff340300], help me talk some[n]sense into him![w][c:ff69030103]If Shizuki stays in the village, it'll be just like that[n]other time...[w][c:ff69030203]Those freaky waves are gonna get him again!"
   },
   {
    "id": "0001d8",
@@ -156,7 +156,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "あたしと、[c:ff32030003000000][c:ff340300]が[n]さっさとケリつけてくるからさ[w]やきもきして待ってな！",
-   "en": "Me and [c:ff32030003000000][c:ff340300] are gonna go wrap this[n]up in no time.[w]So you just sit tight and worry yourself sick!"
+   "en": "Me and [c:ff32030003000000][c:ff340300] are gonna go wrap[n]this up in no time.[w]So you just sit tight and worry yourself sick!"
   },
   {
    "id": "00086b",
@@ -445,7 +445,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "うむ……[p:20]みなまで言うまい……[w][c:ff69160103][c:ff340000]、託したぞ[n]人の思い、大地の思い……",
-   "en": "Mm...[p:20] I'll say no more...[w][c:ff69160103][c:ff340000], I leave them in your hands. The hopes[n]of the people, and the hopes of the earth..."
+   "en": "Mm...[p:20] I'll say no more...[w][c:ff69160103][c:ff340000], I leave them in your hands. The[n]hopes of the people, and the hopes of the earth..."
   },
   {
    "id": "001629",
@@ -1703,7 +1703,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何よ、美沙紀！[n]この期に及んでケンカ売ってる？[w]だいたい、[c:ff32030003000000][c:ff340300]まで[n]戦い戦いって、[p:20]勝てばいいっての？[w]今はよくても、いつかは、ばらっちと[n]決着つけるって言うの？",
-   "en": "What's your problem, Misaki! You're picking a fight[n]NOW, of all times?[w]And now even [c:ff32030003000000][c:ff340300]'s going on about[n]fighting, fighting![p:20][w]So as long as we win, it's all good?[w]Maybe it's fine for now, but you're saying we're[n]gonna have to settle things with Baracchi someday?"
+   "en": "What's your problem, Misaki! You're picking a fight[n]NOW, of all times?[w]And now even [c:ff32030003000000][c:ff340300]'s going on[n]about fighting, fighting![p:20][w]So as long as we win, it's all good?[w]Maybe it's fine for now, but you're saying we're[n]gonna have to settle things with Baracchi someday?"
   },
   {
    "id": "0059b6",
@@ -2371,7 +2371,7 @@
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "呼びつけるような非礼をお許し下され[p:20][n][c:ff69140103]何分にも、人目をはばかる事ゆえ……[w][c:ff6a140100]……[p:20][c:ff6a140200][c:ff69140200]神子どのは、[n]どうお考えでござりましょう？[w]此度の変、既に収束されたと[n]お感じでしょうか？[w][c:ff6a140100]……[p:20][c:ff6a140200][c:ff69140103]一神社の[r:ね]禰[r:ぎ]宜の私からは……[p:20][n]何も申せませんが……[w]もうひとりの寵児……[p:20]国津の神子……[p:20][n]動き始めてしまったシズナ……[w]そして、各地の動揺……[w][c:ff69140203]すでに、[c:ff340000]様でしたら[n]これからのお役目、お決めでしょうが…[w][c:ff6a140100]……[p:20][c:ff6a140200][c:ff69140103]ご無礼つかまつりました[w]神子……[p:20]いえ、[c:ff340000]様と[n]お話をさせていただきたかったもので…",
-   "en": "Pray forgive my rudeness in calling thee hither.[p:20] [c:ff69140103]It is[n]a matter that must be kept from the eyes of others...[w][c:ff6a140100]...[p:20][c:ff6a140200][c:ff69140200]What thinkest thou, Divine Child-dono?[w]Dost thou feel that the late upheaval hath already[n]come to its end?[w][c:ff6a140100]...[p:20][c:ff6a140200][c:ff69140103]I am but the priestess of a single shrine,[p:20] and it is[n]not my place to speak of it...[w]The other chosen one...[p:20] the Divine Child of the[n]earthly gods...[p:20] Shizuna, who hath begun to stir...[w]And the unrest throughout the land...[w][c:ff69140203]Surely [c:ff340000]-sama hath already settled upon[n]the duty that lieth ahead...[w][c:ff6a140100]...[p:20][c:ff6a140200][c:ff69140103]I beg pardon for mine intrusion.[w]It was only that I wished to speak with the Divine[n]Child...[p:20] nay, with [c:ff340000]-sama..."
+   "en": "Pray forgive my rudeness in calling thee hither.[p:20] [c:ff69140103]It is[n]a matter that must be kept from the eyes of others...[w][c:ff6a140100]...[p:20][c:ff6a140200][c:ff69140200]What thinkest thou, Divine Child-dono?[w]Dost thou feel that the late upheaval hath already[n]come to its end?[w][c:ff6a140100]...[p:20][c:ff6a140200][c:ff69140103]I am but the priestess of a single shrine,[p:20] and it is[n]not my place to speak of it...[w]The other chosen one...[p:20] the Divine Child of the[n]earthly gods...[p:20] Shizuna, who hath begun to stir...[w]And the unrest throughout the land...[w][c:ff69140203]Surely [c:ff340000]-sama hath already settled[n]upon the duty that lieth ahead...[w][c:ff6a140100]...[p:20][c:ff6a140200][c:ff69140103]I beg pardon for mine intrusion.[w]It was only that I wished to speak with the Divine[n]Child...[p:20] nay, with [c:ff340000]-sama..."
   },
   {
    "id": "0085ae",

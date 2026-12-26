@@ -3,9 +3,15 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: next.
-- **Phase 7 passed (2026-12-27):** `tools/gate.py` (tests, `batches.py check`, width gate, `docs/polish.md`, build, smoke).
-  `tools/build.py` reads the disc back: only the meant `IMAGE.BIN` entries (796) and the executable differ. The third
-  review of phase 6 (copies of a line with different English passed the check) is fixed.
+- **Phase 7 passed (2026-12-27):** `tools/gate.py` (tests, `batches.py check`, width gate, `docs/polish.md`, build,
+  audit, leftover scan, smoke). The harness's review of the phase (3 Important) is fixed:
+  - `tools/audit.py`: every changed byte of the disc accounted for (exe and SYSTEM.DAT by `romdiff.py --writes`, asm
+    ranges pinned in `tools/patch_ranges.txt`; scripts, font, pictures, movies, archive, disc metadata).
+  - Widths use the widest typed names (`W`) and each speaker's forms of address (`width_gate.CALLS`); 108 lines rewrapped.
+    The one full-name address (Nasuno, low affinity) now reads "Asuka Inami" (seen in a message; the battle-message
+    path has the same patch, not seen).
+  - `tools/leftover.py` scans the built disc for Japanese; ruled hits in `tools/japanese_left.tsv`.
+  - Open Minor findings: the pre-commit hook does not lint the script; short last lines are not flagged.
 - **Phase 6 passed (2026-12-26):** every line is English (12678 unique), reviewed per batch and per chapter by codex (reports and
   verdicts in `work/qa/story/`, gitignored; findings turned down, with reasons: `reports/*.settled.txt`). A changed line re-opens its
   chapter: `batches.py check` compares the script as it is now with the reviewed chapters and says when to run

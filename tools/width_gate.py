@@ -13,8 +13,25 @@ import font
 
 ROOT = boxes_px.ROOT
 TEXT, BOXES = "work/text.tsv", "docs/boxes.tsv"
-NAME = re.compile(r"\[c:ff34(..)[^\]]*\]")  # the hero's family (00) or given name (01), else a form of address
+NAME = re.compile(r"\[c:ff34(..)[^\]]*\]")  # family (00), given name (01), nickname (02), form of address (03)
+CALL = re.compile(r"\[c:ff320300(..)000000\]\[c:ff340300\]")  # what speaker XX calls the hero
 COMMAND = re.compile(r"\[[^\]]*\]")
+
+# The widest names the player can type: W is the widest key of the Latin page (KEYBOARD), 6 + 6 + 10 letters (D11).
+KEYBOARD = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.-' "
+FAMILY = GIVEN = max(KEYBOARD, key=lambda c: font.widths()[ord(c)]) * 6
+NICK = FAMILY[0] * 10
+# Speaker -> what the game may print for them, in either affinity state (its own table; tests/test_engine.py).
+CALLS = {1: (f"{FAMILY}-kun", f"{GIVEN}-kun"), 2: (GIVEN,), 3: (GIVEN, NICK), 4: (f"{FAMILY}-san", f"{GIVEN}-san"),
+         5: (f"{GIVEN} {FAMILY}", GIVEN), 6: (f"{GIVEN}-chan", NICK), 7: (FAMILY, GIVEN), 8: (f"{FAMILY}-san",),
+         9: ("you", f"{FAMILY}-kun"), 10: (NICK, FAMILY), 11: (f"{FAMILY}-chan", "Darling"), 12: (f"{FAMILY}-chan", NICK),
+         13: (FAMILY, NICK)}
+
+
+def call(speaker=None):
+    """The widest form of address of a speaker (of anyone, if unknown)."""
+    return max(CALLS.get(speaker) or (c for calls in CALLS.values() for c in calls),
+               key=lambda s: font.measure(s, font.CELL))
 
 
 def widest(m):
@@ -23,13 +40,14 @@ def widest(m):
         return "m" * (182 // font.widths()[ord("m")])  # an item or skill name (a SMALL one only in "Learned %s": room enough)
     if m[0].endswith("d"):
         return "0" * {"%.2d": 2, "%.5d": 7}.get(m[0], 3)
-    return "m" * 6
+    return FAMILY  # %1: who can use the item, which may be the hero
 
 
 def shown(line):
-    """The line as drawn, with the widest names the player can type (6 letters, nickname 10)."""
+    """The line as drawn, with the widest names and forms of address the player can get."""
     line = boxes_px.FORMAT.sub(widest, line)
-    line = NAME.sub(lambda m: "m" * (6 if m[1] in ("00", "01") else 10), line)
+    line = CALL.sub(lambda m: call(int(m[1], 16)), line)
+    line = NAME.sub(lambda m: {"00": FAMILY, "01": GIVEN, "02": NICK}.get(m[1]) or call(), line)
     return COMMAND.sub("", line)
 
 

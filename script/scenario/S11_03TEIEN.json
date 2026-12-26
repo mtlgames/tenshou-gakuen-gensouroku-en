@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "い、いよう、[c:ff3203000a000000][c:ff340300][n]ど、ど、どうしたんや[w][c:ff7811001e0080]な、ななななななんかようでショウカ？",
-   "en": "H-hey there, [c:ff3203000a000000][c:ff340300]! Wh-wh-what's up?[w][c:ff7811001e0080]C-c-c-c-can I help ya, good sir?"
+   "en": "H-hey there, [c:ff3203000a000000][c:ff340300]![n]Wh-wh-what's up?[w][c:ff7811001e0080]C-c-c-c-can I help ya, good sir?"
   },
   {
    "id": "0001bd",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっす！　[c:ff32030003000000][c:ff340300][n]今日はいい天気だなぁ！　ははははは",
-   "en": "Yo, [c:ff32030003000000][c:ff340300]! Man, what great weather[n]we're having today! Ahahahaha!"
+   "en": "Yo, [c:ff32030003000000][c:ff340300]! Man, what great[n]weather we're having today! Ahahahaha!"
   },
   {
    "id": "000236",
@@ -425,7 +425,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "いいんだよ、[c:ff3203000c000000][c:ff340300]も[n]ブラザーじゃんか[w][c:ff6a0c0100]……",
-   "en": "It's cool. [c:ff3203000c000000][c:ff340300]'s a brother too, right?[w][c:ff6a0c0100]..."
+   "en": "It's cool. [c:ff3203000c000000][c:ff340300]'s a brother[n]too, right?[w][c:ff6a0c0100]..."
   },
   {
    "id": "001391",
@@ -1474,7 +1474,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "[c:ff340000]君も、今は……[n]ゆっくり休みなさい",
-   "en": "You too, [c:ff340000]-kun. For now... get some rest."
+   "en": "You too, [c:ff340000]-kun. For now... get[n]some rest."
   },
   {
    "id": "004c73",
@@ -1565,7 +1565,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "選ばれし神子、[n][c:ff340000]　[c:ff340100]くん……[p:20][w]頼んだわよ",
-   "en": "Chosen Divine Child, [c:ff340100] [c:ff340000]-kun...[p:20][w]I'm counting on you."
+   "en": "Chosen Divine Child,[n][c:ff340100] [c:ff340000]-kun...[p:20][w]I'm counting on you."
   },
   {
    "id": "005150",

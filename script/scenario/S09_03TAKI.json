@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何でもエエけど……[n]行くなら、はよ行こうでー！[w]（[c:ff3203000a000000][c:ff340300]、[n]　ここで会ったが運のツキや……)[w]（きっちり、キャプチャーされるで…[p:20][n]　覚悟しといたほーがエエよ…）",
-   "en": "I don't care what we do... but if we're goin', let's get[n]goin'![w]([c:ff3203000a000000][c:ff340300], runnin' into us is where your[n]luck ran out, pal...)[w](You're gonna get captured, no two ways about it...[p:20][n]Better brace yourself...)"
+   "en": "I don't care what we do... but if we're goin', let's[n]get goin'![w]([c:ff3203000a000000][c:ff340300], runnin' into us is where[n]your luck ran out, pal...)[w](You're gonna get captured, no two ways about it...[p:20][n]Better brace yourself...)"
   },
   {
    "id": "00031b",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[p:20]なにボーッとしてんの？[n]あんたもツイてこないとダメじゃない！",
-   "en": "[c:ff32030003000000][c:ff340300],[p:20] what are you spacing out for?[n]You gotta come with us, too!"
+   "en": "[c:ff32030003000000][c:ff340300],[p:20] what are you spacing out[n]for? You gotta come with us, too!"
   },
   {
    "id": "0003ab",
@@ -1454,7 +1454,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "今、気ぃついたわ、ワイ……[n][c:ff3203000a000000][c:ff340300]達もおらんやんけ",
-   "en": "It just hit me... [c:ff3203000a000000][c:ff340300] and the others[n]ain't here, either."
+   "en": "It just hit me... [c:ff3203000a000000][c:ff340300] and the[n]others ain't here, either."
   },
   {
    "id": "0048a9",

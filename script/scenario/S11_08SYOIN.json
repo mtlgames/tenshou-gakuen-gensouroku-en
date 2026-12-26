@@ -220,7 +220,7 @@
    "speaker": "鳳翔",
    "joined": "after",
    "jp": "……[p:20][c:ff6a0d0203][c:ff690d0103][c:ff3203000d000000][c:ff340300]、[n]邪魔をしては悪い……場所をかえよう",
-   "en": "...[p:20][c:ff6a0d0203][c:ff690d0103][c:ff3203000d000000][c:ff340300], we should not disturb him...[n]Let us go elsewhere."
+   "en": "...[p:20][c:ff6a0d0203][c:ff690d0103][c:ff3203000d000000][c:ff340300], we should not disturb[n]him... Let us go elsewhere."
   },
   {
    "id": "0009c7",
@@ -241,7 +241,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "[c:ff3203000d000000][c:ff340300]、[n]この教室とも来月でお別れだな",
-   "en": "[c:ff3203000d000000][c:ff340300], next month you must part with[n]this classroom, too."
+   "en": "[c:ff3203000d000000][c:ff340300], next month you must part[n]with this classroom, too."
   },
   {
    "id": "000a9a",
@@ -425,7 +425,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……しかし……[w][c:ff3203000d000000][c:ff340300]、ここの連中は[n]緊張感が足りないというか……[w]少しズレてるようだな？",
-   "en": "...Still...[w][c:ff3203000d000000][c:ff340300], the people here lack a sense of[n]urgency, or rather...[w]they seem to be a little... off."
+   "en": "...Still...[w][c:ff3203000d000000][c:ff340300], the people here lack a sense[n]of urgency, or rather...[w]they seem to be a little... off."
   },
   {
    "id": "0012d3",

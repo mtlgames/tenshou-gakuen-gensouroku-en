@@ -1,0 +1,31 @@
+# Japanese that tools/leftover.py finds in the build and that stays: file, offset (hex), text, reason (tabs between).
+exe	0a88f0	劔冉劔凰	bytes of a palette ramp (66 66 66 80 99 99 99 ..), no reference: not text
+exe	0aa0b0	劔冉劔凰	the same ramp
+exe	0bef32	嘯氓	table of the Shift-JIS ranges of a character class (０９ＡＺａｚぁん), not text
+exe	0d4280	猫大好き	nickname preset of the test menu, copied at 0x16352C beside 99999 money and 999 orbs (D12)
+exe	0d8cf2	�劔�	floating-point constants of the maths library
+exe	0d8db2	�劔�	the same constants
+exe	0d9612	疏膵瓩	binary table, no reference
+exe	0d9669	華隆	binary table, no reference
+exe	0d9680	摎狐	binary table, no reference
+exe	0d9758	囮劔劔	floating-point constants after "%e%d" (table of the maths library, 0x1D8758)
+exe	0d9760	囮劔劔	the same constants
+exe	0d9cb0	幻蒼録	folder of the battle voice files (pointer table at 0x1A7DBC)
+exe	0d9cb8	伊波	folder of the battle voice files
+exe	0d9d40	紫上	folder of the battle voice files
+exe	0d9db8	九条	folder of the battle voice files
+exe	0d9e28	伽月	folder of the battle voice files
+exe	0d9ea0	若林	folder of the battle voice files
+exe	0d9f18	那須野	folder of the battle voice files
+exe	0d9f88	琴音	folder of the battle voice files
+exe	0d9ff8	宝蔵院	folder of the battle voice files
+exe	0da068	榊原	folder of the battle voice files
+exe	0da0c8	飛河	folder of the battle voice files
+exe	0da140	御神	folder of the battle voice files
+exe	0da1c0	姫宮	folder of the battle voice files
+exe	0da238	京羅樹	folder of the battle voice files
+exe	0da2a8	鳳翔	folder of the battle voice files
+exe	0da310	風間	folder of the battle voice files
+exe	0da3d0	イズナ	folder of the battle voice files
+exe	0da420	法眼	folder of the battle voice files
+exe	0db690	猫男	nickname of the test menu's preset (0x163510, D12)

@@ -41,6 +41,19 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
 .org 0x14C704
     sh      t7, 6(t4)
 
+; the full name as a form of address: "%s%s%s" of family, given -> given, a space, family (D1: Western order)
+.org 0x14419C
+    addiu   a2, a2, -0x20F4     ; was -0x2474: the given name
+.org 0x1441A8
+    addiu   a3, a2, -0x380      ; was +0x380: the family name
+.org 0x1D9FC0
+    .asciiz "%s %s%s"           ; 8 bytes, as "%s%s%s" with its padding
+.org 0x129244                   ; the same in battle messages: s2 = the hero, +8 given, +0x10 family
+    addiu   a3, s2, 0x10        ; was +8
+.org 0x12924C
+    addiu   a2, s2, 8           ; was +0x10
+.org 0x1D9828
+    .asciiz "%s %s%s"
 .org 0x144108                   ; a form of address (sir, Miss..) for a message, copied to the stack
     jal     copy_long_text
 .org 0x1291D4                   ; the same in battle messages

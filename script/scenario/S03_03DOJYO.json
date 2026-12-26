@@ -26,7 +26,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっ、[c:ff32030003000000][c:ff340300]か？[n]今日は一緒にできそうだな",
-   "en": "Ooh, is that [c:ff32030003000000][c:ff340300]? Looks like we get[n]to train together today!"
+   "en": "Ooh, is that [c:ff32030003000000][c:ff340300]? Looks like we[n]get to train together today!"
   },
   {
    "id": "000201",
@@ -283,7 +283,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんだよ、[c:ff32030003000000][c:ff340300]！　帰るのか？[n]待っててくれないのかよ～！！",
-   "en": "What the heck, [c:ff32030003000000][c:ff340300]! You're leaving?[n]You're not even gonna wait for me!?"
+   "en": "What the heck, [c:ff32030003000000][c:ff340300]! You're[n]leaving? You're not even gonna wait for me!?"
   },
   {
    "id": "000fad",

@@ -627,7 +627,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "敵を突破して[n]あなたと私で、岩を祓いますわよ[w]付いてこられますかしら？[w][c:ff32030005000000][c:ff340300]と榊原拓実は、[n]私たちの陽動をお願いしますわ",
-   "en": "We shall break through the enemy, and you and I[n]shall cleanse the rock.[w]Can you keep up, I wonder?[w][c:ff32030005000000][c:ff340300] and Takumi Sakakibara, you[n]may create a diversion for us."
+   "en": "We shall break through the enemy, and you and I[n]shall cleanse the rock.[w]Can you keep up, I wonder?[w][c:ff32030005000000][c:ff340300] and Takumi[n]Sakakibara, you may create a diversion for us."
   },
   {
    "id": "0023c3",
@@ -733,7 +733,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "[c:ff32030005000000][c:ff340300]も[n]もちろん、よろしいですわね",
-   "en": "[c:ff32030005000000][c:ff340300], you, too, have no objection, of[n]course."
+   "en": "[c:ff32030005000000][c:ff340300], you, too, have no[n]objection, of course."
   },
   {
    "id": "00284d",
@@ -804,7 +804,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あっ、こっちが[c:ff340000]　[c:ff340100]です[n]よろしく、大先輩！！　[p:20]で……",
-   "en": "Oh, and this here's [c:ff340100] [c:ff340000]. Nice to[n]meet you, O great and mighty Senpai!![p:20] And..."
+   "en": "Oh, and this here's [c:ff340100] [c:ff340000]. Nice[n]to meet you, O great and mighty Senpai!![p:20] And..."
   },
   {
    "id": "002d22",
@@ -1126,7 +1126,7 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "やっと見つけた～[w][c:ff340000]クン、榊原くん、[n]何やってるの？[w]朱雀大門に集合って言ったのに～",
-   "en": "Finally, I found youuu![w][c:ff340000]-kun, Sakakibara-kun, what are you two[n]doing?[w]I told you to meet at the Suzaku Gate!"
+   "en": "Finally, I found youuu![w][c:ff340000]-kun, Sakakibara-kun, what are you[n]two doing?[w]I told you to meet at the Suzaku Gate!"
   },
   {
    "id": "003dcf",

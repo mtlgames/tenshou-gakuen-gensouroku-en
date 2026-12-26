@@ -1,4 +1,5 @@
 """The English engine: font widths, fields that grow, the assembled patch."""
+import json
 import struct
 import sys
 from pathlib import Path
@@ -8,12 +9,14 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import arc  # noqa: E402
+import audit  # noqa: E402
 import boxes_px  # noqa: E402
 import build  # noqa: E402
 import exe  # noqa: E402
 import extract  # noqa: E402
 import fields  # noqa: E402
 import font  # noqa: E402
+import leftover  # noqa: E402
 import width_gate  # noqa: E402
 
 needs_disc = pytest.mark.skipif(not Path(arc.ISO).exists(), reason="no dump in rom/")
@@ -128,6 +131,33 @@ def test_rank_keeps_the_character_the_game_overwrites():
 
 
 @needs_disc
+def test_widest_calls_are_the_games_table(originals):
+    """width_gate.CALLS against the two tables of the game (messages, battle messages) and the English suffixes."""
+    data = originals["exe"]
+    said = {e["jp"]: e["en"] for e in json.loads((ROOT / "script/exe.json").read_text(encoding="utf-8"))["entries"]}
+    word = lambda at: struct.unpack_from("<I", data, at - extract.EXE_BASE)[0]
+    for types, strings in ((0x1C4E50, 0x1ABCE8), (0x1C0268, 0x1A8AC8)):
+        for speaker in range(1, 14):
+            found = set()
+            for state in (8, 4):
+                at = word(strings + speaker * 8 - state) - extract.EXE_BASE
+                suffix = data[at:data.index(0, at)].decode("cp932")
+                suffix = said[suffix] if suffix else ""
+                F, G, N = width_gate.FAMILY, width_gate.GIVEN, width_gate.NICK
+                kind = word(types + speaker * 8 - state)
+                found.add([F, G, N, f"{G} {F}", ""][kind] + suffix)
+            assert found == set(width_gate.CALLS[speaker]), speaker
+
+
+def test_widest_names_use_the_widest_key():
+    widths = font.widths()
+    assert width_gate.FAMILY == "WWWWWW" and width_gate.NICK == "W" * 10
+    assert all(widths[ord(c)] <= widths[ord("W")] for c in width_gate.KEYBOARD)
+    line = "Chosen Divine Child, [c:ff340100] [c:ff340000]-kun..."
+    assert font.measure(width_gate.shown(line), font.CELL) == font.measure("Chosen Divine Child, WWWWWW WWWWWW-kun...", font.CELL)
+
+
+@needs_disc
 def test_comma_in_a_csv_title_keeps_the_columns():
     name, layout, _, data = next(s for s in extract.sources() if s[2] == "omake/bgm")
     first = extract.csv(data)[0][0]
@@ -139,15 +169,70 @@ def test_comma_in_a_csv_title_keeps_the_columns():
 
 @needs_disc
 @needs_armips
-def test_patch_assembles_inside_its_ranges(originals, tmp_path):
+def test_audit_refuses_one_extra_byte(originals, tmp_path):
+    """The executable, SYSTEM.DAT and a script as built pass; a byte no writer meant fails each."""
+    texts = {"exe": {"0c12d8": "Darling"}, "system": {}, "omake/bgm": {"00000f": "Kikumiya-do Store"}}
+    replace, elf = build.english(texts, tmp_path)
+    system = replace["RES\\SYSTEM.DAT"] if "RES\\SYSTEM.DAT" in replace else replace["RES/SYSTEM.DAT"]
     old = originals["exe"]
-    new = exe.assemble(old, tmp_path)
-    changed = [i for i in range(len(old)) if old[i] != new[i]]
-    code = [i + extract.EXE_BASE for i in changed]
-    cave = [a for a in code if 0x1C1CE0 <= a < 0x1C2800]
-    rows = [a for a in code if 0x1AB6F0 <= a < 0x1AB6F0 + 40]
-    assert cave and rows
-    assert all(0x100000 <= a < 0x1A6000 for a in set(code) - set(cave) - set(rows))
+
+    def flipped(data, at):
+        out = bytearray(data)
+        out[at] ^= 1
+        return bytes(out)
+
+    check = lambda new: audit.audit_exe(old, new, system, texts["exe"], tmp_path, set())
+    assert not check(elf)
+    assert any("021000" in e for e in check(flipped(elf, 0x21000)))        # 0x120000: code no hook touches
+    assert check(flipped(elf, 0x1C2900 - extract.EXE_BASE))                  # past the cave
+    was = originals["system"]
+    check = lambda new: audit.audit_system(was, new, {}, tmp_path, set())
+    assert not check(system)
+    assert check(flipped(system, 0x100)) and check(flipped(system, len(system) - 20))
+
+
+@needs_disc
+def test_audit_follows_a_rebuilt_script():
+    name, layout, stem, data = next(s for s in extract.sources() if s[1] == "scenario")
+    span = next(s for s in extract.scenario(data)[0] if s.kind == "dlg")
+    texts = {extract.ident(span): "A much longer line, so that every pointer after it has to move."}
+    new = extract.rebuild(layout, data, texts)
+    check = lambda new: audit.audit_rebuilt(layout, data, new, texts, b"", set(), name)
+    assert len(new) != len(data) and not check(new)
+    for at in (8, span.start - 1, len(new) - 1):
+        bad = bytearray(new)
+        bad[at] ^= 1
+        assert check(bytes(bad)), at
+
+
+@needs_disc
+def test_japanese_outside_the_extractors_list_fails(originals):
+    """A string the extractor never listed, in the executable or a script, is reported; a ruled line passes."""
+    old = originals["exe"]
+    kept = leftover.kept_spans("exe", "exe", old)
+    before = set(leftover.hits("exe", old, kept))
+    at = 0xC2700 - 64                                                    # no text span: zeros before the kanji page
+    assert not any(a <= at < b for a, b in kept)
+    new = bytearray(old)
+    new[at:at + 8] = "残り文字".encode("cp932")
+    found = [("exe", a, t) for a, t in set(leftover.hits("exe", bytes(new), kept)) - before]
+    assert [t for _, _, t in found] and "残り文字" in found[0][2]
+    assert leftover.report(found, set()) and not leftover.report(found, set(found))
+    name, layout, _, data = next(s for s in extract.sources() if s[1] == "scenario")
+    span = next(s for s in extract.scenario(data)[0] if s.kind == "dlg")
+    english = extract.rebuild(layout, data, {extract.ident(span): "English"})
+    was, left = ([t for _, t in leftover.hits(layout, d, [])] for d in (data, english))
+    assert 0 < len(left) < len(was)     # every other line of the file is still Japanese, and reported
+
+
+@needs_armips
+def test_the_patch_is_pinned_and_jumps_into_code(tmp_path):
+    written = audit.asm_writes(tmp_path)
+    zeros = bytes(extract.ELF_SIZE)
+    assert not audit.asm_log(zeros, written)[1]
+    assert "differ" in audit.asm_log(zeros, written | {0x120000: 0x31})[1][0]
+    jump = dict(zip(range(0x109ACC, 0x109AD0), struct.pack("<I", 0x0C000000 | 0x1F00000 >> 2)))
+    assert any("jumps to" in e for e in audit.asm_log(zeros, written | jump)[1])
 
 
 @needs_disc

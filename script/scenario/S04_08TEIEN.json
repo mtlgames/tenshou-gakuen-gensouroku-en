@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、[n]オノレ、なかなかやるやないか！",
-   "en": "[c:ff3203000a000000][c:ff340300], you're a sharper fella than ya[n]look!"
+   "en": "[c:ff3203000a000000][c:ff340300], you're a sharper fella than[n]ya look!"
   },
   {
    "id": "000143",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "なんですの、その気のない返事は……[n][c:ff32030005000000][c:ff340300]も、よろしくて？",
-   "en": "What sort of listless reply is that...? And you,[n][c:ff32030005000000][c:ff340300]? Have I made myself clear?"
+   "en": "What sort of listless reply is that...?[w]And you, [c:ff32030005000000][c:ff340300]? Have I made[n]myself clear?"
   },
   {
    "id": "0002e8",
@@ -264,7 +264,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]も美沙紀ちゃんも[n]キッチリついて来るんやで！！",
-   "en": "[c:ff3203000a000000][c:ff340300], Misaki-chan, ya better hang on[n]tight to my caboose!!"
+   "en": "[c:ff3203000a000000][c:ff340300], Misaki-chan, ya better hang[n]on tight to my caboose!!"
   },
   {
    "id": "000d35",
@@ -484,7 +484,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あなたはどうなの、[c:ff32030005000000][c:ff340300]？[n]討魔に運が必要だと思ってらして？",
-   "en": "And what of you, [c:ff32030005000000][c:ff340300]? Do you[n]believe that quelling requires luck?"
+   "en": "And what of you, [c:ff32030005000000][c:ff340300]? Do[n]you believe that quelling requires luck?"
   },
   {
    "id": "0015cd",
@@ -674,7 +674,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "我が天照館高校は、[n]月詠などとは基礎が違いますの[w][c:ff69050203]ムダ口はよろしいから、歩きなさい！[n]ホラ、[c:ff32030005000000][c:ff340300]も遅れてますわよ！",
-   "en": "At Tenshoukan High School, our basic training is[n]quite unlike that of Tsukuyomi and its ilk.[w][c:ff69050203]Enough idle chatter, walk! Come,[n][c:ff32030005000000][c:ff340300], you are falling behind as well!"
+   "en": "At Tenshoukan High School, our basic training is[n]quite unlike that of Tsukuyomi and its ilk.[w][c:ff69050203]Enough idle chatter, walk![w]Come, [c:ff32030005000000][c:ff340300], you are falling[n]behind as well!"
   },
   {
    "id": "001ef9",

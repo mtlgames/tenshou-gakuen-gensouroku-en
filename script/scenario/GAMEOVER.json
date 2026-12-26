@@ -21,7 +21,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[n]総代、「攻撃」には強いみたいだね",
-   "en": "[c:ff32030003000000][c:ff340300], looks like \"Attack\" barely fazes[n]the President, huh?"
+   "en": "[c:ff32030003000000][c:ff340300], looks like \"Attack\" barely[n]fazes the President, huh?"
   },
   {
    "id": "00044d",
@@ -35,7 +35,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[n]総代にまかせてみようか……？",
-   "en": "[c:ff32030003000000][c:ff340300], how about we try leaving it to[n]the President...?"
+   "en": "[c:ff32030003000000][c:ff340300], how about we try leaving it[n]to the President...?"
   },
   {
    "id": "0005e1",
@@ -63,7 +63,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[n]陣形を整えて、戦おうか……",
-   "en": "[c:ff32030003000000][c:ff340300], let's get in formation before we[n]fight, okay...?"
+   "en": "[c:ff32030003000000][c:ff340300], let's get in formation before[n]we fight, okay...?"
   },
   {
    "id": "0007e3",
@@ -84,7 +84,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]……[n]龍脈泉を拠点に戦おうか？",
-   "en": "[c:ff32030003000000][c:ff340300]... How about we use the dragon[n]vein spring as our base?"
+   "en": "[c:ff32030003000000][c:ff340300]... How about we use the[n]dragon vein spring as our base?"
   },
   {
    "id": "0009a1",
@@ -133,7 +133,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "[c:ff32030005000000][c:ff340300][n]あのバカに近づいて回復させるのです！",
-   "en": "[c:ff32030005000000][c:ff340300], get close to that fool and heal[n]him!"
+   "en": "[c:ff32030005000000][c:ff340300], get close to that fool[n]and heal him!"
   },
   {
    "id": "000dc1",

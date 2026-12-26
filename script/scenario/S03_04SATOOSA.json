@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "こういうジメジメした日は[n]昔のことを思い出すのじゃ……[w][c:ff69160103]実はな、[p:20]とある昔に……[w][c:ff69160203]あっ、こりゃ、[c:ff340000]！[n]これから話すというに、何処へ行く！[w]ワシの話を聞いてゆけ！",
-   "en": "Damp, dreary days like this one bring back the old[n]times...[w][c:ff69160103]You see,[p:20] once upon a time...[w][c:ff69160203]Ah, here now, [c:ff340000]! I'm just about to tell my[n]tale, and where do you think you're off to!?[w]Stay and hear an old man out!"
+   "en": "Damp, dreary days like this one bring back the[n]old times...[w][c:ff69160103]You see,[p:20] once upon a time...[w][c:ff69160203]Ah, here now, [c:ff340000]! I'm just about to tell[n]my tale, and where do you think you're off to!?[w]Stay and hear an old man out!"
   },
   {
    "id": "0001ea",
@@ -75,7 +75,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "[c:ff32030006000000][c:ff340300]、[n]琴、すけだちいたすじょ！",
-   "en": "[c:ff32030006000000][c:ff340300], Koto cometh to thy rescue, yes[n]she doeth!"
+   "en": "[c:ff32030006000000][c:ff340300], Koto cometh to thy rescue,[n]yes she doeth!"
   },
   {
    "id": "000475",

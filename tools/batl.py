@@ -24,6 +24,8 @@ def step(data, at):
     if b != 0xFF:
         if scr.lead(b):
             return scr.Ins(at, at + 2, "char")
+        if 0x20 <= b <= 0x7E or 0xA1 <= b <= 0xDF:  # half-width, as scr.py reads it: the English of a built disc
+            return scr.Ins(at, at + 1, "char")
         raise scr.ParseError(f"stray byte {b:02x}")
     op = data[at + 1]
     r = scr.Reader(data, at + 2)

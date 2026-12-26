@@ -241,7 +241,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何や、[c:ff3203000a000000][c:ff340300][n]まさかオノレ……今の見とったんか！？",
-   "en": "Hey, [c:ff3203000a000000][c:ff340300]! Don't tell me ya... Were ya[n]watchin' that just now!?"
+   "en": "Hey, [c:ff3203000a000000][c:ff340300]! Don't tell me ya... Were[n]ya watchin' that just now!?"
   },
   {
    "id": "0009f6",
@@ -339,7 +339,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まあ、経験のない、[c:ff3203000a000000][c:ff340300]に[n]聞いても、しゃあなかったな",
-   "en": "Well, no point askin' you, [c:ff3203000a000000][c:ff340300]. Ya[n]ain't got any experience."
+   "en": "Well, no point askin' you, [c:ff3203000a000000][c:ff340300].[n]Ya ain't got any experience."
   },
   {
    "id": "000e97",
@@ -360,7 +360,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まあ、経験のない、[c:ff3203000a000000][c:ff340300]に[n]聞いても、しゃあなかったな",
-   "en": "Well, no point askin' you, [c:ff3203000a000000][c:ff340300]. Ya[n]ain't got any experience."
+   "en": "Well, no point askin' you, [c:ff3203000a000000][c:ff340300].[n]Ya ain't got any experience."
   },
   {
    "id": "000f7e",
@@ -599,7 +599,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "[c:ff3203000c000000][c:ff340300]、コウちゃんは[n]見かけどおりウブな奴だからさ",
-   "en": "[c:ff3203000c000000][c:ff340300], Kou-chan's exactly as green as[n]he looks, see."
+   "en": "[c:ff3203000c000000][c:ff340300], Kou-chan's exactly as green[n]as he looks, see."
   },
   {
    "id": "00184b",
@@ -613,14 +613,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "も、もしや、[c:ff3203000a000000][c:ff340300]の方が[n]ワイよりも……",
-   "en": "D-don't tell me [c:ff3203000a000000][c:ff340300]'s way ahead of[n]me..."
+   "en": "D-don't tell me [c:ff3203000a000000][c:ff340300]'s way ahead[n]of me..."
   },
   {
    "id": "0018ac",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "オレっちが見たところ、[n][c:ff3203000c000000][c:ff340300]は……[p:20]かなりのやり手だね",
-   "en": "From what I can tell, [c:ff3203000c000000][c:ff340300] is...[p:20] quite[n]the smooth operator, baby."
+   "en": "From what I can tell, [c:ff3203000c000000][c:ff340300] is...[p:20][n]quite the smooth operator, baby."
   },
   {
    "id": "001900",
@@ -867,7 +867,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "[c:ff3203000c000000][c:ff340300]、オレっちは行くけど[n]さっきの話、よく考えておいてくれよ",
-   "en": "[c:ff3203000c000000][c:ff340300], I'm heading off, but think over[n]what we talked about before, okay?"
+   "en": "[c:ff3203000c000000][c:ff340300], I'm heading off, but think[n]over what we talked about before, okay?"
   },
   {
    "id": "0022cf",

@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]も手間かけて悪かったなぁ",
-   "en": "[c:ff3203000a000000][c:ff340300], sorry for puttin' ya to all this[n]trouble, too."
+   "en": "[c:ff3203000a000000][c:ff340300], sorry for puttin' ya to all[n]this trouble, too."
   },
   {
    "id": "001f62",
@@ -762,7 +762,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "よっしゃ、[w]ここは[c:ff3203000a000000][c:ff340300]と[n]総代はんを信じて、[w]ワイの知ってること[n]話させてもらいますわ[w][c:ff6a0a0100]……[p:20][c:ff6a0a0200][c:ff690a0103]えーっと、地脈をたどるんは……[w][c:ff690a0203]衛星写真を使えば、[n]それほど難儀やあらしません",
-   "en": "All right![w]I'm gonna put my trust in [c:ff3203000a000000][c:ff340300] and[n]President-han,[w]and tell ya everything I know.[w][c:ff6a0a0100]...[p:20][c:ff6a0a0200][c:ff690a0103]Lemme see, about tracin' the ley lines...[w][c:ff690a0203]With satellite photos, it ain't all that hard."
+   "en": "All right![w]I'm gonna put my trust in [c:ff3203000a000000][c:ff340300][n]and President-han,[w]and tell ya everything I know.[w][c:ff6a0a0100]...[p:20][c:ff6a0a0200][c:ff690a0103]Lemme see, about tracin' the ley lines...[w][c:ff690a0203]With satellite photos, it ain't all that hard."
   },
   {
    "id": "00276d",

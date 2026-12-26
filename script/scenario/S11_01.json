@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]じゃあ、やっぱり、[c:ff32030003000000][c:ff340300]の[n]あの力の話？",
-   "en": "...[p:20][c:ff6a030200]So it IS about that power of [c:ff32030003000000][c:ff340300]'s,[n]then?"
+   "en": "...[p:20][c:ff6a030200]So it IS about that power of[n][c:ff32030003000000][c:ff340300]'s, then?"
   },
   {
    "id": "0001b6",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "おだまりなさい！　あなた！[p:20][n][c:ff69050103]……いいこと……？[w]今……天照郷が長年、保ってきた[n]気脈の均衡を失うなどという異変自体が[w][c:ff69050203]もう、それこそ、[n]“おかしなコト”ですのよ[w]だったら、迷信でも伝説でも[n]それを信じて実践するだけのこと[c:ff78ffff780080][w][c:ff32030005000000][c:ff340300]自身で力の制御が[n]出来るようになれば、[w]彼も郷も救われるのでは[n]ありませんこと？[c:ff7811001e0080][w]あれだけ側にいるクセに……[n]彼が救いを求めている状況という事も[w]お解りになりませんの？",
-   "en": "Hold your tongue, you![p:20][n][c:ff69050103]...Now, listen to me...[w]For so many years, Tenshou Village has kept the[n]balance of its ley energy.[w]That it should lose it now is a calamity,[w][c:ff69050203]and THAT, if anything, is what I would call \"crazy.\"[w]Very well, then. Be it superstition or legend, we[n]shall simply believe in it and act upon it.[c:ff78ffff780080][w]If [c:ff32030005000000][c:ff340300] learns to master that power[n]himself,[w]would that not save both him and the village?[c:ff7811001e0080][w]You are always right there at his side, and yet...[w]can you not even see that he is longing to be saved?"
+   "en": "Hold your tongue, you![p:20] [c:ff69050103]...Now, listen to me...[w]For so many years, Tenshou Village has kept the[n]balance of its ley energy.[w]That it should lose it now is a calamity,[w][c:ff69050203]and THAT, if anything, is what I would call \"crazy.\"[w]Very well, then. Be it superstition or legend, we[n]shall simply believe in it and act upon it.[c:ff78ffff780080][w]If [c:ff32030005000000][c:ff340300] learns to master that[n]power himself,[w]would that not save both him and the village?[c:ff7811001e0080][w]You are always right there at his side, and yet...[w]can you not even see that he is longing to be saved?"
   },
   {
    "id": "000b78",

@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "いいんだよ、[c:ff3203000c000000][c:ff340300]も[n]ブラザーじゃんか[w][c:ff6a0c0100]……",
-   "en": "It's cool. [c:ff3203000c000000][c:ff340300]'s a brother too, right?[w][c:ff6a0c0100]..."
+   "en": "It's cool. [c:ff3203000c000000][c:ff340300]'s a brother[n]too, right?[w][c:ff6a0c0100]..."
   },
   {
    "id": "000fa9",
@@ -1377,7 +1377,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "[c:ff340000]君も、今は……[n]ゆっくり休みなさい",
-   "en": "You too, [c:ff340000]-kun. For now... get some rest."
+   "en": "You too, [c:ff340000]-kun. For now... get[n]some rest."
   },
   {
    "id": "00488b",
@@ -1468,7 +1468,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "選ばれし神子、[n][c:ff340000]　[c:ff340100]くん……[p:20][w]頼んだわよ",
-   "en": "Chosen Divine Child, [c:ff340100] [c:ff340000]-kun...[p:20][w]I'm counting on you."
+   "en": "Chosen Divine Child,[n][c:ff340100] [c:ff340000]-kun...[p:20][w]I'm counting on you."
   }
  ]
 }

@@ -63,7 +63,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]も[c:ff3203000a000000][c:ff340300]や[n]こないなとこ、用なしやんけ！[w][c:ff690a0103]もっと気の利いたトコ[n]案内してくれんと、困るで！",
-   "en": "[c:ff3203000a000000][c:ff340300], [c:ff3203000a000000][c:ff340300]... You're[n]just as bad! We got no business in a dump like this![w][c:ff690a0103]Show me around someplace with a lil' more class,[n]or we're gonna have a problem!"
+   "en": "[c:ff3203000a000000][c:ff340300], [c:ff3203000a000000][c:ff340300]...[w]You're just as bad! We got no business in a dump[n]like this![w][c:ff690a0103]Show me around someplace with a lil' more class,[n]or we're gonna have a problem!"
   },
   {
    "id": "0002ed",
@@ -77,7 +77,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、そこはさっき[n]案内してもらったで",
-   "en": "[c:ff3203000a000000][c:ff340300], ya already showed me around[n]there."
+   "en": "[c:ff3203000a000000][c:ff340300], ya already showed me[n]around there."
   },
   {
    "id": "000507",
@@ -623,7 +623,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[n]あんたとチーム組んでやろうか？",
-   "en": "[c:ff32030003000000][c:ff340300], want me to team up with you?"
+   "en": "[c:ff32030003000000][c:ff340300], want me to team up[n]with you?"
   },
   {
    "id": "001d49",

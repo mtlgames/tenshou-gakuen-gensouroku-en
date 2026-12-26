@@ -90,7 +90,7 @@ def expand(en, jp):
 @lru_cache(None)
 def units(word):
     """(width with the widest names, characters) of a word."""
-    s = width_gate.shown(re.sub(r"\{(CALL|NICK)\}", "[c:ff340300]", re.sub(r"\{(FAMILY|GIVEN)\}", "[c:ff340000]", word)))
+    s = width_gate.shown(MARK.sub(lambda m: {"{CALL}": "[c:ff340300]", **RAW}.get(m[0], m[0]), word))
     s = MARK.sub("", s)
     return font.measure(s, font.CELL), len(s)
 
@@ -145,7 +145,7 @@ def cut(ws, box, first, last, middle):
                 break
             if need > limit:
                 continue
-            tail = MARK.sub("", ws[end - 1]).rstrip("\"')")
+            tail = width_gate.COMMAND.sub("", MARK.sub("", ws[end - 1])).rstrip("\"')")
             cost = 100 + (0 if final or tail[-1:] in (".", "!", "?") else 25 if tail[-1:] in (",", ";", ":", "-") else 60)
             rest = (0, ()) if final else best(end, False)
             if rest is not None and (found is None or cost + rest[0] < found[0]):
@@ -171,6 +171,9 @@ def layout(en, stem, e):
     if box.group not in WRAPPED:
         return expand(en, jp)
     body = en.strip().removesuffix("[n]")
+    calls = iter([raw for _, _, raw in pieces(jp) if CALL.fullmatch(raw)])
+    body = body.replace("{CALL}", "\0").split("\0")  # measured by who says it: wrap with the commands themselves
+    body = body[0] + "".join(next(calls, "{CALL}") + part for part in body[1:])
     allowed = boxes_px.pages(e, box)
     out, segments = [], body.split("[w]")
     for k, segment in enumerate(segments):
