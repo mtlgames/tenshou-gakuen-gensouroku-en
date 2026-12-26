@@ -3,7 +3,7 @@
 Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its SKILL.md before ROM, text or QA work. `python -X utf8 tools/run_skill.py <script> ARGS` runs one of its scripts from any shell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> build/gensouroku_en.iso (written in phase 3; must call `tools/check_rom.py` first)
+- Build:    `python -X utf8 tools/build.py`  -> build/gensouroku_en.iso (`build(..., replace={})` takes changed IMAGE.BIN entries)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/gensouroku_en.iso`  (no argument: the original disc)
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot, ~1 h; `--resume` skips proven ones; scene forms in `docs/re/debug.md`)

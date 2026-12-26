@@ -1,0 +1,26 @@
+<iso_project image_name="mkps2iso.iso" serial="SLPM-65598" region="japan">
+    <identifiers system="PLAYSTATION" application="PLAYSTATION" copyright="ASMIK ACE ENTERTAINMENT, INC." creation_date="2005080111043500+36"/>
+    <layer>
+        <directory_tree source="files">
+            <file name="system.cnf" date="20050728204519"/>
+            <file name="SLPM_655.98" date="20050729120136"/>
+            <dir name="modules" date="20050722165100">
+                <file name="cdvdstm.irx" date="20030512194444"/>
+                <file name="IOPRP280.IMG" date="20040329105408"/>
+                <file name="libsd.irx" date="20030512200542"/>
+                <file name="mcman.irx" date="20030715211022"/>
+                <file name="mcserv.irx" date="20030715211024"/>
+                <file name="modhsyn.irx" date="20030512200542"/>
+                <file name="modmidi.irx" date="20030512200542"/>
+                <file name="modmsin.irx" date="20030512200542"/>
+                <file name="padman.irx" date="20030512194616"/>
+                <file name="sdrdrv.irx" date="20030521223610"/>
+                <file name="sio2man.irx" date="20030512194320"/>
+                <file name="sound.irx" date="20040325122750"/>
+            </dir>
+            <file name="image.bin" date="20050615171744"/>
+            <file name="dummy." source="files/dummy" date="20040306172222"/>
+            <dummy sectors="10240"/>
+        </directory_tree>
+    </layer>
+</iso_project>

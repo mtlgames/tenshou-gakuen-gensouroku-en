@@ -37,7 +37,8 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Windows, Python 3.12+, your own dump of the Japanese game, and
+[mkps2iso 1.1.1](https://github.com/N4gtan/mkps2iso/releases/tag/v1.1.1) unzipped into `tools/mkps2iso/`.
 
 ```sh
 git clone https://github.com/mtlgames/tenshou-gakuen-gensouroku-en

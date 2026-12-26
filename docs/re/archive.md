@@ -12,12 +12,19 @@
 
 The executable opens `\IMAGE.BIN;1` through the ISO directory (string in the ELF). No earlier patch is known.
 
+## Rebuilding the disc (verified: `tools/build.py`, byte-identical)
+
+`dumps2iso -n` + `mkps2iso` with `tools/disc.xml`. `dumps2iso`'s own XML drops the trailing dot of ISO9660 `DUMMY.`
+(UDF calls the same file `dummy`), so disc.xml says `dummy.` and `build.fix_udf_dummy` restores the UDF name.
+
 ## IMAGE.BIN = ARC (verified: `tools/arc.py`, `tests/test_recon.py`)
 
 `"ARC "`, u32 count (5550), u32 header end (0x388FC), u32 0; count x (u32 name offset, u32 sector, u32 size, u32 0);
 NUL-terminated cp932 names. Offsets and sectors are relative to the start of `IMAGE.BIN`; data starts at sector 114.
+Layout (verified: identity build, `tests/test_build.py`): names in table order, data in table order from the first
+sector after the header, each entry zero-padded to 2048, no gaps (`arc.pack` rewrites it).
 Entries are uncompressed. The game asks for files by path (`res/...`), so files can be resized and moved if the table
-is rewritten (guess until the phase-3/5 builds prove it). `RES/DIR.TXT`, `*.TXT` logs and `SKILLCHECK.EXE` are
+is rewritten (guess until the phase-5 build proves it in game). `RES/DIR.TXT`, `*.TXT` logs and `SKILLCHECK.EXE` are
 developer leftovers.
 
 ## Sub-containers (guess, from headers)

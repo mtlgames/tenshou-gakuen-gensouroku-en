@@ -36,6 +36,30 @@ def read(f, entry, base=IMAGE_LBA * 2048):
     return f.read(entry[2])
 
 
+def pack(src, dst, replace=None, base=0):
+    """Rewrite the archive in src to the file dst. replace: {entry name: new bytes}; other entries are copied."""
+    replace = replace or {}
+    found = entries(src, base)
+    unknown = set(replace) - {e[0] for e in found}
+    assert not unknown, f"not in the archive: {sorted(unknown)}"
+    names = [e[0].encode("cp932") + b"\0" for e in found]
+    end = 16 + 16 * len(found)
+    offsets = []
+    for name in names:
+        offsets.append(end)
+        end += len(name)
+    sector = -(-end // 2048)
+    table = bytearray()
+    dst.seek(sector * 2048)
+    for entry, offset in zip(found, offsets):
+        data = replace[entry[0]] if entry[0] in replace else read(src, entry, base)
+        table += struct.pack("<IIII", offset, sector, len(data), 0)
+        dst.write(data + bytes(-len(data) % 2048))
+        sector += -(-len(data) // 2048)
+    dst.seek(0)
+    dst.write(struct.pack("<4sIII", b"ARC ", len(found), end, 0) + table + b"".join(names))
+
+
 def main(argv):
     with open(ISO, "rb") as f:
         found = entries(f)
