@@ -62,9 +62,10 @@ def shape(layout, data):
 
 
 @needs_disc
-def test_longer_text_keeps_every_jump(sources):
+@pytest.mark.parametrize("half", (0, 1), ids=("even", "odd"))  # tools/check.py runs them side by side
+def test_longer_text_keeps_every_jump(sources, half):
     """Grow every string, parse again: same commands, every jump still reaching the same one."""
-    for name, layout, _, data, spans in sources:
+    for name, layout, _, data, spans in sources[half::2]:
         if layout not in ("scenario", "battle") or not spans:
             continue
         limit = {"len8"}

@@ -10,10 +10,12 @@ import os
 import shutil
 import struct
 import subprocess
+from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import arc
+import boxes_px
 import check_rom
 import exe
 import extract
@@ -61,7 +63,10 @@ def build(work, out, replace=None, elf=None):
 
 def english(texts, work):
     """(replace, elf) for build(): the changed files with texts ({script/ stem: {id: text}}) and the engine patch."""
-    jobs, longs = [], fields.LongTexts()
+    jobs, longs, places = [], fields.LongTexts(), defaultdict(list)
+    for stem, e in boxes_px.entries():
+        if e["kind"] == "place":
+            places[stem].append(e["id"])
     for name, layout, stem, data in extract.sources():
         if layout == "exe":
             elf = fields.executable(exe.assemble(data, work), extract.executable(data)[0], texts.get(stem, {}), longs)
@@ -69,6 +74,8 @@ def english(texts, work):
             system = name, data, extract.system(data)[0], texts.get(stem, {})
         elif texts.get(stem):
             found = fields.speakers(texts[stem], longs) if layout == "advlist" else texts[stem]
+            found = found | fields.shortened({i: found[i] for i in places[stem] if i in found},
+                                             extract.LEN8_ROOM["place"], longs)
             jobs.append((name, layout, data, found))
     names, *args = zip(*jobs) if jobs else ((), (), (), ())
     with ProcessPoolExecutor(4) as pool:

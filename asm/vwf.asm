@@ -51,6 +51,12 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
     lw      a2, 4(fp)
     b       0x1393BC
     move    s1, v0
+.org 0x15165C                   ; the shop's box: four lines of size 22 instead of three of 26
+    addiu   a3, zero, 22
+.org 0x151664
+    addiu   t0, zero, 4
+.org 0x15166C
+    addiu   t1, zero, 18
 .org 0x132C94                   ; 0x132C90(x, y, bytes per line, string)
     sll     t7, a2, 2
 .org 0x132CF0
@@ -349,6 +355,16 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
     cells   0x160C3C
     cells   0x16123C
 
+; ---- place name plate: size 20 instead of 26 in its 182 pixels --------------------------------------------------
+.org 0x147294
+    addiu   t7, zero, 20
+.org 0x1472D8
+    addiu   a1, a1, 0x22
+.org 0x1472E8
+    addiu   a3, zero, 20
+.org 0x147310
+    addiu   a1, zero, 0x22
+
 ; ---- new code --------------------------------------------------------------------------------------------------
 .org CAVE
 .area CAVE_END-CAVE
@@ -475,6 +491,45 @@ message_begin:                  ; so may a text the game puts in the message win
     jal     long_text
     move    a1, a0
     sw      a1, 0x414(t4)
+    move    t3, a1              ; a name sprintf put in may be one as well: then show a copy with the names written out
+    addiu   t2, zero, 1
+    addiu   t1, zero, 0xFF
+@@scan:
+    lbu     t7, 0(t3)
+    beqz    t7, @@done
+    nop
+    beq     t7, t1, @@done      ; a script command: its operands could look like one
+    nop
+    bne     t7, t2, @@scan
+    addiu   t3, t3, 1
+    la      t0, message_copy
+    sw      t0, 0x414(t4)
+    addiu   t1, t0, BUFFER_SIZE-2
+    move    t3, zero            ; where to go on after a long text
+@@next:
+    lbu     t7, 0(a1)
+    beq     t7, t2, @@long
+    nop
+    beqz    t7, @@end
+    sltu    t8, t0, t1
+    beqz    t8, @@stop
+    nop
+    sb      t7, 0(t0)
+    addiu   a1, a1, 1
+    b       @@next
+    addiu   t0, t0, 1
+@@long:
+    jal     long_text
+    addiu   t3, a1, 3
+    b       @@next
+    nop
+@@end:
+    move    a1, t3
+    bnez    a1, @@next
+    move    t3, zero
+@@stop:
+    sb      zero, 0(t0)
+@@done:
     jr      t9
     move    a1, t6
 
@@ -707,6 +762,8 @@ wrap_line:
     move    v0, a1
 
 expanded:
+    .fill   BUFFER_SIZE, 0
+message_copy:
     .fill   BUFFER_SIZE, 0
 name_signs:                     ; rows of the name-entry page
     .sjis   "０１２３４５６７８９．－’　　　　　　　"

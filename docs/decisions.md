@@ -17,3 +17,6 @@ D1-D8 are the owner's standing answers, given in the harness prompt on 2026-12-2
 | D7 | 2026-12-26 | Existing saves or savestates | - | None: build the debug tool |
 | D8 | 2026-12-26 | Review agent | agent[:model[:effort]] | `antigravity:gemini-4-neon-high`, run with the skill's `review_agent.py` / `vqa.py` (replaced by D9) |
 | D9 | 2026-12-26 | Review agent | - | `codex`, run with the skill's `review_agent.py` / `vqa.py`: the harness prompt's setting wins over D8 |
+| D10 | 2026-12-26 | Text engine and font | half-width original font, VWF | VWF in PT Serif Bold (OFL): 52 characters a line on average instead of 40, no abbreviations (D4). Digits keep half a cell so columns line up |
+| D11 | 2026-12-26 | Name entry | keep kana pages, Latin page | One Latin page; family 6, given 6, nickname 10 letters, ranking 20 (the fields of the save stay as they are). Default hero: Asuka Inami, nickname Inamin (the default fields hold 5 and 8 letters) |
+| D12 | 2026-12-26 | Text no player sees | translate, leave | Left Japanese: test mode, battle debug viewer, CSV column names, save title for the console's own browser (`tools/boxes_px.py` lists them; the gate refuses English there) |

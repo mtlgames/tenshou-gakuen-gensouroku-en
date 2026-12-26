@@ -288,12 +288,16 @@ def ident(span):
     return f"{span.start:06x}"
 
 
+LEN8_ROOM = {"choice": 39, "place": 14}  # more: the game stops (checks at 0x140D00, 0x142D9C)
+
+
 def stored(span, text):
     """The bytes that replace data[span.start:span.end] for this text."""
     raw = textfmt.encode(text, span.form)
     if span.wrap == "len8":
-        if len(raw) > 255:
-            raise ValueError(f"{ident(span)}: {len(raw)} bytes in a string with a one-byte length")
+        most = LEN8_ROOM[span.kind]
+        if len(raw) > most:
+            raise ValueError(f"{ident(span)}: {len(raw)} bytes, a {span.kind} holds {most}")
         return bytes([len(raw)]) + raw
     if span.wrap == "len32":
         return struct.pack("<I", len(raw)) + raw

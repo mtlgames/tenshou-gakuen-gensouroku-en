@@ -57,13 +57,18 @@ def put(out, start, room, text, longs):
     out[start:start + room + 1] = raw.ljust(room + 1, b"\0")
 
 
-def speakers(texts, longs):
-    """Names of an ADVLIST.BIN: the game copies each into char[7]."""
-    short = {}
+def shortened(texts, room, longs):
+    """texts with every one over room bytes moved to the long texts."""
+    out = {}
     for ident, text in texts.items():
         raw = textfmt.encode(text, "exe")
-        short[ident] = text if len(raw) <= 6 else f"[x:{longs.code(raw).hex()}]"
-    return short
+        out[ident] = text if len(raw) <= room else f"[x:{longs.code(raw).hex()}]"
+    return out
+
+
+def speakers(texts, longs):
+    """Names of an ADVLIST.BIN: the game copies each into char[7]."""
+    return shortened(texts, 6, longs)
 
 
 def executable(data, spans, texts, longs):

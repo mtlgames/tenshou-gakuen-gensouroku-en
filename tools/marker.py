@@ -1,10 +1,10 @@
 """Marker build: every string replaced by its id and filler text up to its budget, to see which box shows what.
 
 usage: python -X utf8 tools/marker.py [STEM ...]   # -> build/marker.iso; STEM: only these script/ files (prefix)
+       python -X utf8 tools/marker.py --torture    # -> build/torture.iso: every dialogue shows all ASCII characters
 
 A string's id is written <id>. printf conversions stay, in order. The budgets are the boxes of tools/boxes_px.py."""
 import json
-import re
 import sys
 
 import boxes_px
@@ -12,9 +12,9 @@ import build
 import extract
 import font
 
-OUT = build.ROOT / "build/marker.iso"
+TORTURE = "--torture" in sys.argv[1:]
+OUT = build.ROOT / ("build/torture.iso" if TORTURE else "build/marker.iso")
 FILLER = "Quick wizards jump over the lazy dogs, mixing five boxes of quality ink while kids laugh and play".split()
-FORMAT = re.compile(r"%[-.0-9]*[a-z]")
 
 
 def line(start, room, chars, seed):
@@ -30,18 +30,35 @@ def line(start, room, chars, seed):
     return out + "x" * max(0, min(room // font.widths()[ord("x")], chars))
 
 
+def torture(box, first):
+    """Every ASCII character, and a line with as many characters as the box can hold. first: lines free on page 1."""
+    lines = ["!\"#$%&'()*+,-./0123456789:;<=>?@", "ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxyz",
+             "[x:5b]\\[x:5d]^_`{|}~ AVA To. fi ffl", "i" * box.chars, "l" * box.chars]
+    pages = [lines[:first], *(lines[i:i + 2] for i in range(first, len(lines), 2))]
+    return "[w]".join(map("[n]".join, pages)) + "[w]end"  # one line: the next text may join it
+
+
 def marker(stem, e):
     box = boxes_px.box(stem, e)
+    if TORTURE and e["kind"] == "dlg":
+        return torture(box, boxes_px.pages(e, box)[0])
     name = f"<{e['id'].lstrip('0') or '0'}>"
     if font.measure(name, font.CELL) > box.units:
         name = name.strip("<>")
-    first = " ".join([name, *FORMAT.findall(e["jp"])])
-    lead = "　" * (len(e["jp"]) - len(e["jp"].lstrip("　"))) if stem == "exe" else ""  # room for a picture
+    if box.group == "place name":  # each is a long text here (82 in English): wide letters keep the list short
+        return name + "W" * int((box.units - font.measure(name, font.CELL)) // font.widths()[ord("W")])
+    first = " ".join([name, *boxes_px.FORMAT.findall(e["jp"])])
+    lead = "　" if box.group == "config help" else ""  # room for the picture of the button
     seed, text = int(e["id"], 16) % len(FILLER), []
+    if box.group == "extras text":
+        return "[n]".join(jp and line(first if i == 0 else "", box.units, box.chars, seed + 7 * i).replace(",", "")
+                          + "/" * jp.endswith("/") for i, jp in enumerate(e["jp"].split("[n]")))
     for page, lines in enumerate(boxes_px.pages(e, box)):
         text.append("[n]".join(line(lead + first if page == i == 0 else "", box.units, box.chars, seed + 7 * i)
                                for i in range(lines)))
-    text = "[w]".join(text)
+    if box.wraps:
+        return text[0].replace("[n]", " ")
+    text = "[w]".join(text) +"[n]" * e["jp"].endswith("[n]")
     return text.replace(",", "") if stem.startswith("omake/") else text  # a comma ends a CSV column
 
 
@@ -58,5 +75,5 @@ def texts(only=()):
 
 if __name__ == "__main__":
     work = build.ROOT / "build/work"
-    build.build(work, OUT, *build.english(texts(sys.argv[1:]), work))
+    build.build(work, OUT, *build.english(texts([a for a in sys.argv[1:] if a != "--torture"]), work))
     print(f"built {OUT.relative_to(build.ROOT)}")

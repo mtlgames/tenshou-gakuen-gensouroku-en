@@ -18,12 +18,13 @@ def run(step):
 
 tests = sorted((ROOT / "tests").glob("test_*.py"))
 assert tests, "no tests found"
-SLOW = {"test_extract.py": ("no_other_file", "longer_text")}  # tests that run beside the rest of their file
+# tests that run beside the rest of their file
+SLOW = {"test_extract.py": ("no_other_file", "longer_text and even", "longer_text and odd")}
 
 
 def parts(name):
     slow = SLOW.get(name)
-    return [["-k", k] for k in (*slow, " and ".join(f"not {k}" for k in slow))] if slow else [[]]
+    return [["-k", k] for k in (*slow, " and ".join(f"not ({k})" for k in slow))] if slow else [[]]
 
 
 steps = [["-m", "pytest", "-q", *only, f.relative_to(ROOT).as_posix()] for f in tests for only in parts(f.name)]

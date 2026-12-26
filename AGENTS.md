@@ -6,6 +6,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 tools/build.py`  -> build/gensouroku_en.iso (`build(..., replace={})` takes changed IMAGE.BIN entries)
 - Extract:  `python -X utf8 tools/extract.py dump`  -> `script/` (keeps English; formats in `docs/re/text.md`)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
+- Widths:   `python -X utf8 tools/width_gate.py`  (English against the boxes of `tools/boxes_px.py`; `--marker` also builds and boots the marker ISO)
+- Marker:   `python -X utf8 tools/marker.py [--torture]`  -> build/marker.iso, torture.iso (ids in every box; all characters)
 - Smoke:    `python -X utf8 tools/smoke.py build/gensouroku_en.iso`  (no argument: the original disc)
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot, ~1 h; `--resume` skips proven ones; scene forms in `docs/re/debug.md`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)

@@ -18,6 +18,10 @@ class Box(NamedTuple):
     units: int        # width of one line
     lines: int = 0    # 0 = as many as the Japanese has
     chars: int = 999  # characters per line the engine can hold
+    wraps: bool = False  # the engine breaks the lines itself, at spaces: no [n]
+
+
+FORMAT = re.compile(r"%(?:[-.0-9]*[a-z]|\d)")  # filled in by the game: number, name; %1 = who can use the item
 
 
 def jp_units(jp):
@@ -31,19 +35,19 @@ ONE_LINE = DIALOGUE._replace(lines=1)  # another string follows on the second li
 
 # Width of each other box: at least its widest Japanese line.
 WIDTH = {
-    "choice": 468, "place name": 182, "battle condition": 572, "speaker name": 78, "map person name": 78,
+    "choice": 468, "place name": 236, "battle condition": 572, "speaker name": 78, "map person name": 78,
     "character name": 78, "item name": 182, "skill name": 182,
     "album title": 468, "extras sound title": 468, "extras character name": 208, "extras text": 520,
     "ranking name": 260, "hero name": 104, "save slot": 130, "save slot info": 260, "save yes or no": 78,
     "memory card message": 650, "battle popup": 104, "battle reward": 338, "battle command": 104,
     "battle menu": 104, "battle turn": 130, "form of address": 104, "battle result": 182, "bonus effect": 156,
-    "rank": 104, "battle bonus": 156, "confirm": 208, "yes or no": 78, "formation menu": 78, "formation count": 78,
-    "name entry": 208, "error message": 494, "map place": 130, "map menu": 130, "map message": 520,
-    "training rules": 676, "training result": 312, "training ranking": 78, "shop menu": 52, "shop number": 26,
-    "shop count": 52, "extras help": 286, "extras locked": 208, "extras games": 130, "extras sound menu": 78,
+    "rank": 104, "battle bonus": 156, "confirm": 468, "yes or no": 78, "formation menu": 78, "formation count": 78,
+    "name label": 62, "nickname label": 104, "error message": 494, "map place": 130, "map menu": 156, "map message": 520,
+    "training rules": 676, "training result": 338,"training ranking": 78, "shop menu": 52, "shop number": 26,
+    "shop count": 52, "extras help": 286, "extras locked": 208, "extras games": 156,"extras sound menu": 78,
     "config help": 468,
 }
-LINES = {"extras text": 0}
+CHARS = {"choice": 39}  # the game stops at a longer one
 
 # Executable strings by file offset: from, up to, group (a Box for the message window; None: not translated).
 EXE = (
@@ -70,7 +74,7 @@ EXE = (
     (0xC2208, 0xC2260, "battle bonus"),
     (0xC2320, 0xC2338, "confirm"),
     (0xC50B0, 0xC50C0, "hero name"),
-    (0xC5120, 0xC5138, "name entry"),
+    (0xC5120, 0xC5138, "confirm"),
     (0xC5EC0, 0xC5ED0, "form of address"),
     (0xC6090, 0xC6270, "error message"),
     (0xC6AF8, 0xC6DB8, DIALOGUE),
@@ -113,7 +117,8 @@ EXE = (
     (0xDAC40, 0xDAC50, "yes or no"),
     (0xDAE68, 0xDAE78, "hero name"),
     (0xDAE78, 0xDAE88, "yes or no"),
-    (0xDAE90, 0xDAEA0, "name entry"),
+    (0xDAE90, 0xDAE98, "name label"),
+    (0xDAE98, 0xDAEA0, "nickname label"),
     (0xDAED8, 0xDAF58, None),               # digits, copied two bytes at a time
     (0xDAF58, 0xDAF80, "form of address"),
     (0xDAFB0, 0xDAFB8, None),               # minus sign, the same
@@ -136,7 +141,7 @@ EXE = (
 )
 SYSTEM = ((0, 0x7D00, "character name"), (0x7D00, 0xC800, "item name"), (0xC800, 0x1B260, "skill name"),
           (0x1B260, 0x1BA00, "item name"), (0x1BA00, 0x20449, None),  # enemy AI types, only in the debug viewer
-          (0x20449, 0x30000, Box("description", 650, 0)))
+          (0x20449, 0x30000, Box("description", 208, 4, wraps=True)))
 FILES = {"advlist_advmode": "speaker name", "advlist_bg": "map person name", "omake/album": "album title",
          "omake/character": "extras character name", "omake/bgm": "extras sound title",
          "omake/se": "extras sound title", "omake/voice": "extras sound title"}
@@ -154,13 +159,13 @@ def box(stem, e):
         group = found[0]
     else:
         group = FILES.get(stem) or KINDS[e["kind"]]
-    return Box(group, WIDTH[group], LINES.get(group, 0)) if isinstance(group, str) else group
+    return Box(group, WIDTH[group], chars=CHARS.get(group, 999)) if isinstance(group, str) else group
 
 
 def pages(e, b):
     """Lines allowed on each page of the string ([w] starts a page). The window holds b.lines; a page that shares it
     with a neighbour (e["joined"]), and a box with no fixed number of lines, gets as many as the Japanese has."""
-    japanese = [page.count("[n]") + 1 for page in e["jp"].split("[w]")]
+    japanese = [page.count("[n]") + 1 for page in e["jp"].removesuffix("[n]").split("[w]")]
     out = [b.lines or n for n in japanese]
     joined = e.get("joined", "")
     if joined in ("before", "both"):
@@ -168,6 +173,14 @@ def pages(e, b):
     if joined in ("after", "both"):
         out[-1] = japanese[-1]
     return out
+
+
+def frame(text, b):
+    """The parts English must keep. A last [n] (another string follows on the next line); in the extras' profiles, "/"
+    ends a line, a line without it ends the page, and an empty line starts the next section."""
+    if b.group != "extras text":
+        return text.endswith("[n]")
+    return [line[-1:] == "/" if line else None for line in text.split("[n]")]
 
 
 def entries():

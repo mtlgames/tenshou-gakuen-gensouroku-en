@@ -14,6 +14,16 @@ Cold boot, New Game with the default name, then the first script (`s01_op`) is s
 python -X utf8 tools/run_skill.py emu.py "rom/<dump>" --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='str:S03_03TEIEN:ba'" --frames 4200 --sheet
 ```
 
+`mode:1ac2a8` opens the extras with everything unlocked (it switches the mode struct at `gp-0x62EC` from the title menu
+and makes the two flag readers, 0x1011C0 and 0x1012E0, return 1).
+
+To look at many screens of one build, warp once and try button sequences from the savestate:
+
+```
+python -X utf8 tools/debug/explore.py build/marker.iso state shop "shop@3700" form "formation@3700"
+python -X utf8 tools/debug/explore.py build/marker.iso try buy shop "circle 150 shot circle 150 shot" "down 30 circle 150 shot"
+```
+
 `SCRIPT/S02_OP_.BIN` is an unused older draft of `S02_OP` (only `DIR.TXT` names it; runs black). map_50..59
 share one formation screen, so their proof shots match.
 

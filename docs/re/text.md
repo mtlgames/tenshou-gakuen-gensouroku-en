@@ -22,8 +22,15 @@ pointers; `tools/textfmt.py` has the token syntax (`[n] [w] [p:N] [r:..] [c:hex]
 57k strings, 1.2M characters; unique (speaker, jp) pairs are only ~13k / 270k, so translate each once (phase 6).
 
 Left out: developer leftovers `SCRIPT/SCR1_*`, `SCR2_*` (old command layouts; only test maps name them),
-`S02_OP_` (old draft), `BATTLE/MAP/YTEST_001`; the list of voice files (ELF 0xC9800-0xD4280); the name-entry
+`S02_OP_` (old draft), `BATTLE/MAP/YTEST_001`; voice files and folders (ELF 0xC9800-0xD4280, 0xD9CB0-0xDA470:
+translating those mutes the battle voices); the name-entry
 keyboard grid at ELF 0xC2700-0xC50B0 (replaced by `asm/name_entry.asm`); graphics text (`graphics.md`).
+
+In `script/` but **never translated** (`boxes_px.box` returns None, `tools/width_gate.py` refuses English): column names
+of the extras' CSV files, which the game looks up (`画像`, `タイトル`, `フラグ`..: translated, the album can't open its
+pictures); digits copied two bytes at a time; test mode (0x112AB0, entered only from inside itself) and the battle debug
+viewer (`gp-0x6148`, only ever written by unused code); two lines the code replaces; the save title for the console's
+browser.
 
 ## Scenario script (verified: every command parsed, every jump lands on a command; `tools/scr.py`)
 
@@ -47,7 +54,16 @@ argument layout. `ff 23` reads 2 bytes, but one `S03_02ROUKA` use stores 1 (trai
 
 Interpreter 0x128DA8, jump table 0x1C03B0. `ff op u16 length ...` except `00/01` (u32 jump), `0a/0b` (5 bytes +
 u32), `0c/0d` (u16 + u32), `14` (choices), `02`, `72` (newline). `ff 84 08 00 02 00 <speaker> 00 00` opens a
-line that ends `0A`. Header: [7] script, [9]-[14] strings, [23] end of the string block (16-aligned).
+line that ends `0A`. `75` colour and `76` ruby (`[r:..]`) sit inside sentences. Header: [7] opening script, [9]-[14]
+strings, [23] end of the string block (16-aligned); [5] table of [6] phases, 0x40 bytes each, +8 = offset of the
+phase's **event script** (0 = none), all at the end of the file, 64-aligned (77 scripts, ~550 strings).
+
+## Shared windows
+
+The window scrolls when a third line starts. Some strings share it with a neighbour: `"joined": "before" / "after" /
+"both"` in `script/` means other text, or a line break of the script itself (before a choice or the emotion wheel),
+comes in the same window. Such a page keeps the Japanese number of lines; every other page may use two, and `[w]` adds
+a page anywhere.
 
 ## Text that grows (verified in-game with `tools/marker.py`; `tools/fields.py`)
 
@@ -65,5 +81,7 @@ follows the code wherever a string is drawn, measured, wrapped, put in the messa
 | executable strings | up to the next multiple of 8 |
 | hero's default names (ELF 0xD9A20, 0xD9A28, 0xDAE68, 0xDAE70) | 5, copied as 5 bytes; nicknames 0xBEB18, 0xC50B0: 8 |
 
-Limits left: a choice under 40 bytes (handler's "選択肢の文字が長すぎます" assert), a dialogue line 64 characters, a
-battle message line 36 characters.
+Limits left (checked by `extract.stored` and `tools/width_gate.py`): a choice under 40 bytes, else the game stops at
+0x140D00 ("選択肢の文字が長すぎます"); a dialogue line 64 characters, a battle message line 36. A place name over 14 bytes
+stops it at 0x142D9C, so `build.english` moves it to the long texts. A stop shows as `MODE 0` in the log and the
+console's browser on screen. The long texts hold 64 KB, each different text once; the 82 place names fit easily.

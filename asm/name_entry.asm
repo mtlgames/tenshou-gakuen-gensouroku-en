@@ -221,6 +221,10 @@ name_cursor:                    ; -> a0 = x of the slot being typed
     jr      t9
     move    a0, t4
 .endarea
+.org 0x13E9C4                   ; the nickname's label, 80 pixels before its box: size 20
+    addiu   a1, zero, 0x1A
+.org 0x13E9D4
+    addiu   a3, zero, 20
 .org 0x13D4B0
     jal     name_delete
 .org 0x13D694

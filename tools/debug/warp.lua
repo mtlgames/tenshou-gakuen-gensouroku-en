@@ -8,6 +8,7 @@
 --   mode:<hex>           switch to a mode struct from the title menu (1ac2a8 = the extras, normally locked)
 -- --var "AFTER='300 circle down*3/60'" presses after the scene is up (frame 0 = New Game confirmed, ~3040): a number
 --   waits, a button is pressed, button*N/GAP is pressed N times. A raw list {{'-',300},{'circle',8}} works too.
+-- --var VIEWER=<frame>: in a battle, open the game's own unused battle debug viewer; circle then wins the battle.
 -- SCENE_FLAG/SCENE_VAL (scene_states.py): logs SCENE_OK/SCENE_FAIL; OK also needs the warp to have happened.
 
 local LOAD = 0x13f3b0        -- script load, a0 = path
@@ -152,6 +153,8 @@ end
 
 local last
 L.on_frame(function(n)
+  if VIEWER == n then pcsx2.write32((pcsx2.get_reg("gp") - 0x6148) & 0xffffffff, 1) end
+  if VIEWER and VIEWER + 10 == n then pcsx2.write32(0x1E9BC0, 2) end -- its page: win, win (second kind), lose
   if SCENE_FLAG then
     local ok = warped and pcsx2.read8(SCENE_FLAG) == SCENE_VAL
     if ok ~= last then

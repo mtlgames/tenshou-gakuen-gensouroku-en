@@ -13,6 +13,7 @@ import exe  # noqa: E402
 import extract  # noqa: E402
 import fields  # noqa: E402
 import font  # noqa: E402
+import width_gate  # noqa: E402
 
 needs_disc = pytest.mark.skipif(not Path(arc.ISO).exists(), reason="no dump in rom/")
 needs_armips = pytest.mark.skipif(not exe.ARMIPS.exists(), reason="no tools/armips")
@@ -65,6 +66,39 @@ def test_fields_grow(originals):
     names = {i for s in spans for i in range(s.start, s.start + fields.system_room(s.start, s.end - s.start) + 1)}
     pointers = {i for t, step, n, f in fields.POINTERS for at in range(t + f, t + step * n, step) for i in range(at, at + 4)}
     assert not [i for i in range(fields.POOL) if new[i] != data[i] and i not in names and i not in pointers]
+
+
+def test_long_place_names_become_long_texts():
+    longs = fields.LongTexts()
+    out = fields.shortened({"a": "Old Shrine", "b": "Tsukuyomi Memorial Tower"}, extract.LEN8_ROOM["place"], longs)
+    assert out["a"] == "Old Shrine" and out["b"].startswith("[x:01")
+    long = extract.Span(0, 0, "", "choice", form="exe", wrap="len8")
+    with pytest.raises(ValueError):
+        extract.stored(long, "x" * 40)
+
+
+@pytest.mark.parametrize("stem, kind, jp, joined, en, wrong", (
+    ("scenario/A", "dlg", "あ", "", "Two lines[n]are fine", None),
+    ("scenario/A", "dlg", "あ", "after", "Another string[n]follows", "2 lines"),
+    ("scenario/A", "dlg", "あ[w]い", "after", "One[n]two[w]three", None),
+    ("scenario/A", "dlg", "あ", "", "One[n]two[n]three", "3 lines"),
+    ("scenario/A", "dlg", "あ", "", "More pages[w]are[n]fine", None),
+    ("scenario/A", "dlg", "あ", "", "i" * 65, "65 characters"),
+    ("scenario/A", "dlg", "あ", "", "W" * 40, "units wide"),
+    ("scenario/A", "choice", "あ", "", "i" * 40, "40 characters"),
+    ("system", "system", "あ", "", "A wooden sword that deals steady damage. For Asuka only.", None),
+    ("system", "system", "あ", "", "A wooden sword that deals steady damage. " * 3, "lines"),
+    ("omake/bu01", "text", "あ/[n]い[n]", "", "A[n]b[n]", "line ends"),
+    ("omake/bu01", "text", "あ/[n]い[n]", "", "A/[n]b[n]", None),
+))
+def test_width_gate(stem, kind, jp, joined, en, wrong):
+    found = list(width_gate.problems(stem, {"id": "020449", "kind": kind, "jp": jp, "joined": joined, "en": en}))
+    assert not found if wrong is None else wrong in found[0]
+
+
+def test_lookup_keys_stay_japanese():
+    e = {"id": "0db488", "kind": "menu", "jp": "画像", "en": "Picture"}
+    assert "must stay Japanese" in next(width_gate.problems("exe", e))
 
 
 @needs_disc
