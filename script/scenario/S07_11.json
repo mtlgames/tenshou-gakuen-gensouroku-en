@@ -245,9 +245,10 @@
   {
    "id": "000c5a",
    "kind": "dlg",
+   "speaker": "九条",
    "joined": "after",
    "jp": "、",
-   "en": ""
+   "en": ","
   },
   {
    "id": "000c70",
@@ -374,9 +375,10 @@
   {
    "id": "0011fe",
    "kind": "dlg",
+   "speaker": "九条",
    "joined": "after",
    "jp": "……",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "001214",

@@ -5,14 +5,14 @@
   {
    "id": "005fd0",
    "kind": "dlg",
-   "speaker": "#20",
+   "speaker": "風間",
    "jp": "さて、宴の準備が整ったようだ[n]始めようか……天照のものたちよ",
    "en": ""
   },
   {
    "id": "00601b",
    "kind": "dlg",
-   "speaker": "#20",
+   "speaker": "風間",
    "joined": "after",
    "jp": "そして……神子・",
    "en": ""
@@ -20,7 +20,7 @@
   {
    "id": "006033",
    "kind": "dlg",
-   "speaker": "#20",
+   "speaker": "風間",
    "joined": "both",
    "jp": "　",
    "en": ""
@@ -28,10 +28,10 @@
   {
    "id": "00603d",
    "kind": "dlg",
-   "speaker": "#20",
+   "speaker": "風間",
    "joined": "before",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "006070",
@@ -54,7 +54,7 @@
   {
    "id": "2363f4",
    "kind": "dlg",
-   "speaker": "#20",
+   "speaker": "風間",
    "jp": "お、おのれぇええええええ！！！",
    "en": ""
   }

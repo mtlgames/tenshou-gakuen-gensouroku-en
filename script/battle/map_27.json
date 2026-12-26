@@ -5,126 +5,126 @@
   {
    "id": "0025c5",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "jp": "ふふふ、じゃあね[n]がんばって……僕の期待に応えてよ",
    "en": ""
   },
   {
    "id": "00268f",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "あの大量の御封石が[n]巨大な転位結界を作り出している……",
    "en": ""
   },
   {
    "id": "0026d4",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "私の力がどこまで通用するか",
    "en": ""
   },
   {
    "id": "002723",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "とりあえずさ、[n]やって見りゃいいじゃん",
    "en": ""
   },
   {
    "id": "002758",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "目指すのは石に囲まれたスペースだね！",
    "en": ""
   },
   {
    "id": "0027c9",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "やってみましょう！",
    "en": ""
   },
   {
    "id": "0027ea",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "御封石を破壊し、[n]結界中央を目指しましょう！",
    "en": ""
   },
   {
    "id": "002863",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "分析は不可能……か[n]じゃあ、とにかくやってみることだ",
    "en": ""
   },
   {
    "id": "0028a6",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "石を破壊し、結界内に入る！",
    "en": ""
   },
   {
    "id": "0028fb",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "うじうじ、考えるなよ！！",
    "en": ""
   },
   {
    "id": "002922",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "とりあえずやって見りゃいいだろ！！[n]あたしが確かめてやるよ",
    "en": ""
   },
   {
    "id": "002997",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "ふう、ダメもとでやってみるか？",
    "en": ""
   },
   {
    "id": "0029c4",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "それで……ホントにダメだったら[n]別の方法考えようぜ！！",
    "en": ""
   },
   {
    "id": "002a39",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "そう、ですね[n]とにかく、やってみましょう",
    "en": ""
   },
   {
    "id": "002a70",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "みなさん！！　御封石を破壊し、[n]結界の中央へ！！",
    "en": ""
   },
   {
    "id": "002aaf",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "あとは私が転位結界の呪を唱えます",
    "en": ""
   },
   {
    "id": "002ade",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "中央にたどり着いた方の力で、[n]私の呪が増幅され、結界相殺に……",
    "en": ""
   },
   {
    "id": "002b2b",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "時間の猶予はありません[n]みなさん、……行きましょう！",
    "en": ""
   },
@@ -155,168 +155,168 @@
   {
    "id": "1b5420",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "転位の呪を唱えます！！",
    "en": ""
   },
   {
    "id": "1b5445",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "みなさん！",
    "en": ""
   },
   {
    "id": "1b545e",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "私の詞に意識を集中して……[n]力を、力をわけてください！！",
    "en": ""
   },
   {
    "id": "1b54f3",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "おう！　さっさとやっちゃって！",
    "en": ""
   },
   {
    "id": "1b5574",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "は、はい！　どうぞ！！",
    "en": ""
   },
   {
    "id": "1b55ed",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "了解した……",
    "en": ""
   },
   {
    "id": "1b565c",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "まかせな！！",
    "en": ""
   },
   {
    "id": "1b56cb",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "ＯＫ！　いつでもいいぜ！！",
    "en": ""
   },
   {
    "id": "1b5742",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "さぁ、早く！！",
    "en": ""
   },
   {
    "id": "1b57b3",
    "kind": "dlg",
-   "speaker": "宝蔵院",
+   "speaker": "琴音",
    "jp": "いつでもいいじょぉ",
    "en": ""
   },
   {
    "id": "1b5828",
    "kind": "dlg",
-   "speaker": "榊原",
+   "speaker": "宝蔵院",
    "jp": "承知！！",
    "en": ""
   },
   {
    "id": "1b5893",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "いつでもええでぇ！",
    "en": ""
   },
   {
    "id": "1b5908",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "了解した",
    "en": ""
   },
   {
    "id": "1b5953",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "いきます！！",
    "en": ""
   },
   {
    "id": "1b596e",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "現世の大神、幽界の大神[n]その姿を我が前に現し給え、恵み給え",
    "en": ""
   },
   {
    "id": "1b59b7",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "その力を持ちて大地を返し、[n]願わくば、我が望みを叶え給え！",
    "en": ""
   },
   {
    "id": "1b5b22",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "……………",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "1b5b3b",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "だめなの……？[n]私では、止められないというの！？",
    "en": ""
   },
   {
    "id": "1b5be4",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "この力、転位結界が……は、つどう……",
    "en": ""
   },
   {
    "id": "1b5cd9",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "！　な、なにこの力！！",
    "en": ""
   },
   {
    "id": "1b5cfe",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "「キミならなんとかできるだろ」って[n]このことだったの！！",
    "en": ""
   },
   {
    "id": "1b5d69",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "いけない！！　",
    "en": ""
   },
   {
    "id": "1b5d86",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "結界の力に誘発されて、[n]験力を制御できていない！！",
    "en": ""
   },
   {
    "id": "1b5dc7",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "joined": "after",
    "jp": "だめぇえええ！　",
    "en": ""
@@ -324,29 +324,29 @@
   {
    "id": "1b5de9",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "joined": "before",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "1b6052",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "結界の発動が近い[n]急ぎましょう！！",
    "en": ""
   },
   {
    "id": "1b60d2",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "もうダメなの……？",
    "en": ""
   },
   {
    "id": "1b6107",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "after",
    "jp": "あきらめるな！　結奈！！",
    "en": ""
@@ -354,7 +354,7 @@
   {
    "id": "1b6133",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "before",
    "jp": "も踏ん張れ！！",
    "en": ""
@@ -362,14 +362,14 @@
   {
    "id": "1b616a",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "あきらめないで、紫上さん！！",
    "en": ""
   },
   {
    "id": "1b61af",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "joined": "after",
    "jp": "弱気になってどうする",
    "en": ""
@@ -377,7 +377,7 @@
   {
    "id": "1b61d7",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "joined": "before",
    "jp": "も支えてやれ！！",
    "en": ""
@@ -385,70 +385,70 @@
   {
    "id": "1b6210",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "ユイ！　あんたがあきらめてどうする[n]まだ時間はあるんだろ！？",
    "en": ""
   },
   {
    "id": "1b6275",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "ベイベー、まかせな[n]オレっちが必ずたどり着く！！",
    "en": ""
   },
   {
    "id": "1b62c8",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "まったく、[n]あてにならない人たちですこと",
    "en": ""
   },
   {
    "id": "1b62ff",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "ここは私が！",
    "en": ""
   },
   {
    "id": "1b6334",
    "kind": "dlg",
-   "speaker": "宝蔵院",
+   "speaker": "琴音",
    "jp": "まだ、まだぁ[n]琴におまかせ！！",
    "en": ""
   },
   {
    "id": "1b637b",
    "kind": "dlg",
-   "speaker": "榊原",
+   "speaker": "宝蔵院",
    "jp": "まだまだ！！[n]ワシにまかせろ！！",
    "en": ""
   },
   {
    "id": "1b63c4",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "そうや、[n]あきらめるんやない",
    "en": ""
   },
   {
    "id": "1b6409",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "まだ時間はある[n]なにか方法を考えるぞ！！",
    "en": ""
   },
   {
    "id": "1b6452",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "……",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "1b6465",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "joined": "after",
    "jp": "私たちが、あきらめる訳にはいかない[n]そうですよね、",
    "en": ""
@@ -456,10 +456,10 @@
   {
    "id": "1b64a9",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "joined": "before",
    "jp": "？",
-   "en": ""
+   "en": "?"
   }
  ]
 }

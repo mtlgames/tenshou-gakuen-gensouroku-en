@@ -217,9 +217,10 @@
   {
    "id": "000acd",
    "kind": "dlg",
+   "speaker": "九条",
    "joined": "after",
    "jp": "、",
-   "en": ""
+   "en": ","
   },
   {
    "id": "000ae3",
@@ -346,9 +347,10 @@
   {
    "id": "001073",
    "kind": "dlg",
+   "speaker": "九条",
    "joined": "after",
    "jp": "……",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "001089",

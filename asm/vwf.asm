@@ -402,6 +402,19 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
 .org 0x147310
     addiu   a1, zero, 0x22
 
+; ---- speaker name plate: size 18 instead of 26, centred on the same place; v0 = half cells, 9 pixels each -------
+.org 0x14697C
+    sll     t7, v0, 3
+    addu    t7, t7, v0
+    sra     t7, t7, 1
+    addiu   t6, zero, 39            ; middle of the three cells the original has
+    subu    t7, t6, t7
+.org 0x146998
+    nop
+.org 0x146A3C
+    addiu   a1, a1, 0x119
+    addiu   a3, zero, 18
+
 ; ---- new code --------------------------------------------------------------------------------------------------
 .org CAVE
 .area CAVE_END-CAVE

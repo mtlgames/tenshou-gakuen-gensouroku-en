@@ -5,7 +5,7 @@
   {
    "id": "002375",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "after",
    "jp": "あっ！　いた！！[n]おい！！　",
    "en": ""
@@ -13,57 +13,57 @@
   {
    "id": "0023a3",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "before",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "0023f4",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "なんだよ……[n]気が付かないで行っちゃった",
    "en": ""
   },
   {
    "id": "002469",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "徐々にあの気が濃くなっている[n]……危険だな",
    "en": ""
   },
   {
    "id": "002503",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "間に合った？",
    "en": ""
   },
   {
    "id": "00256e",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "いや、先に行ったようだ……",
    "en": ""
   },
   {
    "id": "0025e7",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "ぼ、僕たちも急ぎましょう！[n]嫌な予感がします！！",
    "en": ""
   },
   {
    "id": "002753",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "……邪魔が入ったかぁ！！",
    "en": ""
   },
   {
    "id": "002786",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "ザコにはかまうな……[n]行くぞ……",
    "en": ""
   },
@@ -89,12 +89,12 @@
    "id": "002802",
    "kind": "condition",
    "jp": "26.bin",
-   "en": ""
+   "en": "26.bin"
   },
   {
    "id": "133394",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "after",
    "jp": "ごめん、先行くね[n]あたし、",
    "en": ""
@@ -102,7 +102,7 @@
   {
    "id": "1333c0",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "before",
    "jp": "を……",
    "en": ""
@@ -110,63 +110,63 @@
   {
    "id": "13347b",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "たどり着いたか……[n]かまうな！！　行け！",
    "en": ""
   },
   {
    "id": "1334ec",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "で、でも……",
    "en": ""
   },
   {
    "id": "133549",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "バカ！！[n]はやく行けってんだよ",
    "en": ""
   },
   {
    "id": "133588",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "を……助けるんだよ！！",
    "en": ""
   },
   {
    "id": "1335f5",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "レディーファースト[n]お先にどうぞ",
    "en": ""
   },
   {
    "id": "133624",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "あとのことはオレッちにまかせな",
    "en": ""
   },
   {
    "id": "133699",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "一之瀬さん、先に行ってください！！[n]ここは、まかせて！！",
    "en": ""
   },
   {
    "id": "133716",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "もたもたするな！！[n]アイツは……この戦いの、この郷の要だ",
    "en": ""
   },
   {
    "id": "133797",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "after",
    "jp": "ごめん、先行くね[n]あたし、",
    "en": ""
@@ -174,7 +174,7 @@
   {
    "id": "1337c3",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "before",
    "jp": "を……",
    "en": ""
@@ -182,70 +182,70 @@
   {
    "id": "13384a",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
    "en": ""
   },
   {
    "id": "1338b9",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
    "en": ""
   },
   {
    "id": "133932",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
    "en": ""
   },
   {
    "id": "1339ad",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
    "en": ""
   },
   {
    "id": "133a38",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
    "en": ""
   },
   {
    "id": "133b14",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "……先に、行きます！[n]でも、必ず、戻ってきます！！",
    "en": ""
   },
   {
    "id": "133bfb",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "まいったなぁ[n]いいとこ持ってかれたぜ！！",
    "en": ""
   },
   {
    "id": "133c32",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "はやいとこ、行きな！",
    "en": ""
   },
   {
    "id": "133c8f",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "いえ、僕も最後まで戦います！！",
    "en": ""
   },
   {
    "id": "133cfe",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "after",
    "jp": "マコっちゃん！　ダメダメ！！[n]先行って、",
    "en": ""
@@ -253,7 +253,7 @@
   {
    "id": "133d38",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "before",
    "jp": "を助けてやって！！",
    "en": ""
@@ -261,28 +261,28 @@
   {
    "id": "133da1",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "心根の弱い男だ……[n]今、自分が成すべきことを考えろ",
    "en": ""
   },
   {
    "id": "133e2a",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "あんたに頼るほど、か弱くないのぉ[n]邪魔なんだよ、消えろな……",
    "en": ""
   },
   {
    "id": "133eab",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "ヒュー、かっこいいねぇ[n]でもな、よく考えるんだ……",
    "en": ""
   },
   {
    "id": "133eec",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "joined": "after",
    "jp": "お前のするべきことを",
    "en": ""
@@ -290,7 +290,7 @@
   {
    "id": "133f14",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "joined": "before",
    "jp": "を救え……",
    "en": ""
@@ -298,105 +298,105 @@
   {
    "id": "133f67",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "……先に、行きます！[n]でも、必ず、戻ってきます！！",
    "en": ""
   },
   {
    "id": "13401a",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
    "en": ""
   },
   {
    "id": "134089",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
    "en": ""
   },
   {
    "id": "134102",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
    "en": ""
   },
   {
    "id": "13417d",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
    "en": ""
   },
   {
    "id": "134208",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
    "en": ""
   },
   {
    "id": "134314",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "待っていろ……",
    "en": ""
   },
   {
    "id": "1343d7",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "やったね！！[n]飛河君、先に行って！！",
    "en": ""
   },
   {
    "id": "134444",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "……",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "134499",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "ナギ……お前らしくもない[n]さっさと行けよ",
    "en": ""
   },
   {
    "id": "1344d0",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "これは、戦術的効率を考えた結果だ……[n]アンダスタン？",
    "en": ""
   },
   {
    "id": "13455b",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "なにやってんの？！",
    "en": ""
   },
   {
    "id": "13457c",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "さっさと行って、[n]私のダーリン助けてきな！！",
    "en": ""
   },
   {
    "id": "1345ff",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "行ってください！[n]ここは食い止めて見せます！！",
    "en": ""
   },
   {
    "id": "134672",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "after",
    "jp": "なにモタモタしてんの！",
    "en": ""
@@ -404,7 +404,7 @@
   {
    "id": "13469c",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "joined": "before",
    "jp": "がアブないんだ！！",
    "en": ""
@@ -412,64 +412,64 @@
   {
    "id": "1346bd",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "早く行け！！",
    "en": ""
   },
   {
    "id": "134712",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "すまない……[n]必ず戻る……",
    "en": ""
   },
   {
    "id": "1347ad",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
    "en": ""
   },
   {
    "id": "13481c",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
    "en": ""
   },
   {
    "id": "134895",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
    "en": ""
   },
   {
    "id": "134910",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
    "en": ""
   },
   {
    "id": "13499b",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
    "en": ""
   },
   {
    "id": "134a94",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "joined": "after",
    "jp": "……",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "134aac",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "joined": "before",
    "jp": "まあ、あたしが助けてやるか",
    "en": ""
@@ -477,14 +477,14 @@
   {
    "id": "134ad5",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "アイツだけだと、なんか頼りないしね",
    "en": ""
   },
   {
    "id": "134bac",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "joined": "after",
    "jp": "姫宮さん！[n]早く、",
    "en": ""
@@ -492,7 +492,7 @@
   {
    "id": "134bd0",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "joined": "before",
    "jp": "を追ってください！",
    "en": ""
@@ -500,64 +500,64 @@
   {
    "id": "134c2b",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "いわれなくても、そうするよ！！",
    "en": ""
   },
   {
    "id": "134c9a",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "じゃあ、回れ右！[n]向いてる方向が逆だよ！！",
    "en": ""
   },
   {
    "id": "134cd3",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "早く！！　走って！！",
    "en": ""
   },
   {
    "id": "134d3e",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "振り返るな！[n]お前は、アイツの側で……戦ってやれ",
    "en": ""
   },
   {
    "id": "134dc5",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "心配するな[n]あとから現れて、助けてやるって！",
    "en": ""
   },
   {
    "id": "134e36",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "なにしてるんです！！",
    "en": ""
   },
   {
    "id": "134e59",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "もたもたしないで、[n]彼を救ってください！！",
    "en": ""
   },
   {
    "id": "134ecc",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "joined": "after",
    "jp": "……",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "134ee4",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "joined": "before",
    "jp": "まあ、あたしが助けてやるか",
    "en": ""
@@ -565,175 +565,175 @@
   {
    "id": "134f0d",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "アイツだけだと、なんか頼りないしね",
    "en": ""
   },
   {
    "id": "134fb8",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
    "en": ""
   },
   {
    "id": "135027",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
    "en": ""
   },
   {
    "id": "1350a0",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
    "en": ""
   },
   {
    "id": "13511b",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
    "en": ""
   },
   {
    "id": "1351a6",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
    "en": ""
   },
   {
    "id": "135294",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "……ここは信条を[n]曲げて行かせてもらうぜ",
    "en": ""
   },
   {
    "id": "1352cb",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "すまねぇ",
    "en": ""
   },
   {
    "id": "135388",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "タカ！　先行きな！！",
    "en": ""
   },
   {
    "id": "1353e5",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "おい、おい[n]レディを残して行くわけないだろ！？",
    "en": ""
   },
   {
    "id": "135464",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "行ってください！！[n]お、女の子は……僕が守ります！！",
    "en": ""
   },
   {
    "id": "1354d7",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "へー、ゆーねぇ",
    "en": ""
   },
   {
    "id": "1354f4",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "んじゃ、[n]あたしは彼に守ってもらおうっと",
    "en": ""
   },
   {
    "id": "135573",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "ははは、ごめんね",
    "en": ""
   },
   {
    "id": "135592",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "守ってもらうほど……[n]ヤワじゃないんだよねぇ",
    "en": ""
   },
   {
    "id": "135615",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "ここは、まかせてもらおうか[n]これは効率を考えた作戦だ……",
    "en": ""
   },
   {
    "id": "135692",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "もたもたすんじゃない！",
    "en": ""
   },
   {
    "id": "1356b7",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "タカ……お願い……[n]アイツを助けてやって……",
    "en": ""
   },
   {
    "id": "13572c",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "……ここは信条を[n]曲げて行かせてもらうぜ",
    "en": ""
   },
   {
    "id": "135763",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "すまねぇ",
    "en": ""
   },
   {
    "id": "1357ec",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
    "en": ""
   },
   {
    "id": "13585b",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
    "en": ""
   },
   {
    "id": "1358d4",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
    "en": ""
   },
   {
    "id": "13594f",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
    "en": ""
   },
   {
    "id": "1359da",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
    "en": ""
   }

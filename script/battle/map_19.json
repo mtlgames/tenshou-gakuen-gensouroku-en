@@ -5,14 +5,14 @@
   {
    "id": "002472",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "凛！　伊織！",
    "en": ""
   },
   {
    "id": "0024cf",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "joined": "after",
    "jp": "九条　綾人？　",
    "en": ""
@@ -20,7 +20,7 @@
   {
    "id": "0024ef",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "joined": "before",
    "jp": "！[n]まだ東京にいたのか！",
    "en": ""
@@ -28,28 +28,28 @@
   {
    "id": "002534",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "こんな町中で、討魔か？",
    "en": ""
   },
   {
    "id": "002577",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "あれぇ～？　なんかイイじゃない[n]ヒーローみたいだよ、あんたたち！",
    "en": ""
   },
   {
    "id": "0025e4",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "今は言い争いしてる場合じゃない[n]こだわるな、些細なことに！",
    "en": ""
   },
   {
    "id": "00262d",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "joined": "after",
    "jp": "気合いを溜めろ、",
    "en": ""
@@ -57,7 +57,7 @@
   {
    "id": "00264f",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "joined": "before",
    "jp": "！[n]手を貸すぞ、月詠の！",
    "en": ""
@@ -65,35 +65,35 @@
   {
    "id": "002682",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "余計な手出しは無用！[n]これは我々の任務だ……",
    "en": ""
   },
   {
    "id": "0026db",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "何を言ってる！[n]つまらん縄張り意識を語ってる場合か",
    "en": ""
   },
   {
    "id": "002728",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "手を借りたって、テメーらに[n]ほいほいシッポ振るほど、",
    "en": ""
   },
   {
    "id": "00276b",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "尻軽じゃないんだよっ！",
    "en": ""
   },
   {
    "id": "002790",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "やりたきゃ、勝手にやんな！！",
    "en": ""
   },
@@ -118,119 +118,119 @@
   {
    "id": "130dd2",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "大丈夫か！？",
    "en": ""
   },
   {
    "id": "130df9",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "うっせえよ！！",
    "en": ""
   },
   {
    "id": "130e34",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "ふっ……[n]死んではいないようだな",
    "en": ""
   },
   {
    "id": "130e63",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "少し休んでいろ",
    "en": ""
   },
   {
    "id": "130e9e",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "ちっ、天照に助けられるとはね……",
    "en": ""
   },
   {
    "id": "130ee3",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "ゲッ！　マジかよ……",
    "en": ""
   },
   {
    "id": "130f52",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "凛！！",
    "en": ""
   },
   {
    "id": "130f73",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "他人よりも自分の心配をしたらどうだ？",
    "en": ""
   },
   {
    "id": "130fa6",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "待っていろ、少し……[n]休んだら……出る……",
    "en": ""
   },
   {
    "id": "130ffd",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "もういい、[n]そこでゆっくりしていろ",
    "en": ""
   },
   {
    "id": "13104c",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "そうは行くか[n]これは我々の[r:しご]討[r:と]魔だ……",
    "en": ""
   },
   {
    "id": "1310ad",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "くっ……これしきのことで……",
    "en": ""
   },
   {
    "id": "131124",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "はっはは[n]かっこわるぅい",
    "en": ""
   },
   {
    "id": "13114b",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "それで総代ってんだから[n]天照の連中もたかがしれてるわね",
    "en": ""
   },
   {
    "id": "1311d2",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "どうした！？[n]お前の力はその程度だったのか",
    "en": ""
   },
   {
    "id": "13120b",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "もう少し……[n]できるヤツかと思っていたぞ",
    "en": ""
   },
   {
    "id": "13126a",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "つ、強い……",
    "en": ""
   }

@@ -23,14 +23,14 @@
   {
    "id": "220516",
    "kind": "dlg",
-   "speaker": "飛河",
+   "speaker": "榊原",
    "jp": "さすがです……[n]また腕を上げたようですね",
    "en": ""
   },
   {
    "id": "2205a5",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "joined": "after",
    "jp": "やったで！！",
    "en": ""
@@ -38,22 +38,22 @@
   {
    "id": "2205c5",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "joined": "before",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "22063d",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "こんなもんなんだ[n]たいしたことないね",
    "en": ""
   },
   {
    "id": "2206d5",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "ふっ、意外とクールな戦いだったな",
    "en": ""
   }

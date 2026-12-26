@@ -5,35 +5,35 @@
   {
    "id": "002ae9",
    "kind": "dlg",
-   "speaker": "#26",
+   "speaker": "法眼",
    "jp": "ぬおあああああああ！",
    "en": ""
   },
   {
    "id": "002c1f",
    "kind": "dlg",
-   "speaker": "#26",
+   "speaker": "法眼",
    "jp": "これが今、我の生きる世界[n]混沌とした幽界の狭間……",
    "en": ""
   },
   {
    "id": "002c60",
    "kind": "dlg",
-   "speaker": "#26",
+   "speaker": "法眼",
    "jp": "お前らには見えぬ壁が[n]行く手を阻むぞ",
    "en": ""
   },
   {
    "id": "002cb1",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "……みなさん！[n]壁越しの攻撃に気を付けて",
    "en": ""
   },
   {
    "id": "002ce8",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "できるだけ、[n]広いスペースで戦いましょう",
    "en": ""
   },
@@ -58,91 +58,91 @@
   {
    "id": "118bbc",
    "kind": "dlg",
-   "speaker": "#26",
+   "speaker": "法眼",
    "jp": "まだ……まだだ[n]なんのためのこの魂だと思う！！",
    "en": ""
   },
   {
    "id": "118c99",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "……往生際が悪いですね[n]鬼王どの……",
    "en": ""
   },
   {
    "id": "118d3a",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "あきらめてください……鬼王どの……",
    "en": ""
   },
   {
    "id": "118db9",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "へん！　たいしたことないね",
    "en": ""
   },
   {
    "id": "118e30",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "闇に帰ってください！！",
    "en": ""
   },
   {
    "id": "118ea3",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "自分の世界へと戻れ……",
    "en": ""
   },
   {
    "id": "118f16",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "なんだ、大したことないね",
    "en": ""
   },
   {
    "id": "118f8b",
    "kind": "dlg",
-   "speaker": "鳳翔",
+   "speaker": "京羅樹",
    "jp": "ゴー！　ホーム！！",
    "en": ""
   },
   {
    "id": "118ffa",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "たわいのない……",
    "en": ""
   },
   {
    "id": "119067",
    "kind": "dlg",
-   "speaker": "宝蔵院",
+   "speaker": "琴音",
    "jp": "へへへ、バイバイ",
    "en": ""
   },
   {
    "id": "1190d4",
    "kind": "dlg",
-   "speaker": "榊原",
+   "speaker": "宝蔵院",
    "jp": "再び、眠りにつかれるがよかろう",
    "en": ""
   },
   {
    "id": "11914f",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "へっへ、じゃあな、おっさん！！",
    "en": ""
   },
   {
    "id": "1191ca",
    "kind": "dlg",
-   "speaker": "#14",
+   "speaker": "鳳翔",
    "jp": "闇に滅せよ……",
    "en": ""
   }

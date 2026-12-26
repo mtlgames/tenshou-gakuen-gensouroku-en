@@ -5,21 +5,21 @@
   {
    "id": "00283f",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "……本当にやるんだね",
    "en": ""
   },
   {
    "id": "002880",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "jp": "何度も、うるさいね[n]もう……止められないんだよ……",
    "en": ""
   },
   {
    "id": "0028c1",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
    "en": ""
@@ -27,7 +27,7 @@
   {
    "id": "0028d7",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
    "en": ""
@@ -35,21 +35,21 @@
   {
    "id": "00291a",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "勝てるの……？[n]もう１人の神子に……",
    "en": ""
   },
   {
    "id": "00296b",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "jp": "考えてもしょうがないよ[n]もう戦いは始まっているんだから……",
    "en": ""
   },
   {
    "id": "0029b4",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
    "en": ""
@@ -57,7 +57,7 @@
   {
    "id": "0029ca",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
    "en": ""
@@ -65,21 +65,21 @@
   {
    "id": "002a0d",
    "kind": "dlg",
-   "speaker": "御神",
+   "speaker": "飛河",
    "jp": "さて、やるか……",
    "en": ""
   },
   {
    "id": "002a4a",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "jp": "いさぎいいよね、ナギさん[n]それじゃ、さっさと終わらせようか？",
    "en": ""
   },
   {
    "id": "002a95",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
    "en": ""
@@ -87,7 +87,7 @@
   {
    "id": "002aab",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
    "en": ""
@@ -95,21 +95,21 @@
   {
    "id": "002aee",
    "kind": "dlg",
-   "speaker": "京羅樹",
+   "speaker": "姫宮",
    "jp": "榊原ちゃん……[n]怪我しないうちに帰んな",
    "en": ""
   },
   {
    "id": "002b41",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "jp": "ふふふ、そうだね[n]僕もできればそうしたいんだけど",
    "en": ""
   },
   {
    "id": "002b80",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
    "en": ""
@@ -117,7 +117,7 @@
   {
    "id": "002b96",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
    "en": ""
@@ -125,21 +125,21 @@
   {
    "id": "002bd9",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "まったく、神子だとか、寵児だとか[n]ぽこぽこ現れて……",
    "en": ""
   },
   {
    "id": "002c3a",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "jp": "そういう時代なんだよ、今は[n]悪いけど……",
    "en": ""
   },
   {
    "id": "002c71",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
    "en": ""
@@ -147,7 +147,7 @@
   {
    "id": "002c87",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
    "en": ""
@@ -155,21 +155,21 @@
   {
    "id": "002cca",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "また、立ちふさがるんか！？[n]単なる興味あるって理由だけで！！",
    "en": ""
   },
   {
    "id": "002d33",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "jp": "そうみたいだね[n]僕も我慢ができないんだ",
    "en": ""
   },
   {
    "id": "002d68",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
    "en": ""
@@ -177,7 +177,7 @@
   {
    "id": "002d7e",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
    "en": ""
@@ -203,7 +203,7 @@
   {
    "id": "1a26ac",
    "kind": "dlg",
-   "speaker": "大津",
+   "speaker": "榊原",
    "jp": "ま、まさか……[n]すごいよ……キミたち……",
    "en": ""
   }

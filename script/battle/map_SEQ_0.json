@@ -24,19 +24,19 @@
    "id": "0008b5",
    "kind": "condition",
    "jp": "seq_1.bin",
-   "en": ""
+   "en": "seq_1.bin"
   },
   {
    "id": "07155c",
    "kind": "dlg",
-   "speaker": "紫上",
+   "speaker": "伊波",
    "jp": "うわー、やられたー",
    "en": ""
   },
   {
    "id": "07159c",
    "kind": "dlg",
-   "speaker": "紫上",
+   "speaker": "伊波",
    "jp": "わーい、勝ったー",
    "en": ""
   }

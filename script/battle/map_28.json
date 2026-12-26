@@ -5,42 +5,42 @@
   {
    "id": "0055db",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "！！　見つけたッ！！[n]やつら……",
    "en": ""
   },
   {
    "id": "005616",
    "kind": "dlg",
-   "speaker": "若林",
+   "speaker": "伽月",
    "jp": "数が……多い！！",
    "en": ""
   },
   {
    "id": "005661",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "ほっほっほ[n]ずいぶん弱気ですわね",
    "en": ""
   },
   {
    "id": "0056ce",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "こ……こんなに……",
    "en": ""
   },
   {
    "id": "00570d",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "来ます！！",
    "en": ""
   },
   {
    "id": "005752",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "殲滅させるぞ！！",
    "en": ""
   },
@@ -65,36 +65,36 @@
   {
    "id": "0f12a7",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "くっ、数が多いわね、まったく！！",
    "en": ""
   },
   {
    "id": "0f12fa",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "那須乃さん！　避けて！！",
    "en": ""
   },
   {
    "id": "0f1376",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "ぐッ……！！",
    "en": ""
   },
   {
    "id": "0f13a7",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "joined": "after",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "0f13c7",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "joined": "before",
    "jp": "……はっ！？　若林！！",
    "en": ""
@@ -102,71 +102,71 @@
   {
    "id": "0f140a",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "貴様～ッ！！[n]……させるかぁ！！",
    "en": ""
   },
   {
    "id": "0f14d3",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "結！　誠を……！！",
    "en": ""
   },
   {
    "id": "0f1518",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "はいっ！",
    "en": ""
   },
   {
    "id": "0f1561",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "ここは引くぞ！[w]残った者も駆け抜けろ！！",
    "en": ""
   },
   {
    "id": "0f15b7",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "総代！",
    "en": ""
   },
   {
    "id": "0f164a",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "くっ、数が多いわね、まったく！！",
    "en": ""
   },
   {
    "id": "0f169d",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "那須乃さん！　避けて！！",
    "en": ""
   },
   {
    "id": "0f1719",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "ぐッ……！！",
    "en": ""
   },
   {
    "id": "0f174a",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "joined": "after",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "0f176a",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "joined": "before",
    "jp": "……はっ！？　若林！！",
    "en": ""
@@ -174,99 +174,99 @@
   {
    "id": "0f17ad",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "貴様～ッ！！[n]……させるかぁ！！",
    "en": ""
   },
   {
    "id": "0f18ac",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "結！　誠を……！！",
    "en": ""
   },
   {
    "id": "0f1911",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "はいっ！",
    "en": ""
   },
   {
    "id": "0f1982",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "残ったものは、[n]天魔の鎮魂を最優先とする！！",
    "en": ""
   },
   {
    "id": "0f19bd",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "心配するな！！[n]結がなんとかしてくれる！！",
    "en": ""
   },
   {
    "id": "0f19f6",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "美沙紀！！　お前も下がっていろ！！",
    "en": ""
   },
   {
    "id": "0f1a75",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "御前……私……",
    "en": ""
   },
   {
    "id": "0f1ad8",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "美沙紀！！　いうとおりにしろ！！",
    "en": ""
   },
   {
    "id": "0f1b4d",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "は、はい……",
    "en": ""
   },
   {
    "id": "0f1c0a",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "くっ、数が多いわね、まったく！！",
    "en": ""
   },
   {
    "id": "0f1c5d",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "那須乃さん！　避けて！！",
    "en": ""
   },
   {
    "id": "0f1cd9",
    "kind": "dlg",
-   "speaker": "那須野",
+   "speaker": "若林",
    "jp": "ぐッ……！！",
    "en": ""
   },
   {
    "id": "0f1d0a",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "joined": "after",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "0f1d2a",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "joined": "before",
    "jp": "……はっ！？　若林！！",
    "en": ""
@@ -274,63 +274,63 @@
   {
    "id": "0f1d6d",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "貴様～ッ！！[n]……させるかぁ！！",
    "en": ""
   },
   {
    "id": "0f1e6c",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "結！　誠を……！！",
    "en": ""
   },
   {
    "id": "0f1ed1",
    "kind": "dlg",
-   "speaker": "九条",
+   "speaker": "紫上",
    "jp": "はいっ！",
    "en": ""
   },
   {
    "id": "0f1f42",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "残ったものは、[n]天魔の鎮魂を最優先とする！！",
    "en": ""
   },
   {
    "id": "0f1f7d",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "心配するな！！[n]結がなんとかしてくれる！！",
    "en": ""
   },
   {
    "id": "0f1fb6",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "美沙紀！！　お前も下がっていろ！！",
    "en": ""
   },
   {
    "id": "0f2035",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "御前……私……",
    "en": ""
   },
   {
    "id": "0f2098",
    "kind": "dlg",
-   "speaker": "伽月",
+   "speaker": "九条",
    "jp": "美沙紀！！　いうとおりにしろ！！",
    "en": ""
   },
   {
    "id": "0f210d",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "は、はい……",
    "en": ""
   }

@@ -5,70 +5,70 @@
   {
    "id": "002023",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "！",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "002034",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "こちらで引きつけて[n]あのバカを逃がしますわよ！！",
    "en": ""
   },
   {
    "id": "002091",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "アカン！[n]本気でタイムオーバーになるで！",
    "en": ""
   },
   {
    "id": "0020c8",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "ここは、ワイ一人でなんとかするから[n]早う、先に行けや！",
    "en": ""
   },
   {
    "id": "002153",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "疲労いっぱいの体でなにが出来ますの？",
    "en": ""
   },
   {
    "id": "002186",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "それに……仮にも執行部のエースが[n]天魔に背を向けたとあっては",
    "en": ""
   },
   {
    "id": "0021d1",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "那須乃の家名にドロを[n]塗ることになりますわ！",
    "en": ""
   },
   {
    "id": "002252",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "ワイのために……[n]あんたら、ホンマはええやっちゃ",
    "en": ""
   },
   {
    "id": "0022c9",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "ほほほほっ[n]勘違いしないでくれます？",
    "en": ""
   },
   {
    "id": "0022fc",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "私は全て完璧にこなさないと[n]気がすまない[r:た]性[r:ち]格ですのよ",
    "en": ""
   },
@@ -93,99 +93,99 @@
   {
    "id": "1e1875",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "アカン！　もう一歩も動けん……",
    "en": ""
   },
   {
    "id": "1e18e8",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "むっきぃ～！！",
    "en": ""
   },
   {
    "id": "1e1905",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "ほんと！！　使えない男ね！！",
    "en": ""
   },
   {
    "id": "1e197a",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "！[n]とりあえず、全天魔を鎮めます！",
    "en": ""
   },
   {
    "id": "1e19ab",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "気合いいれなさい！！",
    "en": ""
   },
   {
    "id": "1e19fe",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "めんぼくない……",
    "en": ""
   },
   {
    "id": "1e1a3b",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "ふん！！",
    "en": ""
   },
   {
    "id": "1e1a52",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "私が全天魔を鎮める姿を[n]そこで見ていなさい！！",
    "en": ""
   },
   {
    "id": "1e1afa",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "……結構、時間がかかりましたね",
    "en": ""
   },
   {
    "id": "1e1b4d",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "もう…タイムオーバーして……",
    "en": ""
   },
   {
    "id": "1e1b96",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "あったり前です！！[n]ああ、この私が！！",
    "en": ""
   },
   {
    "id": "1e1bcb",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "那須乃家の私が……",
    "en": ""
   },
   {
    "id": "1e1c32",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "joined": "after",
    "jp": "……",
-   "en": ""
+   "en": "......"
   },
   {
    "id": "1e1c4a",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "joined": "before",
    "jp": "なんや、面倒な姉ちゃんやな",
    "en": ""
@@ -193,70 +193,70 @@
   {
    "id": "1e1cb9",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "む！",
    "en": ""
   },
   {
    "id": "1e1ccc",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "そこ！[n]一体誰のせいだと思っているのです！！",
    "en": ""
   },
   {
    "id": "1e1d75",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "アカン！　もう一歩も動けん……",
    "en": ""
   },
   {
    "id": "1e1dfa",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "むっきぃ～！！",
    "en": ""
   },
   {
    "id": "1e1e17",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "ほんと！！　使えない男ね！！",
    "en": ""
   },
   {
    "id": "1e1e8c",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "！[n]とりあえず、全天魔を鎮めます！",
    "en": ""
   },
   {
    "id": "1e1ebd",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "気合いいれなさい！！",
    "en": ""
   },
   {
    "id": "1e1f10",
    "kind": "dlg",
-   "speaker": "姫宮",
+   "speaker": "御神",
    "jp": "めんぼくない……",
    "en": ""
   },
   {
    "id": "1e1f4d",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "ふん！！",
    "en": ""
   },
   {
    "id": "1e1f64",
    "kind": "dlg",
-   "speaker": "琴音",
+   "speaker": "那須乃",
    "jp": "私が全天魔を鎮める姿を[n]そこで見ていなさい！！",
    "en": ""
   }

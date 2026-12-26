@@ -40,10 +40,24 @@ JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 SKIP_SCRIPT = re.compile(r"SCR[12]_|S02_OP_")
 SKIP_BATTLE = {"YTEST_001.BIN"}
 
-# Speaker ids of the window command (ff 50), as named by the voice lines that follow them.
-SPEAKERS = {1: "紫上", 2: "九条", 3: "伽月", 4: "若林", 5: "那須野", 6: "琴音", 7: "宝蔵院", 8: "榊原", 9: "飛河",
-            10: "御神", 11: "姫宮", 12: "京羅樹", 13: "鳳翔", 15: "風間", 17: "イズナ", 18: "法眼", 19: "安倍",
-            22: "大津", 23: "石見", 24: "九条", 25: "宗近", 27: "森", 28: "呉", 29: "嘉瀬", 45: "琴音"}
+# Speaker ids of the window commands (ff 50, ff 56): the name shown is pair <id> of ADVMODE/ADVLIST.BIN.
+SPEAKERS = dict(enumerate("""伊波 紫上 九条 伽月 若林 那須乃 琴音 宝蔵院 榊原 飛河 御神 姫宮 京羅樹 鳳翔 榊原 風間 榊原 イズナ 法眼 安倍
+    玉依 詩月 大津 石見 山吹 菊宮 橘 森 呉 嘉瀬 男 卒業生 ？ 長老 若い男 アル 月詠生 生徒 審判 女生徒 女優 男優 重役 解説 教師 少女 禰宜
+    中学生 謎の男 少年 修験者 ？""".split()))
+UNNAMED = 30  # from here on the names are roles: the folder of the voice file says who it is
+VOICES = {"那須野": "那須乃", "一ノ瀬": "詩月", "宗近": "菊宮"}  # folders spelled unlike the name shown
+
+
+# Battle scripts: character record of SYSTEM.DAT + 1.
+FIGHTERS = {n + 1: SPEAKERS[n] for n in range(14)} | {20: "風間", 21: "風間", 22: "榊原", 23: "榊原", 24: "イズナ", 25: "イズナ",
+                                                      26: "法眼", 27: "法眼", 58: "月詠生", 59: "月詠生",
+                                                      62: "謎の男(宝蔵院)", 78: "？", 79: "森"}
+
+
+def who(ident, voice):
+    voice = VOICES.get(voice, voice)
+    name = SPEAKERS.get(ident, "")
+    return f"{name}({voice})" if name and voice and ident >= UNNAMED and voice != name else name or voice
 
 # Commands that sit inside a sentence; any other command ends the string.
 INLINE = {0x32, 0x33, 0x34, 0x49, 0x4B, 0x4C, 0x58, 0x69, 0x6A, 0x78, 0x79}
@@ -122,18 +136,14 @@ def unit_text(data, unit, form):
 def scenario(data):
     ins = scr.parse(data)
     spans, refs = [], [(at, at + 4, target) for i in ins for at, target in i.jumps]
-    # speaker: the voice line since the window opened, else the window's character id
-    speaker_at, window, voice = [], "", ""
+    speaker_at, ident, voice = [], None, ""  # ff 56 opens a line of ident (ff: nobody); ff 50 only moves portraits
     for i in ins:
-        if i.kind == "cmd" and i.op == 0x50:
-            ident = data[i.at + 3]
-            window, voice = SPEAKERS.get(ident, f"#{ident}" if ident else ""), ""
-        elif i.kind == "cmd" and i.op == 0x56:
-            window, voice = "", ""
+        if i.kind == "cmd" and i.op == 0x56:
+            ident, voice = data[i.at + 2], ""
         elif i.kind == "cmd" and i.op == 0x7A and i.strings:
             _, start, end = i.strings[0]
             voice = data[start:end].decode("cp932").split("/")[0]
-        speaker_at.append((i.at, voice or window))
+        speaker_at.append((i.at, who(ident, voice)))
         for at, start, end in i.strings:
             if i.op in (0x16, 0x18, 0x59):
                 kind = "place" if i.op == 0x59 else "choice"
@@ -154,7 +164,7 @@ def battle(data):
     for i in ins:
         if i.kind == "cmd" and i.op == 0x84:
             ident = struct.unpack_from("<H", data, i.at + 6)[0]
-            speaker = "" if ident == 0xFFFF else SPEAKERS.get(ident, f"#{ident}")
+            speaker = "" if ident == 0xFFFF else FIGHTERS.get(ident, f"#{ident}")
         speaker_at[i.at] = speaker
         for at, start, end in i.strings:
             spans.append(Span(at, end, textfmt.plain(data[start:end], "exe"), "choice", "", "exe", "len8"))
@@ -363,7 +373,7 @@ def dump():
             old = {(e["id"], e["jp"]): e for e in json.loads(path.read_text(encoding="utf-8"))["entries"]}
             for e in entries:
                 if (e["id"], e["jp"]) in old:
-                    e.update(old.pop((e["id"], e["jp"])))
+                    e["en"] = old.pop((e["id"], e["jp"]))["en"]
             lost = [e for e in old.values() if e.get("en")]
             assert not lost, f"{path}: dump would drop English of {[e['id'] for e in lost][:5]}"
         path.parent.mkdir(parents=True, exist_ok=True)
