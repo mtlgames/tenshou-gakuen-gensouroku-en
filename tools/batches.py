@@ -306,6 +306,13 @@ def lint(entries, terms):
     for u in entries.values():
         if len({bool(e["en"]) for _, e in u["places"]}) > 1:
             bad.append(f"{u['id']}: some places have no English")
+        # the chapter review reads one copy, so the others must say the same
+        said = {}
+        for stem, e in u["places"]:
+            if e["en"]:
+                said.setdefault(tlform.readable(e["en"], e["jp"]), f"{stem.removeprefix('scenario/')}:{e['id']}")
+        if len(said) > 1:
+            bad.append(f"{u['id']}: copies differ: " + "; ".join(f"{i} {en!r}" for en, i in said.items()))
     print(f"{len(entries)} lines, {len(bad)} problems")
     print("\n".join(bad[:200]))
     return 1 if bad else 0

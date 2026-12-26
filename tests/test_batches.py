@@ -27,6 +27,15 @@ def test_changed_line_reopens_its_chapter(tmp_path, monkeypatch):
     assert batches.unreviewed(manifest, None) == ["02_episode_2"]
 
 
+def test_changed_last_copy_fails(monkeypatch):
+    monkeypatch.setattr(batches, "width_problems", lambda u, en: [])
+    places = [("scenario/a", {"id": str(n), "jp": "あ", "en": "Let's go."}) for n in range(3)]
+    entries = {"a:0": {"id": "a:0", "jp": "あ", "en": "Let's go.", "places": places}}
+    assert batches.lint(entries, []) == 0
+    places[-1][1]["en"] = "Let's move."
+    assert batches.lint(entries, []) == 1
+
+
 def test_dono_stays():
     terms = [(["九条"], ["Kujou"], []), (["学院長"], ["Headmaster"], [])]
 
