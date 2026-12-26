@@ -17,8 +17,18 @@ NAME = re.compile(r"\[c:ff34(..)[^\]]*\]")  # the hero's family (00) or given na
 COMMAND = re.compile(r"\[[^\]]*\]")
 
 
+def widest(m):
+    """What the game can put in place of a printf conversion, or of %1 (who can use the item)."""
+    if m[0].endswith("s"):
+        return "m" * (182 // font.widths()[ord("m")])  # an item or skill name
+    if m[0].endswith("d"):
+        return "0" * {"%.2d": 2, "%.5d": 7}.get(m[0], 3)
+    return "m" * 6
+
+
 def shown(line):
     """The line as drawn, with the widest names the player can type (6 letters, nickname 10)."""
+    line = boxes_px.FORMAT.sub(widest, line)
     line = NAME.sub(lambda m: "m" * (6 if m[1] in ("00", "01") else 10), line)
     return COMMAND.sub("", line)
 
@@ -35,6 +45,13 @@ def wrapped(text, units):
     return lines
 
 
+def script_codes(text):
+    """The hero's names (English may leave one out or repeat it) and the other commands (all must stay, in order: one
+    of them, ff32, sets whose form of address the next name uses)."""
+    found = re.findall(r"\[c:[^\]]*\]", text)
+    return [c for c in found if NAME.match(c)], [c for c in found if not NAME.match(c)]
+
+
 def problems(stem, e):
     """What is wrong with the English of an entry."""
     box, where = boxes_px.box(stem, e), f"{stem} {e['id']}"
@@ -47,12 +64,19 @@ def problems(stem, e):
         yield f"{where}: line ends differ from the Japanese (boxes_px.frame)"
     if boxes_px.FORMAT.findall(e["en"]) != boxes_px.FORMAT.findall(e["jp"]):
         yield f"{where}: %-codes differ from the Japanese"
+    if box.group == "training ranking" and e["en"][0] != e["jp"][0]:
+        yield f"{where}: must begin with {e['jp'][0]}, the game writes the rank there"
+    (names, codes), (jp_names, jp_codes) = map(script_codes, (e["en"], e["jp"]))
+    if codes != jp_codes or not set(names) <= set(jp_names):
+        yield f"{where}: [c:..] codes differ from the Japanese: {codes + names}, not {jp_codes + jp_names}"
     allowed, pages = boxes_px.pages(e, box), e["en"].removesuffix("[n]").split("[w]")
     if len(pages) != len(allowed):  # more pages may be added: the first and last keep the limits they had
         allowed = [allowed[0], *[box.lines or 1] * (len(pages) - 2), allowed[-1]] if len(pages) > 1 else [min(allowed)]
     for page, most in zip(pages, allowed):
         if box.wraps and "[" in page:
             yield f"{where}: no codes in a text that wraps by itself"
+        if box.wraps and (units := font.measure(shown(page), font.CELL)) > boxes_px.BANNER:
+            yield f"{where}: {units} units in all, the line across the battle screen holds {boxes_px.BANNER}"
         lines = wrapped(page, box.units) if box.wraps else page.split("[n]")
         if len(lines) > most:
             yield f"{where}: {len(lines)} lines, room for {most}"

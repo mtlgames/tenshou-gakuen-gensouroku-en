@@ -34,7 +34,10 @@ The screen is 640x448.
   A line that reaches 64 characters breaks by itself, in the middle of a word: store line breaks.
 - **Battle messages:** still 36 characters per line; colour runs start at the measured width of the text before them.
 - **Descriptions:** `wrap_line` breaks at spaces.
-- **Centred text:** `vwf_cells` replaces strlen.
+- **Centred text:** `vwf_cells` replaces strlen; questions at a fixed x go through `centred_general`/`centred_clipped`.
+  A line wider than its box wraps the unsigned centring math and lands off screen: an "empty" window means too wide.
+- **Boxes changed:** place name plate and battle description banner at size 20, shop description 4 lines at size 22,
+  shop exchange page's item name box 48 pixels wider.
 - **Long texts:** `text.md`, "Text that grows".
 - **Name entry:** one page of Latin letters; 6 letters for the family and the given name, 10 for the nickname,
   20 for the ranking. L1/R1 and the page tabs are off.

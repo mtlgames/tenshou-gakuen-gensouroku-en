@@ -41,6 +41,28 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
 .org 0x14C704
     sh      t7, 6(t4)
 
+.org 0x144108                   ; a form of address (sir, Miss..) for a message, copied to the stack
+    jal     copy_long_text
+.org 0x1291D4                   ; the same in battle messages
+    jal     copy_long_text
+
+; ---- battle: the description of a skill or item, one line across the screen: size 20 instead of 24 ----------------
+.org 0x122F38
+    addiu   t7, zero, 20
+.org 0x122F4C
+    addiu   a1, zero, 0x18
+    addiu   a3, zero, 20
+.org 0x123198
+    addiu   t7, zero, 20
+.org 0x1231AC
+    addiu   a1, zero, 0x18
+    addiu   a3, zero, 20
+.org 0x1233E8
+    addiu   t7, zero, 20
+.org 0x1233FC
+    addiu   a1, zero, 0x18
+    addiu   a3, zero, 20
+
 ; ---- wrapped descriptions: break at spaces instead of every N bytes ------------------------------------------------
 .org 0x1392EC                   ; 0x1392E8(x, y, z, size, line gap, bytes per line, string): room for narrow letters
     sll     t7, t1, 2
@@ -57,6 +79,12 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
     addiu   t0, zero, 4
 .org 0x15166C
     addiu   t1, zero, 18
+.org 0x151A90                   ; the shop's exchange page: 48 pixels more for the name of the item it takes
+    addiu   a0, zero, 0x198
+.org 0x151A9C
+    addiu   a3, zero, 0xD8
+.org 0x151AB4
+    addiu   a0, zero, 0x1A0
 .org 0x132C94                   ; 0x132C90(x, y, bytes per line, string)
     sll     t7, a2, 2
 .org 0x132CF0
@@ -355,6 +383,15 @@ BUFFER_SIZE equ 256        ; buffer for one string with its long texts
     cells   0x160C3C
     cells   0x16123C
 
+.org 0x132A88                   ; "go to battle?"
+    jal     centred_general
+.org 0x13E318                   ; "is this name all right?"
+    jal     centred_clipped
+.org 0x1598C8                   ; "back to the title screen": two lines
+    jal     centred_clipped
+.org 0x1598F0
+    jal     centred_clipped
+
 ; ---- place name plate: size 20 instead of 26 in its 182 pixels --------------------------------------------------
 .org 0x147294
     addiu   t7, zero, 20
@@ -484,6 +521,14 @@ sprintf_begin:                  ; the format may be a long text
     move    ra, t9
     j       0x192600
     lui     t7, 0x1C
+
+copy_long_text:                 ; strcpy(a0, a1), a1 may be a long text
+    move    t9, ra
+    jal     long_text
+    nop
+    move    ra, t9
+    j       0x192B08
+    nop
 
 message_begin:                  ; so may a text the game puts in the message window
     move    t9, ra
@@ -637,6 +682,35 @@ copy_to_log:
     addiu   a0, a0, 4
     jr      ra
     nop
+
+; Questions the game draws at a fixed x that centres the Japanese: draw them around the middle of the screen.
+centred_general:
+    li      t8, 0x109A18
+    b       centred
+    nop
+centred_clipped:
+    li      t8, 0x139520
+centred:                        ; arguments of the text routine t8
+    addiu   sp, sp, -0x30
+    sd      ra, 0x00(sp)
+    sd      a1, 0x08(sp)
+    sd      t0, 0x10(sp)
+    sd      t1, 0x18(sp)
+    sd      t8, 0x20(sp)
+    jal     vwf_cells
+    move    a0, t0
+    mult    v0, a3              ; half cells * size / 2 = width, half of it left of the middle
+    mflo    v0
+    sra     v0, v0, 2
+    addiu   a0, zero, 320
+    subu    a0, a0, v0
+    ld      ra, 0x00(sp)
+    ld      a1, 0x08(sp)
+    ld      t0, 0x10(sp)
+    ld      t1, 0x18(sp)
+    ld      t8, 0x20(sp)
+    jr      t8
+    addiu   sp, sp, 0x30
 
 ; a0 = string -> v0 = its width in half cells, rounded up (strlen for the code that centres text).
 vwf_cells:

@@ -30,7 +30,7 @@ In `script/` but **never translated** (`boxes_px.box` returns None, `tools/width
 of the extras' CSV files, which the game looks up (`画像`, `タイトル`, `フラグ`..: translated, the album can't open its
 pictures); digits copied two bytes at a time; test mode (0x112AB0, entered only from inside itself) and the battle debug
 viewer (`gp-0x6148`, only ever written by unused code); two lines the code replaces; the save title for the console's
-browser.
+browser; `BG/ADVLIST.BIN` (the game opens only the copy in `ADVMODE/`).
 
 ## Scenario script (verified: every command parsed, every jump lands on a command; `tools/scr.py`)
 
@@ -85,3 +85,10 @@ Limits left (checked by `extract.stored` and `tools/width_gate.py`): a choice un
 0x140D00 ("選択肢の文字が長すぎます"); a dialogue line 64 characters, a battle message line 36. A place name over 14 bytes
 stops it at 0x142D9C, so `build.english` moves it to the long texts. A stop shows as `MODE 0` in the log and the
 console's browser on screen. The long texts hold 64 KB, each different text once; the 82 place names fit easily.
+
+Text the game copies or overwrites, found with the marker build (all linted by `tools/width_gate.py`):
+- Forms of address (君, さん.. for `[c:ff340300]`) are copied to 16 bytes on the stack: `copy_long_text`, 15 characters.
+- `１位` (0xDB3F8): the ranking writes the digit into its second byte, so it keeps a full-width `１` first, 6 characters.
+- Item and skill descriptions show twice: wrapped in 208 units x 4 lines, and whole on one line across the battle
+  screen (drawn at size 20 by the patch): 800 units in all.
+- Four questions are drawn at a fixed x that centres the Japanese: `centred_general` / `centred_clipped` centre them.

@@ -10,3 +10,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/pipeline.md` §Extract: strings of the executable can be lookup keys (CSV column names, voice folder names). A marker build shows it at once: a menu that can't open a file. Keep them out of the translatable list.
 - `references/pipeline.md` §Marker: fill the marker to the box, not to the Japanese, and mark strings that share a window with the next one; a trailing script line break scrolls a full two-line marker away and looks like an engine bug.
 - `references/pipeline.md` §Extract: maps can hold further scripts at the end of the file, reached from a table of phases. A test that searches the rest of each file for kana (with pictures zeroed) finds them.
+- `references/pipeline.md` §Marker: a text wider than its box makes unsigned centring math wrap, so it lands off screen: an empty window in the marker build can mean "too wide", not "not drawn".
+- `references/pipeline.md` §Marker: tour every place a string is shown, not one per group: descriptions fitted their wrapped box but ran off the one-line battle banner.

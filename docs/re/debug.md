@@ -27,7 +27,15 @@ python -X utf8 tools/debug/explore.py build/marker.iso try buy shop "circle 150 
 `SCRIPT/S02_OP_.BIN` is an unused older draft of `S02_OP` (only `DIR.TXT` names it; runs black). map_50..59
 share one formation screen, so their proof shots match.
 
-Menu, SYSTEM.DAT and ELF strings have no viewer: they are reached by their screen's scene.
+Menu, SYSTEM.DAT and ELF strings have no viewer: they are reached by their screen's scene. Texts a cold boot cannot
+show are forced (`--var`, details at the top of `warp.lua`): `VIEWER=<frame>` opens the battle debug viewer (circle
+wins: result screen), `SOUL=<frame>` gives everyone a soul god, `POKE={{frame,address,word},..}` writes memory. Used for
+`docs/boxes.tsv`, all with `SCENE='ops:2010'` or `'ops:2000'`:
+- battle popup / reward: `POKE={{7000,0x1E54E8,0x1BF1B8,4}}` copies a string to the banner while a command is chosen;
+- bonus effect: `{3000,0x12F048,0x240F0001}`; battle bonus: `SOUL=3500`, `{3000,0x12F12C,0x240F0004}` and
+  `{3800,0x12E9E0,0x24100008}`, then open equipment in the formation menu (shows the soul god page instead);
+- formation count: `{3000,0x1310A4,0}`, item page.
+Triangle on the map opens the party menu, Start the map menu, L2 the list of places.
 
 ## RAM (v2.01)
 

@@ -86,6 +86,9 @@ def test_long_place_names_become_long_texts():
     ("scenario/A", "dlg", "あ", "", "i" * 65, "65 characters"),
     ("scenario/A", "dlg", "あ", "", "W" * 40, "units wide"),
     ("scenario/A", "choice", "あ", "", "i" * 40, "40 characters"),
+    ("scenario/A", "dlg", "[c:ff32030003000000][c:ff340300]！", "", "[c:ff32030003000000]Hey, [c:ff340300]!", None),
+    ("scenario/A", "dlg", "[c:ff32030003000000][c:ff340300]！", "", "[c:ff32030003000000]Hey, you!", None),
+    ("scenario/A", "dlg", "[c:ff32030003000000][c:ff340300]！", "", "Hey, [c:ff340300]!", "codes differ"),
     ("system", "system", "あ", "", "A wooden sword that deals steady damage. For Asuka only.", None),
     ("system", "system", "あ", "", "A wooden sword that deals steady damage. " * 3, "lines"),
     ("omake/bu01", "text", "あ/[n]い[n]", "", "A[n]b[n]", "line ends"),
@@ -93,12 +96,25 @@ def test_long_place_names_become_long_texts():
 ))
 def test_width_gate(stem, kind, jp, joined, en, wrong):
     found = list(width_gate.problems(stem, {"id": "020449", "kind": kind, "jp": jp, "joined": joined, "en": en}))
-    assert not found if wrong is None else wrong in found[0]
+    assert not found if wrong is None else any(wrong in f for f in found)
 
 
 def test_lookup_keys_stay_japanese():
     e = {"id": "0db488", "kind": "menu", "jp": "画像", "en": "Picture"}
     assert "must stay Japanese" in next(width_gate.problems("exe", e))
+
+
+def test_description_fits_the_battle_banner():
+    e = {"id": "020500", "kind": "description", "jp": "攻撃", "en": " ".join(["mmmmmmmm"] * 5)}
+    four = {**e, "en": " ".join(["mmmmmmmm"] * 4)}
+    assert not list(width_gate.problems("system", four))
+    assert any("across the battle screen" in p for p in width_gate.problems("system", {**e, "en": e["en"] + " mmmmmmmm"}))
+
+
+def test_rank_keeps_the_character_the_game_overwrites():
+    e = {"id": "0db3f8", "kind": "menu", "jp": "１位", "en": "１."}
+    assert not list(width_gate.problems("exe", e))
+    assert "must begin with" in next(width_gate.problems("exe", {**e, "en": "No. 1"}))
 
 
 @needs_disc

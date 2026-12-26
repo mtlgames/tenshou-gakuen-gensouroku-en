@@ -1,0 +1,62 @@
+# Every box text is drawn in, measured in the marker build. Width in units: 26 = one full-width character.
+# The pixel lint (tools/width_gate.py, budgets in tools/boxes_px.py) owns the widths. Shots: gitignored, remade
+# with tools/marker.py and tools/debug/warp.lua (docs/re/debug.md).
+# group	wrap	line_max	shot	note
+album title	px	468	work/qa/shots/boxes/album title.png	-
+battle bonus	px	156	work/qa/shots/boxes/battle bonus.png	soul god page, forced with SOUL and POKE
+battle command	px	104	work/qa/shots/boxes/battle command.png	-
+battle condition	px	572	work/qa/shots/boxes/battle condition.png	-
+battle menu	px	104	work/qa/shots/boxes/battle menu.png	-
+battle message	px	520	work/qa/shots/boxes/battle message.png	2 lines a page, 36 characters a line
+battle popup	px	520	work/qa/shots/boxes/battle popup.png	forced with POKE (warp.lua): text copied to the banner buffer 0x1E54E8
+battle result	px	182	work/qa/shots/boxes/battle result.png	-
+battle result label	px	86	work/qa/shots/boxes/battle result label.png	a number follows
+battle reward	px	520	work/qa/shots/boxes/battle reward.png	forced with POKE: same banner as the popups
+battle turn	px	130	work/qa/shots/boxes/battle turn.png	-
+bonus effect	px	156	work/qa/shots/boxes/bonus effect.png	forced with POKE: the box is empty without an effect
+character name	px	78	work/qa/shots/boxes/character name.png	-
+choice	px	468	work/qa/shots/boxes/choice.png	39 characters
+config help	px	468	work/qa/shots/boxes/config help.png	starts with a full-width space for the picture of the button
+confirm	px	468	work/qa/shots/boxes/confirm.png	-
+description	px	208	work/qa/shots/boxes/description.png	4 lines, the engine wraps at spaces; whole on one line in battle: 800 units (skill name.png)
+dialogue	px	520	work/qa/shots/boxes/dialogue.png	2 lines a page, 64 characters a line
+error message	px	494	work/qa/shots/boxes/error message.png	only when the disc or a file fails
+extras character name	px	208	work/qa/shots/boxes/extras character name.png	-
+extras help	px	286	work/qa/shots/boxes/extras help.png	-
+extras locked	px	208	work/qa/shots/boxes/extras locked.png	-
+extras sound menu	px	78	work/qa/shots/boxes/extras sound menu.png	a number follows
+extras sound title	px	468	work/qa/shots/boxes/extras sound title.png	-
+extras text	px	520	work/qa/shots/boxes/extras text.png	-
+form of address	px	104	work/qa/shots/boxes/form of address.png	inserted into dialogue; 15 characters
+formation count	px	56	work/qa/shots/boxes/formation count.png	the id is wider than the box, a count is not
+formation menu	px	78	work/qa/shots/boxes/formation menu.png	-
+hero name	px	104	work/qa/shots/boxes/hero name.png	default names: 5 letters, copied as 5 bytes (a player can type 6)
+hero nickname	px	130	work/qa/shots/boxes/hero nickname.png	default nickname: 8 letters, copied as 9 bytes (a player can type 10)
+item name	px	182	work/qa/shots/boxes/item name.png	narrowest of its boxes: battle list, formation, shop, exchange page
+map heading	px	156	work/qa/shots/boxes/map heading.png	-
+map menu	px	104	work/qa/shots/boxes/map menu.png	-
+map message	px	520	work/qa/shots/boxes/map message.png	-
+map place	px	300	work/qa/shots/boxes/map place.png	-
+map question	px	468	work/qa/shots/boxes/map question.png	-
+memory card message	px	650	work/qa/shots/boxes/memory card message.png	-
+name label	px	62	work/qa/shots/boxes/name label.png	-
+nickname label	px	104	work/qa/shots/boxes/nickname label.png	-
+place name	px	236	work/qa/shots/boxes/place name.png	-
+rank	px	104	work/qa/shots/boxes/rank.png	-
+ranking name	px	260	work/qa/shots/boxes/ranking name.png	-
+ranking unit	px	34	work/qa/shots/boxes/ranking unit.png	m, cm, points, pieces: the narrowest column (m)
+save chapter	px	160	work/qa/shots/boxes/save chapter.png	-
+save money	px	175	work/qa/shots/boxes/save money.png	-
+save place	px	208	work/qa/shots/boxes/save place.png	-
+save slot	px	130	work/qa/shots/boxes/save slot.png	-
+save time	px	140	work/qa/shots/boxes/save time.png	-
+save yes or no	px	78	work/qa/shots/boxes/save yes or no.png	-
+shop count	px	52	work/qa/shots/boxes/shop count.png	the id is wider than the box, a count is not
+shop menu	px	52	work/qa/shots/boxes/shop menu.png	-
+shop number	px	26	work/qa/shots/boxes/shop number.png	page number of the sell page; the id is wider than the box
+skill name	px	182	work/qa/shots/boxes/skill name.png	-
+speaker name	px	78	work/qa/shots/boxes/speaker name.png	-
+training ranking	px	76	work/qa/shots/boxes/training ranking.png	first character stays a full-width 1: the game writes the rank over it; 6 characters
+training result	px	468	work/qa/shots/boxes/training result.png	-
+training rules	px	624	work/qa/shots/boxes/training rules.png	-
+yes or no	px	78	work/qa/shots/boxes/yes or no.png	-

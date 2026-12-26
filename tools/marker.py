@@ -3,14 +3,16 @@
 usage: python -X utf8 tools/marker.py [STEM ...]   # -> build/marker.iso; STEM: only these script/ files (prefix)
        python -X utf8 tools/marker.py --torture    # -> build/torture.iso: every dialogue shows all ASCII characters
 
-A string's id is written <id>. printf conversions stay, in order. The budgets are the boxes of tools/boxes_px.py."""
+A string's id is written <id>. printf conversions and [c:..] commands (the hero's names, effects) stay, in order. The budgets are the boxes of tools/boxes_px.py."""
 import json
+import re
 import sys
 
 import boxes_px
 import build
 import extract
 import font
+import width_gate
 
 TORTURE = "--torture" in sys.argv[1:]
 OUT = build.ROOT / ("build/torture.iso" if TORTURE else "build/marker.iso")
@@ -19,7 +21,8 @@ FILLER = "Quick wizards jump over the lazy dogs, mixing five boxes of quality in
 
 def line(start, room, chars, seed):
     """start plus filler words up to room units wide (26 = one full-width character) and chars characters."""
-    out, room, chars = start, room - font.measure(start, font.CELL), chars - len(start.encode("cp932"))
+    drawn = width_gate.shown(start)
+    out, room, chars = start, room - font.measure(drawn, font.CELL), chars - len(drawn.encode("cp932"))
     for i in range(200):
         word = (" " if out else "") + FILLER[(seed + i) % len(FILLER)]
         width = font.measure(word, font.CELL)
@@ -43,18 +46,21 @@ def marker(stem, e):
     if TORTURE and e["kind"] == "dlg":
         return torture(box, boxes_px.pages(e, box)[0])
     name = f"<{e['id'].lstrip('0') or '0'}>"
-    if font.measure(name, font.CELL) > box.units:
+    if font.measure(name, font.CELL) > box.units or len(name) > box.chars:
         name = name.strip("<>")
+    if box.group == "training ranking":  # the rank goes over the first character
+        return e["jp"][0] + e["id"][-3:]
     if box.group == "place name":  # each is a long text here (82 in English): wide letters keep the list short
         return name + "W" * int((box.units - font.measure(name, font.CELL)) // font.widths()[ord("W")])
-    first = " ".join([name, *boxes_px.FORMAT.findall(e["jp"])])
+    first = " ".join([name, *boxes_px.FORMAT.findall(e["jp"]), *filter(None, ["".join(re.findall(r"\[c:[^\]]*\]", e["jp"]))])])
     lead = "　" if box.group == "config help" else ""  # room for the picture of the button
     seed, text = int(e["id"], 16) % len(FILLER), []
     if box.group == "extras text":
         return "[n]".join(jp and line(first if i == 0 else "", box.units, box.chars, seed + 7 * i).replace(",", "")
                           + "/" * jp.endswith("/") for i, jp in enumerate(e["jp"].split("[n]")))
     for page, lines in enumerate(boxes_px.pages(e, box)):
-        text.append("[n]".join(line(lead + first if page == i == 0 else "", box.units, box.chars, seed + 7 * i)
+        room = box.units - (lines * box.units - boxes_px.BANNER) // lines if box.wraps else box.units
+        text.append("[n]".join(line(lead + first if page == i == 0 else "", room, box.chars, seed + 7 * i)
                                for i in range(lines)))
     if box.wraps:
         return text[0].replace("[n]", " ")
