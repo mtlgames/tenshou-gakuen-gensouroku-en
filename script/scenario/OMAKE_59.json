@@ -7,56 +7,56 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "くっ……[p:20]くっくっ、[p:20][n]はははっ、ふふふふふっ……",
-   "en": ""
+   "en": "Heh...[p:20] Heh heh,[p:20][n]hahaha, hehehehehe..."
   },
   {
    "id": "000296",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "マ……マジかい……",
-   "en": ""
+   "en": "Y... Ya gotta be kiddin'..."
   },
   {
    "id": "0002c5",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ナギが……[p:80]笑ってる……[p:160][n]はははっ、[p:60]笑ってるよ！",
-   "en": ""
+   "en": "Nagi's...[p:80] laughing...[p:160][n]Hahaha,[p:60] he's laughing!"
   },
   {
    "id": "00031a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おい、飛河！！[p:20][n]オノレ、やればできるやないかい！",
-   "en": ""
+   "en": "Hey, Hikawa!![p:20][n]So ya can do it if ya try!"
   },
   {
    "id": "000361",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おい、一体どないしたんや！？",
-   "en": ""
+   "en": "Hey, what in the world's gotten into ya!?"
   },
   {
    "id": "000398",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……いや、[p:40]昔を思い出したら自然に……[p:100][n]何か変だったかな……",
-   "en": ""
+   "en": "...Nothing.[p:40] I remembered the old days, and it just[n]came out...[p:100] Was it strange...?"
   },
   {
    "id": "0003f5",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや……変やない！[p:20][n]変なことあるかい！！",
-   "en": ""
+   "en": "No... It ain't strange![p:20][n]There ain't nothing strange about it!!"
   },
   {
    "id": "00043e",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……また戻れるのかな、[p:80]俺達……",
-   "en": ""
+   "en": "...I wonder if we can go back...[p:80] to how we were..."
   }
  ]
 }

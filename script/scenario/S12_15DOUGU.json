@@ -13,105 +13,105 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "おっ、元気そうじゃないですか[n][c:ff340000]くん……",
-   "en": ""
+   "en": "Ah, you look well, [c:ff340000]-kun..."
   },
   {
    "id": "0000d4",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "そういえば、あの一件以来、[n]きちんと会ったのは初めてだったね",
-   "en": ""
+   "en": "Come to think of it, this is the first time we've met[n]proper since all that."
   },
   {
    "id": "00012a",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "郷の遣いで、東京の方へ[n]行ってましてね……",
-   "en": ""
+   "en": "I was away on the village's business in Tokyo, you[n]see..."
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "執行部からの始末記には[n]目を通しましたが、風間の件では……",
-   "en": ""
+   "en": "I have read the Committee's report on the incident,[n]but as for the matter of Kazama..."
   },
   {
    "id": "0001a6",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "大変でしたね",
-   "en": ""
+   "en": "That must have been very hard on you."
   },
   {
    "id": "0001cc",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "その昔ね……康胤……[w][c:ff69190103]風間は、アンタや九条のように[n]郷に期待をかけられた学生でさ[w][c:ff69190203]今で言う、執行部みたいなトコで[n]あたしらが盛り立てていたんだよ",
-   "en": ""
+   "en": "A long time ago... Yasutane...[w][c:ff69190103]Kazama was a student the village pinned its hopes[n]on, just like you and Kujou.[w][c:ff69190203]He was in somethin' like what ya'd call the[n]Committee nowadays,[w]and we were the ones backin' him up."
   },
   {
    "id": "00027e",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ところが、さる封処で……[n]イズナ……と名乗る娘と出会ってから[w]風間は、富士の洞穴に執着を……[n]まるで、取憑かれたかのようにね[w]まあ、今思えば、何か触発されるモノが[n]あったんでしょうが……[w][c:ff69170103]やがて、風間に誘われるがままに[w]天魔排除を名目に、あの洞穴へ[n]我々で討魔に向かったはいいが、[w]奥底で………[p:20]シズナを護る霊気に[n]我々は粉砕されてしまいまして……",
-   "en": ""
+   "en": "But then, at a certain seal site... he met a girl who[n]called herself Izuna, and after that,[w]Kazama became obsessed with the caves of Fuji... as[n]if he were possessed.[w]Well, looking back now, I suppose something had[n]been set off in him...[w][c:ff69170103]Before long, at Kazama's invitation,[w]we went into that cave on a quelling, on the pretext[n]of clearing out tenma. So far, so good.[w]But deep inside...[p:20] the spirit energy protecting[n]Shizuna shattered us..."
   },
   {
    "id": "0003f6",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "何でアイツが、あんな洞穴を[n]知っていたのかは未だに解らないけどさ[w][c:ff69190103]とにかく、それ以来あたしらは[n]心にも身体にもキズ持っちまって……[w][c:ff69190203]天照館を卒業してから[n]まともに鎮守人は続けられなかったのさ",
-   "en": ""
+   "en": "How he ever knew about a cave like that, I still ain't[n]figured out.[w][c:ff69190103]Anyhow, ever since then, we've been carryin' scars,[n]body and heart both...[w][c:ff69190203]After we graduated from Tenshoukan, we couldn't[n]go on bein' proper shizumori."
   },
   {
    "id": "0004d6",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "風間も、あの一件以来、[w]本当に何かに憑かれたのか[n]人知れず上昇志向の権化と化したのです[w]彼の心の闇を知っていたのは、[n]一緒に事故にあった私達だけですがね",
-   "en": ""
+   "en": "And Kazama, too, ever since that day...[w]Perhaps he really was possessed by something.[w]Without anyone knowing, he became ambition[n]incarnate.[w]The only[w]ones who knew of the darkness in his heart were[n]those of us who had been in that accident with him."
   },
   {
    "id": "00057d",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "私たちは、友ひとり鎮守めるコトも[n]出来なかったというワケです……ふふ",
-   "en": ""
+   "en": "So you see, we couldn't even quell a single friend...[n]Heh."
   },
   {
    "id": "0005db",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "でね、対シズナ用の焔爆連鎖のことを[n]知ったのは、つい最近さ[w][c:ff69190103]あんたらに、あたし達のような思いを[n]させたくない、その一心で[w]郷司を締め上げたら、[n]案外、すぐ吐いたのさ",
-   "en": ""
+   "en": "Then just the other day, we got wind of a[n]flame-burst chain made to use against Shizuna.[w][c:ff69190103]All we wanted was to spare you lot from goin'[n]through what we did.[w]So we put the squeeze on the Chief, and he spilled[n]it a whole lot faster than I figured."
   },
   {
    "id": "000693",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まあ、命からがら脱出できたのは[n]まだ悪運があるということかね",
-   "en": ""
+   "en": "Well, seein' as we got out by the skin of our teeth, I[n]guess the devil's luck is still with us."
   },
   {
    "id": "0006e9",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "いや、まだこの世の煉獄に立ち会え、[n]という天の詔だと思うよ……",
-   "en": ""
+   "en": "No, I think Heaven's telling us to stick around and[n]see a little more of this hell on earth..."
   },
   {
    "id": "000733",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "だからね、[c:ff340000]くん[n]忘れられることはできるだけ忘れて、[w]今しばらくこの地で[n]踏ん張ろうと思ってます",
-   "en": ""
+   "en": "And so, [c:ff340000]-kun, I mean to forget as much[n]as can be forgotten,[w]and carry on here in the village a little while yet."
   },
   {
    "id": "0007ae",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まあ、あたしには商売あるしね[w]あんたも、忘れることが成長への[n]一歩だと思って、頑張りな",
-   "en": ""
+   "en": "Well, I got my business, see.[w]You oughta figure forgettin' is one step toward[n]growin' up, too. So do yer best."
   }
  ]
 }

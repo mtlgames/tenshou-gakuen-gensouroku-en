@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "説明してもムダだ[p:80][n][r:コイ]天[r:ツら]照の討魔に、血は出ない……",
-   "en": "No use explaining.[p:80] When this Tenshou lot quell, no[n]blood is shed..."
+   "en": "No use explaining.[p:80] Tenshou's quellings are[n]bloodless..."
   },
   {
    "id": "0009e6",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": "That[p:70] is how we of Tsukuyomi, the shadows, fight..."
+   "en": "That[p:70] is how we fight. Tsukuyomi, the yin to your[n]yang..."
   },
   {
    "id": "000d33",
@@ -313,7 +313,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": "That[p:70] is how we of Tsukuyomi, the shadows, fight..."
+   "en": "That[p:70] is how we fight. Tsukuyomi, the yin to your[n]yang..."
   },
   {
    "id": "00123d",

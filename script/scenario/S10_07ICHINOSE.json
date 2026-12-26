@@ -180,7 +180,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "誰でもいいけど、ウチらにアヤつけたの[n]後悔させてやろうじゃない！！[w]あたしの心も触ったんだ、許さないよ！[n]何度、転生しようとね！[w]さぁ、手分けしてヨソあたるわよ！",
-   "en": "I don't care who it is, let's make 'em sorry they ever[n]picked a fight with us!![w]They got their hands on my heart, too, and I ain't[n]forgiving that![w]I don't care how many times they're reborn![w]C'mon, let's split up and check the other places!"
+   "en": "I don't care who it is, let's make 'em sorry they ever[n]picked a fight with us!![w]They even got inside my head, and I ain't forgiving[n]that! I don't care how many times they're reborn![w]C'mon, let's split up and check the other places!"
   },
   {
    "id": "000938",
@@ -214,7 +214,7 @@
    "kind": "dlg",
    "speaker": "？",
    "jp": "早く……[p:20]顔が見たいなあ……",
-   "en": "I want to see your face...[p:20] soon..."
+   "en": "I can't wait...[p:20] to see your face..."
   },
   {
    "id": "000d0e",
@@ -480,7 +480,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "きっとね……[p:80]神子ってのは、[p:70][n]キミなんだと思うよ",
-   "en": "I'm sure of it...[p:80] The Divine Child...[p:70][n]I think that's you, you know?"
+   "en": "You know...[p:80] I really do think[p:70][n]the Divine Child is you."
   },
   {
    "id": "001ac4",

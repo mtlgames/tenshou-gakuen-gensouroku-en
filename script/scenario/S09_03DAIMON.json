@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "オリジナルと呼ばれる法眼なる男を[n]知っているわね[w]アイツが被っている肉体が[n]ここにあるはず……",
-   "en": "You know the man called the Original, the one[n]named Hougen.[w]The flesh he's wearing should be here somewhere..."
+   "en": "You know the man called the Original, the one[n]named Hougen.[w]There should be a body here to match the one he's[n]wearing..."
   },
   {
    "id": "00031e",
@@ -312,14 +312,14 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "いよいよ、私は東京の主となる[w]ごらんなさい、[p:20]新しい月詠のシンボルだ[p:20][n]闇によって、この地を支配するためのね",
-   "en": "At long last, I shall be the master of Tokyo.[w]Behold,[p:20] the symbol of the new Tsukuyomi,[p:20] from[n]which this land will be ruled by darkness."
+   "en": "At long last, I will be the master of Tokyo.[w]Take a look.[p:20][w]The symbol of the new Tsukuyomi,[p:20] from which we[n]shall rule this land through darkness."
   },
   {
    "id": "000f3a",
    "kind": "dlg",
    "speaker": "森",
    "jp": "新しい秩序、[p:20]真世紀を生み出すに[n]ふさわしい舞台だ",
-   "en": "A stage worthy of giving birth[p:20] to a new order, to the[n]True Century."
+   "en": "The perfect stage[p:20] on which to launch a new order,[n]the True Century."
   },
   {
    "id": "000f9b",
@@ -967,7 +967,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "この先にいるのかい？　[r:タ]俺[r:ー]達[r:ゲ]の[r:ッ]獲[r:ト]物は？",
-   "en": "So they're up ahead, are they? Our targets."
+   "en": "So our quarry's up ahead, is it?"
   },
   {
    "id": "0032aa",
@@ -1122,7 +1122,7 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "知らないね……[p:20]知っていても……[n]あの方の……[p:20]ことは……[w]しゃべるワケ……[p:20]ないだろ……",
-   "en": "I don't know...[p:20] And even if I did...[p:20] anything about[n]that gentleman...[w]do you really think...[p:20] I'd tell you...?"
+   "en": "I don't know...[p:20] And even if I did...[p:20] about him, of all[n]men...[w]do you really think...[p:20] I'd breathe a word...?"
   },
   {
    "id": "00399d",
@@ -1136,7 +1136,7 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "アンタには……[p:20]アンタには分からないよ[n]真の転生が、持つ苦しみなど……[w][r:かご]篭[r:め]目は……[p:20]それを解放……",
-   "en": "You'd...[p:20] you'd never understand. The suffering a[n]true reincarnation has to bear...[w]The Kagome...[p:20] can free us from..."
+   "en": "You'd...[p:20] you'd never understand. The suffering a[n]true reincarnation has to bear...[w]Kagome...[p:20] can bring release from it..."
   },
   {
    "id": "003a85",
@@ -1286,7 +1286,7 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "…[p:20][c:ff6a090200]コウ…[p:20]ボクたちの身体の中には……",
-   "en": "...[p:20][c:ff6a090200]Kou...[p:20] Inside our bodies, there is..."
+   "en": "...[p:20][c:ff6a090200]Kou...[p:20] Inside us, they..."
   },
   {
    "id": "0041e0",
@@ -1392,7 +1392,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それでいい……[p:20][c:ff69090103]今のボクの存在を[n]イヤでも認めるのなら……",
-   "en": "That's enough...[p:20] [c:ff69090103]As long as you accept that I'm here[n]now, like it or not..."
+   "en": "That's enough...[p:20] [c:ff69090103]As long as you accept me as I am[n]now, like it or not..."
   },
   {
    "id": "004523",
@@ -1642,7 +1642,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし…[p:20]今後、執行部は、[w]そのようなことを気にしながらの[n]活動をするつもりはありません",
-   "en": "However...[p:20] from now on, the Committee has no[n]intention[w]of carrying out its activities while worrying about[n]such things."
+   "en": "However...[p:20] from now on, the Committee[w]will not let such fears dictate what it does."
   },
   {
    "id": "00527e",
@@ -1656,7 +1656,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その時々で、最善と思われることを[n]私たち自身が考え、[p:20]行動する…[w][c:ff69010103]もし仮に、[p:20]郷の長老衆によって[n]解散という結論に達したならば…[w]その結果を謹んで承り[n]私設的に活動するまで…[w][c:ff69010203]形はどうあれ、[p:20]討魔活動を[n]やめるつもりもありません",
-   "en": "At each moment, we ourselves shall consider what[n]seems best,[p:20] and act on it...[w][c:ff69010103]And if,[p:20] by chance, the village Elders should come to[n]the conclusion that we must disband...[w]then we shall respectfully accept that outcome, and[n]carry on independently...[w][c:ff69010203]Whatever form it may take,[p:20] we have no intention of[n]giving up our quelling, either."
+   "en": "In each situation, we shall decide for ourselves[n]what is best,[p:20] and act on it...[w][c:ff69010103]And if,[p:20] by chance, the village Elders should decide[n]to disband us...[w]we shall respectfully accept their decision, and[n]carry on independently.[w][c:ff69010203]Whatever form it may take,[p:20] we shall never cease[n]our quelling."
   },
   {
    "id": "005391",

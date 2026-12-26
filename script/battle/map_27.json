@@ -7,262 +7,262 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ふふふ、じゃあね[n]がんばって……僕の期待に応えてよ",
-   "en": ""
+   "en": "Heh... See you, then. Do your[n]best... and don't let me down, okay?"
   },
   {
    "id": "00268f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの大量の御封石が[n]巨大な転位結界を作り出している……",
-   "en": ""
+   "en": "All those Seal Stones are creating a[n]gigantic transfer barrier..."
   },
   {
    "id": "0026d4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私の力がどこまで通用するか",
-   "en": ""
+   "en": "I wonder how effective my power will[n]be against it..."
   },
   {
    "id": "002723",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "とりあえずさ、[n]やって見りゃいいじゃん",
-   "en": ""
+   "en": "C'mon, why don't we just give it a[n]shot?"
   },
   {
    "id": "002758",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "目指すのは石に囲まれたスペースだね！",
-   "en": ""
+   "en": "That space with the stones all[n]around it,[w]that's where we're headed!"
   },
   {
    "id": "0027c9",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "やってみましょう！",
-   "en": ""
+   "en": "Let's give it a try!"
   },
   {
    "id": "0027ea",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "御封石を破壊し、[n]結界中央を目指しましょう！",
-   "en": ""
+   "en": "Let's destroy the Seal Stones and[n]head for the center of the barrier!"
   },
   {
    "id": "002863",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "分析は不可能……か[n]じゃあ、とにかくやってみることだ",
-   "en": ""
+   "en": "Analysis impossible... Then we[n]simply try."
   },
   {
    "id": "0028a6",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "石を破壊し、結界内に入る！",
-   "en": ""
+   "en": "We destroy the stones and enter the[n]barrier!"
   },
   {
    "id": "0028fb",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "うじうじ、考えるなよ！！",
-   "en": ""
+   "en": "Oh, quit agonizing over it already!!"
   },
   {
    "id": "002922",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "とりあえずやって見りゃいいだろ！！[n]あたしが確かめてやるよ",
-   "en": ""
+   "en": "Just try it and see, okay!! I'll[n]check it out myself!"
   },
   {
    "id": "002997",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ふう、ダメもとでやってみるか？",
-   "en": ""
+   "en": "Whew, wanna give it a shot? Got[n]nothing to lose, right?"
   },
   {
    "id": "0029c4",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "それで……ホントにダメだったら[n]別の方法考えようぜ！！",
-   "en": ""
+   "en": "And if it's REALLY no good... then[n]we'll think up another way, baby!!"
   },
   {
    "id": "002a39",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そう、ですね[n]とにかく、やってみましょう",
-   "en": ""
+   "en": "You are... right. At any rate, let[n]us try."
   },
   {
    "id": "002a70",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "みなさん！！　御封石を破壊し、[n]結界の中央へ！！",
-   "en": ""
+   "en": "Everyone!![w]Destroy the Seal Stones, and go to[n]the center of the barrier!!"
   },
   {
    "id": "002aaf",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あとは私が転位結界の呪を唱えます",
-   "en": ""
+   "en": "I will then chant the spell for the[n]transfer barrier."
   },
   {
    "id": "002ade",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "中央にたどり着いた方の力で、[n]私の呪が増幅され、結界相殺に……",
-   "en": ""
+   "en": "The power of whoever reaches the[n]center will amplify my spell,[w]and the barriers will cancel out..."
   },
   {
    "id": "002b2b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "時間の猶予はありません[n]みなさん、……行きましょう！",
-   "en": ""
+   "en": "We have no time to spare.[n]Everyone... let us go!"
   },
   {
    "id": "002b8e",
    "kind": "condition",
    "jp": "転位結界（天照館・武道館）",
-   "en": ""
+   "en": "Transfer Barrier (Tenshoukan Martial Arts Hall)"
   },
   {
    "id": "002ba9",
    "kind": "condition",
    "jp": "転位結界にたどり着け！",
-   "en": ""
+   "en": "Reach the transfer barrier!"
   },
   {
    "id": "002bc1",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "002bce",
    "kind": "condition",
    "jp": "転位結界の発動",
-   "en": ""
+   "en": "The transfer barrier is activated"
   },
   {
    "id": "1b5420",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "転位の呪を唱えます！！",
-   "en": ""
+   "en": "I shall chant the spell of[n]transfer!!"
   },
   {
    "id": "1b5445",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "みなさん！",
-   "en": ""
+   "en": "Everyone!"
   },
   {
    "id": "1b545e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私の詞に意識を集中して……[n]力を、力をわけてください！！",
-   "en": ""
+   "en": "Focus your minds upon my words...[w]Your power! Please, lend me your[n]power!!"
   },
   {
    "id": "1b54f3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おう！　さっさとやっちゃって！",
-   "en": ""
+   "en": "You got it! Hurry up and do your[n]thing!"
   },
   {
    "id": "1b5574",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "は、はい！　どうぞ！！",
-   "en": ""
+   "en": "Y-yes! Please, go ahead!!"
   },
   {
    "id": "1b55ed",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "了解した……",
-   "en": ""
+   "en": "Understood..."
   },
   {
    "id": "1b565c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "まかせな！！",
-   "en": ""
+   "en": "Leave it to me!!"
   },
   {
    "id": "1b56cb",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ＯＫ！　いつでもいいぜ！！",
-   "en": ""
+   "en": "OK! Ready anytime, baby!!"
   },
   {
    "id": "1b5742",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "さぁ、早く！！",
-   "en": ""
+   "en": "Now, make haste!!"
   },
   {
    "id": "1b57b3",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いつでもいいじょぉ",
-   "en": ""
+   "en": "Koto's ready aaanytime!"
   },
   {
    "id": "1b5828",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "承知！！",
-   "en": ""
+   "en": "Aye!!"
   },
   {
    "id": "1b5893",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いつでもええでぇ！",
-   "en": ""
+   "en": "Ready whenever ya are!"
   },
   {
    "id": "1b5908",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "了解した",
-   "en": ""
+   "en": "Understood."
   },
   {
    "id": "1b5953",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いきます！！",
-   "en": ""
+   "en": "Here I go!!"
   },
   {
    "id": "1b596e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "現世の大神、幽界の大神[n]その姿を我が前に現し給え、恵み給え",
-   "en": ""
+   "en": "O great gods of the living world, O[n]great gods of the spirit world,[w]show your forms before me and grant[n]me your blessing."
   },
   {
    "id": "1b59b7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その力を持ちて大地を返し、[n]願わくば、我が望みを叶え給え！",
-   "en": ""
+   "en": "With that power turn back the earth,[n]and, I beseech ye, fulfill my wish!"
   },
   {
    "id": "1b5b22",
@@ -276,42 +276,42 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だめなの……？[n]私では、止められないというの！？",
-   "en": ""
+   "en": "Is it no use...? Have I not the[n]power to stop it!?"
   },
   {
    "id": "1b5be4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "この力、転位結界が……は、つどう……",
-   "en": ""
+   "en": "This power... The transfer barrier[n]is... acti... vating..."
   },
   {
    "id": "1b5cd9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "！　な、なにこの力！！",
-   "en": ""
+   "en": "! Wh-what is this power!!"
   },
   {
    "id": "1b5cfe",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "「キミならなんとかできるだろ」って[n]このことだったの！！",
-   "en": ""
+   "en": "\"You could do something about it,[n]couldn't you?\"[w]So this is what he meant!!"
   },
   {
    "id": "1b5d69",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いけない！！　",
-   "en": ""
+   "en": "No, stop!!"
   },
   {
    "id": "1b5d86",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "結界の力に誘発されて、[n]験力を制御できていない！！",
-   "en": ""
+   "en": "The barrier's power has set it[n]off...[w]You cannot control your gen power!!"
   },
   {
    "id": "1b5dc7",
@@ -319,7 +319,7 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "だめぇえええ！　",
-   "en": ""
+   "en": "Nooooooo--"
   },
   {
    "id": "1b5de9",
@@ -334,14 +334,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "結界の発動が近い[n]急ぎましょう！！",
-   "en": ""
+   "en": "The barrier will soon activate. Let[n]us hurry!!"
   },
   {
    "id": "1b60d2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もうダメなの……？",
-   "en": ""
+   "en": "Is there no hope left...?"
   },
   {
    "id": "1b6107",
@@ -349,7 +349,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "あきらめるな！　結奈！！",
-   "en": ""
+   "en": "Don't you give up, Yuina!!"
   },
   {
    "id": "1b6133",
@@ -357,14 +357,14 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "も踏ん張れ！！",
-   "en": ""
+   "en": ", you hang in there, too!!"
   },
   {
    "id": "1b616a",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あきらめないで、紫上さん！！",
-   "en": ""
+   "en": "Please don't give up,[n]Shinokami-san!!"
   },
   {
    "id": "1b61af",
@@ -372,7 +372,7 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "弱気になってどうする",
-   "en": ""
+   "en": "Losing your nerve won't help."
   },
   {
    "id": "1b61d7",
@@ -380,63 +380,63 @@
    "speaker": "飛河",
    "joined": "before",
    "jp": "も支えてやれ！！",
-   "en": ""
+   "en": ", support her, too!!"
   },
   {
    "id": "1b6210",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ユイ！　あんたがあきらめてどうする[n]まだ時間はあるんだろ！？",
-   "en": ""
+   "en": "Yui![w]What good's it gonna do if YOU give[n]up? We've still got time, right!?"
   },
   {
    "id": "1b6275",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ベイベー、まかせな[n]オレっちが必ずたどり着く！！",
-   "en": ""
+   "en": "Leave it to me, baby! Yours truly's[n]gonna make it there, guaranteed!!"
   },
   {
    "id": "1b62c8",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく、[n]あてにならない人たちですこと",
-   "en": ""
+   "en": "Honestly, what an unreliable lot you[n]are."
   },
   {
    "id": "1b62ff",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ここは私が！",
-   "en": ""
+   "en": "I shall see to this!"
   },
   {
    "id": "1b6334",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "まだ、まだぁ[n]琴におまかせ！！",
-   "en": ""
+   "en": "Not yet, not yeeet! Leave it to[n]Koto!!"
   },
   {
    "id": "1b637b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まだまだ！！[n]ワシにまかせろ！！",
-   "en": ""
+   "en": "It's not over yet, lass!! Leave it[n]to me, I tell ye!!"
   },
   {
    "id": "1b63c4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうや、[n]あきらめるんやない",
-   "en": ""
+   "en": "That's right, don't ya go givin' up."
   },
   {
    "id": "1b6409",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "まだ時間はある[n]なにか方法を考えるぞ！！",
-   "en": ""
+   "en": "There is still time. We shall think[n]of some way!!"
   },
   {
    "id": "1b6452",
@@ -451,7 +451,7 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "私たちが、あきらめる訳にはいかない[n]そうですよね、",
-   "en": ""
+   "en": "We cannot be the ones to give up. Is[n]that not so--"
   },
   {
    "id": "1b64a9",

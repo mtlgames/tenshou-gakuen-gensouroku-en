@@ -19,14 +19,14 @@
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "ああ、[c:ff340000]様……[w][c:ff69140103]この暗雲の予兆に対し、方違え、符呪、[n]あらゆる対策を抗じましたが、[w]凶星の卦を変えること、[n]まかりなりませんでした[w][c:ff69140203]此度の決戦……[p:20]それがしにも命運は[n]測りかねまするが……",
-   "en": ""
+   "en": "Ah, [c:ff340000]-sama...[w][c:ff69140103]To avert the ill these dark clouds foretell,[w]I have tried rites of direction, talismans,[n]incantations, every measure known to me.[w]Yet the portent of the baleful star I could not alter.[w][c:ff69140203]The coming battle...[p:20] Even I cannot fathom what[n]fate it holdeth..."
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "[c:ff340000]様、[p:20]あなた様には、天行を[n]変える力、備えたりと信じてやみません[w][c:ff69140103]ご武運、ご祈願させていただきます",
-   "en": ""
+   "en": "[c:ff340000]-sama,[p:20][w]I believe with all my heart that in thee dwelleth the[n]power to change the very course of heaven.[w][c:ff69140103]I pray for thy fortune in battle."
   }
  ]
 }

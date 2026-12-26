@@ -6,54 +6,54 @@
    "id": "00074d",
    "kind": "condition",
    "jp": "腕試し（天照館・武道館）",
-   "en": ""
+   "en": "A Test of Skill (Tenshoukan Martial Arts Hall)"
   },
   {
    "id": "000766",
    "kind": "condition",
    "jp": "宝蔵院　鼎を倒せ！",
-   "en": ""
+   "en": "Defeat Kanae Houzouin!"
   },
   {
    "id": "00077a",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "15d3fa",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "うほ！！[n]もしかしてぇ～",
-   "en": ""
+   "en": "Woohooo!! Could it beee..."
   },
   {
    "id": "15d421",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "かった！！",
-   "en": ""
+   "en": "We won!!"
   },
   {
    "id": "15d481",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ぐはぁ！！[n]ワ、ワシがまけたのか……",
-   "en": ""
+   "en": "Gwah!! M-me... beaten...?"
   },
   {
    "id": "15d51c",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "むぎゅー[n]おそるべし、ぼうぼういん……",
-   "en": ""
+   "en": "Squiiish... Bozo-in is super[n]scary..."
   },
   {
    "id": "15d551",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あとはたのんだぁ……",
-   "en": ""
+   "en": "Koto leaves the rest to youuu..."
   }
  ]
 }

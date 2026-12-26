@@ -7,214 +7,214 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "では、イズナ[n]あとは頼んだぞ！",
-   "en": ""
+   "en": "Well then, Izuna, I leave the rest[n]to you!"
   },
   {
    "id": "003956",
    "kind": "dlg",
    "speaker": "森",
    "jp": "ふはっはははは",
-   "en": ""
+   "en": "Fwahahahaha!"
   },
   {
    "id": "0039c9",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "くっ！",
-   "en": ""
+   "en": "Ngh!"
   },
   {
    "id": "003a40",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "危ない！！　待つんや！！",
-   "en": ""
+   "en": "Look out!! Hold it!!"
   },
   {
    "id": "003b85",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "薙……突っこむなんて無謀やでぇ",
-   "en": ""
+   "en": "Nagi... Chargin' in like that's just[n]plain reckless..."
   },
   {
    "id": "003bf0",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "背中は任せた……晃……",
-   "en": ""
+   "en": "Watch my back... Kou..."
   },
   {
    "id": "003c97",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "茶番は終わりかえ？[n]それならば、参ろうか……",
-   "en": ""
+   "en": "Is the farce over, my dears? In that[n]case, shall we begin...?"
   },
   {
    "id": "003cfc",
    "kind": "condition",
    "jp": "真世紀（東京・月詠学院屋上）",
-   "en": ""
+   "en": "True Century (Tokyo: Tsukuyomi Academy Rooftop)"
   },
   {
    "id": "003d19",
    "kind": "condition",
    "jp": "イズナを倒せ！！",
-   "en": ""
+   "en": "Defeat Izuna!!"
   },
   {
    "id": "003d2b",
    "kind": "condition",
    "jp": "飛河の戦闘不能",
-   "en": ""
+   "en": "Hikawa is down"
   },
   {
    "id": "177bec",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "やったんか！？",
-   "en": ""
+   "en": "Did we get her!?"
   },
   {
    "id": "177c4f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……いや、まだだ、まだ息がある[n]トドメを",
-   "en": ""
+   "en": "...No. Not yet. Still breathing.[n]I'll finish her."
   },
   {
    "id": "177ca4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "待って！！　聞きたいことが！！",
-   "en": ""
+   "en": "Wait!! There is something I must ask[n]her!!"
   },
   {
    "id": "177d32",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "よっしゃ！　追いついた！！[n]みんな、こっちだよ！！",
-   "en": ""
+   "en": "All right! Caught up!! Over here,[n]you guys!!"
   },
   {
    "id": "177e3f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "！！　来てくれたんかぁ……",
-   "en": ""
+   "en": "!! Ya came all this way for us,[n]huh..."
   },
   {
    "id": "177eb8",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照の……[n]なにをしにこんなところへ……",
-   "en": ""
+   "en": "Tenshoukan... What are you doing[n]here...?"
   },
   {
    "id": "177f35",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あいつらは、そうや[n]ワイ以上にお節介な……",
-   "en": ""
+   "en": "That's them for ya. Even bigger[n]busybodies than me..."
   },
   {
    "id": "177fc0",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "コーちゃん、またせたね[n]さあ、みんな一気に……",
-   "en": ""
+   "en": "Sorry to keep you waiting, Kou-chan![n]Okay, everybody, all together now..."
   },
   {
    "id": "178012",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やっちゃうよ！！",
-   "en": ""
+   "en": "Let's get her!!"
   },
   {
    "id": "17808c",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "増えたか……[n]わらわらと集まりおって",
-   "en": ""
+   "en": "More of you... Swarming in from[n]every crack..."
   },
   {
    "id": "1780bf",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "こざかしい",
-   "en": ""
+   "en": "How impertinent."
   },
   {
    "id": "178134",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "！！　来てくれたんかぁ……[n]すまん、ワシ",
-   "en": ""
+   "en": "!! Ya came all this way for us,[n]huh... Sorry, I'm..."
   },
   {
    "id": "17816b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "早々に戦線離脱や……",
-   "en": ""
+   "en": "already droppin' outta the fight..."
   },
   {
    "id": "1781d4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うーん、いいって、いいって[n]あとはまかしときぃ！！",
-   "en": ""
+   "en": "Nah, it's fine, it's fine. We'll[n]take it from here!!"
   },
   {
    "id": "178263",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照の……[n]なにをしにこんなところへ……",
-   "en": ""
+   "en": "Tenshoukan... What are you doing[n]here...?"
   },
   {
    "id": "178302",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんなのきまってんじゃん[n]な、",
-   "en": ""
+   "en": "Do you even gotta ask?[n]Right--"
   },
   {
    "id": "178356",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[r:ワ]理[r:ケ]由あって助太刀致す",
-   "en": ""
+   "en": "...For reasons of our own, we shall[n]lend thee our swords."
   },
   {
    "id": "1783d4",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "西部劇の次は時代劇か[n]そろいも揃って……",
-   "en": ""
+   "en": "First a western, now a samurai[n]drama. Every one of you..."
   },
   {
    "id": "17840b",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "バカばっかりだな",
-   "en": ""
+   "en": "Nothing but idiots."
   },
   {
    "id": "178484",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "増えたか……[n]わらわらと集まりおって",
-   "en": ""
+   "en": "More of you... Swarming in from[n]every crack..."
   },
   {
    "id": "1784b7",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "こざかしい",
-   "en": ""
+   "en": "How impertinent."
   }
  ]
 }

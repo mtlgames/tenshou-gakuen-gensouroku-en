@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "さて、宴の準備が整ったようだ[n]始めようか……天照のものたちよ",
-   "en": ""
+   "en": "Now, the banquet stands ready. Shall[n]we begin... people of Tenshou?"
   },
   {
    "id": "00601b",
@@ -15,7 +15,7 @@
    "speaker": "風間",
    "joined": "after",
    "jp": "そして……神子・",
-   "en": ""
+   "en": "And... the Divine Child--"
   },
   {
    "id": "006033",
@@ -37,26 +37,26 @@
    "id": "006070",
    "kind": "condition",
    "jp": "風間　康胤（天照郷・富士洞穴内部）",
-   "en": ""
+   "en": "Yasutane Kazama (Tenshou: Inside the Fuji Cave)"
   },
   {
    "id": "006093",
    "kind": "condition",
    "jp": "風間を救え！！",
-   "en": ""
+   "en": "Save Kazama!!"
   },
   {
    "id": "0060a3",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "2363f4",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "お、おのれぇええええええ！！！",
-   "en": ""
+   "en": "C-curse youuuuuuuu!!!"
   }
  ]
 }

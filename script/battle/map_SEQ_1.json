@@ -6,33 +6,33 @@
    "id": "000894",
    "kind": "condition",
    "jp": "テスト戦闘",
-   "en": ""
+   "en": "Test Battle"
   },
   {
    "id": "00089f",
    "kind": "condition",
    "jp": "敵を殲滅せよ",
-   "en": ""
+   "en": "Wipe out the enemy"
   },
   {
    "id": "0008ad",
    "kind": "condition",
    "jp": "%1死亡",
-   "en": ""
+   "en": "%1 dies"
   },
   {
    "id": "07155c",
    "kind": "dlg",
    "speaker": "伊波",
    "jp": "うわー、やられたー",
-   "en": ""
+   "en": "Aaah, they got meee!"
   },
   {
    "id": "07159c",
    "kind": "dlg",
    "speaker": "伊波",
    "jp": "わーい、勝ったー",
-   "en": ""
+   "en": "Yaaay, we wooon!"
   }
  ]
 }

@@ -7,102 +7,102 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "いいか！[n]天魔は気にするな！",
-   "en": ""
+   "en": "Now listen! Don't bother with the[n]tenma!"
   },
   {
    "id": "0019e0",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "目的はあくまでも[n]御封岩にたどり着くことだ",
-   "en": ""
+   "en": "Our goal is to reach the Seal Rock,[n]and nothing else."
   },
   {
    "id": "001a37",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい、心得ております",
-   "en": ""
+   "en": "Yes, I understand."
   },
   {
    "id": "001ab2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "、ばらっち！！[n]いっくぞぉ！！",
-   "en": ""
+   "en": ", Baracchi!![n]Here we gooo!!"
   },
   {
    "id": "001afd",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "あやつら……[n]本当にわかっておるのだろうか……",
-   "en": ""
+   "en": "That lot... Did they really[n]understand a word I said...?"
   },
   {
    "id": "001b5e",
    "kind": "condition",
    "jp": "執行部員（天照郷・富士山中）",
-   "en": ""
+   "en": "Committee Members (Tenshou: Mt. Fuji Slopes)"
   },
   {
    "id": "001b7b",
    "kind": "condition",
    "jp": "御封岩にたどり着け！",
-   "en": ""
+   "en": "Reach the Seal Rock!"
   },
   {
    "id": "001b91",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "1516e0",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なに！！[n]すべての天魔を鎮めてしまったか？",
-   "en": ""
+   "en": "What!! You've quelled every last one[n]of the tenma?"
   },
   {
    "id": "151719",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "くっ！　あやつらの力、侮り難し……",
-   "en": ""
+   "en": "Ngh! Their strength is not to be[n]taken lightly..."
   },
   {
    "id": "1517a0",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "よし、御封岩に新たな封印を！[n]結！！　いけるか！？",
-   "en": ""
+   "en": "All right, a new seal for the Seal[n]Rock! Yui!! Can you do it!?"
   },
   {
    "id": "151815",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい、なんとか……[n]行きます！！",
-   "en": ""
+   "en": "Yes, I shall manage somehow... Here[n]I go!!"
   },
   {
    "id": "151844",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "鬼門を守りし[n]神々並びに鬼王の方々よ",
-   "en": ""
+   "en": "O ye gods and ye Demon Kings who[n]guard the demon gate,"
   },
   {
    "id": "151877",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "我が[r:しゅ]呪をもって[r:おん　]御[r:りょう]領に[n]再び久遠の静寂をもたらしめん！",
-   "en": ""
+   "en": "by this my spell,[w]let eternal silence return once more[n]unto your domain!"
   },
   {
    "id": "1518e5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "聞き届けたまえ……調！",
-   "en": ""
+   "en": "Hearken unto me... Attune!"
   }
  ]
 }

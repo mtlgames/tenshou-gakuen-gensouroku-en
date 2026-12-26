@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おお！　ちょうどよい！　これから、[n]お主を捜しに行くところだったのだ[w]ちくっと、付き合ってくれんかの？",
-   "en": ""
+   "en": "Ah! Perfect timing! I was just on my way to look for[n]ye, lad.[w]Would ye keep me company for a wee bit?"
   },
   {
    "id": "000129",
@@ -32,7 +32,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うむ、いい心がけだ！[n]では、ついて参れ",
-   "en": ""
+   "en": "Hm, that's the right attitude! Then follow me!"
   },
   {
    "id": "0001e8",
@@ -45,487 +45,487 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "はっはっは！　いつもと同じ場所だ！[n]はっはっは！　まあ、いいからいいから[w]ワシと修行するぞ！",
-   "en": ""
+   "en": "Hahaha! It's the same place as ever! Hahaha! Now,[n]now, never ye mind![w]Ye're going to train with me!"
   },
   {
    "id": "000318",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "だははは！　なかなか威勢がいいな！",
-   "en": ""
+   "en": "Gahahaha! There's some proper spirit in ye!"
   },
   {
    "id": "00037a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "だははは！　なかなか威勢がいいな！",
-   "en": ""
+   "en": "Gahahaha! There's some proper spirit in ye!"
   },
   {
    "id": "0003bf",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "わ、解った、解った",
-   "en": ""
+   "en": "A-all right, all right."
   },
   {
    "id": "0003f4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "わ、解った、解った",
-   "en": ""
+   "en": "A-all right, all right."
   },
   {
    "id": "000429",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ん？　別に断ってもいいのだぞ",
-   "en": ""
+   "en": "Hm? Ye're free to say no, ye know."
   },
   {
    "id": "000468",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ん？　別に断ってもいいのだぞ",
-   "en": ""
+   "en": "Hm? Ye're free to say no, ye know."
   },
   {
    "id": "0004c4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なははは！　なかなか威勢がいいな！",
-   "en": ""
+   "en": "Nahahaha! There's some proper spirit in ye!"
   },
   {
    "id": "000526",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なははは！　なかなか威勢がいいな！",
-   "en": ""
+   "en": "Nahahaha! There's some proper spirit in ye!"
   },
   {
    "id": "000560",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "その気合い、しかと見せてもらおう！",
-   "en": ""
+   "en": "Then let me get a good look at that fighting spirit[n]of yers!"
   },
   {
    "id": "00059a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "その気合い、しかと見せてもらおう！",
-   "en": ""
+   "en": "Then let me get a good look at that fighting spirit[n]of yers!"
   },
   {
    "id": "000607",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ふう……煮え切らんヤツだの",
-   "en": ""
+   "en": "Phew... Ye're a wishy-washy one, aren't ye?"
   },
   {
    "id": "00066c",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ふう……煮え切らんヤツだの",
-   "en": ""
+   "en": "Phew... Ye're a wishy-washy one, aren't ye?"
   },
   {
    "id": "0006a9",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "喝ッ！！　修行は甘くないぞ！！",
-   "en": ""
+   "en": "HAH!! Training's no picnic, I tell ye!!"
   },
   {
    "id": "0006ea",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "喝ッ！！　修行は甘くないぞ！！",
-   "en": ""
+   "en": "HAH!! Training's no picnic, I tell ye!!"
   },
   {
    "id": "00072b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "生涯精進……つらい試練を乗り越えて[n]郷を担う者になれるのだ",
-   "en": ""
+   "en": "A lifetime of training, lad...[w]Only by weathering the hardest trials can ye[n]shoulder the future of this village!"
   },
   {
    "id": "000788",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "生涯精進……つらい試練を乗り越えて[n]郷を担う者になれるのだ",
-   "en": ""
+   "en": "A lifetime of training, lad...[w]Only by weathering the hardest trials can ye[n]shoulder the future of this village!"
   },
   {
    "id": "00080d",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ふう……煮え切らんヤツだの",
-   "en": ""
+   "en": "Phew... Ye're a wishy-washy one, aren't ye?"
   },
   {
    "id": "000833",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "よし！　それでは早速、始めるぞ！！",
-   "en": ""
+   "en": "Right! Then let's get started this minute!!"
   },
   {
    "id": "0008ea",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まだ、まだぁ！[n]もういっちょ、いくぞ！！",
-   "en": ""
+   "en": "Not yet, not yet! One more time, here we go!!"
   },
   {
    "id": "0009a7",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "よっしゃあぁ！　ラストぉおおお！[n]ついてこいよ、[c:ff32030007000000][c:ff340300]！",
-   "en": ""
+   "en": "By thunder! Last ooone! Keep up with me,[n][c:ff32030007000000][c:ff340300]!"
   },
   {
    "id": "000a81",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "よぉーし、そこまでぇ！　礼！！",
-   "en": ""
+   "en": "Riiight, that's enough! Bow!!"
   },
   {
    "id": "000aba",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "どうだ、迷いは晴れたか？",
-   "en": ""
+   "en": "Well? Have yer doubts cleared up?"
   },
   {
    "id": "000b36",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "はははは！[n]そうか！　そりゃ、よかったの！！",
-   "en": ""
+   "en": "Hahahaha! Is that so! Well, that's grand, lad!!"
   },
   {
    "id": "000b85",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "はははは！[n]そうか！　そりゃ、よかったの！！",
-   "en": ""
+   "en": "Hahahaha! Is that so! Well, that's grand, lad!!"
   },
   {
    "id": "000bd4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うむ、己自身、何かを悟ったようだな……",
-   "en": ""
+   "en": "Hm, looks like ye've come to see something for[n]yerself..."
   },
   {
    "id": "000c1d",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うむ、己で何かを悟ったようだな……",
-   "en": ""
+   "en": "Hm, so ye've come to see something on yer own..."
   },
   {
    "id": "000c8a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "よーし、いい顔になったな",
-   "en": ""
+   "en": "Good! Now that's the look I wanted to see on yer[n]face, lad!"
   },
   {
    "id": "000ced",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "よーし、いい顔になったな",
-   "en": ""
+   "en": "Good! Now that's the look I wanted to see on yer[n]face, lad!"
   },
   {
    "id": "000d50",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "よーし、いい顔になったな",
-   "en": ""
+   "en": "Good! Now that's the look I wanted to see on yer[n]face, lad!"
   },
   {
    "id": "000db3",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "よーし、いい顔になったな",
-   "en": ""
+   "en": "Good! Now that's the look I wanted to see on yer[n]face, lad!"
   },
   {
    "id": "000dee",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "そうだ！　気合いじゃい！！",
-   "en": ""
+   "en": "That's it! Fighting spirit, I tell ye!!"
   },
   {
    "id": "000e2f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "そうだ！　気合いじゃい！！",
-   "en": ""
+   "en": "That's it! Fighting spirit, I tell ye!!"
   },
   {
    "id": "000e8d",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まだ足りんようだな[n]もういっちょ、いくか！？",
-   "en": ""
+   "en": "Still not had enough, eh? One more time, shall we!?"
   },
   {
    "id": "000ef9",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まだ足りんようだな[n]もういっちょ、いくか！？",
-   "en": ""
+   "en": "Still not had enough, eh? One more time, shall we!?"
   },
   {
    "id": "000f48",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うむ、何かを悟ったのならいい……",
-   "en": ""
+   "en": "Hm, if ye've come to see something, that's all I ask..."
   },
   {
    "id": "000f8b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うむ、悟ったのなら、それが境地だ！",
-   "en": ""
+   "en": "Hm, if ye've seen it, then that is enlightenment!"
   },
   {
    "id": "000fed",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "どうした！[n]いつもの泣きか～！？",
-   "en": ""
+   "en": "What's the matter!? Bawling again, same as ever!?"
   },
   {
    "id": "00104d",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "どうした！[n]まだナナメるのは早いぞぉ！？",
-   "en": ""
+   "en": "What's the matter!? It's too soon for sulking, lad!!"
   },
   {
    "id": "001098",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うむ、己自身で悟りを見つけたのだな",
-   "en": ""
+   "en": "Hm, so ye've found enlightenment all by yerself."
   },
   {
    "id": "0010de",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "[c:ff32030007000000][c:ff340300]よ、ワシは、いつまでも[n]この変わりばえのしない郷が好きだ[w][c:ff69070103]月詠の奴らに言わせれば、単なる[n]ド田舎である、この天照郷が大好きだ[w]ワシはこの郷を守りたい[n]皆が愛するこの郷をだ[w][c:ff69070203]そして、それが……[n]この世を救うことになるかもしれんのだ",
-   "en": ""
+   "en": "[c:ff32030007000000][c:ff340300], lad, I love this village that[n]never changes, and I always will.[w][c:ff69070103]The Tsukuyomi lot would call it naught but the[n]back of beyond,[w]but I dearly love this Tenshou Village.[w]I want to protect it, this village that everyone loves.[w][c:ff69070203]And doing that... may just turn out to save this[n]world."
   },
   {
    "id": "0011e1",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "しかし、ワシだけでは[n]どうすることもできん",
-   "en": ""
+   "en": "But there's naught I can do about it on my own."
   },
   {
    "id": "001217",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "最後、最後で、必ずやお主の……[p:20][n][c:ff69070103][c:ff32030007000000][c:ff340300]の力が必要になる[w]ワシからの、最後となるであろう頼みだ[n]聞いてくれ[w][c:ff69070203]戦おうぞ、共に……",
-   "en": ""
+   "en": "At the end, the very end, we're sure to need yer...[p:20][n][c:ff69070103]yer strength, [c:ff32030007000000][c:ff340300].[w]It's likely the last thing I'll ever ask of ye. Hear me[n]out.[w][c:ff69070203]Let us fight side by side, lad..."
   },
   {
    "id": "001327",
    "kind": "dlg",
    "jp": "そうか、残念じゃのう……",
-   "en": ""
+   "en": "Ah, is that so? That's a pity, lad..."
   },
   {
    "id": "00134b",
    "kind": "dlg",
    "jp": "まあよい、時間ができたら[n]声をかけてくれ",
-   "en": ""
+   "en": "Ah, well. Give me a shout when ye find the time."
   },
   {
    "id": "0013e0",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おお、[c:ff32030007000000][c:ff340300][n]やはりワシに付き合うことにしたのか？",
-   "en": ""
+   "en": "Ah, [c:ff32030007000000][c:ff340300]! So ye've decided to keep[n]me company after all?"
   },
   {
    "id": "001518",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "……[p:20]ばしゅだ・さらばたらま・すわ……[n]ばざろ・どはんばや・そわか……",
-   "en": ""
+   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro dohanbaya[n]sowaka..."
   },
   {
    "id": "001574",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "これで、全ての浄化をすませ、[n]天のご意思を魂に宿らせる準備は整った[w]よいか、[c:ff340000]　[c:ff340100]……[w]神子として魂を宿らせた者は……[n]その使命に殉じ、自らの意思を貫き、[w]郷であろうと、親兄弟であっても[n]背かねばならぬ日がくるやもしれぬ[w]その心得をお忘れなきよう……",
-   "en": ""
+   "en": "With this, all purification is complete, and thou art[n]ready to receive the will of Heaven into thy soul.[w]Hear me, [c:ff340100] [c:ff340000]...[w]He who hath taken that soul within him as the[n]Divine Child...[w]must give himself to his mission and hold fast to his[n]own will,[w]and the day may come when he must defy even his[n]village, even his own parents and siblings.[w]Forget not to be ready for that day..."
   },
   {
    "id": "001682",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "それでは、降誕儀を……",
-   "en": ""
+   "en": "And now, the Rite of Advent..."
   },
   {
    "id": "0016c2",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "本当に、よいのか？[p:80][n]後戻りはできんぞ？",
-   "en": ""
+   "en": "Are you truly sure of this?[p:80][n]There is no turning back, you know."
   },
   {
    "id": "001747",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "迷いがなければ、それでよい",
-   "en": ""
+   "en": "If you have no doubts, then all is well."
   },
   {
    "id": "001774",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "今は、[p:40][r:おの]己が意思を[p:20]天の意思と[p:20][n]感じればよいのじゃ",
-   "en": ""
+   "en": "For now,[p:40] my boy, just trust that your own will[p:20] is the[n]will[p:20] of Heaven."
   },
   {
    "id": "0017d1",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "よいか……[p:50]風間は、すでに[p:20][n]冥府魔道に堕ちている……",
-   "en": ""
+   "en": "Hear me...[p:50] Kazama has already[p:20][n]taken the road to perdition..."
   },
   {
    "id": "00181e",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "油断めされるな",
-   "en": ""
+   "en": "Do not let down your guard."
   },
   {
    "id": "001847",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "郷に封じられていた[p:30]鬼王の社が[p:30][n]破封していたのじゃ……",
-   "en": ""
+   "en": "The shrine of a Demon King[p:30] that was sealed in the[n]village...[p:30] Its seal had been broken..."
   },
   {
    "id": "001896",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "その鬼王こそ、[p:90][n]シズナが鎮めた[p:70]八鬼王の内の一柱……",
-   "en": ""
+   "en": "And that Demon King[p:90] is one of the Eight Demon[n]Kings[p:70] whom Shizuna quelled..."
   },
   {
    "id": "0018eb",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "残留験力から手繰り寄せてみたが……",
-   "en": ""
+   "en": "We have tried to piece it together from the traces of[n]gen power left behind..."
   },
   {
    "id": "001920",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "風間は何らかの事故で、[p:50][n]鬼王の邪気を[p:20]帯びてしまい、",
-   "en": ""
+   "en": "Through some accident,[p:50][n]Kazama was tainted[p:20] by the Demon King's malice,"
   },
   {
    "id": "00196d",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "自らに取り込んでしまったようだ",
-   "en": ""
+   "en": "and it seems he took it into himself."
   },
   {
    "id": "0019aa",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "あれほどの男がな……",
-   "en": ""
+   "en": "A man such as he..."
   },
   {
    "id": "0019d1",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "しかし、[p:40]心のスキが、[p:20]邪気を[n][r:よ]喚んでしまったことは[p:10]明らかじゃ……",
-   "en": ""
+   "en": "Still,[p:40] one thing is clear.[p:20] A moment of weakness[n]is what called[p:10] that malice into his heart..."
   },
   {
    "id": "001a34",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "よいか、[p:55]くれぐれも[p:30]感情で[n]動くではないぞ",
-   "en": ""
+   "en": "Listen well.[p:55] Whatever you do,[p:30][n]do not act on your emotions."
   },
   {
    "id": "001a77",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "お前には[p:50]風間と同じ道を[p:20][n]歩んでほしくないのじゃ……",
-   "en": ""
+   "en": "I do not want you[p:50] to walk[p:20][n]the same path as Kazama..."
   },
   {
    "id": "001ac4",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "水の流るるように[p:90][n]あるがままに[p:30][r:ほ]歩を進めよ……",
-   "en": ""
+   "en": "As the water flows,[p:90][n]just as you are,[p:30] walk on..."
   },
   {
    "id": "001b11",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "では、[p:60]神器をこれに……",
-   "en": ""
+   "en": "Now,[p:60] bring forth the sacred regalia..."
   },
   {
    "id": "001bca",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "頼む……[p:50]風間を……[p:80][n]康胤の[p:40]魔を祓ってやってくれ……",
-   "en": ""
+   "en": "I beg of you...[p:50] Kazama...[p:80][n]Exorcise the evil[p:40] within Yasutane..."
   },
   {
    "id": "001db7",
    "kind": "dlg",
    "jp": "　　　　　第十一話　首都燃ゆ[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 11: The Capital Burns[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   },
   {
    "id": "001e46",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは……[p:20][n]この地に生まれ、この地に育った[w]これから起こるすべてのことは[n]定められていたのかもしれない[w]ただ、[p:20]どんな時でも笑顔を忘れず、[n]心のままに生きていこう[w]あの人がそうしていたように……",
-   "en": ""
+   "en": "We...[p:20] were born in this land, and we grew up in this[n]land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
   },
   {
    "id": "001f25",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "やはり、あの少年しかおるまい……[w]酷じゃ、綾人と違い、[n]突然のことじゃ……[w]果たして、受け入れることが[n]できるか……",
-   "en": ""
+   "en": "It must be that boy after all...[w]A cruel thing, this. Ayahito had time to prepare. For[n]this boy, it's all so sudden...[w]Will he be able to accept it, I wonder...?"
   },
   {
    "id": "001faf",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もし、彼が笑顔を忘れたときは、[n]私が代わりに……[p:20]笑ってあげよう[w]いつどこで、どんなことが[n]あろうとも……",
-   "en": ""
+   "en": "If he ever forgets how to smile, then I shall do it in[n]his place...[p:20] I will smile for him.[w]Whenever, wherever, and whatever may happen..."
   }
  ]
 }

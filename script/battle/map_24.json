@@ -12,13 +12,13 @@
    "id": "0029aa",
    "kind": "condition",
    "jp": "敵軍を殲滅せよ",
-   "en": ""
+   "en": "Wipe out the enemy!"
   },
   {
    "id": "0029ba",
    "kind": "condition",
    "jp": "%1戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   }
  ]
 }

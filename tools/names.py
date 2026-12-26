@@ -12,10 +12,12 @@ def main(dry):
     names = dict(line.split("\t") for line in (batches.ROOT / "docs/names.tsv").read_text(encoding="utf-8").splitlines())
     entries, new, bad, used = batches.index(), {}, [], set()
     for i, u in entries.items():
-        if u["box"].group in NOT_NAMES or u["jp"] not in names:
+        jp = f"{u['jp']}@{u['box'].group}"                  # a row for one kind of box goes before the general one
+        jp = jp if jp in names else u["jp"]
+        if u["box"].group in NOT_NAMES or jp not in names:
             continue
-        used.add(u["jp"])
-        new[i] = names[u["jp"]]
+        used.add(jp)
+        new[i] = names[jp]
         bad += [f"{i} {u['jp']}: {p}" for p in batches.problems(u, new[i], [])]
     bad += [f"{jp}: in no box" for jp in names if jp not in used]
     print("\n".join(bad) or "OK", f"\n{len(new)} lines")

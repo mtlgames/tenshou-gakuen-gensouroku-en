@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "戻らば、[p:30]何かわかるんだろうが……[p:70][n][p:10]ワシも……[p:30]まだまだ未熟……",
-   "en": "I might learn more if I went back,[p:30] but...[p:70][n][p:10]I'm...[p:30] still green meself..."
+   "en": "I might learn more if I went back,[p:30] but...[p:70][n][p:10]I'm...[p:30] still green myself..."
   },
   {
    "id": "000d30",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "あやつめの邪気が回る前に[p:55][n]ちくと長い眠りにつくかの…",
-   "en": "Before the beast's malice spreads through me,[p:55][n]I'd best lie down for a wee long sleep..."
+   "en": "Before the beast's malice spreads through me,[p:55][n]I'd best settle down for a good long sleep..."
   },
   {
    "id": "000e81",
@@ -796,7 +796,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]でも、マジでいい天気[n]桜も舞って、ちょっとした気分だあね[w]こんなのが、いつまでも続くといいねえ[p:20][n]いつまでもさ……",
-   "en": "...[p:20]Seriously, though, what a day. Cherry blossoms[n]dancing and all. Kinda puts you in a mood.[w]Wish it could stay like this forever...[p:20][n]Forever and ever..."
+   "en": "...[p:20]Seriously, though, what a day. Cherry blossoms[n]dancing and all. Kinda gets to you, y'know?[w]Wish it could stay like this forever...[p:20][n]Forever and ever..."
   },
   {
    "id": "003562",

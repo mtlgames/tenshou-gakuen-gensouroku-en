@@ -7,147 +7,147 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "いいタイミングに来たな[w]どうやら、今回の騒動についての[n]解析が出来たようだ",
-   "en": ""
+   "en": "Good timing.[w]The analysis of this incident appears to be ready."
   },
   {
    "id": "00017e",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "かいつまんで説明してあげるから[n]聞いていきなさい",
-   "en": ""
+   "en": "I'll give you the short version. Stay and listen."
   },
   {
    "id": "00021a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "では、最初からもう一度頼む",
-   "en": ""
+   "en": "Then once more, from the beginning."
   },
   {
    "id": "00023d",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "これを見て……",
-   "en": ""
+   "en": "Take a look at this..."
   },
   {
    "id": "0002b6",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照郷を中心とした空撮映像だ",
-   "en": ""
+   "en": "Aerial footage, centered on Tenshou Village."
   },
   {
    "id": "0002db",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "こっちが、みどりが観測した画像ね",
-   "en": ""
+   "en": "And this is the image Midori captured."
   },
   {
    "id": "00031f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ＣＧ化した衛星写真だ[n]この衛星はいくつかの周波数別に[w]地表からの電磁波を[n]観測できる",
-   "en": ""
+   "en": "A satellite photo, rendered by computer.[w]This[w]satellite can observe electromagnetic waves from[n]the surface in several separate frequency bands."
   },
   {
    "id": "00042d",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "衛星画像に、特殊なフィルターを[n]かけた画像がこれ",
-   "en": ""
+   "en": "And this is the satellite image with a special filter[n]applied."
   },
   {
    "id": "000479",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "富士山の麓に集まっているのが、[n]天照１３連座への脈の流れね",
-   "en": ""
+   "en": "What converges at the foot of Mt. Fuji is the ley[n]energy flowing to Tenshou's Thirteen Linked Seals."
   },
   {
    "id": "0004bc",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "十ヶ月ほど前の気脈の流れだ[n]色の濃いところは力の大きい場所……[w]これだけ明確なパワーが[n]出入りしているのは、恐るべきことだな[w]これが、天照郷の防御を示した[n]特殊性ということだろう",
-   "en": ""
+   "en": "The flow of ley energy about ten months ago. The[n]darker the color, the greater the power...[w]That much power flowing in and out, so clearly[n]visible... Formidable.[w]It shows how unusual Tenshou Village's defenses[n]are."
   },
   {
    "id": "000590",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "西からの太い地脈が、彼らが[n]緯脈と呼んでいる『陽の道』ね……",
-   "en": ""
+   "en": "The thick ley line from the west is the 'yang path,'[n]which they call a cross vein..."
   },
   {
    "id": "0005d5",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "出雲からのパワーの供給……[n]動脈的な力と考えていいだろう[w]これが郷の力の源だ[w]これらが、ボク達が動き出した[n]４月以降に変化していく……",
-   "en": ""
+   "en": "The supply of power from Izumo... Think of it as an[n]artery.[w]It's the source of the village's strength.[w]From April on, when we began to move, all this[n]starts to change..."
   },
   {
    "id": "0006a4",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "これなら解るかしら？",
-   "en": ""
+   "en": "Is it clearer to you now, I wonder?"
   },
   {
    "id": "0006c1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "結果的には……[w]ボクらや法眼が、天照郷の力を[n]弱めることに加担してしまった結果だ",
-   "en": ""
+   "en": "In the end...[w]this is what came of it. We, like Hougen, helped to[n]weaken Tenshou Village."
   },
   {
    "id": "000833",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "なかなか興味深いデータだろう？",
-   "en": ""
+   "en": "Quite interesting data, isn't it?"
   },
   {
    "id": "0008bd",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "じゃあ、こっちを見てもらえる？[n]朱砂の分布……",
-   "en": ""
+   "en": "Then would you look at this one? The distribution[n]of cinnabar..."
   },
   {
    "id": "000a08",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "この場合は、丹生などとも呼ばれる[n]稀少金属の分布をドットで表している",
-   "en": ""
+   "en": "The dots show the distribution of a rare metal ore.[n]Its deposits are also called cinnabar veins."
   },
   {
    "id": "000a8a",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "これが、中央構造帯と呼ばれる[r:エリ]地[r:ア]域[w]東西を分割するフォッサマグナに対して[n]列島を南北に分けるラインね",
-   "en": ""
+   "en": "And this is the area called the Median Tectonic[n]Line.[w]The Fossa Magna divides the islands of Japan into[n]east and west.[w]This line divides them into north and south."
   },
   {
    "id": "000b02",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "中央構造線と呼ばれるプレートを分ける[n]大断層のライン、列島を横断している…",
-   "en": ""
+   "en": "The Median Tectonic Line.[w]The great fault that parts the plates, running across[n]the whole of Japan..."
   },
   {
    "id": "000b55",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "中央構造帯と朱砂のドット分布を、[n]重ね合わせると……",
-   "en": ""
+   "en": "And if we lay the Median Tectonic Line over the[n]dots for the cinnabar..."
   },
   {
    "id": "000ba9",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ねっ、面白いでしょ？",
-   "en": ""
+   "en": "You see? Isn't that interesting?"
   },
   {
    "id": "000bc6",
@@ -155,133 +155,133 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "さらに……[w]エネルギースポットなどと言われる",
-   "en": ""
+   "en": "Furthermore...[w]lay over them the so-called energy spots,"
   },
   {
    "id": "000c0e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "霊的に高い地点を重ね合わせると……",
-   "en": ""
+   "en": "the points with high spiritual power, and..."
   },
   {
    "id": "000c39",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "どうだ？　不思議な付合だろ？[w]伊勢神宮なども、[r:やまと　]倭[r:ひめの]姫[r:　みこと]命らが[n]天照大神を鎮座させるのに、[w]時間を掛けてこのラインに[n]乗せたことを考えると、[w]朱砂がパワーの伝導体であるという[n]仮説も立証できるとも思えないか？[w]そしてここ数ヶ月、[n]この朱砂の一帯が共鳴し始め、[w]異常なパワーを見せ始めている",
-   "en": ""
+   "en": "Well? A strange coincidence, isn't it?[w]Take the Grand Shrine of Ise.[w]When Yamatohime no Mikoto and her people[n]enshrined the great goddess Amaterasu,[w]they took a long time to place her on this very line.[n]Consider that,[w]and the hypothesis that cinnabar conducts power[n]looks provable, doesn't it?[w]And in the past few months, this whole belt of[n]cinnabar has begun to resonate[w]and show abnormal power."
   },
   {
    "id": "000ed3",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "まあ、特殊な石に[n]パワーがあることを強調すると、[w]妙な指輪を買ったり[n]しちゃうだろうけど[w]確かに、これらの[n]エネルギースポットでは、[w]微弱だけれども、放射線が[n]高く検出されるようね[w]ところが、朱砂というのは、一般的には[n]特に水銀を指すことが多いんだけど[w]朱砂の鉱床では、修験者が鉱山掘りを[n]やっていた時代から[w]有毒ガスに侵されるケースが[n]よくあるようなの",
-   "en": ""
+   "en": "Well, if I go on too much about special stones[n]having power,[w]you'll probably end up buying some odd ring.[w]But it's true that at these energy spots,[w]radiation is detected at elevated levels, faint[n]though it is.[w]Now, cinnabar generally refers to mercury in[n]particular.[w]And around cinnabar deposits, ever since the days[n]when mountain ascetics did the mining,[w]it seems there have been many cases of people[n]overcome by toxic gas."
   },
   {
    "id": "001038",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そして、今また、眠っていたはずの[n]赤い砂が萌え始め……",
-   "en": ""
+   "en": "And now the red sand, which should have been[n]asleep, has begun to stir again..."
   },
   {
    "id": "001077",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "嘉瀬の話では、天魔による犠牲者よりも[n]多いらしいわ",
-   "en": ""
+   "en": "According to Kaze, it has claimed more victims[n]than the tenma have."
   },
   {
    "id": "0010b2",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "法眼と風間の策謀は、そこまで[n]計算づくだったのかもしれないな",
-   "en": ""
+   "en": "Hougen and Kazama may have accounted for even[n]that in their scheme."
   },
   {
    "id": "0010f7",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "どう？　なんとなく納得した？[w]じゃあ、郷を取り巻く、[n]現在の状況を教えるわ[w]榊原君も、かごめかごめの事を[n]言っていたらしいけど……[w]見てみましょう",
-   "en": ""
+   "en": "Well? Does it more or less make sense to you?[w]Then I'll tell you about the present situation[n]around the village.[w]I hear Sakakibara-kun was also talking about[n]Kagome Kagome...[w]Let's have a look."
   },
   {
    "id": "001203",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "これなら解るかしら？",
-   "en": ""
+   "en": "Is it clearer to you now, I wonder?"
   },
   {
    "id": "001220",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照郷の脈は絶たれ……[n]ついに……",
-   "en": ""
+   "en": "Tenshou Village's ley lines were severed... and[n]finally..."
   },
   {
    "id": "001266",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "カゴメの正体が、この……六芒星型……",
-   "en": ""
+   "en": "Kagome... the weave of a basket. This is what it[n]really was... A hexagram..."
   },
   {
    "id": "001293",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "十三連座が機能しなくなり、[n]殺界陣が天照郷を包んだ",
-   "en": ""
+   "en": "The Thirteen Linked Seals stopped working, and[n]the Killing Field enveloped Tenshou Village."
   },
   {
    "id": "0012e1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そして、中央構造線の朱砂が[n]呪詛共鳴しだし……[w]天照郷の地下へ引火した",
-   "en": ""
+   "en": "Then the cinnabar along the Median Tectonic Line[n]began to resonate with the curse...[w]and the fire spread beneath Tenshou Village."
   },
   {
    "id": "00132f",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "カゴの中の鳥が……これよ",
-   "en": ""
+   "en": "And the bird in the cage... is this."
   },
   {
    "id": "001407",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "郷のパワーが弱まったことと、朱砂の[n]共鳴が強くなったことに呼応するように[w]高エネルギー体の存在が……",
-   "en": ""
+   "en": "As the village's power weakened and the cinnabar's[n]resonance grew stronger,[w]as if in response, a high-energy entity..."
   },
   {
    "id": "001473",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "地表まで異状が伝わっているのが、[n]天照の秘密だと考えられるわ",
-   "en": ""
+   "en": "The disturbance has reached all the way to the[n]surface. That, we believe, is the secret of Tenshou."
   },
   {
    "id": "0014b8",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照郷は、その集めたパワーの一部を[n]恐らく、その地下の“何か”……[w]超エネルギー体を守護していたという[n]仮説を立ててみたのだが……",
-   "en": ""
+   "en": "A hypothesis: Tenshou Village used part of the[n]power it gathered to guard something beneath it.[w]Probably an ultra-high-energy entity..."
   },
   {
    "id": "001589",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "うふふふっ、お解りかしら？",
-   "en": ""
+   "en": "Hehehe, do you understand?"
   },
   {
    "id": "0015ac",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "エネルギー体は[n]天照郷の地下に眠っているのだ[w]それも、ここ数ヶ月、エネルギーが[n]集約され始めている[w]そして、東京も似たような状況に[n]置かれている……[w]相手が、次に狙うポイントは、[n]９０％以上の確立で、この……",
-   "en": ""
+   "en": "The energy entity is asleep beneath Tenshou[n]Village.[w]And in the past few months, energy has begun to[n]concentrate there.[w]Tokyo is now in a similar situation...[w]There is at least a 90% chance that the enemy's[n]next target is this..."
   }
  ]
 }

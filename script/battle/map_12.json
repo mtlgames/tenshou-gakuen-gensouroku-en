@@ -6,26 +6,26 @@
    "id": "002659",
    "kind": "condition",
    "jp": "破られた印（九条家御封地・海岸）",
-   "en": ""
+   "en": "Broken Seal (Kujou Sealed Ground: Beach)"
   },
   {
    "id": "00267a",
    "kind": "condition",
    "jp": "絢河岸を鎮めろ！",
-   "en": ""
+   "en": "Quell the Ayakashi!"
   },
   {
    "id": "00268c",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "220516",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "さすがです……[n]また腕を上げたようですね",
-   "en": ""
+   "en": "Impressive as ever... You've gotten[n]even better, haven't you?"
   },
   {
    "id": "2205a5",
@@ -33,7 +33,7 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "やったで！！",
-   "en": ""
+   "en": "Hoo boy, we pulled it off!!"
   },
   {
    "id": "2205c5",
@@ -48,14 +48,14 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "こんなもんなんだ[n]たいしたことないね",
-   "en": ""
+   "en": "That's all they've got? Like,[n]totally no big deal."
   },
   {
    "id": "2206d5",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ふっ、意外とクールな戦いだったな",
-   "en": ""
+   "en": "Heh, that was a cooler fight than I[n]figured, baby."
   }
  ]
 }

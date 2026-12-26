@@ -13,145 +13,145 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "何か用か？　[c:ff32030009000000][c:ff340300]",
-   "en": ""
+   "en": "You need something, [c:ff32030009000000][c:ff340300]?"
   },
   {
    "id": "0000aa",
    "kind": "choice",
    "jp": "これからのことについて聞く",
-   "en": ""
+   "en": "Ask what happens from here on"
   },
   {
    "id": "0000ca",
    "kind": "choice",
    "jp": "これからの飛河　薙について聞く",
-   "en": ""
+   "en": "Ask about Nagi Hikawa's future"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "何かと思えば……",
-   "en": ""
+   "en": "So that is all..."
   },
   {
    "id": "00012d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕たちは月詠に戻る、[p:60]そして、[p:60][n]これまでと変わらぬ毎日を送るだろう",
-   "en": ""
+   "en": "We return to Tsukuyomi.[p:60] Then[p:60] our days go on as[n]they always have."
   },
   {
    "id": "000188",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミと戦ったこと、[p:20]忘れない[p:110][n]キミは僕を……[p:70]いや、[p:40]僕達を変えた",
-   "en": ""
+   "en": "I fought beside you. I will not[p:20] forget it.[p:110] You[n]changed me...[p:70] No.[p:40] You changed all of us."
   },
   {
    "id": "0001ec",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それは……",
-   "en": ""
+   "en": "And that..."
   },
   {
    "id": "000209",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "これから始まる、いつもと同じ毎日に、[p:60][n]少しだけ変化をもたらすだろう……",
-   "en": ""
+   "en": "will change our usual days from here on,[p:60] if only a[n]little..."
   },
   {
    "id": "000276",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが良いことなのか、[p:60][n]悪いことなのか……",
-   "en": ""
+   "en": "Whether that is a good thing[p:60] or a bad thing..."
   },
   {
    "id": "0002bc",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "今の僕には、わからない……",
-   "en": ""
+   "en": "I don't know yet..."
   },
   {
    "id": "0002ff",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕は僕……",
-   "en": ""
+   "en": "I'm still me..."
   },
   {
    "id": "000327",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ただ、[p:50]キミと出会う前から比べると、[p:70][n]少しずつ…",
-   "en": ""
+   "en": "But[p:50] compared to before I met you,[p:70] slowly..."
   },
   {
    "id": "000375",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "だが、[p:60]確実に変化している……[p:120][n]こんな気分を味わうのも悪くない……",
-   "en": ""
+   "en": "but[p:60] surely, I am changing...[p:120] It's not a bad feeling..."
   },
   {
    "id": "0003e8",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミといると、[p:60]自分の中の、[p:20][n]遠い昔に失った大事なものを思い出す",
-   "en": ""
+   "en": "When I'm with you,[p:60] I remember something precious[p:20][n]that I lost a long time ago."
   },
   {
    "id": "000446",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "もしかしたら僕は、[p:50]この郷での生活を[n]楽しんでいたのかもしれない……",
-   "en": ""
+   "en": "Perhaps[p:50] I enjoyed living in this village..."
   },
   {
    "id": "000522",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "過去だけじゃない……",
-   "en": ""
+   "en": "It is not only the past..."
   },
   {
    "id": "000549",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "この短い時間の中で、[p:60][n]僕は、[p:20]新たな宝を手に入れた",
-   "en": ""
+   "en": "In this short time,[p:60] I[p:20] found a new treasure."
   },
   {
    "id": "000594",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それは、[p:60]キミと僕は……[p:90][n]紛れもなく戦友だったという事実",
-   "en": ""
+   "en": "The fact that[p:60] you and I...[p:90] were truly[n]comrades-in-arms."
   },
   {
    "id": "0005e5",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "この、何者にも覆せない事実を胸に、[p:80][n]僕は[p:20]僕の意志で戦場へ向かう",
-   "en": ""
+   "en": "Nobody can ever undo that fact. I carry it with me,[p:80][n]and I go into battle[p:20] of my own free will."
   },
   {
    "id": "00063e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "もう、[p:60]人形などと言わせない……",
-   "en": ""
+   "en": "Nobody[p:60] will call me a doll again..."
   },
   {
    "id": "000673",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕は僕であり続けることが[p:20][n]できるのだから……",
-   "en": ""
+   "en": "Because I can go on[p:20] being myself..."
   }
  ]
 }

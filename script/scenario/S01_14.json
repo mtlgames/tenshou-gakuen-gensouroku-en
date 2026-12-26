@@ -280,7 +280,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "結奈が？　[p:20]なんでウチらのコト、[n]知ってるわけ？",
-   "en": "Yuina did?[p:20] How come she knows about us?"
+   "en": "Yuina did?[p:20] How'd she know where we were[n]supposed to go?"
   },
   {
    "id": "000b70",
@@ -553,7 +553,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "魂神を引き出すのさ[n]このままじゃ、戦えない……",
-   "en": "I'm going to bring out your tamagami.[n]You can't fight as you are now..."
+   "en": "I'm going to draw out your tamagami.[n]You can't fight as you are now..."
   },
   {
    "id": "001665",
@@ -574,14 +574,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "内なる眷属？　[p:20]何のこと？[w]だいたい、[p:20]いつも天魔と戦うのに[n]あたしの中のバケモンなんか……",
-   "en": "A familiar inside me?[p:20] What're you talking about?[w]Besides,[p:20] I fight tenma all the time, and it's not like[n]the freak inside me ever..."
+   "en": "A familiar inside me?[p:20] What're you talking about?[w]Besides,[p:20] I fight tenma all the time, and it's not like[n]I ever use the freak inside me to--"
   },
   {
    "id": "0017de",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふっ、[p:20]ウソをつけないヤツだな、伽月[w][c:ff69030103][c:ff6a030103]やはりお前は、[n]知って遣っていたんだ……[w]波動の具現化が、己が式神のごとく[n]対象へのダメージを作り出す魂の力を！[w]どうやら一番、手合わせを[n]つきあってもらわんとならんな！",
-   "en": "Heh.[p:20] You're a terrible liar, Kazuki.[w][c:ff69030103][c:ff6a030103]So you did know, and you've been using it all[n]along...[w]The power of the soul,[w]whose waves take solid form and strike their target[n]as though they were your own shikigami![w]It seems I'll have to ask you to spar a round with[n]me!"
+   "en": "Heh.[p:20] You're a terrible liar, Kazuki.[w][c:ff69030103][c:ff6a030103]So you did know. You've been using it all along...[w]Giving the waves of your soul solid form and[n]striking your target with them,[w]like a shikigami of your own![w]Well, then. It seems you owe me a round of[n]sparring!"
   },
   {
    "id": "0018d5",

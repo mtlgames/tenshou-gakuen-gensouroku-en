@@ -7,39 +7,39 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ああっ、こんなところに……[n]……鎮めるしかなさそうですね！",
-   "en": ""
+   "en": "Ahh, not here, too...[n]...We'll just have to quell it!"
   },
   {
    "id": "0024c6",
    "kind": "condition",
    "jp": "覚醒（東京・上野美術館　第四展示室）",
-   "en": ""
+   "en": "Awakening (Ueno Art Museum: Exhibition Room 4)"
   },
   {
    "id": "0024eb",
    "kind": "condition",
    "jp": "全天魔を鎮めろ！",
-   "en": ""
+   "en": "Quell all the tenma!"
   },
   {
    "id": "0024fd",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "14334a",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "これで、終わりでしょうか……？",
-   "en": ""
+   "en": "Is that... the last of them?"
   },
   {
    "id": "1433c5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "終わりのようですね……[n]一度、ロビーに戻りましょう",
-   "en": ""
+   "en": "It would seem so... Let us go back[n]to the lobby for now."
   }
  ]
 }

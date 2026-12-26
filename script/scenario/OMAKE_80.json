@@ -13,55 +13,55 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "何だ？　[c:ff3203000d000000][c:ff340300]",
-   "en": ""
+   "en": "What is it, [c:ff3203000d000000][c:ff340300]?"
   },
   {
    "id": "0000cb",
    "kind": "dlg",
    "jp": "　　これからの鳳翔　凛について聞く",
-   "en": ""
+   "en": "            Ask what lies ahead for Rin Houshou"
   },
   {
    "id": "00012d",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "私がここに留まる理由も、[p:40][n]もはや無くなった",
-   "en": ""
+   "en": "The reason for me to remain here[p:40] no longer exists."
   },
   {
    "id": "000179",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "我らは、[p:10]明日にでも東京に帰る",
-   "en": ""
+   "en": "We return to Tokyo,[p:10] perhaps as early as tomorrow."
   },
   {
    "id": "0001b1",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "今回は、[p:40]姉妹校同士の交流も[p:60][n]結果的に成功と考えるべきだろう",
-   "en": ""
+   "en": "As for the exchange between our sister schools,[p:40] it[n]should, in the end,[p:60] be considered a success."
   },
   {
    "id": "000216",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "あなたたちの繁栄と健闘を[p:70][n]東京の空から祈っている",
-   "en": ""
+   "en": "I shall pray for your prosperity and success[p:70] beneath[n]the skies of Tokyo."
   },
   {
    "id": "00025d",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……そうだ、[p:40]あなたにひとつ、[p:20][n]言っておくことがある",
-   "en": ""
+   "en": "...Ah, yes.[p:40] There is one thing[p:20] I must say to you."
   },
   {
    "id": "0002b5",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……何というか……[p:80]つまり、[p:60]だ",
-   "en": ""
+   "en": "...How should I put it...[p:80] That is,[p:60] I..."
   },
   {
    "id": "0002ec",
@@ -69,112 +69,112 @@
    "speaker": "鳳翔",
    "joined": "after",
    "jp": "す……",
-   "en": ""
+   "en": "I lo..."
   },
   {
    "id": "000303",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……隙あらばあなたを斬る！",
-   "en": ""
+   "en": "...look for openings! Show me one, and I will cut[n]you down!"
   },
   {
    "id": "00033b",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "あっ……[p:60]あなたの力は、[p:60]強力すぎる……",
-   "en": ""
+   "en": "Y-Your...[p:60] your power[p:60] is far too strong..."
   },
   {
    "id": "00037f",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "もし、あなたが、力を悪しきことに[n]使おうとするなら……",
-   "en": ""
+   "en": "If you should ever try to use that power for evil..."
   },
   {
    "id": "0003d8",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……遠慮はしない……ということだ",
-   "en": ""
+   "en": "...I will show no mercy... That is what I mean."
   },
   {
    "id": "000416",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "しかし！　[p:70]あなたが[n]正しいことに使うのであれば、",
-   "en": ""
+   "en": "However![p:70] If you use it for what is right,"
   },
   {
    "id": "000468",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "協力は惜しまない……",
-   "en": ""
+   "en": "I will spare no effort to aid you..."
   },
   {
    "id": "00048f",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "いつでも力になろう",
-   "en": ""
+   "en": "You may call on my strength at any time."
   },
   {
    "id": "000512",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "ああー、[p:40]何を言っているのだ、私は！",
-   "en": ""
+   "en": "Aaargh,[p:40] what on earth am I saying!"
   },
   {
    "id": "00054b",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……ちがうんだ……[p:50][n]私が言いたいのは……[p:60]つまり……",
-   "en": ""
+   "en": "...No, that is not it...[p:50] What I want to say...[p:60] that is..."
   },
   {
    "id": "000598",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "私は……[p:120]たぶん……[p:100]あなたのことを[p:60][n]あっ……[p:140]愛している……[p:60]ということだ",
-   "en": ""
+   "en": "I...[p:120] most likely...[p:100] I...[p:60] l-[p:140]love you...[p:60] That is what I[n]mean."
   },
   {
    "id": "000603",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……ふぅ……[p:120][n]取り乱してすまなかった……",
-   "en": ""
+   "en": "...Whew...[p:120] Forgive me for losing my composure..."
   },
   {
    "id": "000642",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "実は、[p:80]こういう気持ちになったのは、[p:60][n]あなたが初めてなので……",
-   "en": ""
+   "en": "The truth is,[p:80] you are the first[p:60] who has ever made me[n]feel this way..."
   },
   {
    "id": "000699",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "正直、[p:30]戸惑っている……",
-   "en": ""
+   "en": "To be honest,[p:30] I am at a loss..."
   },
   {
    "id": "0006c6",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "今、一度……[p:130][n]私は、[p:85]あなたを愛している！",
-   "en": ""
+   "en": "Let me say it once more...[p:130] I[p:85] love you!"
   },
   {
    "id": "000709",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "世界中の誰よりも……[p:70]あなたを……",
-   "en": ""
+   "en": "More than anyone in all the world...[p:70] I love you..."
   }
  ]
 }

@@ -263,7 +263,7 @@
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "少しは、[p:50]まともなヤツがいるようだ",
-   "en": "So there are[p:50] a few halfway decent ones among you."
+   "en": "So[p:50] a few among you are worthy after all."
   },
   {
    "id": "000f5f",
@@ -704,7 +704,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ぐぐぅっ！[p:30][n]離せ！　[p:40]離さんかー！",
-   "en": "Grrrgh![p:30] Let go![p:40] Let go of meee!"
+   "en": "Grrrgh![p:30] Release me![p:40] I said RELEASE ME!"
   },
   {
    "id": "0024ec",
@@ -792,7 +792,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "はなせ……[p:30]離さんかー！！",
-   "en": "Let go...[p:30] Let go of MEEE!!"
+   "en": "Let go...[p:30] LET GO OF ME!!"
   },
   {
    "id": "0027cf",
@@ -836,14 +836,14 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう……だ……[p:50]よくやった[p:70][n]それでこそ……",
-   "en": "That's...[p:50] it... Well done...[p:70] That's exactly..."
+   "en": "That's...[p:50] it... Well done...[p:70] I knew..."
   },
   {
    "id": "002a74",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺の……[p:60]見い出した……[p:60][n]……男だ……",
-   "en": "the man...[p:60] I saw...[p:60] ...in you..."
+   "en": "I'd found...[p:60] the right...[p:60] man..."
   },
   {
    "id": "002abb",
@@ -941,7 +941,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい",
-   "en": "It has not."
+   "en": "Yes."
   },
   {
    "id": "003132",
@@ -1244,7 +1244,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "生きる術……[p:20]生き残る術を[n]身につけてきたからこそ、[w][c:ff691d0203]２１世紀を迎えようとするニッポンで[n]未だ、こんな秘境の郷が[w]存在できてるんだからね",
-   "en": "They've learned how to live...[p:20] how to survive.[w][c:ff691d0203]That's the only reason a hidden village like this[w]can still exist in Japan on the eve of the 21st[n]century."
+   "en": "They've learned how to live...[p:20] how to survive.[w][c:ff691d0203]That's the only reason a lost world like this[w]can still exist in Japan on the eve of the 21st[n]century."
   },
   {
    "id": "003efd",

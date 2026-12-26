@@ -6,19 +6,19 @@
    "id": "0002d8",
    "kind": "condition",
    "jp": "テスト戦闘",
-   "en": ""
+   "en": "Test Battle"
   },
   {
    "id": "0002e3",
    "kind": "condition",
    "jp": "敵を殲滅せよ",
-   "en": ""
+   "en": "Wipe out the enemy"
   },
   {
    "id": "0002f1",
    "kind": "condition",
    "jp": "%1死亡",
-   "en": ""
+   "en": "%1 dies"
   }
  ]
 }

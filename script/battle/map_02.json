@@ -7,46 +7,46 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "己の魂神を信じ、身を委ねるのだ[n]それは、もう一人の自分なのだから……",
-   "en": ""
+   "en": "Trust in your tamagami and give[n]yourself over to it.[w]For it is your other self..."
   },
   {
    "id": "00090a",
    "kind": "condition",
    "jp": "胆力行（天照郷・昇竜の滝）",
-   "en": ""
+   "en": "Trial of Courage (Tenshou: Rising Dragon Falls)"
   },
   {
    "id": "000925",
    "kind": "condition",
    "jp": "九条　綾人を倒せ！",
-   "en": ""
+   "en": "Defeat Ayahito Kujou!"
   },
   {
    "id": "000939",
    "kind": "condition",
    "jp": "味方全員の戦闘不能",
-   "en": ""
+   "en": "All allies are down"
   },
   {
    "id": "0ebb32",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そこまで！！",
-   "en": ""
+   "en": "That's enough!!"
   },
   {
    "id": "0ebb89",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Phew..."
   },
   {
    "id": "0ebbca",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "どういう事なんだよ……",
-   "en": ""
+   "en": "What the heck is going on...?"
   },
   {
    "id": "0ebbef",
@@ -54,7 +54,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "総代！！",
-   "en": ""
+   "en": "President!!"
   },
   {
    "id": "0ebc0e",
@@ -62,7 +62,7 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "きっちり説明してもらおうか！！",
-   "en": ""
+   "en": "You owe us a real explanation!!"
   }
  ]
 }

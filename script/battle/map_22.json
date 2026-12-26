@@ -6,33 +6,33 @@
    "id": "0025ff",
    "kind": "condition",
    "jp": "阻止（東京・路地裏）",
-   "en": ""
+   "en": "Interception (Tokyo: Back Alley)"
   },
   {
    "id": "002614",
    "kind": "condition",
    "jp": "都会の天魔を倒せ！",
-   "en": ""
+   "en": "Defeat the tenma of the big city!"
   },
   {
    "id": "002628",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "12e67a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんや？[n]歯ごたえないなぁ……",
-   "en": ""
+   "en": "What gives? Ain't much fight in 'em,[n]is there...?"
   },
   {
    "id": "12e6fd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "一体、この彼らは[n]なにを守っているの……？",
-   "en": ""
+   "en": "What in the world are they[n]protecting...?"
   }
  ]
 }

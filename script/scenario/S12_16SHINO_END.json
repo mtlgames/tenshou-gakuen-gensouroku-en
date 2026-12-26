@@ -13,138 +13,138 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "どうしたの？　[c:ff32030001000000][c:ff340300]",
-   "en": ""
+   "en": "Is something the matter, [c:ff32030001000000][c:ff340300]?"
   },
   {
    "id": "0000ac",
    "kind": "choice",
    "jp": "これからの執行部について聞く",
-   "en": ""
+   "en": "Ask about the Committee's future"
   },
   {
    "id": "0000ce",
    "kind": "choice",
    "jp": "これからの紫上　結奈について聞く",
-   "en": ""
+   "en": "Ask about Yuina Shinokami's future"
   },
   {
    "id": "00010b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それはね",
-   "en": ""
+   "en": "Well, you see..."
   },
   {
    "id": "00012b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "今までと変わらない[p:60][n]いえ、[p:40]私が変わらせない",
-   "en": ""
+   "en": "It will be just as it has always been.[p:60] No,[p:40] I will not[n]let it change."
   },
   {
    "id": "00017b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "これからも、みんなでがんばりましょう[p:100][n][r:あやひ　]総[r:　とさま]代同様、[p:60]私もあなたに[p:50]期待しています",
-   "en": ""
+   "en": "Let us go on doing our best together, all of us.[p:100][w]Just as Ayahito-sama did when he was President,[p:60] I[n]too[p:50] expect great things of you."
   },
   {
    "id": "000218",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ",
-   "en": ""
+   "en": "Hehehe."
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "急にそんなこと聞くなんて……[p:130][n]……私は、[p:50]みんなを引っ張っていきたい",
-   "en": ""
+   "en": "What a thing to ask me, all of a sudden...[p:130] ...I[p:50] want[n]to be the one who leads everyone."
   },
   {
    "id": "0002a4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "まだまだ総代としては[p:50][n]未熟な私ですけど……",
-   "en": ""
+   "en": "I still have so much to learn as President,[p:50] but..."
   },
   {
    "id": "0002ea",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "戦いの犠牲になった人たちが、[p:80][n]守りたかったものが、",
-   "en": ""
+   "en": "Everything that those who fell in battle[p:80][n]wished to protect..."
   },
   {
    "id": "000333",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そして[p:20]これからも、[p:70][n]この[p:30]郷が残るように……",
-   "en": ""
+   "en": "I want it all to live on,[p:20] for all time to come,[p:70][n]together with this[p:30] village..."
   },
   {
    "id": "00038c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だから、[p:90]これからも[n]よろしくお願いします",
-   "en": ""
+   "en": "And so,[p:90] I hope I may go on relying on you."
   },
   {
    "id": "0003e9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でもね[p:70][n]もし……[p:90]もしもですよ",
-   "en": ""
+   "en": "But, you know,[p:70] if...[p:90] and I do mean if..."
   },
   {
    "id": "000430",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたが、[p:50]ここを去るようなことが[n]あっても、",
-   "en": ""
+   "en": "if the day should ever come[p:50] when you leave this[n]place,"
   },
   {
    "id": "000473",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私は止めません",
-   "en": ""
+   "en": "I will not stop you."
   },
   {
    "id": "000499",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私は、[p:60]この一年……[p:70][n]あなたと[p:60]部で過ごしたこの一年間で、",
-   "en": ""
+   "en": "Because in this one year...[p:60] this one year[p:70] I spent with[n]you[p:60] on the Committee,"
   },
   {
    "id": "0004ee",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "勇気という言葉を[p:20]覚えたから……",
-   "en": ""
+   "en": "I learned[p:20] what the word courage means..."
   },
   {
    "id": "00052e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ありがとう……[p:90][n]私に[p:10]勇気をくれた人",
-   "en": ""
+   "en": "Thank you...[p:90] You are the one[p:10] who gave me courage."
   },
   {
    "id": "0005ee",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "最後に……",
-   "en": ""
+   "en": "There is one last thing..."
   },
   {
    "id": "00060b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私、[p:60]生徒自治執行部総代[p:80]・紫上　結奈は[p:160][n]あなたのことが[p:140]好きです",
-   "en": ""
+   "en": "I,[p:60] Yuina Shinokami,[p:80] President of the Student[n]Executive Committee,[p:160] am...[p:140] in love with you."
   }
  ]
 }

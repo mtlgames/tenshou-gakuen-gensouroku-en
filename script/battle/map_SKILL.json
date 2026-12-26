@@ -6,19 +6,19 @@
    "id": "001738",
    "kind": "condition",
    "jp": "技テスト",
-   "en": ""
+   "en": "Skill Test"
   },
   {
    "id": "001741",
    "kind": "condition",
    "jp": "コマンド選択時に左右でキャラクター選択",
-   "en": ""
+   "en": "Choosing a command: left/right picks the character"
   },
   {
    "id": "001768",
    "kind": "condition",
    "jp": "技選択時に左右で技のレベル選択",
-   "en": ""
+   "en": "Choosing a skill: left/right picks the skill level"
   }
  ]
 }

@@ -47,14 +47,14 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "やはり、俺の目に[n]狂いは無かっただろう？",
-   "en": "You see? My eye for people hasn't failed me, has it?"
+   "en": "You see? My eye for people is as sharp as ever, isn't[n]it?"
   },
   {
    "id": "000330",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい",
-   "en": "It has not."
+   "en": "Yes."
   },
   {
    "id": "000354",
@@ -229,7 +229,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この郷が、霊気の集まる[n]特殊な地であることは知っているな？",
-   "en": "You're aware that this village is a special place[n]where spiritual energy gathers, aren't you?"
+   "en": "You're aware that this village is a special place[n]where spirit energy gathers, aren't you?"
   },
   {
    "id": "000a95",
@@ -264,7 +264,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それで、真の鎮守人を育て上げるのが[n]天照高校生徒自治執行部の…",
-   "en": "So, training[w]true shizumori is what the Student Executive[n]Committee of Tenshoukan High School is..."
+   "en": "So, training true shizumori! That's Tenshoukan[n]High School's Student Executive Committee in its..."
   },
   {
    "id": "000be2",
@@ -278,7 +278,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "誠の姿なり～[p:20][n]天魔照身霊波光線！　正体見たり～[w]なんてね～！！[n]どう？　わかった？",
-   "en": "...reeeally all about![p:20] Tenma-Revealing Spirit Wave[n]Beam! I see you for what you aaare![w]Just kiddiiing!![n]Well? Did you get all that?"
+   "en": "...true fooorm![p:20] Tenma-Revealing Spirit Wave[n]Beam! I see you for what you aaare![w]Just kiddiiing!![n]Well? Did you get all that?"
   },
   {
    "id": "000c67",
@@ -907,7 +907,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "結奈が？　[p:20]なんでウチらのコト、[n]知ってるわけ？",
-   "en": "Yuina did?[p:20] How come she knows about us?"
+   "en": "Yuina did?[p:20] How'd she know where we were[n]supposed to go?"
   },
   {
    "id": "00281e",
@@ -1180,7 +1180,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "魂神を引き出すのさ[n]このままじゃ、戦えない……",
-   "en": "I'm going to bring out your tamagami.[n]You can't fight as you are now..."
+   "en": "I'm going to draw out your tamagami.[n]You can't fight as you are now..."
   },
   {
    "id": "003313",
@@ -1201,14 +1201,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "内なる眷属？　[p:20]何のこと？[w]だいたい、[p:20]いつも天魔と戦うのに[n]あたしの中のバケモンなんか……",
-   "en": "A familiar inside me?[p:20] What're you talking about?[w]Besides,[p:20] I fight tenma all the time, and it's not like[n]the freak inside me ever..."
+   "en": "A familiar inside me?[p:20] What're you talking about?[w]Besides,[p:20] I fight tenma all the time, and it's not like[n]I ever use the freak inside me to--"
   },
   {
    "id": "00348c",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふっ、[p:20]ウソをつけないヤツだな、伽月[w][c:ff69030103][c:ff6a030103]やはりお前は、[n]知って遣っていたんだ……[w]波動の具現化が、己が式神のごとく[n]対象へのダメージを作り出す魂の力を！[w]どうやら一番、手合わせを[n]つきあってもらわんとならんな！",
-   "en": "Heh.[p:20] You're a terrible liar, Kazuki.[w][c:ff69030103][c:ff6a030103]So you did know, and you've been using it all[n]along...[w]The power of the soul,[w]whose waves take solid form and strike their target[n]as though they were your own shikigami![w]It seems I'll have to ask you to spar a round with[n]me!"
+   "en": "Heh.[p:20] You're a terrible liar, Kazuki.[w][c:ff69030103][c:ff6a030103]So you did know. You've been using it all along...[w]Giving the waves of your soul solid form and[n]striking your target with them,[w]like a shikigami of your own![w]Well, then. It seems you owe me a round of[n]sparring!"
   },
   {
    "id": "003583",

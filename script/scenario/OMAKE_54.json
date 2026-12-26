@@ -7,98 +7,98 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "アレが力を解放した事によって[n]この郷の脈も停止状態が続いておるの",
-   "en": ""
+   "en": "Ever since that one let loose his power, the ley lines[n]of this village have been at a standstill, eh..."
   },
   {
    "id": "0000c2",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "はっ、託宣のとおり[n]神子の降誕が近いかと……",
-   "en": ""
+   "en": "Yes, Chief. It is as the oracle foretold: the advent of[n]the Divine Child may be at hand..."
   },
   {
    "id": "0000f7",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "“災厄の寵児”榊原を制した[n][c:ff340000]が神子であると？",
-   "en": ""
+   "en": "And you say this [c:ff340000],[w]who bested Sakakibara, the \"chosen one of[n]calamity,\" is that Divine Child?"
   },
   {
    "id": "000130",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "その答は“その刻”が来ませぬと[n]誰にも解りませぬ[w]しかし……[w]新たなる刻を前に、その神子の任を[n]待望されていた九条　綾人を失った今、[w]何を信じてよいものか……",
-   "en": ""
+   "en": "As to that, until \"that hour\" comes, no one can tell.[w]And yet...[w]With a new hour before us,[w]we have lost Ayahito Kujou, the very one we had[n]hoped would bear the duty of Divine Child.[w]What are we to believe in now...?"
   },
   {
    "id": "0001d4",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "いずれにしても、[n][c:ff340000]の力は強大だ[w]放っておけば、どうなるか解らぬ[n]今一度、見極めねばならぬのぉ",
-   "en": ""
+   "en": "Be that as it may, [c:ff340000]'s power is immense.[w]Leave it be, and there's no telling what will happen.[n]We must take his measure once more, it seems."
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "お待ち下さい[w]いかに予期せぬ形で現れた寵児とはいえ[n]彼の力、お感じになったはず[w]それでご決断できぬなら[n]何のための郷の重鎮ですか！",
-   "en": ""
+   "en": "Please wait.[w]He may be a chosen one who appeared in a way[n]none of us foresaw,[w]but you must have felt his power.[w]If you cannot decide even after that, then what are[n]the pillars of this village for!?"
   },
   {
    "id": "0002c5",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "石見よ……[w]長年に渡り、その存在までもが[n]風化してしまった伝説のために、[w]誤って神子の[r:せんれい]詔をうけてしまった者や、[n]その周りの者が、[w]どんな悲劇に見舞われるか……[w]身をもって知るそなたが[n]一番よく解っておろう……",
-   "en": ""
+   "en": "Iwami...[w]For the sake of a legend so old that even its[n]existence has faded from memory,[w]some have been wrongly anointed as the Divine[n]Child.[w]And what tragedies befall them, and the people[n]around them...[w]You have lived through it yourself. No one should[n]know that better than you..."
   },
   {
    "id": "0003a6",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "しかし、この混迷にあたり[n]早期の決断は必定！[w]神子であるやなしやに関わらず[n]決断こそ、本人のためではありませぬか",
-   "en": ""
+   "en": "Even so, in this chaos a swift decision is imperative![w]Whether he is the Divine Child or not, would a[n]decision not be in his own best interests?"
   },
   {
    "id": "00041e",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "のう石見……かたや、一対の[n]神子やもしれぬ榊原　拓実が、[w]ああして我らの眼前に[n]舞い降りてきただけでも脅威なのだ[w]ましてや、郷の脈が異質な共鳴を始め[n]郷は動揺しておる[w]人為的な要因まで考えられるほどに[n]全ての条件が一度に揃いすぎじゃわい[w]それゆえに、迂闊な決断は[n]郷の崩壊を招く……",
-   "en": ""
+   "en": "Now then, Iwami...[w]On one side we have Takumi Sakakibara, who may[n]be one of the paired Divine Children.[w]That he came swooping down before our very eyes[n]like that is menace enough.[w]And now the village's ley lines have begun to[n]resonate strangely, and everyone is shaken.[w]All the conditions have fallen into place at once.[w]It's so neat, one could even suspect the hand of[n]man.[w]That is why a careless decision would bring the[n]village to ruin..."
   },
   {
    "id": "00053d",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……ここまで受動に徹したお歴々には、[n]解りますまい[w]されば、我に与えられた使命を[n]全うするのみ！[w]私は私のやり方で、この事態、[n]備えさせていただきますが[w]ご異存ありますまいな",
-   "en": ""
+   "en": "...I suppose it is beyond you, honored sirs, who have[n]done nothing but wait and see until now.[w]In that case, I shall simply carry out the mission[n]given to me![w]I will prepare for this crisis in my own way.[w]I trust you have no objections."
   },
   {
    "id": "0005f1",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "お前、まさか……",
-   "en": ""
+   "en": "You can't mean..."
   },
   {
    "id": "00060a",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "[c:ff340000]くんについても[n]私が責任を持って抑え申す[w]……御免！",
-   "en": ""
+   "en": "As for [c:ff340000]-kun, I will take responsibility for[n]keeping him in check.[w]...Now, if you will excuse me!"
   },
   {
    "id": "00066e",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ほほほっ、あやつも[n]まだまだ血気盛んだの……[w]ひとまず、脈は石見に託そうか[w]それから、沈黙を続ける東京も気になる[n]……学院から目を離すな",
-   "en": ""
+   "en": "Hoh hoh hoh, that one's still got plenty of fire in[n]him, too...[w]For now, let us leave the ley lines to Iwami.[w]And then there's Tokyo. Its silence troubles me...[n]Don't take your eyes off the academy."
   },
   {
    "id": "0006fd",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "御意……",
-   "en": ""
+   "en": "As you command..."
   }
  ]
 }

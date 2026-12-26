@@ -13,14 +13,14 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "やはり、俺の目に[n]狂いは無かっただろう？",
-   "en": "You see? My eye for people hasn't failed me, has it?"
+   "en": "You see? My eye for people is as sharp as ever, isn't[n]it?"
   },
   {
    "id": "0000dd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい",
-   "en": "It has not."
+   "en": "Yes."
   },
   {
    "id": "000101",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この郷が、霊気の集まる[n]特殊な地であることは知っているな？",
-   "en": "You're aware that this village is a special place[n]where spiritual energy gathers, aren't you?"
+   "en": "You're aware that this village is a special place[n]where spirit energy gathers, aren't you?"
   },
   {
    "id": "000842",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それで、真の鎮守人を育て上げるのが[n]天照高校生徒自治執行部の…",
-   "en": "So, training[w]true shizumori is what the Student Executive[n]Committee of Tenshoukan High School is..."
+   "en": "So, training true shizumori! That's Tenshoukan[n]High School's Student Executive Committee in its..."
   },
   {
    "id": "00098f",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "誠の姿なり～[p:20][n]天魔照身霊波光線！　正体見たり～[w]なんてね～！！[n]どう？　わかった？",
-   "en": "...reeeally all about![p:20] Tenma-Revealing Spirit Wave[n]Beam! I see you for what you aaare![w]Just kiddiiing!![n]Well? Did you get all that?"
+   "en": "...true fooorm![p:20] Tenma-Revealing Spirit Wave[n]Beam! I see you for what you aaare![w]Just kiddiiing!![n]Well? Did you get all that?"
   },
   {
    "id": "000a14",

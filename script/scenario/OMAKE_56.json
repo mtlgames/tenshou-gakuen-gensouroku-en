@@ -7,140 +7,140 @@
    "kind": "dlg",
    "speaker": "橘",
    "jp": "あ、あの……[p:20]コ、コウ君……[n]ちょっとお話が……",
-   "en": ""
+   "en": "U-um...[p:20] K-Kou-kun... There's something I'd like to[n]talk to you about..."
   },
   {
    "id": "0000c3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おお、何や？",
-   "en": ""
+   "en": "Oh, what's up?"
   },
   {
    "id": "0000d8",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "いえ、あの……",
-   "en": ""
+   "en": "Well, um..."
   },
   {
    "id": "0000f5",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "その後ろの人……[n]ちょっと、はずしてほしいんですけど",
-   "en": ""
+   "en": "That person behind you... Could he, um, leave us[n]alone for a little while?"
   },
   {
    "id": "000143",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何や？　まあ、ええけど……",
-   "en": ""
+   "en": "What for? Well, sure, I guess..."
   },
   {
    "id": "000169",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、すまんな、[n]ちょっとええか？",
-   "en": ""
+   "en": "Sorry, [c:ff3203000a000000][c:ff340300]. Would ya give us a[n]minute?"
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "……いや……[p:50]あの……",
-   "en": ""
+   "en": "...N-no...[p:50] Um..."
   },
   {
    "id": "0001f8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何の用や？",
-   "en": ""
+   "en": "So what did ya want?"
   },
   {
    "id": "000215",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "こないなとこに[n]人、呼び出しといてからに？",
-   "en": ""
+   "en": "Callin' a guy all the way out here and all."
   },
   {
    "id": "00026a",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "私……[p:60][r:コ]あ[r:ウ]な[r:くん]たのことが……[p:80][n]ずっと前から……[p:60]好きでした！！",
-   "en": ""
+   "en": "Kou-kun, I...[p:60] I've...[p:80][n]I've always...[p:60] been in love with you!!"
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……は？……[p:100][n]今、[p:50]あなた、[p:50]何と……？",
-   "en": ""
+   "en": "...Huh?...[p:100][n]I beg[p:50] your[p:50] pardon...?"
   },
   {
    "id": "00038a",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "え！？",
-   "en": ""
+   "en": "Huh!?"
   },
   {
    "id": "0003a1",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "……あの……[p:60]ですから……[p:90][n]恥ずかしい……",
-   "en": ""
+   "en": "...Um...[p:60] What I mean is...[p:90][n]This is so embarrassing..."
   },
   {
    "id": "0003e2",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "私……[p:65]アナタのことが……[p:70][n]好き……[p:65]デス……",
-   "en": ""
+   "en": "I...[p:65] I'm in...[p:70][n]in love...[p:65] with you..."
   },
   {
    "id": "000433",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや……[p:30]はっはははは……[p:40][n]そっ、[p:10]そうやったんか？",
-   "en": ""
+   "en": "Well...[p:30] Ha, hahahaha...[p:40][n]I-[p:10]is that so?"
   },
   {
    "id": "000482",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや……[p:40]ははははは……",
-   "en": ""
+   "en": "Well...[p:40] Hahahaha..."
   },
   {
    "id": "0004b5",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "あの、[p:60]すぐに返事をもらえなくても……[p:65][n]いいですから……",
-   "en": ""
+   "en": "Um,[p:60] you don't have to give me an answer right[n]away...[p:65] so..."
   },
   {
    "id": "000504",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "ただ……[p:50]私の気持ちを[p:65][n]伝えたかった[p:5]だけなので……",
-   "en": ""
+   "en": "I just...[p:50] wanted to tell you[p:65][n]how I feel,[p:5] that's all..."
   },
   {
    "id": "000551",
    "kind": "dlg",
    "speaker": "橘",
    "jp": "失礼します！",
-   "en": ""
+   "en": "Please excuse me!"
   },
   {
    "id": "000578",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いやぁ……[p:60]はい…",
-   "en": ""
+   "en": "Gee...[p:60] Sure..."
   }
  ]
 }

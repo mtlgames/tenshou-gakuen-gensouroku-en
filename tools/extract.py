@@ -69,7 +69,7 @@ EXE_TEXT = ((0xA8A80, 0xA8AA0), (0xAD000, 0xAD200), (0xBEB18, 0xBEB28), (0xBF5C0
 EXE_LEFT_OUT = ((0xC2700, 0xC50B0),                        # keyboard
                 (0xC9800, 0xD4280), (0xD9CB0, 0xDA470))   # voice files; folders of the battle voices
 EXE_BASE = 0xFF000  # address = file offset + this
-PATH = re.compile(r".*/[0-9A-Za-z_.%]+$")
+PATH = re.compile(r"[^ ]*/[0-9A-Za-z_.%]+$")
 KANA = re.compile(r"[぀-ヿ]")
 
 
@@ -317,8 +317,8 @@ def stored(span, text):
         return bytes([len(raw)]) + raw
     if span.wrap == "len32":
         return struct.pack("<I", len(raw)) + raw
-    if span.wrap == "csv" and b"," in raw:
-        raise ValueError(f"{ident(span)}: a comma ends the column")
+    if span.wrap == "csv":
+        return raw.replace(b",", b"`")                      # a comma would end the column; tools/font.py draws ` as one
     if span.wrap == "fixed":
         room = span.end - span.start
         if len(raw) > room:

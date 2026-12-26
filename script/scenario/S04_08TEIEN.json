@@ -208,7 +208,7 @@
    "id": "000a2f",
    "kind": "place",
    "jp": "森",
-   "en": "Mori"
+   "en": "Forest"
   },
   {
    "id": "000a62",
@@ -442,7 +442,7 @@
    "id": "0013ba",
    "kind": "place",
    "jp": "森",
-   "en": "Mori"
+   "en": "Forest"
   },
   {
    "id": "0013e6",
@@ -623,7 +623,7 @@
    "id": "001c4a",
    "kind": "place",
    "jp": "森",
-   "en": "Mori"
+   "en": "Forest"
   },
   {
    "id": "001c7b",
@@ -779,14 +779,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しもた！[n]天魔の気に気づけへんかった！",
-   "en": "Aw, nuts![n]I never even picked up on the tenma's aura!"
+   "en": "Damn it![n]I never even picked up on the tenma's aura!"
   },
   {
    "id": "00255d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ホンマ……助かったで……",
-   "en": "Phew... Ya really saved my bacon there..."
+   "en": "Ya really... saved me back there..."
   },
   {
    "id": "00258f",
@@ -799,7 +799,7 @@
    "id": "002759",
    "kind": "place",
    "jp": "森",
-   "en": "Mori"
+   "en": "Forest"
   },
   {
    "id": "00277f",
@@ -1460,7 +1460,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人の本気は[n]誰も見たコトないからね……",
-   "en": "Nobody's ever seen that guy get serious, though..."
+   "en": "Thing is, nobody's ever seen the President go all[n]out..."
   },
   {
    "id": "0044bc",
@@ -1475,7 +1475,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "演武など、[p:20]しょせん“演”だから……",
-   "en": "\"Exhibition bouts[p:20] are only an exhibition,[w]after all...\""
+   "en": "\"It's only an exhibition,[p:20] so I put on a show...\""
   },
   {
    "id": "004529",
@@ -1538,7 +1538,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
+   "en": "I've been waiting[p:40][n]for time to start moving for you..."
   },
   {
    "id": "004939",
@@ -1587,7 +1587,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
+   "en": "That's right.[p:40] Maybe we're rivals, sworn enemies...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "004b7c",

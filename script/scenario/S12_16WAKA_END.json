@@ -13,145 +13,145 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "どうしたんですか？　[c:ff32030004000000][c:ff340300]",
-   "en": ""
+   "en": "What is it, [c:ff32030004000000][c:ff340300]?"
   },
   {
    "id": "0000b2",
    "kind": "choice",
    "jp": "これからの執行部について聞く",
-   "en": ""
+   "en": "Ask about the Committee's future"
   },
   {
    "id": "0000d4",
    "kind": "choice",
    "jp": "これからの若林　誠について聞く",
-   "en": ""
+   "en": "Ask about Makoto Wakabayashi's future"
   },
   {
    "id": "000115",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ぼ、[p:10]僕に[p:30]そんなこと聞くんですか？[p:90][n]そういうことは[p:20]紫上さんのほうが……",
-   "en": ""
+   "en": "Y-You're[p:10] asking[p:30] ME that?[p:90] Um, for that sort of[n]thing,[p:20] Shinokami-san would be better..."
   },
   {
    "id": "000187",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ははは……[p:30]以前の僕なら、[p:35][n]そんな風に言ってたかもしれません",
-   "en": ""
+   "en": "Hahaha...[p:30] The old me[p:35] might've said something like[n]that."
   },
   {
    "id": "0001e7",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "これでも少しは成長してるんですよ[p:80][n]執行部……[p:40]いえ、[p:65]この郷は変わりません",
-   "en": ""
+   "en": "I've grown a little, you know, even if it doesn't[n]show.[p:80][w]The Committee...[p:40] no,[p:65] this village won't change."
   },
   {
    "id": "000251",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕らのような若い世代が、[p:50][n]しっかりと[p:45]足を踏みしめていけば……",
-   "en": ""
+   "en": "As long as we young people[p:50] keep our feet planted[p:45][n]firmly on the ground..."
   },
   {
    "id": "0002ad",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……いつまでも",
-   "en": ""
+   "en": "...it never will."
   },
   {
    "id": "0002ea",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ぼ、[p:20]僕ですか？[p:60][n]そうですね……",
-   "en": ""
+   "en": "M-[p:20]Me?[p:60] Let me see..."
   },
   {
    "id": "00032e",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "基本的には、[p:20]あんまり変わらないと[n]思います",
-   "en": ""
+   "en": "Basically,[p:20] I don't think I'll change all that much."
   },
   {
    "id": "000374",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "相変わらず那須乃さんに[n]仕えているでしょうし……[p:10]ははは",
-   "en": ""
+   "en": "I expect I'll be serving Nasuno-san, same as ever...[p:10][n]Hahaha."
   },
   {
    "id": "0003d1",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "でも僕は、[p:50]自分の弱さを知りました[p:90][n]そして、[p:60]人の強さを知りました",
-   "en": ""
+   "en": "But[p:50] I've come to know my own weakness.[p:90] And[p:60] I've[n]come to know how strong people are."
   },
   {
    "id": "000433",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "これは、[p:60]これからの僕にとって、[p:60][n]かけがえのない一歩となるでしょう",
-   "en": ""
+   "en": "As I go on from here,[p:60] I think that will prove to be[p:60] a[n]step I wouldn't trade for anything."
   },
   {
    "id": "0004a6",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そしてそれを教えてくれたのは、[p:40][n]他でもない……[p:40]あなたです",
-   "en": ""
+   "en": "And the one who taught me that[p:40] was none other[n]than...[p:40] you."
   },
   {
    "id": "0004fe",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "たぶん……[p:50]近い将来、[p:80]あなたは、[n]この郷を飛び出していく",
-   "en": ""
+   "en": "I think...[p:50] someday soon,[p:80] you're going to fly away[n]from this village."
   },
   {
    "id": "000554",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "それは、[p:60][n]変えられない運命だと思います",
-   "en": ""
+   "en": "And I think[p:60] that's a destiny nobody can change."
   },
   {
    "id": "000591",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "でも、[p:80]迷わずその道を歩く[p:90][n][c:ff69040103]それが、[p:40]あなたの宿命でしょうから……",
-   "en": ""
+   "en": "But[p:80] you'll walk that road without wavering.[p:90][n][c:ff69040103]Because that[p:40] is what you were born to do..."
   },
   {
    "id": "000676",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "その姿を[p:120]僕は……",
-   "en": ""
+   "en": "And when I see you walking that road,[p:120] I..."
   },
   {
    "id": "0006a2",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "常に[p:30]目標としていきたい",
-   "en": ""
+   "en": "I always want[p:30] to follow your example."
   },
   {
    "id": "0006cf",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そして僕は、[p:40]この郷を守ります",
-   "en": ""
+   "en": "And I[p:40] will protect this village."
   },
   {
    "id": "000702",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あなたが[p:60]安心して旅立てるように",
-   "en": ""
+   "en": "So that you[p:60] can set out on your journey without a[n]worry."
   }
  ]
 }

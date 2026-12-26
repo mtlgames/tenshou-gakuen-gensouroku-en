@@ -261,7 +261,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "師範のお気に入り[n]九条　綾人が連れてきた転入生の榊原君",
-   "en": "That's Sakakibara-kun, the transfer student. Your[n]favorite, Ayahito Kujou, brought him in."
+   "en": "That's Sakakibara-kun, Master, the transfer student[n]your favorite, Ayahito Kujou, brought in."
   },
   {
    "id": "001249",
@@ -694,7 +694,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "おっ、刻限だの……[p:20]それでは[n]これから行の開始と参ろうか！",
-   "en": "Oh, 'tis the appointed hour...[p:20][n]Then let us commence the trial!"
+   "en": "Oh! Is it that time already...?[p:20][n]Well then, let us get this trial underway!"
   },
   {
    "id": "002715",

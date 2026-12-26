@@ -19,14 +19,14 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "いよいよ、私は東京の主となる[w]ごらんなさい、[p:20]新しい月詠のシンボルだ[p:20][n]闇によって、この地を支配するためのね",
-   "en": "At long last, I shall be the master of Tokyo.[w]Behold,[p:20] the symbol of the new Tsukuyomi,[p:20] from[n]which this land will be ruled by darkness."
+   "en": "At long last, I will be the master of Tokyo.[w]Take a look.[p:20][w]The symbol of the new Tsukuyomi,[p:20] from which we[n]shall rule this land through darkness."
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "speaker": "森",
    "jp": "新しい秩序、[p:20]真世紀を生み出すに[n]ふさわしい舞台だ",
-   "en": "A stage worthy of giving birth[p:20] to a new order, to the[n]True Century."
+   "en": "The perfect stage[p:20] on which to launch a new order,[n]the True Century."
   },
   {
    "id": "000224",
@@ -674,7 +674,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "この先におるんやな？[n][r:タ]ワ[r:ー]イ[r:ゲ]ら[r:ッ]の[r:ト]獲物は……",
-   "en": "They're up ahead, huh? Our targets..."
+   "en": "Up ahead here, ain't it? Our quarry..."
   },
   {
    "id": "0025dc",
@@ -815,21 +815,21 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "知らないね……[p:20]知っていても……[n]あの方の……[p:20]ことは……[w][c:ff69110103]しゃべるワケ……[p:20]ないでしょ……[w]わたし……の魂は、[n]解き放たれたがっている[w]……[p:20]大地の縛……から",
-   "en": "I don't know...[p:20] And even if I did...[p:20] anything about[n]that gentleman...[w][c:ff69110103]do you really think...[p:20] I'd tell you...?[w]My... soul is longing to be set free...[w][p:20]from the bonds... of the earth..."
+   "en": "I don't know...[p:20] And even if I did...[p:20] about him, of all[n]men...[w][c:ff69110103]do you really think...[p:20] I'd breathe a word...?[w]My... soul is longing to be set free...[w][p:20]from the bonds... of the earth..."
   },
   {
    "id": "002d47",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなた……[p:20]転生ならば、なぜその力を[n]天のために使わなかったのですか！？",
-   "en": "If you...[p:20] have been reincarnated, then why did you[n]not use that power for the sake of heaven!?"
+   "en": "If you...[p:20] have been reincarnated, then why did you[n]not use that power for Heaven's side!?"
   },
   {
    "id": "002d9f",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "アンタには……[p:20]アンタには解らない[n]真の転生が、[p:20]持つ苦しみなど……[w][r:かご]篭[r:め]目は……[p:20]それを解放……",
-   "en": "You'd...[p:20] you'd never understand. The suffering[p:20] a[n]true reincarnation has to bear...[w]The Kagome...[p:20] can free us from..."
+   "en": "You'd...[p:20] you'd never understand. The suffering[p:20] a[n]true reincarnation has to bear...[w]Kagome...[p:20] can bring release from it..."
   },
   {
    "id": "002e2c",
@@ -873,7 +873,7 @@
    "speaker": "イズナ",
    "joined": "after",
    "jp": "ずいぶんと真っ直ぐな子だねぇ……[w]そうさ…[p:20]あんたの言うとおり、わたし…[p:20][n][r:わらわ]妾は黄泉路を迷う者……[w]遠い記憶に縛られる転生……[n]天照郷の柱として、この世を去った……[w]八鬼王が一人の魂を封ずるために……",
-   "en": "What an awfully straightforward girl you are, my[n]dear...[w]Indeed...[p:20] It's just as you say. I...[p:20] I am a soul gone[n]astray upon the road to Yomi...[w]Reborn, and bound by distant memories...[w]I left this world as a human pillar for Tenshou[n]Village...[w]To seal the soul of one of the Eight Demon Kings..."
+   "en": "What an awfully straightforward girl you are, my[n]dear...[w]That's right...[p:20] It's just as you say. I...[p:20] Mine is a soul[n]astray upon the road to Yomi...[w]Reborn, yet bound by memories of long ago...[w]As a human pillar for Tenshou Village, I departed[n]this life...[w]That the soul[w]of one of the Eight Demon Kings might be sealed..."
   },
   {
    "id": "0030f2",
@@ -894,7 +894,7 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "くっくっく…奴め……[n]つまらん駄話を！[w]…くっ[p:20]……[p:20]さぁて、そろそろ[n]あっちの世界に帰る時間だね…[w]なかなか楽しかったよ…[w]これから始まる祭りを[n]見られないのが口惜しいけどねぇ",
-   "en": "Heh heh heh... That wretch... Running on with such[n]idle chatter![w]...Ngh[p:20]...[p:20] Now then, it's about time I went home to[n]the other side...[w]It was quite a bit of fun...[w]Though it does gall me that I won't get to see the[n]festival that's about to begin."
+   "en": "Heh heh heh... That wretch... How she does prattle[n]on![w]...Ngh[p:20]...[p:20] Well now, my dear, it's about time I went[n]home to the other side...[w]It was quite a bit of fun...[w]Though it does gall me that I won't get to see the[n]festival that's about to begin."
   },
   {
    "id": "003238",
@@ -992,7 +992,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "…[p:20][c:ff6a090200]コウ…[p:20][n]ボクたちの身体の中には……",
-   "en": "...[p:20][c:ff6a090200]Kou...[p:20] Inside our bodies, there is..."
+   "en": "...[p:20][c:ff6a090200]Kou...[p:20] Inside us, they..."
   },
   {
    "id": "00371a",

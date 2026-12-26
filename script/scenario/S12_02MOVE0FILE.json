@@ -13,61 +13,61 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "……[p:20][c:ff6a1d0200]どう、覚悟決めた？[w][c:ff691d0103]キミが全て背負い込むことはないわ[w]確かに今回の“お役目”はキミ達にしか[n]出来ないことかもしれないけど……",
-   "en": ""
+   "en": "...[p:20][c:ff6a1d0200]So, have you made up your mind?[w][c:ff691d0103]You don't have to carry the whole thing by yourself.[w]Sure, maybe this \"duty\" is something nobody but[n]you kids can do..."
   },
   {
    "id": "00011b",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "だからこそ、感じるままに、[n]験力の発露をさせればいい……",
-   "en": ""
+   "en": "But that's exactly why you should go with what you[n]feel and just let your gen out..."
   },
   {
    "id": "000155",
    "kind": "choice",
    "jp": "力の限り戦う",
-   "en": ""
+   "en": "Fight with all my might"
   },
   {
    "id": "000167",
    "kind": "choice",
    "jp": "神子の力に委ねる",
-   "en": ""
+   "en": "Trust in the Divine Child's power"
   },
   {
    "id": "000188",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そう……そうね[n]運命はキミ達が切り開けばいいのよ",
-   "en": ""
+   "en": "Right... That's right. Your fate is yours to carve out."
   },
   {
    "id": "0001c4",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "今回は何も出来ないけど、[n]健闘を祈っているわ、じゃあ……",
-   "en": ""
+   "en": "There's nothing I can do this time, but I'm rooting[n]for you. See you..."
   },
   {
    "id": "00021a",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "シズナはその力を見たがっているはず[n]ようやく思い出した……[w]邪を、黄泉を、鎮める力さえあれば[n]彼女は目覚めない……[w]かごめかごめに込められた[n]シズナの心……",
-   "en": ""
+   "en": "Shizuna must want to see that power. It's finally[n]come back to me...[w]As long as there's a power that can quell evil, that[n]can quell Yomi, she won't awaken...[w]Shizuna's heart, put into the words of \"Kagome,[n]kagome\"..."
   },
   {
    "id": "0002cc",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "えっ！　あっ、あたし？[w][c:ff691d0103]シズナの記憶を護りし[n]風魔一族の末裔……[w][c:ff6a1d0100]……",
-   "en": ""
+   "en": "Huh!? Oh, me?[w][c:ff691d0103]A descendant of the Fuuma clan, who guard the[n]memory of Shizuna...[w][c:ff6a1d0100]..."
   },
   {
    "id": "000333",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "おしゃべりが過ぎたわね[n]執行部の健闘を祈っているわ、じゃあ",
-   "en": ""
+   "en": "I've talked too much. I'm rooting for the[n]Committee. See you."
   }
  ]
 }

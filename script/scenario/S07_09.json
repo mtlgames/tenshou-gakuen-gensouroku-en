@@ -14,7 +14,7 @@
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "少しは、[p:50]まともなヤツがいるようだ",
-   "en": "So there are[p:50] a few halfway decent ones among you."
+   "en": "So[p:50] a few among you are worthy after all."
   },
   {
    "id": "0001f1",
@@ -455,7 +455,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ぐぐぅっ！[p:30][n]離せ！　[p:40]離さんかー！",
-   "en": "Grrrgh![p:30] Let go![p:40] Let go of meee!"
+   "en": "Grrrgh![p:30] Release me![p:40] I said RELEASE ME!"
   },
   {
    "id": "00177e",
@@ -543,7 +543,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "はなせ……[p:30]離さんかー！！",
-   "en": "Let go...[p:30] Let go of MEEE!!"
+   "en": "Let go...[p:30] LET GO OF ME!!"
   },
   {
    "id": "001a61",
@@ -587,14 +587,14 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう……だ……[p:50]よくやった[p:70][n]それでこそ……",
-   "en": "That's...[p:50] it... Well done...[p:70] That's exactly..."
+   "en": "That's...[p:50] it... Well done...[p:70] I knew..."
   },
   {
    "id": "001d06",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "俺の……[p:60]見い出した……[p:60][n]……男だ……",
-   "en": "the man...[p:60] I saw...[p:60] ...in you..."
+   "en": "I'd found...[p:60] the right...[p:60] man..."
   },
   {
    "id": "001d4d",

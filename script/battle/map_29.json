@@ -7,74 +7,74 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "これはこれは、我が城へようこそ！[n]ペンタファング、そして力持つものよ",
-   "en": ""
+   "en": "Well, well![w]Welcome to my castle, Penta Fang,[n]and all you who hold the power!"
   },
   {
    "id": "002b65",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "呉は？",
-   "en": ""
+   "en": "Where is Kure?"
   },
   {
    "id": "002baa",
    "kind": "dlg",
    "speaker": "森",
    "jp": "ほほう……助けにきたと？[n]飛河くんは……年上がお好みですか？",
-   "en": ""
+   "en": "Oh ho... You came to rescue her? Do[n]you like them older, Hikawa-kun?"
   },
   {
    "id": "002c01",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ゲスが……",
-   "en": ""
+   "en": "Scum..."
   },
   {
    "id": "002c26",
    "kind": "dlg",
    "speaker": "森",
    "jp": "おお、怖いですね[n]怖いので、私は退散しますか",
-   "en": ""
+   "en": "Oh, how frightening. So frightening[n]that I believe I'll be on my way."
   },
   {
    "id": "002c61",
    "kind": "dlg",
    "speaker": "森",
    "jp": "ははっは",
-   "en": ""
+   "en": "Hahaha!"
   },
   {
    "id": "002c98",
    "kind": "condition",
    "jp": "森の城（東京・月詠記念タワー）",
-   "en": ""
+   "en": "Mori's Castle (Tokyo: Tsukuyomi Tower)"
   },
   {
    "id": "002cb7",
    "kind": "condition",
    "jp": "都会の天魔を倒せ！",
-   "en": ""
+   "en": "Defeat the tenma of the big city!"
   },
   {
    "id": "002ccb",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "223b52",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "森はどこだ！？[n]また、逃げたか！？",
-   "en": ""
+   "en": "Where is Mori!? Did he run again!?"
   },
   {
    "id": "223ba1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "飛河、飛河[n]ヤツに逃げ道はないでぇ！",
-   "en": ""
+   "en": "Hikawa, Hikawa. He ain't got nowhere[n]left to run!"
   }
  ]
 }

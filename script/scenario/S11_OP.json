@@ -7,98 +7,98 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "アレが力を解放した事によって[n]この郷の脈も停止状態が続いておるの",
-   "en": ""
+   "en": "Ever since that one let loose his power, the ley lines[n]of this village have been at a standstill, eh..."
   },
   {
    "id": "000433",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "はっ、託宣のとおり[n]神子の降誕が近いかと……",
-   "en": ""
+   "en": "Yes, Chief. It is as the oracle foretold: the advent of[n]the Divine Child may be at hand..."
   },
   {
    "id": "000468",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "“災厄の寵児”榊原を制した[n][c:ff340000]が神子であると？",
-   "en": ""
+   "en": "And you say this [c:ff340000],[w]who bested Sakakibara, the \"chosen one of[n]calamity,\" is that Divine Child?"
   },
   {
    "id": "0004a1",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "その答は“その刻”が来ませぬと[n]何が災厄なのか、誰にも解りませぬ[w]天啓からは、何も読みとれず……[w]新たなる刻を前に、その神子の任を[n]待望されていた九条　綾人を失った今、[w]何を信じてよいものか……",
-   "en": ""
+   "en": "As to that, until \"that hour\" comes, no one can tell[n]what the calamity is...[w]We can read nothing in the revelations from[n]heaven...[w]With a new hour before us,[w]we have lost Ayahito Kujou, the very one we had[n]hoped would bear the duty of Divine Child.[w]What are we to believe in now...?"
   },
   {
    "id": "000569",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "いずれにしても、[n][c:ff340000]の力は強大だ[w]放っておけば、どうなるか解らぬ[n]今一度、見極めねばならぬのぉ",
-   "en": ""
+   "en": "Be that as it may, [c:ff340000]'s power is immense.[w]Leave it be, and there's no telling what will happen.[n]We must take his measure once more, it seems."
   },
   {
    "id": "0005d1",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "お待ち下さい[w]いかに予期せぬ形で現れた寵児とはいえ[n]彼の力、お感じになったはず[w]それでご決断できぬなら[n]何のための郷の重鎮ですか！",
-   "en": ""
+   "en": "Please wait.[w]He may be a chosen one who appeared in a way[n]none of us foresaw,[w]but you must have felt his power.[w]If you cannot decide even after that, then what are[n]the pillars of this village for!?"
   },
   {
    "id": "00065a",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "石見よ……[w]長年に渡り、その存在までもが[n]風化してしまった伝説のために、[w]誤って神子の[r:せんれい]詔をうけてしまった者や、[n]その周りの者が、[w]どんな悲劇に見舞われるか……[w]身をもって知るそなたが[n]一番よく解っておろう……[w]その使命は奴の人生そのものを[n]変えてしまうのだぞ",
-   "en": ""
+   "en": "Iwami...[w]For the sake of a legend so old that even its[n]existence has faded from memory,[w]some have been wrongly anointed as the Divine[n]Child.[w]And what tragedies befall them, and the people[n]around them...[w]You have lived through it yourself. No one should[n]know that better than you...[w]That mission will change the boy's whole life, you[n]know."
   },
   {
    "id": "00076c",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "しかし、この混迷にあたり[n]早期の決断は必定！[w]神子であるやなしやに関わらず[n]決断こそ、本人のためではありませぬか",
-   "en": ""
+   "en": "Even so, in this chaos a swift decision is imperative![w]Whether he is the Divine Child or not, would a[n]decision not be in his own best interests?"
   },
   {
    "id": "0007e4",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "のう石見……かたや、一対の[n]神子やもしれぬ榊原　拓実が、[w]ああして我らの眼前に[n]舞い降りてきただけでも脅威なのだ[w]ましてや、郷の脈が異質な共鳴を始め[n]郷は動揺しておる[w]人為的な要因まで考えられるほどに[n]全ての条件が一度に揃いすぎじゃわい[w]それゆえに、迂闊な決断は[n]郷の崩壊を招く……",
-   "en": ""
+   "en": "Now then, Iwami...[w]On one side we have Takumi Sakakibara, who may[n]be one of the paired Divine Children.[w]That he came swooping down before our very eyes[n]like that is menace enough.[w]And now the village's ley lines have begun to[n]resonate strangely, and everyone is shaken.[w]All the conditions have fallen into place at once.[w]It's so neat, one could even suspect the hand of[n]man.[w]That is why a careless decision would bring the[n]village to ruin..."
   },
   {
    "id": "000903",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……ここまで受動に徹したお歴々には、[n]解りますまい[w]されば、我に与えられた使命を[n]全うするのみ！[w]私は私のやり方で、この事態、[n]備えさせていただきますが[w]ご異存ありますまいな",
-   "en": ""
+   "en": "...I suppose it is beyond you, honored sirs, who have[n]done nothing but wait and see until now.[w]In that case, I shall simply carry out the mission[n]given to me![w]I will prepare for this crisis in my own way.[w]I trust you have no objections."
   },
   {
    "id": "0009b7",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "お前、まさか……[p:20]あれを……[n]持ち出そうと……",
-   "en": ""
+   "en": "You can't mean...[p:20] You intend to bring that out...?"
   },
   {
    "id": "0009f0",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "[c:ff340000]くんについても[n]私が責任を持って抑え申す[w]……御免！",
-   "en": ""
+   "en": "As for [c:ff340000]-kun, I will take responsibility for[n]keeping him in check.[w]...Now, if you will excuse me!"
   },
   {
    "id": "000a54",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ほほほっ、あやつも[n]まだまだ血気盛んだの……[w]ひとまず、脈は石見に託そうか[w]それから、沈黙を続ける東京も気になる[n]……[p:20]学院から目を離すな",
-   "en": ""
+   "en": "Hoh hoh hoh, that one's still got plenty of fire in[n]him, too...[w]For now, let us leave the ley lines to Iwami.[w]And then there's Tokyo. Its silence troubles me...[p:20][n]Don't take your eyes off the academy."
   },
   {
    "id": "000ae7",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "御意……",
-   "en": ""
+   "en": "As you command..."
   },
   {
    "id": "000b90",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "石見さんに呼び出されたんだって？[n]執行部の話？",
-   "en": ""
+   "en": "I heard Iwami-san called you in. Was it about the[n]Committee?"
   },
   {
    "id": "000c08",
@@ -125,63 +125,63 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まいどっ！[n]何や、急に招集やなんて……",
-   "en": ""
+   "en": "Howdy, folks! What's the big idea, callin' us all in[n]outta the blue...?"
   },
   {
    "id": "000c6a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ん？　[p:20][c:ff3203000a000000][c:ff340300]は、おらんのかいな",
-   "en": ""
+   "en": "Huh?[p:20] [c:ff3203000a000000][c:ff340300] ain't here?"
   },
   {
    "id": "000cb1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]じゃあ、やっぱり、[c:ff32030003000000][c:ff340300]の[n]あの力の話？",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]So it IS about that power of [c:ff32030003000000][c:ff340300]'s,[n]then?"
   },
   {
    "id": "000cf5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]……はい",
-   "en": ""
+   "en": "...[p:20]...Yes."
   },
   {
    "id": "000d35",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "せやけど、[n]アイツがおったやさかい[w]ボロ武道館、ぶっ飛ばされんで[n]済んだんやろ？[w]お褒めはあっても、問題になるんは、[n]おかしな話やないか？",
-   "en": ""
+   "en": "Yeah, but look, it's thanks to him being there[w]that our beat-up old Martial Arts Hall didn't get[n]blown sky-high, right?[w]He oughta be gettin' a pat on the back. Ain't it[n]kinda funny to make a problem out of it?"
   },
   {
    "id": "000dd7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "恐らく、その力が[n]議論となっているのでしょう……[w]結果の是非ではないのです",
-   "en": ""
+   "en": "I believe it is the power itself that is being[n]debated...[w]It is not a question of whether the outcome was[n]good or bad."
   },
   {
    "id": "000e3a",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "彼の験力発露は、想像を遙かに超えて[n]いましたものね……[c:ff6a050103][w][c:ff6a050203][c:ff69050103]あの一件以来、この郷に残っていた[n]鎮守人の方々は[c:ff6a050103][w][c:ff6a050203]験力が封じられているらしくてよ[c:ff6a050103][w]……[p:20][c:ff69050203][c:ff6a050203]まあ、ガスが充満して引火を避ける[n]……といった状況らしいですわね",
-   "en": ""
+   "en": "That outburst of his gen power did go far beyond[n]anything we could have imagined, after all...[c:ff6a050103][w][c:ff6a050203][c:ff69050103]Ever since that incident, the shizumori who[n]remained in the village[c:ff6a050103][w][c:ff6a050203]have had their gen power sealed, or so I hear.[c:ff6a050103][w]...[p:20][c:ff69050203][c:ff6a050203]Well, I gather it is rather like a room filled with[n]gas, where one takes care not to strike a spark..."
   },
   {
    "id": "000f50",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すべて、あの時に端を発して[n]変わってしまったのです[w][c:ff69010103]あの方も、郷も……[p:20]そして我らも……",
-   "en": ""
+   "en": "That moment was the start of it all. Everything has[n]changed since then...[w][c:ff69010103]He has changed, and the village...[p:20] and so have we..."
   },
   {
    "id": "000fc8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイらがもう少し早く、奴らの激突を[n]止められればな……[w][c:ff690a0103]悔やんでも悔やみきれんわ……",
-   "en": ""
+   "en": "If only we coulda stopped those two from clashin' a[n]little sooner...[w][c:ff690a0103]I'll be kickin' myself over that till the day I die..."
   },
   {
    "id": "001029",
@@ -195,112 +195,112 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "で、一躍、神子候補になった[n]伝説の寵児本人は？[w]まだ、いらっしゃらないのかしら？",
-   "en": ""
+   "en": "And where is our legendary chosen one himself, so[n]suddenly a candidate for Divine Child?[w]Has he yet to grace us with his presence?"
   },
   {
    "id": "0010c4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "今回は、[c:ff32030001000000][c:ff340300]抜きで[n]お役目を進めます……",
-   "en": ""
+   "en": "This time, we will carry out our duty without[n][c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "001115",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お役目ちゅうことは……[w]何や、執行部は謹慎みたいなん[n]解けたんか？",
-   "en": ""
+   "en": "Our duty, ya say...?[w]Whoa, does that mean the Committee ain't[n]grounded no more?"
   },
   {
    "id": "001170",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そういう訳ではないのですが……[w]石見先生からのご助言で[n][r:ほう]宝[r:もつ]物探しをしようかと思っています",
-   "en": ""
+   "en": "No, that is not quite the case...[w]On Iwami-sensei's advice, I thought we would go in[n]search of a sacred treasure."
   },
   {
    "id": "0011e0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あの[r:おっ　]教[r:ちゃん]官が？　ほうもつ……やて？[n]ノンキに財宝探しすんのか？",
-   "en": ""
+   "en": "That old guy said so? Sacred... treasure? We're goin'[n]on some happy-go-lucky treasure hunt?"
   },
   {
    "id": "001244",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "仮に郷にとって、神子に“有益”な[n]力であるなら、[w][r:いわ]磐[r:くら]座の[r:もり]杜にある[r:ご]護[r:ほう]法の[r:み]御[r:たま]珠を[n]身に着ければ証になると……[w][c:ff69010103]それが、[c:ff32030001000000][c:ff340300]の、あの力を[n]正しく制御するものになると言うのです",
-   "en": ""
+   "en": "If that power is indeed \"beneficial\" to both the[n]village and the Divine Child,[w]then wearing the Orb of Protection, which lies in[n]Iwakura Grove, would serve as proof...[w][c:ff69010103]And he says it would allow [c:ff32030001000000][c:ff340300] to[n]keep that power properly under control."
   },
   {
    "id": "001345",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "また、ひどく迷信めいた話ですこと[p:20][n]お守りくらいの御利益はありますの？[w][c:ff69050103][c:ff6a050100]……[p:20][c:ff6a050200]磐座の近くの宝珠……",
-   "en": ""
+   "en": "My, what a dreadfully superstitious tale.[p:20] Will it do[n]us at least as much good as a lucky charm?[w][c:ff69050103][c:ff6a050100]...[p:20][c:ff6a050200]An orb near the sacred rock..."
   },
   {
    "id": "0013ca",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "宝探しの前に、あの杜の磐座まで[n]行くのは、一筋縄ではいきませんわね",
-   "en": ""
+   "en": "Before any treasure hunting, merely reaching the[n]sacred rock in that grove will be no simple matter."
   },
   {
    "id": "00142b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あほくさ、結奈はんらしないで[w]そない簡単に、あのバーサクが[n]止められるんやったら、[w]アイツもあないに悩みゃせんて！[n]おかしな事、言い出しますな！",
-   "en": ""
+   "en": "What a load of hooey. This ain't like ya, Yuina-han.[w]If it was that easy to stop him goin' berserk,[w]he wouldn't be tearin' himself up over it like that![n]Don't go talkin' crazy on me!"
   },
   {
    "id": "0014c2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]それは……",
-   "en": ""
+   "en": "...[p:20]That is..."
   },
   {
    "id": "0014ee",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "おだまりなさい！　あなた！[p:20][n][c:ff69050103]……いいこと……？[w]今……天照郷が長年、保ってきた[n]気脈の均衡を失うなどという異変自体が[w][c:ff69050203]もう、それこそ、[n]“おかしなコト”ですのよ[w]だったら、迷信でも伝説でも[n]それを信じて実践するだけのこと[c:ff78ffff780080][w][c:ff32030005000000][c:ff340300]自身で力の制御が[n]出来るようになれば、[w]彼も郷も救われるのでは[n]ありませんこと？[c:ff7811001e0080][w]あれだけ側にいるクセに……[n]彼が救いを求めている状況という事も[w]お解りになりませんの？",
-   "en": ""
+   "en": "Hold your tongue, you![p:20][n][c:ff69050103]...Now, listen to me...[w]For so many years, Tenshou Village has kept the[n]balance of its ley energy.[w]That it should lose it now is a calamity,[w][c:ff69050203]and THAT, if anything, is what I would call \"crazy.\"[w]Very well, then. Be it superstition or legend, we[n]shall simply believe in it and act upon it.[c:ff78ffff780080][w]If [c:ff32030005000000][c:ff340300] learns to master that power[n]himself,[w]would that not save both him and the village?[c:ff7811001e0080][w]You are always right there at his side, and yet...[w]can you not even see that he is longing to be saved?"
   },
   {
    "id": "0016b7",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "身近な人間の気持ちも考えないから[n]モテないんですわ！",
-   "en": ""
+   "en": "This is why you are so unpopular with girls![w]You never consider the feelings of the people close[n]to you!"
   },
   {
    "id": "00170a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "は、はい……[p:20]そう思います[n]すんまへん……",
-   "en": ""
+   "en": "Y-yes, ma'am...[p:20] I'm sure you're right... I'm real[n]sorry..."
   },
   {
    "id": "001750",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うわっ、ビックリした～！[n]美沙紀も、たまにはいいコト言うじゃん",
-   "en": ""
+   "en": "Whoa, you scared meee! Hey, Misaki, you do make[n]sense once in a while!"
   },
   {
    "id": "00179a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっと痴話ゲンカみたいだったけど",
-   "en": ""
+   "en": "Kinda sounded like a lovers' spat, though."
   },
   {
    "id": "0017e1",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "なっ、ちっ……違いますわ！[n]わっ、私は、天照郷を思って……",
-   "en": ""
+   "en": "Wha-- N-nothing of the sort! I-I was merely[n]thinking of Tenshou Village..."
   },
   {
    "id": "00184e",
@@ -308,56 +308,56 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "では皆様、よろしいですね？",
-   "en": ""
+   "en": "Then, everyone, are we agreed?"
   },
   {
    "id": "00187e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]それと、言いにくいことが……[w][c:ff69010103][c:ff781a001e0080][c:ff32030001000000][c:ff340300]や月詠の方々には[n]申し訳ないのですが、",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]There is one more thing, and it is hard to say...[w][c:ff69010103][c:ff781a001e0080]I feel terrible for [c:ff32030001000000][c:ff340300] and our[n]friends from Tsukuyomi,"
   },
   {
    "id": "0018f7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "この話、全て内密にお願いいたします",
-   "en": ""
+   "en": "but I must ask you to keep all of this strictly secret."
   },
   {
    "id": "001922",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや、せやかて、人数は多いに[n]こしたことないんやろ？",
-   "en": ""
+   "en": "Hey, now, hold on. The more hands we got, the[n]better, right?"
   },
   {
    "id": "001970",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "う～ん、でも解るよ[w]それだけ事態が[n]深刻だってことでしょ？",
-   "en": ""
+   "en": "Hmm, I get it, though.[w]That's just how serious this is, right?"
   },
   {
    "id": "0019b5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "でも、あたしは神の子を造るために[n]動くんじゃなくて、[w]アイツを解放するために[n]タカラ探しやるんだからね！",
-   "en": ""
+   "en": "But listen, I'm not doing this to make some child of[n]the gods.[w]I'm going on this treasure hunt to set him free, got[n]that!?"
   },
   {
    "id": "001a36",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい……[p:20]そう考えていただければ[n]それは、執行部の総意であると思います",
-   "en": ""
+   "en": "Yes...[p:20] Put that way, I believe you speak for the[n]whole Committee."
   },
   {
    "id": "001a8a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですね、皆さん？[p:20][n][c:ff6a010100]……[p:20][c:ff6a010200]では、行動を開始しましょう",
-   "en": ""
+   "en": "Is that not so, everyone?[p:20][n][c:ff6a010100]...[p:20][c:ff6a010200]Then let us begin."
   },
   {
    "id": "001ec6",
@@ -370,56 +370,56 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "いつまで、こんな状況を[n]お続けになるの？",
-   "en": ""
+   "en": "How long do you mean to keep this up?"
   },
   {
    "id": "001f53",
    "kind": "dlg",
    "speaker": "森",
    "jp": "いつまで？[n]何をおっしゃいますか？[w]これから始まるのですよ！[w][c:ff691b0103]我々、[r:つくよみ]陰と呼ばれた者達が創る[n]素晴らしい未来……[w]法や秩序すら超越した新しい[r:き]規[r:はん]範……",
-   "en": ""
+   "en": "How long? My dear doctor, what are you saying?[w]This is only the beginning![w][c:ff691b0103]A magnificent future, created by us, the ones they[n]called the shadow, Tsukuyomi...[w]A new standard that transcends even law and[n]order..."
   },
   {
    "id": "00200a",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "まるで、狂信者ね",
-   "en": ""
+   "en": "You sound like a fanatic."
   },
   {
    "id": "00202e",
    "kind": "dlg",
    "speaker": "森",
    "jp": "うははははっ[n]狂信者か、そいつはよかった[w][c:ff691b0203]だがね、先生、[n]法眼という男と共にいると[w]それも狂信や盲信ではないことが[n]感じられるのですよ……",
-   "en": ""
+   "en": "Uwahahaha! A fanatic, am I? Oh, that is rich.[w][c:ff691b0203]And yet, Doctor, when one is in the company of[n]that man, Hougen,[w]one comes to feel that this is neither fanaticism nor[n]blind faith..."
   },
   {
    "id": "0020e5",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "うふふ、皮肉なものね……[n]知ってますよ[w]天照で生まれたデク人形のコピーに[n]邪悪な魂を押し込んで……[w]それが、月が創る新しい未来とはね",
-   "en": ""
+   "en": "Hehe, how ironic... I know all about it, you see.[w]You took a copy of a puppet born in Tenshou and[n]stuffed a wicked soul into it...[w]And that's the new future the moon is going to[n]create?"
   },
   {
    "id": "002181",
    "kind": "dlg",
    "speaker": "森",
    "jp": "私を怒らせようとしたって[n]そんな言葉では揺らぎませんよ",
-   "en": ""
+   "en": "You may try to anger me, but words like those will[n]not shake me."
   },
   {
    "id": "0021c3",
    "kind": "dlg",
    "speaker": "森",
    "jp": "もはや、私は新しき時代の創造神だ[w][c:ff691b0103]そうです、天の造りしニッポンは[n]終わるのですからね",
-   "en": ""
+   "en": "I am now the god who will create a new age.[w][c:ff691b0103]Yes, for the Japan that heaven made is coming to[n]its end."
   },
   {
    "id": "002227",
    "kind": "dlg",
    "speaker": "森",
    "jp": "鶴と亀がすべった……[n]天のツルが墜ち、地のカメが君臨する[w][c:ff6a1b0100]……[p:20][c:ff691b0200][c:ff6a1b0200]天と月が入れ替わるの意ですよ",
-   "en": ""
+   "en": "You know the line, \"the crane and the turtle[n]slipped.\"[w]The crane of heaven falls, and the turtle of earth[n]reigns.[w][c:ff6a1b0100]...[p:20][c:ff691b0200][c:ff6a1b0200]It means that heaven and the moon shall trade[n]places."
   },
   {
    "id": "00229c",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "まもなく、東京にも救世主が光臨する[w]江戸から東京へと受け継がれている枷が[n]解き放たれるのです",
-   "en": ""
+   "en": "Soon a savior will descend upon Tokyo as well.[w]The shackles handed down from Edo to Tokyo shall[n]at last be thrown off."
   },
   {
    "id": "0023e2",
@@ -447,7 +447,7 @@
    "speaker": "鳳翔",
    "joined": "after",
    "jp": "[c:ff3203000d000000][c:ff340300]か[n]そういえば、この前",
-   "en": ""
+   "en": "[c:ff3203000d000000][c:ff340300], is it? Come to think of it, the[n]other day..."
   },
   {
    "id": "00244b",
@@ -455,56 +455,56 @@
    "speaker": "鳳翔",
    "joined": "before",
    "jp": "……ん？",
-   "en": ""
+   "en": "...Hm?"
   },
   {
    "id": "002460",
    "kind": "dlg",
    "speaker": "？",
    "jp": "若林！　次をお持ちなさい！！[w]どこかにあるはずです[n]宝珠について書かれた文献が……",
-   "en": ""
+   "en": "Wakabayashi! Bring me the next one!![w]It must be here somewhere, the text that speaks of[n]the orb..."
   },
   {
    "id": "0024cc",
    "kind": "dlg",
    "speaker": "？(若林)",
    "jp": "はい！　見つけましょう、絶対に…",
-   "en": ""
+   "en": "Yes! We'll find it, no matter what..."
   },
   {
    "id": "002526",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "おい、そんな隅っこで何をしている？",
-   "en": ""
+   "en": "You there. What are you doing in that corner?"
   },
   {
    "id": "002563",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "は……[p:20]いや……ははは",
-   "en": ""
+   "en": "Uh...[p:20] N-nothing... Ahaha..."
   },
   {
    "id": "002584",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20]若林、行きますわよ",
-   "en": ""
+   "en": "...[p:20]Wakabayashi, we are leaving."
   },
   {
    "id": "0025a7",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "は……[p:20]はい、それでは",
-   "en": ""
+   "en": "Y-yes...[p:20] Yes, um, excuse us, then."
   },
   {
    "id": "0025f7",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "待て！　何をコソコソと……",
-   "en": ""
+   "en": "Halt! What are you two sneaking around for...?"
   },
   {
    "id": "002695",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "どうやら執行部は、[c:ff3203000d000000][c:ff340300]抜きで[n]お役目とやらを始めたみたいだな……[w][c:ff3203000d000000][c:ff340300]のあの力、[n]手におえないと判断したのだろう[w]しばらくしたら私たちも、[n]私たちだけで動くことになる[w][c:ff690d0103]もし、よければ……[w]いや……[p:20][c:ff690d0203]何も言うまい[n]自分で決めるがいい……",
-   "en": ""
+   "en": "It would appear the Committee has begun this duty[n]of theirs without you, [c:ff3203000d000000][c:ff340300]...[w]I expect they judged that power of yours,[w][c:ff3203000d000000][c:ff340300], to be more than they can[n]handle.[w]Before long, we too will be moving out on our own.[w][c:ff690d0103]If you would care to...[w]No...[p:20] [c:ff690d0203]I shall say nothing. You would do well to[n]decide for yourself..."
   }
  ]
 }

@@ -7,130 +7,130 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あれは……！　御封石！！",
-   "en": ""
+   "en": "That is...! A Seal Stone!!"
   },
   {
    "id": "001dc0",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "なんですか、それは？",
-   "en": ""
+   "en": "Um, what's that?"
   },
   {
    "id": "001e17",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "御封岩のかけら……です",
-   "en": ""
+   "en": "A fragment... of a Seal Rock."
   },
   {
    "id": "001e3c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "封印が施されないため、[n]現世と幽界の扉となっています",
-   "en": ""
+   "en": "With no seal upon it,[w]it has become a door between the[n]living world and the spirit world."
   },
   {
    "id": "001e7f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それほど力は強くないので、[n]扉はすぐに閉じますが……",
-   "en": ""
+   "en": "Its power is not very strong, so the[n]door will soon close, but..."
   },
   {
    "id": "001ec2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "まだ数体の天魔が[n]あそこを通ってやってくるはず……",
-   "en": ""
+   "en": "A few more tenma are sure to come[n]through it before then..."
   },
   {
    "id": "001eff",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そんな……[n]なにか方法は！？",
-   "en": ""
+   "en": "Oh, no... Isn't there anything we[n]can do!?"
   },
   {
    "id": "001f48",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "御封石を破壊しましょう[n]扉を閉じるのです",
-   "en": ""
+   "en": "Let us destroy the Seal Stone. That[n]will close the door."
   },
   {
    "id": "001f7f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし……あれが[n]ここにあるということは……",
-   "en": ""
+   "en": "And yet... for such a thing to be[n]here at all..."
   },
   {
    "id": "001fba",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "誰かが私たちの邪魔をしている？",
-   "en": ""
+   "en": "Could someone be trying to hinder[n]us?"
   },
   {
    "id": "002007",
    "kind": "condition",
    "jp": "覚醒（東京・上野美術館　第三展示室）",
-   "en": ""
+   "en": "Awakening (Ueno Art Museum: Exhibition Room 3)"
   },
   {
    "id": "00202c",
    "kind": "condition",
    "jp": "御封石を破壊せよ！",
-   "en": ""
+   "en": "Destroy the Seal Stone!"
   },
   {
    "id": "002040",
    "kind": "condition",
    "jp": "味方全員の戦闘不能",
-   "en": ""
+   "en": "All allies are down"
   },
   {
    "id": "14727a",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "やりましたね[n]さぁ、先を急ぎましょう",
-   "en": ""
+   "en": "We did it! Come on, let's hurry[n]ahead!"
   },
   {
    "id": "14733a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "御封石の力が消えつつあります[n]もう、天魔を排出する力もないようです",
-   "en": ""
+   "en": "The Seal Stone's power is fading. It[n]can no longer let any tenma through."
   },
   {
    "id": "14738b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "これよりは、[n]天魔の祓いを優先としましょう",
-   "en": ""
+   "en": "From here on, let us put exorcising[n]the tenma first."
   },
   {
    "id": "14743a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "やりましたね",
-   "en": ""
+   "en": "We have done it."
   },
   {
    "id": "147455",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "残りの天魔は、力の源を無くし、[n]放っておいても果てるはずです",
-   "en": ""
+   "en": "The remaining tenma have lost the[n]source of their power.[w]They will perish even if left alone."
   },
   {
    "id": "1474a0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "先を急ぎましょう",
-   "en": ""
+   "en": "Let us hurry onward."
   }
  ]
 }

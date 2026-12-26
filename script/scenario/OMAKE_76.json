@@ -13,90 +13,90 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "何か用か？　[c:ff32030009000000][c:ff340300]",
-   "en": ""
+   "en": "You need something, [c:ff32030009000000][c:ff340300]?"
   },
   {
    "id": "0000cf",
    "kind": "dlg",
    "jp": "　　これからの飛河　薙について聞く",
-   "en": ""
+   "en": "            Ask what lies ahead for Nagi Hikawa"
   },
   {
    "id": "00012b",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕は僕……",
-   "en": ""
+   "en": "I'm still me..."
   },
   {
    "id": "000153",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ただ、[p:50]キミと出会う前から比べると、[p:70][n]少しずつ…",
-   "en": ""
+   "en": "But[p:50] compared to before I met you,[p:70] slowly..."
   },
   {
    "id": "0001a1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "だが、[p:60]確実に変化している……[p:120][n]こんな気分を味わうのも悪くない……",
-   "en": ""
+   "en": "but[p:60] surely, I am changing...[p:120] It's not a bad feeling..."
   },
   {
    "id": "000201",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミといると、[p:60]自分の中の、[p:20][n]遠い昔に失った大事なものを思い出す",
-   "en": ""
+   "en": "When I'm with you,[p:60] I remember something precious[p:20][n]that I lost a long time ago."
   },
   {
    "id": "00025f",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "もしかしたら僕は、[p:50]この郷での生活を[n]楽しんでいたのかもしれない……",
-   "en": ""
+   "en": "Perhaps[p:50] I enjoyed living in this village..."
   },
   {
    "id": "000316",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "過去だけじゃない……",
-   "en": ""
+   "en": "It is not only the past..."
   },
   {
    "id": "00033d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "この短い時間の中で、[p:60][n]僕は、[p:20]新たな宝を手に入れた",
-   "en": ""
+   "en": "In this short time,[p:60] I[p:20] found a new treasure."
   },
   {
    "id": "000388",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それは、[p:60]キミと僕は……[p:90][n]紛れもなく戦友だったという事実",
-   "en": ""
+   "en": "The fact that[p:60] you and I...[p:90] were truly[n]comrades-in-arms."
   },
   {
    "id": "0003d9",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "この、何者にも覆せない事実を胸に、[p:80][n]僕は[p:20]僕の意志で戦場へ向かう",
-   "en": ""
+   "en": "Nobody can ever undo that fact. I carry it with me,[p:80][n]and I go into battle[p:20] of my own free will."
   },
   {
    "id": "000432",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "もう、[p:60]人形などと言わせない……",
-   "en": ""
+   "en": "Nobody[p:60] will call me a doll again..."
   },
   {
    "id": "000467",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕は僕であり続けることが[p:20][n]できるのだから……",
-   "en": ""
+   "en": "Because I can go on[p:20] being myself..."
   }
  ]
 }

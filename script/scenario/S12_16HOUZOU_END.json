@@ -13,166 +13,166 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なんだ？　[c:ff32030007000000][c:ff340300]",
-   "en": ""
+   "en": "Well now, what's on yer mind, [c:ff32030007000000][c:ff340300]?"
   },
   {
    "id": "0000aa",
    "kind": "choice",
    "jp": "これからの郷について聞く",
-   "en": ""
+   "en": "Ask about the village's future"
   },
   {
    "id": "0000c8",
    "kind": "choice",
    "jp": "これからの宝蔵院　鼎について聞く",
-   "en": ""
+   "en": "Ask about Kanae Houzouin's future"
   },
   {
    "id": "00010d",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "わは[p:20]は[p:20]は[p:20]は",
-   "en": ""
+   "en": "Wahaha[p:20]ha[p:20]ha[p:20]ha!"
   },
   {
    "id": "000138",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "何を言い出すかと思えば、[p:50][n]そんなことか！",
-   "en": ""
+   "en": "Here I was wondering what ye'd come out with,[p:50] and[n]it's only that!"
   },
   {
    "id": "000184",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お主と結ちゃんがおれば、[p:30][n]ワシなどいなくても心配ないだろうが！",
-   "en": ""
+   "en": "With ye and Yui-chan here,[p:30] there's naught to fret[n]about, even without the likes of me!"
   },
   {
    "id": "0001e6",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "生徒自治執行部は[p:20]安泰じゃい！[p:40][n]わっ[p:20]はっ[p:5]はっ[p:5]はっ[p:5]はっ[p:5]は！！",
-   "en": ""
+   "en": "The Student Executive Committee's[p:20] in safe hands, I[n]tell ye![p:40] Gah[p:20]ha[p:5]ha[p:5]ha[p:5]ha[p:5]ha!!"
   },
   {
    "id": "000260",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うん？　[p:40]ワシかぁ？[c:ff7817001e0080][p:60][n]ワシもいいかげん、[p:20]卒業せんとな！",
-   "en": ""
+   "en": "Hm?[p:40] Myself, ye mean?[c:ff7817001e0080][p:60] It's high time[p:20] I graduated,[n]too!"
   },
   {
    "id": "0002c7",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "出席率の関係上、[p:60][n]単位が微妙ではあるがな……",
-   "en": ""
+   "en": "Though with my attendance what it is,[p:60] it's touch[n]and go whether I've the credits..."
   },
   {
    "id": "00032a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "卒業しても、[p:40]稼業は継がぬことにした！",
-   "en": ""
+   "en": "But I've decided. Even when I graduate,[p:40] I'll not be[n]taking on the family trade!"
   },
   {
    "id": "00036c",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "オヤジ殿が、[p:40]郷のお偉方へ[p:40][n]どんなに圧力をかけようとも、",
-   "en": ""
+   "en": "No matter how hard my old man[p:40] leans on[p:40] the[n]village bigwigs,"
   },
   {
    "id": "0003c4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "屈するわけにはいかなくなったからの",
-   "en": ""
+   "en": "I've good reason now not to knuckle under to him."
   },
   {
    "id": "000406",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ワシは、[p:30]鎮守人となり、[p:55][n]全国の治安を守り抜くぞ！",
-   "en": ""
+   "en": "I'll become[p:30] a shizumori,[p:55] and keep the peace the[n]whole country over!"
   },
   {
    "id": "00045e",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お主もいつかは、[p:60]鎮守人になろう……",
-   "en": ""
+   "en": "One day[p:60] ye'll be a shizumori yerself, lad..."
   },
   {
    "id": "0004a4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お互い、[p:60]その日を楽しみに[n]しようではないか！",
-   "en": ""
+   "en": "Let us both[p:60] look forward to that day, lad!"
   },
   {
    "id": "00056c",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "しかし、[p:60]お主も不思議な男よ",
-   "en": ""
+   "en": "Still,[p:60] ye're a strange one, lad."
   },
   {
    "id": "00059f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お主と出会うてから一年未満だが……",
-   "en": ""
+   "en": "It's not been a year since I met ye..."
   },
   {
    "id": "0005d6",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "数多の戦を通じ、[p:60]幾万もの言葉を[n]交わした気がする……",
-   "en": ""
+   "en": "but through all those battles,[p:60] I feel we've traded[n]words by the tens of thousands..."
   },
   {
    "id": "000623",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ワシにとって、[p:60]お主はもはや、[p:65][n]一生涯のダチだわい",
-   "en": ""
+   "en": "To me,[p:60] ye're already[p:65] a friend for life."
   },
   {
    "id": "000670",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "もしお主がこの先、[p:60]困難にぶち当たり、[p:60][n]どうしようもなくなったその時は……",
-   "en": ""
+   "en": "If ever ye run smack into trouble[p:60] on the road[n]ahead,[p:60] and there's naught more ye can do..."
   },
   {
    "id": "0006d5",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "この[p:20]宝蔵院　鼎、",
-   "en": ""
+   "en": "then I,[p:20] Kanae Houzouin,"
   },
   {
    "id": "0006fe",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "いかなることがあろうとも[p:25]馳せ参じ、[p:50][n]そなたの力となろう！",
-   "en": ""
+   "en": "will come running to ye, come what may,[p:25] and[p:50] lend[n]ye my strength!"
   },
   {
    "id": "000753",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "戦いにおいては[p:40]お主の剣、[p:50][n]そして[p:30]盾となろうぞ！！",
-   "en": ""
+   "en": "In battle,[p:40] I'll be yer sword,[p:50] and[p:30] I'll be yer shield!!"
   },
   {
    "id": "0007a4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "……っと、[p:40]まずは[p:40]卒業だのー……",
-   "en": ""
+   "en": "...Ah, but[p:40] first[p:40] there's that wee matter of[n]graduating..."
   }
  ]
 }

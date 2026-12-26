@@ -7,144 +7,144 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ぬおあああああああ！",
-   "en": ""
+   "en": "NNRRAAAAAAAGH!"
   },
   {
    "id": "002c1f",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "これが今、我の生きる世界[n]混沌とした幽界の狭間……",
-   "en": ""
+   "en": "Behold the world where I now live,[w]a rift in the chaos of the spirit[n]world..."
   },
   {
    "id": "002c60",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "お前らには見えぬ壁が[n]行く手を阻むぞ",
-   "en": ""
+   "en": "Walls that you cannot see shall bar[n]your way!"
   },
   {
    "id": "002cb1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……みなさん！[n]壁越しの攻撃に気を付けて",
-   "en": ""
+   "en": "...Everyone! Beware of attacks[n]through the walls!"
   },
   {
    "id": "002ce8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "できるだけ、[n]広いスペースで戦いましょう",
-   "en": ""
+   "en": "Let us fight in the open spaces as[n]much as we can!"
   },
   {
    "id": "002d2d",
    "kind": "condition",
    "jp": "八鬼王（黄泉國）",
-   "en": ""
+   "en": "The Eight Demon Kings (Yomi)"
   },
   {
    "id": "002d3e",
    "kind": "condition",
    "jp": "法眼を倒し鬼王を祓え！！",
-   "en": ""
+   "en": "Defeat Hougen and exorcise the Demon Kings!!"
   },
   {
    "id": "002d58",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "118bbc",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "まだ……まだだ[n]なんのためのこの魂だと思う！！",
-   "en": ""
+   "en": "Not yet... Not yet! What do you[n]suppose this soul is for!!"
   },
   {
    "id": "118c99",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……往生際が悪いですね[n]鬼王どの……",
-   "en": ""
+   "en": "...How stubbornly you cling to life,[n]Demon King-dono..."
   },
   {
    "id": "118d3a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あきらめてください……鬼王どの……",
-   "en": ""
+   "en": "Please, accept your fate... Demon[n]King-dono..."
   },
   {
    "id": "118db9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へん！　たいしたことないね",
-   "en": ""
+   "en": "Hah! You weren't so tough!"
   },
   {
    "id": "118e30",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "闇に帰ってください！！",
-   "en": ""
+   "en": "Please, go back to the darkness!!"
   },
   {
    "id": "118ea3",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "自分の世界へと戻れ……",
-   "en": ""
+   "en": "Return to your own world..."
   },
   {
    "id": "118f16",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "なんだ、大したことないね",
-   "en": ""
+   "en": "What, that's it? Like, no big deal."
   },
   {
    "id": "118f8b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ゴー！　ホーム！！",
-   "en": ""
+   "en": "Go! Home, baby!!"
   },
   {
    "id": "118ffa",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "たわいのない……",
-   "en": ""
+   "en": "How trifling..."
   },
   {
    "id": "119067",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "へへへ、バイバイ",
-   "en": ""
+   "en": "Heheheh, bye-byeee!"
   },
   {
    "id": "1190d4",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "再び、眠りにつかれるがよかろう",
-   "en": ""
+   "en": "Best ye go back to yer slumber."
   },
   {
    "id": "11914f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "へっへ、じゃあな、おっさん！！",
-   "en": ""
+   "en": "Heheh, see ya, old man!!"
   },
   {
    "id": "1191ca",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "闇に滅せよ……",
-   "en": ""
+   "en": "Perish in the darkness..."
   }
  ]
 }

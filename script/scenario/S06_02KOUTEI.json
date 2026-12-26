@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ええ、まぁ……[p:20]しかし大変やねー[w]烈[r:　　た]士[r:　　い]曲[r:　　い]水四[r:く　　]龍[r:さ　　]聖[r:い　　]ノ宴の[n]実行委員も、やっとるなんて",
-   "en": "Yeah, pretty much...[p:20] But man, ya got your hands[n]full, huh?[w]Bein' on the plannin' committee for the Banquet of[n]the Four Dragon Saints,[w]or as normal folks say, the Sports Festival."
+   "en": "Yeah, pretty much...[p:20] But man, ya got your hands[n]full, huh?[w]You're on the plannin' committee for the Banquet[n]of the Four Dragon Saints, too?"
   },
   {
    "id": "000253",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうそう、いよいよ明日ですね[n]私たちは、紅麒組……[p:20]でしたよね[w][c:ff32030001000000][c:ff340300]、がんばりましょう",
-   "en": "That reminds me, tomorrow is the day at last.[n]We are all on the Crimson Kirin team,[p:20] are we not?[w][c:ff32030001000000][c:ff340300], let us do our best."
+   "en": "That reminds me, tomorrow is the day at last. You[n]and I are on the Crimson Kirin team,[p:20] are we not?[w][c:ff32030001000000][c:ff340300], let us do our best."
   },
   {
    "id": "000336",
@@ -853,7 +853,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイは執行部の人間や[p:20][n]あんたの決定が全てやで！",
-   "en": "I'm a Committee man.[p:20][n]What you decide goes, and that's that!"
+   "en": "I'm one of the Committee now, ain't I?[p:20][n]Whatever you decide, that's good enough for me!"
   },
   {
    "id": "002f11",

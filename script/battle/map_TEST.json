@@ -8,7 +8,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "ピョン、",
-   "en": ""
+   "en": "Hoppity,"
   },
   {
    "id": "0006cc",
@@ -16,7 +16,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "ピョン…",
-   "en": ""
+   "en": "hop..."
   },
   {
    "id": "0006de",
@@ -24,7 +24,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "うっさぎが～…",
-   "en": ""
+   "en": "Little bunnyyy..."
   },
   {
    "id": "000720",
@@ -32,7 +32,7 @@
    "speaker": "宝蔵院",
    "joined": "before",
    "jp": "滅！",
-   "en": ""
+   "en": "Perish!"
   },
   {
    "id": "000757",
@@ -40,7 +40,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "はれれ～？　",
-   "en": ""
+   "en": "Huuuh?"
   },
   {
    "id": "00076b",
@@ -48,7 +48,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "しらないひとがいるぅ～！",
-   "en": ""
+   "en": "Strangers are heeere!"
   },
   {
    "id": "00078d",
@@ -56,7 +56,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "おにいちゃんたち、",
-   "en": ""
+   "en": "Hey, Onii-chans,"
   },
   {
    "id": "0007a7",
@@ -64,7 +64,7 @@
    "speaker": "宝蔵院",
    "joined": "before",
    "jp": "だあれ？",
-   "en": ""
+   "en": "who are you?"
   },
   {
    "id": "0007e6",
@@ -72,7 +72,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "ええと……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "0007f8",
@@ -80,7 +80,7 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "あなたは……？",
-   "en": ""
+   "en": "And you are...?"
   },
   {
    "id": "000835",
@@ -88,7 +88,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "ふんふん、",
-   "en": ""
+   "en": "Uh-huh, uh-huh--"
   },
   {
    "id": "000847",
@@ -104,7 +104,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "……[w]わあっ！　",
-   "en": ""
+   "en": "...[w]Wowww!"
   },
   {
    "id": "000868",
@@ -112,7 +112,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "じゃあじゃあ、",
-   "en": ""
+   "en": "Then, then,"
   },
   {
    "id": "00088a",
@@ -120,7 +120,7 @@
    "speaker": "宝蔵院",
    "joined": "before",
    "jp": "ちゃんと、たっくんねっ！",
-   "en": ""
+   "en": "-chan and Takkun, right!"
   },
   {
    "id": "0008b5",
@@ -128,7 +128,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "ちゃん、たっくん！",
-   "en": ""
+   "en": "-chan, Takkun!"
   },
   {
    "id": "0008db",
@@ -136,7 +136,7 @@
    "speaker": "宝蔵院",
    "joined": "before",
    "jp": "ちゃん、たっくん！",
-   "en": ""
+   "en": "-chan, Takkun!"
   },
   {
    "id": "000906",
@@ -144,7 +144,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "ほえ？　",
-   "en": ""
+   "en": "Whuh?"
   },
   {
    "id": "000916",
@@ -152,7 +152,7 @@
    "speaker": "宝蔵院",
    "joined": "both",
    "jp": "あっ、チョウチョだあっ！",
-   "en": ""
+   "en": "Oh, a butterflyyy!"
   },
   {
    "id": "000938",
@@ -160,13 +160,13 @@
    "speaker": "宝蔵院",
    "joined": "before",
    "jp": "まて～～～っ！！",
-   "en": ""
+   "en": "Come baaaack!!"
   },
   {
    "id": "00094b",
    "kind": "condition",
    "jp": "テスト戦闘",
-   "en": ""
+   "en": "Test Battle"
   }
  ]
 }

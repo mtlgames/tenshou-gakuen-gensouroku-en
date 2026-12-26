@@ -7,101 +7,101 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "結！！　早くしろ！！",
-   "en": ""
+   "en": "Yui!! Hurry!!"
   },
   {
    "id": "000f7e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "は……は、い……",
-   "en": ""
+   "en": "Y... yes..."
   },
   {
    "id": "000fbf",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "法眼！！[n]ゆくぞ！！！",
-   "en": ""
+   "en": "Hougen!! Here I come!!!"
   },
   {
    "id": "001002",
    "kind": "condition",
    "jp": "九条　綾人（島根・平坂洞）",
-   "en": ""
+   "en": "Ayahito Kujou (Shimane: Hirasaka Cave)"
   },
   {
    "id": "00101d",
    "kind": "condition",
    "jp": "時を稼げ！！",
-   "en": ""
+   "en": "Buy time!!"
   },
   {
    "id": "00102b",
    "kind": "condition",
    "jp": "九条の戦闘不能",
-   "en": ""
+   "en": "Kujou is down"
   },
   {
    "id": "00103a",
    "kind": "condition",
    "jp": "結界に到達される",
-   "en": ""
+   "en": "An enemy reaches the barrier"
   },
   {
    "id": "1e9d40",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "我を食い止めることもできぬか！",
-   "en": ""
+   "en": "You cannot even hold me back!"
   },
   {
    "id": "1e9d6d",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "まずは、ザコどもから……[n]かたづけてくれる！！",
-   "en": ""
+   "en": "The small fry first... I shall sweep[n]them all aside!!"
   },
   {
    "id": "1e9e0a",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "この程度で、滅びはせぬ！！",
-   "en": ""
+   "en": "It takes more than this to destroy[n]me!!"
   },
   {
    "id": "1e9ecf",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あ、あや、ひと、さま……",
-   "en": ""
+   "en": "A-Aya... hito... sama..."
   },
   {
    "id": "1e9f72",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "期待を裏切ったか！　九条　綾人！！",
-   "en": ""
+   "en": "You disappoint me, Ayahito Kujou!!"
   },
   {
    "id": "1e9fa3",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "今ここで死すべし！！",
-   "en": ""
+   "en": "Then die, here and now!!"
   },
   {
    "id": "1ea011",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いやぁああああああ！！",
-   "en": ""
+   "en": "NOOOOOOOO!!"
   },
   {
    "id": "1ea08a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あ、あや、ひと、さま……",
-   "en": ""
+   "en": "A-Aya... hito... sama..."
   }
  ]
 }

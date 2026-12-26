@@ -7,146 +7,146 @@
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "……[p:20]ばしゅだ・さらばたらま・すわ……[n]ばざろ・どはんばや・そわか……",
-   "en": ""
+   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro dohanbaya[n]sowaka..."
   },
   {
    "id": "0000fc",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "これで、全ての浄化をすませ、[n]天のご意思を魂に宿らせる準備は整った[w]よいか、[c:ff340000]　[c:ff340100]……[w]神子として魂を宿らせた者は……[n]その使命に殉じ、自らの意思を貫き、[w]郷であろうと、親兄弟であっても[n]背かねばならぬ日がくるやもしれぬ[w]その心得をお忘れなきよう……",
-   "en": ""
+   "en": "With this, all purification is complete, and thou art[n]ready to receive the will of Heaven into thy soul.[w]Hear me, [c:ff340100] [c:ff340000]...[w]He who hath taken that soul within him as the[n]Divine Child...[w]must give himself to his mission and hold fast to his[n]own will,[w]and the day may come when he must defy even his[n]village, even his own parents and siblings.[w]Forget not to be ready for that day..."
   },
   {
    "id": "00020a",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "それでは、降誕儀を……",
-   "en": ""
+   "en": "And now, the Rite of Advent..."
   },
   {
    "id": "00024a",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "本当に、よいのか？[p:80][n]後戻りはできんぞ？",
-   "en": ""
+   "en": "Are you truly sure of this?[p:80][n]There is no turning back, you know."
   },
   {
    "id": "0002cf",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "迷いがなければ、それでよい",
-   "en": ""
+   "en": "If you have no doubts, then all is well."
   },
   {
    "id": "0002fc",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "今は、[p:40][r:おの]己が意思を[p:20]天の意思と[p:20][n]感じればよいのじゃ",
-   "en": ""
+   "en": "For now,[p:40] my boy, just trust that your own will[p:20] is the[n]will[p:20] of Heaven."
   },
   {
    "id": "000359",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "よいか……[p:50]風間は、すでに[p:20][n]冥府魔道に堕ちている……",
-   "en": ""
+   "en": "Hear me...[p:50] Kazama has already[p:20][n]taken the road to perdition..."
   },
   {
    "id": "0003a6",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "油断めされるな",
-   "en": ""
+   "en": "Do not let down your guard."
   },
   {
    "id": "0003cf",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "郷に封じられていた[p:30]鬼王の社が[p:30][n]破封していたのじゃ……",
-   "en": ""
+   "en": "The shrine of a Demon King[p:30] that was sealed in the[n]village...[p:30] Its seal had been broken..."
   },
   {
    "id": "00041e",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "その鬼王こそ、[p:90][n]シズナが鎮めた[p:70]八鬼王の内の一柱……",
-   "en": ""
+   "en": "And that Demon King[p:90] is one of the Eight Demon[n]Kings[p:70] whom Shizuna quelled..."
   },
   {
    "id": "000473",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "残留験力から手繰り寄せてみたが……",
-   "en": ""
+   "en": "We have tried to piece it together from the traces of[n]gen power left behind..."
   },
   {
    "id": "0004a8",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "風間は何らかの事故で、[p:50][n]鬼王の邪気を[p:20]帯びてしまい、",
-   "en": ""
+   "en": "Through some accident,[p:50][n]Kazama was tainted[p:20] by the Demon King's malice,"
   },
   {
    "id": "0004f5",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "自らに取り込んでしまったようだ",
-   "en": ""
+   "en": "and it seems he took it into himself."
   },
   {
    "id": "000532",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "あれほどの男がな……",
-   "en": ""
+   "en": "A man such as he..."
   },
   {
    "id": "000559",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "しかし、[p:40]心のスキが、[p:20]邪気を[n][r:よ]喚んでしまったことは[p:10]明らかじゃ……",
-   "en": ""
+   "en": "Still,[p:40] one thing is clear.[p:20] A moment of weakness[n]is what called[p:10] that malice into his heart..."
   },
   {
    "id": "0005bc",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "よいか、[p:55]くれぐれも[p:30]感情で[n]動くではないぞ",
-   "en": ""
+   "en": "Listen well.[p:55] Whatever you do,[p:30][n]do not act on your emotions."
   },
   {
    "id": "0005ff",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "お前には[p:50]風間と同じ道を[p:20][n]歩んでほしくないのじゃ……",
-   "en": ""
+   "en": "I do not want you[p:50] to walk[p:20][n]the same path as Kazama..."
   },
   {
    "id": "00064c",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "水の流るるように[p:90][n]あるがままに[p:30][r:ほ]歩を進めよ……",
-   "en": ""
+   "en": "As the water flows,[p:90][n]just as you are,[p:30] walk on..."
   },
   {
    "id": "000699",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "では、[p:60]神器をこれに……",
-   "en": ""
+   "en": "Now,[p:60] bring forth the sacred regalia..."
   },
   {
    "id": "000752",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "頼む……[p:50]風間を……[p:80][n]康胤の[p:40]魔を祓ってやってくれ……",
-   "en": ""
+   "en": "I beg of you...[p:50] Kazama...[p:80][n]Exorcise the evil[p:40] within Yasutane..."
   },
   {
    "id": "00093f",
    "kind": "dlg",
    "jp": "　　　　　第十一話　首都燃ゆ[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 11: The Capital Burns[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   }
  ]
 }

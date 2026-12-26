@@ -1353,6 +1353,12 @@
    "en": "Weak Element"
   },
   {
+   "id": "0c2310",
+   "kind": "menu",
+   "jp": "部隊参加 %d/%d",
+   "en": "Joined %d/%d"
+  },
+  {
    "id": "0c2320",
    "kind": "menu",
    "jp": "出撃しますか？",
@@ -1842,7 +1848,7 @@
    "id": "0c8060",
    "kind": "menu",
    "jp": "１００の金子を頂くことに[n]なりまするが、よろしいか？",
-   "en": "I must ask of thee a fee of 100 coins. Is this[n]agreeable?"
+   "en": "I must ask of thee a fee of 100 yen. Is this[n]agreeable?"
   },
   {
    "id": "0c8098",
@@ -1884,7 +1890,7 @@
    "id": "0c8178",
    "kind": "menu",
    "jp": "まだ何方かとの相性を占いまするか？[n]されば、金１００頂戴いたしますが……",
-   "en": "Wouldst thou have me divine thine affinity with[n]another? Then I must ask 100 of thee once more..."
+   "en": "Wouldst thou have me divine thine affinity with[n]another? Then I must ask another 100 yen of thee..."
   },
   {
    "id": "0c81c0",

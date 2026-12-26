@@ -33,6 +33,7 @@ The screen is 640x448.
 - **Message window:** 64 characters per line instead of 36 (the ruby arrays gave the room; ruby is no longer drawn).
   A line that reaches 64 characters breaks by itself, in the middle of a word: store line breaks.
 - **Battle messages:** still 36 characters per line; colour runs start at the measured width of the text before them.
+- **Comma in the extras' lists:** they are CSV files, so `extract.stored` writes a comma as `` ` ``, which the font draws as one.
 - **Descriptions:** `wrap_line` breaks at spaces.
 - **Centred text:** `vwf_cells` replaces strlen; questions at a fixed x go through `centred_general`/`centred_clipped`.
   A line wider than its box wraps the unsigned centring math and lands off screen: an "empty" window means too wide.

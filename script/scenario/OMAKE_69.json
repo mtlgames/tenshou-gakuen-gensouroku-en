@@ -7,14 +7,14 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "はぁ～～……[p:35][n]琴、[p:10]つかれた～……",
-   "en": ""
+   "en": "Haaaah...[p:35] Koto's[p:10] tiiired..."
   },
   {
    "id": "0000d8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ、[p:45][n]今日は大活躍だったものね",
-   "en": ""
+   "en": "Hehehe,[p:45] you were such a hero today, weren't you?"
   },
   {
    "id": "000107",
@@ -30,49 +30,49 @@
    "speaker": "琴音",
    "joined": "before",
    "jp": "琴、[p:60][n]だいかつやくぅ……",
-   "en": ""
+   "en": "Koto[p:60] was a heeero..."
   },
   {
    "id": "0001aa",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わたしだって……",
-   "en": ""
+   "en": "I can do it, too..."
   },
   {
    "id": "0001cd",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "できるんだから……",
-   "en": ""
+   "en": "I can, you know..."
   },
   {
    "id": "0001f2",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "もう……[p:80]子供じゃない……",
-   "en": ""
+   "en": "I'm not...[p:80] a little kid anymore..."
   },
   {
    "id": "000221",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "仲間はずれは……[p:100]いや……",
-   "en": ""
+   "en": "Don't leave me out...[p:100] I don't like it..."
   },
   {
    "id": "000258",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ…！？[p:30][n]琴音ちゃん…？",
-   "en": ""
+   "en": "Oh...!?[p:30] Kotone-chan...?"
   },
   {
    "id": "000291",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ぐぅぅぅ………",
-   "en": ""
+   "en": "Zzzzzz..."
   },
   {
    "id": "0002a8",
@@ -88,21 +88,21 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "寝てしまいましたね",
-   "en": ""
+   "en": "She has fallen asleep."
   },
   {
    "id": "0002e3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふ、[p:20]それにしても、[p:55][n]気持ちよさそうな寝顔ですね",
-   "en": ""
+   "en": "Hehe,[p:20] just look at her.[p:55] She looks so peaceful in her[n]sleep."
   },
   {
    "id": "00032e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "琴音ちゃん、[p:70][n]本当に[p:30]お疲れ様……",
-   "en": ""
+   "en": "Kotone-chan,[p:70] you worked[p:30] so very hard..."
   }
  ]
 }

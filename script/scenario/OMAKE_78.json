@@ -19,35 +19,35 @@
    "id": "0000c8",
    "kind": "dlg",
    "jp": "　これからの姫宮　伊織について聞く",
-   "en": ""
+   "en": "           Ask what lies ahead for Iori Himemiya"
   },
   {
    "id": "000124",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ここに残ります……[p:60][n]ずっと[p:40]あなたと一緒がいいの",
-   "en": ""
+   "en": "I'm staying here...[p:60] I want to be with you,[p:40] always."
   },
   {
    "id": "000188",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……きゃ[p:10]は[p:10]はっ！[p:40][n]……っていう[p:10]ワガママもありかなー",
-   "en": ""
+   "en": "...Kya[p:10]ha[p:10]ha![p:40] ...Couldn't I, like,[p:10] be selfish like that?"
   },
   {
    "id": "0001e8",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でもまあ、[p:60]郷に迷惑かかるのも[p:40][n]解ってるしぃ",
-   "en": ""
+   "en": "But, well,[p:60] I totally know[p:40] I'd be a pain for the[n]village..."
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "やっぱり、[p:40]帰ることにしますね",
-   "en": ""
+   "en": "So I guess[p:40] I'm going home after all."
   },
   {
    "id": "00026a",
@@ -61,70 +61,70 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……って、あんた！[p:5][n]何のリアクションもナシかい？",
-   "en": ""
+   "en": "...HEY, you![p:5] Not even a peep outta you!?"
   },
   {
    "id": "0002e1",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "最後ぐらい[p:10]ハッキリしなよ！！",
-   "en": ""
+   "en": "Give me[p:10] a straight answer, at least at the end!!"
   },
   {
    "id": "000319",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そりゃねぇ、[p:40]最初は冗談だったよ！？",
-   "en": ""
+   "en": "I mean, yeah,[p:40] at first it was just a joke, okay!?"
   },
   {
    "id": "000352",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ちょっと、山奥の猿でも[n]からかってやるかって……",
-   "en": ""
+   "en": "Like, \"Maybe I'll tease this monkey from the[n]boonies a little\"..."
   },
   {
    "id": "0003a5",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でもね……",
-   "en": ""
+   "en": "But, you know..."
   },
   {
    "id": "0003c2",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でも[p:40]今は……",
-   "en": ""
+   "en": "But[p:40] now..."
   },
   {
    "id": "000443",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……今はもう……[p:30]本気なんだから！[p:50][n]……自分でもわからないの！",
-   "en": ""
+   "en": "...Now[p:30] I'm serious, okay!?[p:50] ...I don't even get it[n]myself!"
   },
   {
    "id": "00049a",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……何でよ……[p:60][n]なんでこんなに……[p:50]苦しいの？",
-   "en": ""
+   "en": "...Why...[p:60] Why does it...[p:50] hurt this much?"
   },
   {
    "id": "0004e1",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……ねぇ……[p:10]どうして……",
-   "en": ""
+   "en": "...Tell me...[p:10] Why..."
   },
   {
    "id": "000510",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたし……[p:70]あなたと離れるのが……[p:60][n]つらいよ",
-   "en": ""
+   "en": "I...[p:70] I can't bear it...[p:60] being apart from you."
   }
  ]
 }

@@ -12,13 +12,13 @@
    "id": "0000d3",
    "kind": "choice",
    "jp": "声をかける",
-   "en": "Call out to him"
+   "en": "Call out"
   },
   {
    "id": "0000e3",
    "kind": "choice",
    "jp": "立ち去る",
-   "en": ""
+   "en": "Leave."
   },
   {
    "id": "000111",
@@ -32,32 +32,32 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すみません、気づかなくて……[n]それで、何か？",
-   "en": ""
+   "en": "I am sorry, I did not notice you... Is there something[n]you need?"
   },
   {
    "id": "000161",
    "kind": "choice",
    "jp": "教室に行く",
-   "en": ""
+   "en": "To the classroom."
   },
   {
    "id": "000179",
    "kind": "choice",
    "jp": "校庭に行く",
-   "en": ""
+   "en": "To the schoolyard."
   },
   {
    "id": "000191",
    "kind": "choice",
    "jp": "執行部室に行く",
-   "en": ""
+   "en": "To the Committee Room."
   },
   {
    "id": "0001c0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ、[c:ff32030001000000][c:ff340300]、どこへ……",
-   "en": ""
+   "en": "Oh, [c:ff32030001000000][c:ff340300], where are you going...?"
   },
   {
    "id": "00027c",
@@ -70,117 +70,117 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ちょ、ちょっと、[c:ff32030001000000][c:ff340300][n]どうしたんですか？[w]急に走り出すなんて……[w]手……[p:20]手が痛いです[n]そんなに引っ張らないでください",
-   "en": ""
+   "en": "W-wait, please, [c:ff32030001000000][c:ff340300]! What is the[n]matter?[w]Running off all of a sudden like this...[w]My hand...[p:20] My hand hurts. Please do not pull so[n]hard."
   },
   {
    "id": "00033a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ホントにどうしたんですか？",
-   "en": ""
+   "en": "What is the matter, really?"
   },
   {
    "id": "000360",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "こんなに強引な[c:ff32030001000000][c:ff340300]、[n]初めてですね……",
-   "en": ""
+   "en": "I have never seen you this forceful before,[n][c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "00039e",
    "kind": "dlg",
    "speaker": "？",
    "jp": "忘れ物、忘れ物",
-   "en": ""
+   "en": "Forgot something, forgot something..."
   },
   {
    "id": "0003f1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "げっ！　[p:20][c:ff32030003000000][c:ff340300]に結奈……[w][c:ff6a030100]……",
-   "en": ""
+   "en": "Yikes![p:20] [c:ff32030003000000][c:ff340300] and Yuina...[w][c:ff6a030100]..."
   },
   {
    "id": "000431",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "な、なははは！　ご、ごめぇ～ん！[n]なんか私、間が悪いッスねぇ[w]忘れ物取ったら退散しますんで[n]はい、気にしないで、続けて、続けて",
-   "en": ""
+   "en": "Ah... Ahahaha! S-sorryyy! My timing's just[n]wonderful, isn't it?[w]I'll just grab what I forgot and beat it. Yep, don't[n]mind me! Carry on, carry on!"
   },
   {
    "id": "0004bd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ちょ、ちょっと、また何か誤解を……",
-   "en": ""
+   "en": "W-wait, please, you have misunderstood something[n]again..."
   },
   {
    "id": "0004f3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はいはい、私の用事は終了致しました[n]それじゃねぇ～",
-   "en": ""
+   "en": "Right, right! My business here is officially[n]concluded! See yaaa!"
   },
   {
    "id": "00055d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200][c:ff32030001000000][c:ff340300][n]追いかけなくていいんですか？",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200][c:ff32030001000000][c:ff340300], should you not go after her?"
   },
   {
    "id": "0005a0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "絶対に、何か勘違いを……",
-   "en": ""
+   "en": "I am certain she has the wrong idea..."
   },
   {
    "id": "0005ba",
    "kind": "choice",
    "jp": "追いかける",
-   "en": ""
+   "en": "Go after her."
   },
   {
    "id": "0005ca",
    "kind": "choice",
    "jp": "追いかけない",
-   "en": ""
+   "en": "Don't go after her."
   },
   {
    "id": "0005e7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "本当にいいんですか？",
-   "en": ""
+   "en": "Is it really all right?"
   },
   {
    "id": "00065f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ、大丈夫でしょうか……",
-   "en": ""
+   "en": "Oh, will it be all right...?"
   },
   {
    "id": "00069c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そう、ですか……",
-   "en": ""
+   "en": "Is that... so..."
   },
   {
    "id": "0006e4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ？　いえ……なんでもありません",
-   "en": ""
+   "en": "Pardon? No... It is nothing."
   },
   {
    "id": "00073e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ？　いえ……その……",
-   "en": ""
+   "en": "Pardon? No... I mean..."
   },
   {
    "id": "000779",
@@ -194,63 +194,63 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……そう…………",
-   "en": ""
+   "en": "...I see..."
   },
   {
    "id": "0007dd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……伽月さん、絶対に[n]誤解してますよ",
-   "en": ""
+   "en": "...Kazuki-san has surely misunderstood."
   },
   {
    "id": "000824",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……伽月さん、絶対に[n]誤解してますよ、いいんですか？",
-   "en": ""
+   "en": "...Kazuki-san has surely misunderstood. Do you not[n]mind?"
   },
   {
    "id": "000890",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ？　いえ……その……",
-   "en": ""
+   "en": "Pardon? No... I mean..."
   },
   {
    "id": "0008e0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ？　あの、私……",
-   "en": ""
+   "en": "Pardon? Um, I..."
   },
   {
    "id": "000917",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……伽月さん、誤解してますよ[n]このままで……いいの……？",
-   "en": ""
+   "en": "...Kazuki-san has misunderstood. Is it all right... to[n]leave it like this...?"
   },
   {
    "id": "000972",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……伽月さん、絶対に[n]誤解してますよ……えっ…でも",
-   "en": ""
+   "en": "...Kazuki-san has surely misunderstood... Oh...[n]but..."
   },
   {
    "id": "0009bc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "なんとなく、悪い気がして……",
-   "en": ""
+   "en": "Somehow, I feel as if we have wronged her..."
   },
   {
    "id": "0009f0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "なんとなく、気まずくありません？",
-   "en": ""
+   "en": "Is it not a little awkward, somehow?"
   },
   {
    "id": "000a33",
@@ -288,28 +288,28 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ごめんなさい[w]私、差し出がましいことを[n]言ってしまいましたね",
-   "en": ""
+   "en": "I am sorry.[w]That was forward of me. It was not my place to say[n]such things."
   },
   {
    "id": "000b0d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "べ、別に私たち、やましいことなど[n]してないんですから",
-   "en": ""
+   "en": "I-it is not as if we were doing anything to be[n]ashamed of."
   },
   {
    "id": "000b5a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "堂々としていればいいんですよね",
-   "en": ""
+   "en": "We need only hold our heads high, do we not?"
   },
   {
    "id": "000b99",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ、[c:ff32030001000000][c:ff340300]、どこへ……",
-   "en": ""
+   "en": "Oh, [c:ff32030001000000][c:ff340300], where are you going...?"
   },
   {
    "id": "000c5a",
@@ -322,154 +322,154 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "校庭？[w][c:ff6a010100]……[p:20][c:ff6a010200]今日も誰もいないですね[n]静まりかえって、なんだか廃校のよう",
-   "en": ""
+   "en": "The schoolyard?[w][c:ff6a010100]...[p:20][c:ff6a010200]There is no one here today, either. It is so silent,[n]as if the school had been abandoned."
   },
   {
    "id": "000ce0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちの学校は……[n]元に戻るのでしょうか？",
-   "en": ""
+   "en": "Will our school... ever go back to the way it was?"
   },
   {
    "id": "000d68",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ええ、きっと……",
-   "en": ""
+   "en": "Yes, surely..."
   },
   {
    "id": "000d95",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ええ、私たちで……",
-   "en": ""
+   "en": "Yes, with our own hands..."
   },
   {
    "id": "000dc4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "こんなにも大切なものだったなんて……",
-   "en": ""
+   "en": "To think it was something so precious to me..."
   },
   {
    "id": "000e05",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "こんなにも大切なものだったなんて……",
-   "en": ""
+   "en": "To think it was something so precious to me..."
   },
   {
    "id": "000e4c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "きっと元に戻りますよね[p:20][n][c:ff69010103]そして、私たちは三年に……",
-   "en": ""
+   "en": "It will surely go back to the way it was.[p:20][n][c:ff69010103]And then we will be third-years..."
   },
   {
    "id": "000eaa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "きっと元に戻りますよね[p:20][n][c:ff69010103]そして、私たちは三年に……",
-   "en": ""
+   "en": "It will surely go back to the way it was.[p:20][n][c:ff69010103]And then we will be third-years..."
   },
   {
    "id": "000f28",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "うふふふ……[n]未来を信じましょう…必ず……",
-   "en": ""
+   "en": "Hehehe... Let us keep believing in the future... no[n]matter what..."
   },
   {
    "id": "000f95",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "うふふ……そうですね[n][c:ff32030001000000][c:ff340300]となら……できそうです",
-   "en": ""
+   "en": "Hehe... You are right. With you,[n][c:ff32030001000000][c:ff340300]... I feel that I can do it."
   },
   {
    "id": "000ff0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そっ、そうですね[n]私たちがしっかりしなくては……",
-   "en": ""
+   "en": "Y-yes, you are right. It is we who must be strong..."
   },
   {
    "id": "001043",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そっ、そうですね[n]すいません、気が抜けました……",
-   "en": ""
+   "en": "Y-yes, you are right. I am sorry, I let my guard[n]down for a moment..."
   },
   {
    "id": "0010b6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いえ、やらなくては！[n]私たちの力で……",
-   "en": ""
+   "en": "No, we must do it! With our own strength..."
   },
   {
    "id": "00111f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すいません、私が弱気でした！[n]私たちの力で……絶対に",
-   "en": ""
+   "en": "I am sorry, I was being faint of heart! With our own[n]strength... without fail."
   },
   {
    "id": "001176",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そっ、そうですね[n]忘れていました……",
-   "en": ""
+   "en": "Y-yes, you are right. I had forgotten..."
   },
   {
    "id": "0011bd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すいません……[n]執行部が折れたらダメですね……",
-   "en": ""
+   "en": "I am sorry... The Committee must not be the one to[n]break..."
   },
   {
    "id": "00120e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "このままではいけません[n]立ち上がりましょう！",
-   "en": ""
+   "en": "We cannot go on like this. Let us rise up!"
   },
   {
    "id": "00125d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "昔を懐かしんでいても、仕方ありません[n]未来は、私達が！",
-   "en": ""
+   "en": "There is no use in longing for the old days. The[n]future is ours to make!"
   },
   {
    "id": "0012d0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……希望は捨てません",
-   "en": ""
+   "en": "...I will not give up hope."
   },
   {
    "id": "0012f5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "１年前は、こんなことになるなんて[n]思いもしませんでした……",
-   "en": ""
+   "en": "A year ago, I never dreamed that it would come to[n]this..."
   },
   {
    "id": "001348",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは、どうなってしまうのでしょう",
-   "en": ""
+   "en": "What is going to become of us?"
   },
   {
    "id": "00138d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ、[c:ff32030001000000][c:ff340300]……",
-   "en": ""
+   "en": "Oh, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "001441",
@@ -482,168 +482,168 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "執行部室ですか？",
-   "en": ""
+   "en": "The Committee Room?"
   },
   {
    "id": "001492",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]何だか、毎日来ているのに、[n]今日は寂しい感じがしますね[w][c:ff69010103]まるで……[p:20]みんながいなくなって[n]しまったみたい",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]I come here every day, and yet today it feels[n]lonely, somehow.[w][c:ff69010103]It is as if...[p:20] everyone had gone away."
   },
   {
    "id": "001576",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "物音もしないし、[c:ff32030001000000][c:ff340300]と[n]２人きり……みたいですね",
-   "en": ""
+   "en": "There is not a sound, [c:ff32030001000000][c:ff340300]. It almost[n]feels as though... it were just the two of us."
   },
   {
    "id": "0015d6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "物音もしないし、[c:ff32030001000000][c:ff340300]と[n]２人きり……みたいですね",
-   "en": ""
+   "en": "There is not a sound, [c:ff32030001000000][c:ff340300]. It almost[n]feels as though... it were just the two of us."
   },
   {
    "id": "001656",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね、気のせいですよね",
-   "en": ""
+   "en": "You are right, it must be my imagination."
   },
   {
    "id": "001680",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "現実に、[c:ff32030001000000][c:ff340300]は[n]私の隣りにいるのですから",
-   "en": ""
+   "en": "Because in reality, [c:ff32030001000000][c:ff340300], you are[n]right here beside me."
   },
   {
    "id": "0016f8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね、気のせいですよね",
-   "en": ""
+   "en": "You are right, it must be my imagination."
   },
   {
    "id": "001722",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "現実に、[c:ff32030001000000][c:ff340300]は[n]私の隣りにいるのですから",
-   "en": ""
+   "en": "Because in reality, [c:ff32030001000000][c:ff340300], you are[n]right here beside me."
   },
   {
    "id": "00179a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "何か、妙な気分ですね",
-   "en": ""
+   "en": "It is a curious feeling, somehow."
   },
   {
    "id": "0017ba",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いまここに、[c:ff32030001000000][c:ff340300]は[n]隣りにいるのですから",
-   "en": ""
+   "en": "Because here and now, [c:ff32030001000000][c:ff340300], you are[n]beside me."
   },
   {
    "id": "001832",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "何か、不思議な気分ですね",
-   "en": ""
+   "en": "It is a strange feeling, somehow."
   },
   {
    "id": "001856",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "現実に、[c:ff32030001000000][c:ff340300]は[n]手の届く場所にいるのですから……",
-   "en": ""
+   "en": "Because in reality, [c:ff32030001000000][c:ff340300], you are[n]close enough to touch..."
   },
   {
    "id": "0018b6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ、[n]不思議な感覚ですよね",
-   "en": ""
+   "en": "Hehehe, it is a mysterious sensation, is it not?"
   },
   {
    "id": "0018fc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ、[n]アナザーワールド感覚ですよね",
-   "en": ""
+   "en": "Hehehe, it is almost as though we had stepped into[n]\"another world,\" is it not?"
   },
   {
    "id": "00196a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ご、ごめんなさい[n]冗談のつもりだったのですが……",
-   "en": ""
+   "en": "I-I am sorry. It was meant to be a joke..."
   },
   {
    "id": "0019e2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "失礼しました！[n]つまらない冗談だったのですが……",
-   "en": ""
+   "en": "Please excuse me! It was only a silly joke..."
   },
   {
    "id": "001a5a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……そんなつもりじゃないんです[n]気にしないでください",
-   "en": ""
+   "en": "Um... I did not mean it that way. Please pay it no[n]mind."
   },
   {
    "id": "001ada",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……そんなつもりじゃないんです[n]困らせてしまって……",
-   "en": ""
+   "en": "Um... I did not mean it that way. I have made you[n]uncomfortable..."
   },
   {
    "id": "001b3a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "悪い冗談でしたね[n]すみませんでした……",
-   "en": ""
+   "en": "That was a poor joke. I am so sorry..."
   },
   {
    "id": "001b88",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "悪い冗談でしたね[n]すみませんでした……",
-   "en": ""
+   "en": "That was a poor joke. I am so sorry..."
   },
   {
    "id": "001bd6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "なんだか、変な空気作って[n]すみませんでした……",
-   "en": ""
+   "en": "I have made things awkward, somehow. I am so[n]sorry..."
   },
   {
    "id": "001c2c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "妙なことを言ってしまって[n]すみませんでした……",
-   "en": ""
+   "en": "That was a strange thing to say. I am so sorry..."
   },
   {
    "id": "001c82",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "悪い冗談でしたね[n]すみませんでした……",
-   "en": ""
+   "en": "That was a poor joke. I am so sorry..."
   },
   {
    "id": "001cb4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも、ここも私たちが守るべきものの[n]ひとつ……",
-   "en": ""
+   "en": "But this, too, is one of the things that we must[n]protect..."
   },
   {
    "id": "001cfb",
@@ -651,7 +651,7 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "[c:ff32030001000000][c:ff340300]、まだどこかに[n]行くのでしょう？",
-   "en": ""
+   "en": "[c:ff32030001000000][c:ff340300], there is somewhere else you[n]mean to go, is there not?"
   },
   {
    "id": "001d2d",
@@ -659,21 +659,21 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "堂々としていればいいんですよね",
-   "en": ""
+   "en": "We need only hold our heads high, do we not?"
   },
   {
    "id": "001d52",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは、どうなってしまうのでしょう",
-   "en": ""
+   "en": "What is going to become of us?"
   },
   {
    "id": "001d7d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]、まだどこかに[n]行くのでしょう？",
-   "en": ""
+   "en": "[c:ff32030001000000][c:ff340300], there is somewhere else you[n]mean to go, is there not?"
   },
   {
    "id": "001e62",
@@ -686,161 +686,161 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]私、今日ここで決意します[w][c:ff69010103]私は失いたくない……[p:20][n]郷を……[p:20]学校を……",
-   "en": ""
+   "en": "...[p:20][c:ff6a010200]Here, today, I make my resolution.[w][c:ff69010103]I do not want to lose them...[p:20] The village...[p:20] The[n]school..."
   },
   {
    "id": "001efc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "次の戦い……[p:20]もし、万が一の[n]事態になったその時には……",
-   "en": ""
+   "en": "In the next battle...[p:20] if, by any chance, the worst[n]should happen..."
   },
   {
    "id": "001f42",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私があなたの盾となりましょう[n]そうすることで、すべてが守れるのなら",
-   "en": ""
+   "en": "then I will be your shield, if that is how everything[n]can be protected."
   },
   {
    "id": "001fe2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]と[n]未来のためなら……",
-   "en": ""
+   "en": "If it is for you, [c:ff32030001000000][c:ff340300], and for the[n]future..."
   },
   {
    "id": "002021",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]と共に[n]生きていくために……",
-   "en": ""
+   "en": "So that I may go on living at your side,[n][c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "002086",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私はあなたの役に立ちたい……",
-   "en": ""
+   "en": "I want to be of help to you..."
   },
   {
    "id": "0020df",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私はあなたの側で、討魔っていきたい……",
-   "en": ""
+   "en": "I want to go on quelling tenma at your side..."
   },
   {
    "id": "002122",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]と郷のために[n]そして、みんなの未来のために！",
-   "en": ""
+   "en": "For you, [c:ff32030001000000][c:ff340300], and for the village.[n]And for everyone's future!"
   },
   {
    "id": "002177",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]と郷のため、[n]そして、未来を守るために！",
-   "en": ""
+   "en": "For you, [c:ff32030001000000][c:ff340300], and for the village.[n]And to protect the future!"
   },
   {
    "id": "0021c8",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "次なる敵は、[n]そう易々と勝たせてはくれないでしょう",
-   "en": ""
+   "en": "Our next enemy will not let us win so easily."
   },
   {
    "id": "002217",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もう後戻りはできません[n]油断なさらないように……",
-   "en": ""
+   "en": "There is no turning back now. Please, do not let[n]down your guard..."
   },
   {
    "id": "00225f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "！！　[p:20][c:ff69010103]ありがとう……[n]でも、私は大丈夫です[w]これは上の命令でも、総代代行としての[n]義務でもないのですから……[w]きっと私はそうします",
-   "en": ""
+   "en": "!![p:20] [c:ff69010103]Thank you... But I will be all right.[w]This is not an order from above, nor my duty as[n]Acting President...[w]I am certain that this is what I will do."
   },
   {
    "id": "002300",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "！！　[p:20][c:ff69010103]ありがとう……[n]でも、私は大丈夫です[w]これは上の命令でも、総代代行としての[n]義務でもないのですから……[w]きっと私はそうします",
-   "en": ""
+   "en": "!![p:20] [c:ff69010103]Thank you... But I will be all right.[w]This is not an order from above, nor my duty as[n]Acting President...[w]I am certain that this is what I will do."
   },
   {
    "id": "0023c6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "これは些細なこと、あなたには別に[n]成すべきことがあるはずなのです",
-   "en": ""
+   "en": "This is a trifling matter. Surely there is something[n]else that you must accomplish."
   },
   {
    "id": "002443",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "これは些細なこと、あなたには別に[n]成すべきことがあるはずなのです",
-   "en": ""
+   "en": "This is a trifling matter. Surely there is something[n]else that you must accomplish."
   },
   {
    "id": "0024a0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたがどう思おうと[n]私は自分の心に正直に生きます",
-   "en": ""
+   "en": "Whatever you may think, I will live true to my own[n]heart."
   },
   {
    "id": "0024ef",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたがどう思おうと[n]私も自分の魂を信じようと思います！",
-   "en": ""
+   "en": "Whatever you may think, I, too, mean to believe in[n]my own soul!"
   },
   {
    "id": "002564",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふっ、私も強くなりました[n]あなたもご自分を信じてください！",
-   "en": ""
+   "en": "Hehe, I have grown strong, too. Please, believe in[n]yourself as well!"
   },
   {
    "id": "0025dd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふっ、私も強くなりました[n]あなたも小事に捕らわれないで！",
-   "en": ""
+   "en": "Hehe, I have grown strong, too. You, too, must not[n]let trifles distract you!"
   },
   {
    "id": "002634",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふっ、私も強くなりました[n]あなたもご自分を信じてください！",
-   "en": ""
+   "en": "Hehe, I have grown strong, too. Please, believe in[n]yourself as well!"
   },
   {
    "id": "002694",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "これまでの戦い……[p:20]盲目的に私は戦いに[n]参加してきました[w][c:ff69010103]でも、九条　綾人は違った",
-   "en": ""
+   "en": "In all our battles until now...[p:20] I have taken part[n]blindly.[w][c:ff69010103]But Ayahito Kujou was different."
   },
   {
    "id": "0026fd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私も、それでは続けることができないと[n]悟りました[w][c:ff69010103]今の私にはたくさん、たくさん[n]守りたいものがある",
-   "en": ""
+   "en": "I, too, have come to realize that I cannot go on that[n]way.[w][c:ff69010103]There are so many, many things that I want to[n]protect now."
   },
   {
    "id": "002774",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そのために、今一度、勝ちます！[n]自分の意志で戦います[w][c:ff32030001000000][c:ff340300]、私たちの最後の希望……[n]私たちに力をください",
-   "en": ""
+   "en": "For their sake, we will win once more! I will fight of[n]my own free will.[w][c:ff32030001000000][c:ff340300], our last hope... Please, lend us[n]your strength."
   },
   {
    "id": "00291d",
@@ -853,188 +853,188 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]ほんと、あたしって間、悪いなぁ",
-   "en": ""
+   "en": "...[p:20]Man, my timing really is lousy..."
   },
   {
    "id": "002976",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "げっ！！　追っかけてきた[n]こんな時は逃げるが勝ちってか？",
-   "en": ""
+   "en": "Yikes!! He came after me! What's that saying? She[n]who runs away... wins, right?"
   },
   {
    "id": "0029ba",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "でも……[p:20]あたし、なんで逃げんだろ？？",
-   "en": ""
+   "en": "But...[p:20] why am I running, anyway??"
   },
   {
    "id": "002b02",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "……[p:20]ばしゅだ・さらばたらま・すわ……[n]ばざろ・どはんばや・そわか……",
-   "en": ""
+   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro dohanbaya[n]sowaka..."
   },
   {
    "id": "002b5e",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "これで、全ての浄化をすませ、[n]天のご意思を魂に宿らせる準備は整った[w]よいか、[c:ff340000]　[c:ff340100]……[w]神子として魂を宿らせた者は……[n]その使命に殉じ、自らの意思を貫き、[w]郷であろうと、親兄弟であっても[n]背かねばならぬ日がくるやもしれぬ[w]その心得をお忘れなきよう……",
-   "en": ""
+   "en": "With this, all purification is complete, and thou art[n]ready to receive the will of Heaven into thy soul.[w]Hear me, [c:ff340100] [c:ff340000]...[w]He who hath taken that soul within him as the[n]Divine Child...[w]must give himself to his mission and hold fast to his[n]own will,[w]and the day may come when he must defy even his[n]village, even his own parents and siblings.[w]Forget not to be ready for that day..."
   },
   {
    "id": "002c6c",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "それでは、降誕儀を……",
-   "en": ""
+   "en": "And now, the Rite of Advent..."
   },
   {
    "id": "002cac",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "本当に、よいのか？[p:80][n]後戻りはできんぞ？",
-   "en": ""
+   "en": "Are you truly sure of this?[p:80][n]There is no turning back, you know."
   },
   {
    "id": "002d31",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "迷いがなければ、それでよい",
-   "en": ""
+   "en": "If you have no doubts, then all is well."
   },
   {
    "id": "002d5e",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "今は、[p:40][r:おの]己が意思を[p:20]天の意思と[p:20][n]感じればよいのじゃ",
-   "en": ""
+   "en": "For now,[p:40] my boy, just trust that your own will[p:20] is the[n]will[p:20] of Heaven."
   },
   {
    "id": "002dbb",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "よいか……[p:50]風間は、すでに[p:20][n]冥府魔道に堕ちている……",
-   "en": ""
+   "en": "Hear me...[p:50] Kazama has already[p:20][n]taken the road to perdition..."
   },
   {
    "id": "002e08",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "油断めされるな",
-   "en": ""
+   "en": "Do not let down your guard."
   },
   {
    "id": "002e31",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "郷に封じられていた[p:30]鬼王の社が[p:30][n]破封していたのじゃ……",
-   "en": ""
+   "en": "The shrine of a Demon King[p:30] that was sealed in the[n]village...[p:30] Its seal had been broken..."
   },
   {
    "id": "002e80",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "その鬼王こそ、[p:90][n]シズナが鎮めた[p:70]八鬼王の内の一柱……",
-   "en": ""
+   "en": "And that Demon King[p:90] is one of the Eight Demon[n]Kings[p:70] whom Shizuna quelled..."
   },
   {
    "id": "002ed5",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "残留験力から手繰り寄せてみたが……",
-   "en": ""
+   "en": "We have tried to piece it together from the traces of[n]gen power left behind..."
   },
   {
    "id": "002f0a",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "風間は何らかの事故で、[p:50][n]鬼王の邪気を[p:20]帯びてしまい、",
-   "en": ""
+   "en": "Through some accident,[p:50][n]Kazama was tainted[p:20] by the Demon King's malice,"
   },
   {
    "id": "002f57",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "自らに取り込んでしまったようだ",
-   "en": ""
+   "en": "and it seems he took it into himself."
   },
   {
    "id": "002f94",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "あれほどの男がな……",
-   "en": ""
+   "en": "A man such as he..."
   },
   {
    "id": "002fbb",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "しかし、[p:40]心のスキが、[p:20]邪気を[n][r:よ]喚んでしまったことは[p:10]明らかじゃ……",
-   "en": ""
+   "en": "Still,[p:40] one thing is clear.[p:20] A moment of weakness[n]is what called[p:10] that malice into his heart..."
   },
   {
    "id": "00301e",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "よいか、[p:55]くれぐれも[p:30]感情で[n]動くではないぞ",
-   "en": ""
+   "en": "Listen well.[p:55] Whatever you do,[p:30][n]do not act on your emotions."
   },
   {
    "id": "003061",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "お前には[p:50]風間と同じ道を[p:20][n]歩んでほしくないのじゃ……",
-   "en": ""
+   "en": "I do not want you[p:50] to walk[p:20][n]the same path as Kazama..."
   },
   {
    "id": "0030ae",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "水の流るるように[p:90][n]あるがままに[p:30][r:ほ]歩を進めよ……",
-   "en": ""
+   "en": "As the water flows,[p:90][n]just as you are,[p:30] walk on..."
   },
   {
    "id": "0030fb",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "では、[p:60]神器をこれに……",
-   "en": ""
+   "en": "Now,[p:60] bring forth the sacred regalia..."
   },
   {
    "id": "0031b4",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "頼む……[p:50]風間を……[p:80][n]康胤の[p:40]魔を祓ってやってくれ……",
-   "en": ""
+   "en": "I beg of you...[p:50] Kazama...[p:80][n]Exorcise the evil[p:40] within Yasutane..."
   },
   {
    "id": "0033a1",
    "kind": "dlg",
    "jp": "　　　　　第十一話　首都燃ゆ[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 11: The Capital Burns[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   },
   {
    "id": "003430",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは……[p:20][n]この地に生まれ、この地に育った[w]これから起こるすべてのことは[n]定められていたのかもしれない[w]ただ、[p:20]どんな時でも笑顔を忘れず、[n]心のままに生きていこう[w]あの人がそうしていたように……",
-   "en": ""
+   "en": "We...[p:20] were born in this land, and we grew up in this[n]land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
   },
   {
    "id": "00350f",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "やはり、あの少年しかおるまい……[w]酷じゃ、綾人と違い、[n]突然のことじゃ……[w]果たして、受け入れることが[n]できるか……",
-   "en": ""
+   "en": "It must be that boy after all...[w]A cruel thing, this. Ayahito had time to prepare. For[n]this boy, it's all so sudden...[w]Will he be able to accept it, I wonder...?"
   },
   {
    "id": "003599",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もし、彼が笑顔を忘れたときは、[n]私が代わりに……[p:20]笑ってあげよう[w]いつどこで、どんなことが[n]あろうとも……",
-   "en": ""
+   "en": "If he ever forgets how to smile, then I shall do it in[n]his place...[p:20] I will smile for him.[w]Whenever, wherever, and whatever may happen..."
   }
  ]
 }

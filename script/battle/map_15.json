@@ -7,49 +7,49 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ホホホホ！　この私と相まみえるとは[n]武運もココまでのようですわね",
-   "en": ""
+   "en": "Ohohoho![w]To find yourself facing ME! It would[n]seem your luck in battle ends here!"
   },
   {
    "id": "001a05",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "お遊び行事といえ、この那須乃美沙紀[n]屈するワケにはいきませんのよ！",
-   "en": ""
+   "en": "Mere game or not, I, Misaki Nasuno,[n]cannot afford to yield!"
   },
   {
    "id": "001ad0",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "！[n]おんしらにゃ悪いが……",
-   "en": ""
+   "en": "![n]I'm sorry to do this to ye, but..."
   },
   {
    "id": "001af9",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ワシも手加減という言葉が[n]嫌いなのでな",
-   "en": ""
+   "en": "I've no love for the words \"going[n]easy\" myself."
   },
   {
    "id": "001b7c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "嫌いっちゅーか、加減を知らんのやろ[n]……やる気マンマンやないけ",
-   "en": ""
+   "en": "No love for it?[w]Ya don't know HOW to! ...Sheesh,[n]you're rarin' to go, ain't ya?"
   },
   {
    "id": "001bc9",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "よっ、よっしゃ！　上等やないけ！",
-   "en": ""
+   "en": "A-all right! Bring it on, then!"
   },
   {
    "id": "001c0a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "、気合負けすんなや！[n]いくでいくで～！！",
-   "en": ""
+   "en": ", don't let 'em psych you out![n]Here we go, here we gooo!!"
   },
   {
    "id": "001caf",
@@ -57,7 +57,7 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "鼎さまなら、相手にとって不足なし！[n]……",
-   "en": ""
+   "en": "Kanae-sama is a most worthy[n]opponent! ..."
   },
   {
    "id": "001ce9",
@@ -65,158 +65,158 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "、いきましょう！！",
-   "en": ""
+   "en": ", let us go!!"
   },
   {
    "id": "001d8d",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "那須乃さんか……[n]正直、旗色悪いかも、ですね……",
-   "en": ""
+   "en": "Nasuno-san, huh...[w]Honestly, um, things might not look[n]so good for us..."
   },
   {
    "id": "001e42",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ホホホおんなに、きょだいグマめ！[n]琴のじゃますると、けがするぞ！",
-   "en": ""
+   "en": "Miss Ohoho and Mister Giant Bear![w]Get in Koto's way and you'll get[n]hurt!"
   },
   {
    "id": "001e91",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いたいのイヤなら、ひっこんどけ！[n]おしりぺんぺん！　あっかんべー！",
-   "en": ""
+   "en": "If you don't like owies, stay outta[n]this![w]Lookit Koto's butt! Nyah-nyaaah!"
   },
   {
    "id": "001f32",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なんと無謀な！！[n]１人でやると言うのか！？",
-   "en": ""
+   "en": "By thunder, that's reckless!! Ye[n]mean to take us on all by yerself!?"
   },
   {
    "id": "001fb1",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "愚かしいことです[n]師範、頂きましょう！",
-   "en": ""
+   "en": "How very foolish. Master, let us[n]make..."
   },
   {
    "id": "001fe6",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "この勝負！！",
-   "en": ""
+   "en": "this match ours!!"
   },
   {
    "id": "002037",
    "kind": "condition",
    "jp": "戦慄！　九偶人ノ館戦！！（天照館・武道館）",
-   "en": ""
+   "en": "Fear! Battle of the Dolls! (Tenshoukan Martial Arts Hall)"
   },
   {
    "id": "002062",
    "kind": "condition",
    "jp": "木遇人形を５体倒せ！",
-   "en": ""
+   "en": "Topple 5 wooden dolls!"
   },
   {
    "id": "002078",
    "kind": "condition",
    "jp": "相手チームに木偶人形を５体倒される",
-   "en": ""
+   "en": "The other team topples 5 wooden dolls"
   },
   {
    "id": "160b4f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "口ほどにもないのぉ！[n]ワイらタッグは無敵やでぇ！！",
-   "en": ""
+   "en": "All that big talk for nothin'! Us[n]two make an unbeatable tag team!!"
   },
   {
    "id": "160c01",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "これはもしや……[n]楽勝というものでは……？",
-   "en": ""
+   "en": "Could this be... what one would call[n]an easy win...?"
   },
   {
    "id": "160ca3",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "な、なんとか……",
-   "en": ""
+   "en": "W-we managed it, somehow..."
   },
   {
    "id": "160d2b",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あれぇ～！？[n]なんか……かっちゃった",
-   "en": ""
+   "en": "Huuuh!? Koto kinda... won."
   },
   {
    "id": "160d84",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うぬぬぬぬぬ[n]まさか……敗北するとは……",
-   "en": ""
+   "en": "Grrrrrr... Beaten... Us, of all[n]people..."
   },
   {
    "id": "160dc7",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……な、なぜ？",
-   "en": ""
+   "en": "...B-but why?"
   },
   {
    "id": "160e24",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "う、うそやろ……",
-   "en": ""
+   "en": "Y-ya gotta be kiddin' me..."
   },
   {
    "id": "160e89",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "力及ばず……",
-   "en": ""
+   "en": "We were not strong enough..."
   },
   {
    "id": "160ea4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "申し訳ありません[n]私がいたらぬばかりに……",
-   "en": ""
+   "en": "I am so sorry. It is all because of[n]my own shortcomings..."
   },
   {
    "id": "160f23",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "やっぱり、[n]那須乃さんにはかなわないのか……",
-   "en": ""
+   "en": "So I really am no match for[n]Nasuno-san..."
   },
   {
    "id": "160fa4",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "む、むむむむむ！！[n]琴、負けちゃったぁあああああ！！",
-   "en": ""
+   "en": "Mm, mmmmmmgh!! Koto looooost!!"
   },
   {
    "id": "16101f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ぬはははは[n]この勝負、始めから決まっておったわ！",
-   "en": ""
+   "en": "Wahahahaha! This match was decided[n]from the very start!"
   },
   {
    "id": "16108e",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "当然ですわ！！",
-   "en": ""
+   "en": "But of course!!"
   }
  ]
 }

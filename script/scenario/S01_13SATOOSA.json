@@ -190,7 +190,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この郷が、霊気の集まる[n]特殊な地であることは知っているだろ？",
-   "en": "You're aware that this village is a special place[n]where spiritual energy gathers, right?"
+   "en": "You're aware that this village is a special place[n]where spirit energy gathers, right?"
   },
   {
    "id": "000806",
@@ -225,14 +225,14 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それで真の鎮守人を育て上げるのが[n]天照高校生徒自治会執行部の…[p:20]長いのね",
-   "en": "So, training true shizumori is what[w]the Student Executive Committee of Tenshoukan[n]High School is...[p:20] Whew, that's a mouthful!"
+   "en": "So, training true shizumori! That's Tenshoukan[n]High School's Student Executive Committee in its...[p:20][w]Whew, that's a mouthful!"
   },
   {
    "id": "00094e",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "誠の姿なり～[p:20][n]鎮守人照身霊波光線！　正体見たり～[w]なんてね～！！",
-   "en": "...reeeally all about![p:20] Shizumori-Revealing Spirit[n]Wave Beam! I see you for what you aaare![w]Just kiddiiing!!"
+   "en": "...true fooorm![p:20] Shizumori-Revealing Spirit Wave[n]Beam! I see you for what you aaare![w]Just kiddiiing!!"
   },
   {
    "id": "0009ab",
@@ -497,7 +497,7 @@
    "id": "00183d",
    "kind": "dlg",
    "jp": "あら、【・・紫上】！[w]このような場所でどうされたのですか？[w]一之瀬さんの班なら、[w]行は昇竜の滝で、行われるはずですから[w]急いだ方がよろしいかと…[w]私も巡回をしておりますので[w]お連れしましょう[w]こちらですよ[w]私は先を急ぎますので、失礼します[w]……胆力の行、頑張って下さいね[w]それでは……",
-   "en": "Shinokami: Oh, it is you![w]What brings you to a place like this?[w]If you are on Ichinose-san's team,[w]your trial should be taking place at Rising Dragon[n]Falls,[w]so I think it would be best to hurry...[w]I am on patrol myself,[w]so I shall take you there.[w]This is the place.[w]I must hurry on, so I shall take my leave of you.[w]...Please do your best in the Trial of Courage.[w]Well then..."
+   "en": "Oh, it is you![w]What brings you to a place like this?[w]If you are on Ichinose-san's team,[w]your trial should be taking place at Rising Dragon[n]Falls,[w]so I think it would be best to hurry...[w]I am on patrol myself,[w]so allow me, Shinokami, to take you there.[w]This is the place.[w]I must hurry on, so I shall take my leave of you.[w]...Please do your best in the Trial of Courage.[w]Well then..."
   },
   {
    "id": "001967",

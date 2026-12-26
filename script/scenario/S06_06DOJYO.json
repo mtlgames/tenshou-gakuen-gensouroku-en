@@ -45,7 +45,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ほれ、[p:20]今春も卒業せなんだろ？[w]さすがにオヤジ殿も[n]肩身が狭い思いをしておるようでの……",
-   "en": "Ye see,[p:20] I failed to graduate again this spring, didn't[n]I?[w]It seems even me old man's having a hard time[n]holding his head up..."
+   "en": "Ye see,[p:20] I failed to graduate again this spring, didn't[n]I?[w]It seems even my old man's having a hard time[n]holding his head up..."
   },
   {
    "id": "0002e5",
@@ -59,7 +59,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "がっはっはっはっは！[n]まこと、お主の言うとおり！！[w]オヤジ殿には申し訳ないが[n]友の頼みは断れぬな！！",
-   "en": "Gahahahaha![n]Ye've the right of it, lad, by thunder!![w]I owe me old man an apology,[n]but I can't refuse a friend's request!!"
+   "en": "Gahahahaha![n]Ye've the right of it, lad, by thunder!![w]I owe my old man an apology,[n]but I can't refuse a friend's request!!"
   },
   {
    "id": "0003a3",
@@ -73,7 +73,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "がっはっはっはっは！[n]まこと、お主の言うとおり！！[w]オヤジ殿には申し訳ないが[n]友の頼みは断れぬな！！",
-   "en": "Gahahahaha![n]Ye've the right of it, lad, by thunder!![w]I owe me old man an apology,[n]but I can't refuse a friend's request!!"
+   "en": "Gahahahaha![n]Ye've the right of it, lad, by thunder!![w]I owe my old man an apology,[n]but I can't refuse a friend's request!!"
   },
   {
    "id": "000461",
@@ -87,7 +87,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "がっはっはっはっは！[n]まこと、お主の言うとおり！！[w]オヤジ殿には申し訳ないが[n]そこまで言われると、断れぬのう！！",
-   "en": "Gahahahaha![n]Ye've the right of it, lad, by thunder!![w]I owe me old man an apology,[n]but when ye put it like that, how can I refuse!!"
+   "en": "Gahahahaha![n]Ye've the right of it, lad, by thunder!![w]I owe my old man an apology,[n]but when ye put it like that, how can I refuse!!"
   },
   {
    "id": "00052b",
@@ -101,21 +101,21 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "がっはっはっはっは！[n]まこと、お主の言うとおり！！[w]オヤジ殿には申し訳ないが[n]そこまで言われると、断れぬのう！！",
-   "en": "Gahahahaha![n]Ye've the right of it, lad, by thunder!![w]I owe me old man an apology,[n]but when ye put it like that, how can I refuse!!"
+   "en": "Gahahahaha![n]Ye've the right of it, lad, by thunder!![w]I owe my old man an apology,[n]but when ye put it like that, how can I refuse!!"
   },
   {
    "id": "0005e1",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "親不孝にもほどがあるのでな[n]ワシの場合は特に……[w][c:ff69070103]情けないが、今回ばかりは[n]あやつの力になれそうにないわい",
-   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It's a sorry thing, but this once, I'll not be able to[n]lend him me strength."
+   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It's a sorry thing, lad, but this once, I can't lend[n]Ayahito my strength."
   },
   {
    "id": "00067f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "親不孝にもほどがあるのでな[n]ワシの場合は特に……[w][c:ff69070103]情けないが、今回ばかりは[n]あやつの力になれそうにないわい",
-   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It's a sorry thing, but this once, I'll not be able to[n]lend him me strength."
+   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It's a sorry thing, lad, but this once, I can't lend[n]Ayahito my strength."
   },
   {
    "id": "000728",
@@ -178,14 +178,14 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "親不孝にもほどがあるのでな[n]ワシの場合は特に……[w][c:ff69070103]情けないが、今回ばかりは[n]あやつの力になれそうにないわい",
-   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It's a sorry thing, but this once, I'll not be able to[n]lend him me strength."
+   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It's a sorry thing, lad, but this once, I can't lend[n]Ayahito my strength."
   },
   {
    "id": "000a49",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "親不孝にもほどがあるのでな[n]ワシの場合は特に……[w][c:ff69070103]情けないが、今回ばかりは[n]あやつの力になれそうにないわい",
-   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It's a sorry thing, but this once, I'll not be able to[n]lend him me strength."
+   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It's a sorry thing, lad, but this once, I can't lend[n]Ayahito my strength."
   },
   {
    "id": "000ae7",
@@ -206,14 +206,14 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "親不孝にもほどがあるのでな[n]ワシの場合は特に……[w][c:ff69070103]ワシもつらいんじゃが[n]あやつの力になれそうにないわい",
-   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It pains me, too, lad,[n]but I'll not be able to lend him me strength."
+   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It pains me, too, lad,[n]but I can't lend Ayahito my strength."
   },
   {
    "id": "000c9b",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "親不孝にもほどがあるのでな[n]ワシの場合は特に……[w][c:ff69070103]ワシもつらいんじゃが[n]あやつの力になれそうにないわい",
-   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It pains me, too, lad,[n]but I'll not be able to lend him me strength."
+   "en": "There's only so much grief a son can give his father,[n]ye see. And I've given mine more than most...[w][c:ff69070103]It pains me, too, lad,[n]but I can't lend Ayahito my strength."
   },
   {
    "id": "000d35",
@@ -233,7 +233,7 @@
    "id": "000e1d",
    "kind": "dlg",
    "jp": "……[p:20][c:ff69070103][c:ff6a070203][c:ff32030007000000][c:ff340300]……[n]綾人には、すまんと伝えてくれ[w][c:ff69070203]さて、それはさておき……[n]帰る前に、ちょいとやっていけ",
-   "en": "...[p:20][c:ff69070103][c:ff6a070203][c:ff32030007000000][c:ff340300]...[n]Tell Ayahito I'm sorry, will ye?[w][c:ff69070203]Now then, be that as it may...[n]Have yerself a wee bout before ye go."
+   "en": "...[p:20][c:ff69070103][c:ff6a070203][c:ff32030007000000][c:ff340300]...[n]Tell Ayahito I'm sorry, will ye?[w][c:ff69070203]Now then, be that as it may...[n]Come, lad, have a quick bout before ye go."
   },
   {
    "id": "000f07",
@@ -417,7 +417,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この荒々しい破封の手口……[n]どうやら、月詠勢が進入しているようだ[w]ここ一帯のバランスを[n]崩されるわけにはいかんぞ",
-   "en": "The seal was broken by brute force... It appears[n]Tsukuyomi's people have made their way in.[w]We can't let them upset the balance of this whole[n]area."
+   "en": "Such a brutal way to break a seal... It appears[n]Tsukuyomi's people have made their way in.[w]We can't let them upset the balance of this whole[n]area."
   },
   {
    "id": "0018ef",
@@ -670,7 +670,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "違う！！　丹生が脈拍ち始めると！[p:20][n][c:ff6a020100]……[p:20][c:ff6a020200][c:ff69020103]くそっ！",
-   "en": "No!! She said the cinnabar vein would start to[n]pulse![p:20] [c:ff6a020100]...[p:20][c:ff6a020200][c:ff69020103]Damn it!"
+   "en": "No!! The cinnabar vein... That's what's going to[n]start pulsing![p:20] [c:ff6a020100]...[p:20][c:ff6a020200][c:ff69020103]Damn it!"
   },
   {
    "id": "002643",
@@ -753,7 +753,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイ……[p:20][n]あんなん見たことあらへん……[w]ワイらだけやと思っとった……[n][r:とう]作[r:ま]戦をこなす生徒は……",
-   "en": "I...[p:20][n]I never seen anythin' like that...[w]I thought we were the only ones...[n]The only students they sent out to fight tenma..."
+   "en": "I...[p:20][n]I never seen anythin' like that...[w]I thought we were the only ones... The only[n]students they sent out on tenma missions..."
   },
   {
    "id": "002aae",
@@ -767,7 +767,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20]……[p:20][c:ff6a020200]わからん[w][c:ff69020200]だが伽月、[p:20]お前も言ったとおり、[n]あの目や邪気は、尋常じゃない……[w]作戦をこなす……[p:20]と言うより、[n]操られている……[p:20]と言った方が[w]正しいのではないか……？",
-   "en": "...[p:20]...[p:20] [c:ff6a020200]I don't know.[w][c:ff69020200]But, Kazuki,[p:20] it's as you said. Those eyes, that[n]malice, they were anything but normal...[w]Rather than carrying out an operation...[p:20][n]wouldn't it be closer to the truth to say...[p:20][w]that they were being controlled...?"
+   "en": "...[p:20]...[p:20] [c:ff6a020200]I don't know.[w][c:ff69020200]But, Kazuki,[p:20] it's as you said. Those eyes, that[n]malice, they were anything but normal...[w]Carrying out missions, you say...?[p:20][n]Wouldn't it be closer to the truth to say...[p:20][w]that they were being controlled...?"
   },
   {
    "id": "002bcd",
@@ -886,7 +886,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "だよね～！[p:20][n][c:ff69030103]アイツら、なんか気取ってるし！",
-   "en": "I knooow, right!?[p:20][n][c:ff69030103]They're, like, all stuck-up!"
+   "en": "I knooow, right!?[p:20][n][c:ff69030103]Those guys act like they're so high and mighty!"
   },
   {
    "id": "003355",
@@ -922,7 +922,7 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "あっ、それから……[w]烈[r:　　た]士[r:　　い]曲[r:　　い]水四[r:く　　]龍[r:さ　　]聖[r:い　　]ノ宴は[n]サスペンデッドになってるわん[w]だって、そうでしょ？",
-   "en": "Oh, and one more thing...[w]The Banquet[w]of the Four Dragon Saints--that's the Sports[n]Festival to you and me--is officially \"suspended\"![w]Well, of course it is, right?"
+   "en": "Oh, and one more thing...[w]The Banquet of the Four Dragon Saints is officially[n]\"suspended\"![w]Well, of course it is, right?"
   },
   {
    "id": "003633",

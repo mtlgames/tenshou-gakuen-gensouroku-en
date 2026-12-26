@@ -86,8 +86,8 @@ for), 綾人様 "Ayahito-sama", 総代 "President". Misaki calls Ayahito 御前 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 転生学園幻蒼録 | Tenshou Gakuen Gensouroku | | | |
-| 天照館 | Tenshoukan | | the hidden village's school; 天照館高等学校 Tenshoukan High School | |
-| 天照郷 | Tenshou Village / Tenshou | | 郷 alone: "the village" | Amaterasu |
+| 天照館 | Tenshoukan / School - | | the hidden village's school; 天照館高等学校 Tenshoukan High School; "School - Day" only on save files | |
+| 天照郷 | Tenshou Village / Tenshou / Village - | | 郷 alone: "the village"; "Village - Day" only on save files | Amaterasu |
 | 天照 | Tenshou / Tenshoukan / Heaven's | | the village's side as opposed to Tsukuyomi | Amaterasu |
 | 月詠 | Tsukuyomi | | 月詠学院 Tsukuyomi Academy, 月詠タワー Tsukuyomi Tower | |
 | 生徒自治執行部 | Student Executive Committee | | | |
@@ -116,10 +116,10 @@ for), 綾人様 "Ayahito-sama", 総代 "President". Misaki calls Ayahito 御前 
 | 藍碧台 | Ranpeki Heights | | | |
 | 興和苑 | Kouwaen | | garden | |
 | 奥津小路 | Okutsu Lane | | | |
-| 昇竜の滝 | Rising Dragon Falls | | | |
+| 昇竜の滝 | Rising Dragon Falls / Behind Dragon Falls | | the second only on its narrow place plate | |
 | 逢魔が池 | Ouma Pond | | | |
 | 朱雀大門 | Suzaku Gate | | | |
-| 不動庵 | Fudou Hermitage | | | |
+| 不動庵 | Fudou Hermitage / Inside the Hermitage | | the second only on its narrow place plate | |
 | 暦明洞 | Rekimei Cave | | training cave | |
 | 七瀬神宮 | Nanase Shrine | | | |
 | 書院 | Library | | | |
@@ -190,7 +190,7 @@ for), 綾人様 "Ayahito-sama", 総代 "President". Misaki calls Ayahito 御前 
 | 毘沙門天 | Bishamonten | | | |
 | 霊気 | spirit energy | | | |
 | 中央構造線 | Median Tectonic Line | | 中央構造帯 the same | |
-| 罰ゲーム | penalty game / punishment* | | | |
+| 罰ゲーム | penalty game / punishment | | | |
 | 委員長 | Little Miss Perfect* | | what Kazuki calls Takumi's prim side, else "class rep" | |
 | 教官 | Teach* | | Kazuki to Iwami; else "instructor" | |
 | 職員室 | staff room | | | |
@@ -200,6 +200,15 @@ for), 綾人様 "Ayahito-sama", 総代 "President". Misaki calls Ayahito 御前 
 | カヅキング | Kazuking | | Kazuki's costumed hero: 格闘戦士カヅキング "Battle Warrior Kazuking"; villain シッコーンブ "Dr. Commitoad" | |
 | 殺界陣 | Killing Field* | | Hougen's battle formation | |
 | 法威 | divine power* | | | |
+| 大神宮 | Grand Shrine / Ise | | | |
+| 試金石の森 | Touchstone Forest | | battle maps, down to 富士洞穴 | |
+| 社の森 | Shrine Forest | | | |
+| 磐座の杜 | Iwakura Grove | | | |
+| 平坂洞 | Hirasaka Cave | | | |
+| 大御封地 | Great Sealed Ground | | | |
+| 富士洞穴 | Fuji Cave | | | |
+| 暦明練 | Rekimei Trial | | 第一暦明練 "First Rekimei Trial" | |
+| 木偶人形 | wooden doll / dummies* | | | |
 
 ## Episode titles
 | JP | EN | max | notes | Avoid |

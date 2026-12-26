@@ -7,35 +7,35 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へへっ、面白い組み合わせだね",
-   "en": ""
+   "en": "Heheh, now this is a fun matchup."
   },
   {
    "id": "000b25",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "このメンツじゃ、なかなかセメントは[n]滅多に組めないからね",
-   "en": ""
+   "en": "With this lineup, you hardly ever[n]get to go no-holds-barred, see?"
   },
   {
    "id": "000b6c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "だからね、結奈、手加減はしないよ！[n]ここで勝ったら、総代とやれるんでね",
-   "en": ""
+   "en": "So I'm not gonna go easy on you,[n]Yuina![w]If I win here, I get to take on the[n]President!"
   },
   {
    "id": "000c0f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "望むところ",
-   "en": ""
+   "en": "I would have it no other way."
   },
   {
    "id": "000c28",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "この３ヶ月のお二方の修行の成果[n]しかと見届けましょう",
-   "en": ""
+   "en": "Let me see with my own eyes[w]what your three months of training[n]have brought the two of you."
   },
   {
    "id": "000cb1",
@@ -43,7 +43,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "恨みっこナシってことで！",
-   "en": ""
+   "en": "No hard feelings after, okay!?"
   },
   {
    "id": "000cdd",
@@ -51,7 +51,7 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "もいいね、いざっ！",
-   "en": ""
+   "en": ", you okay with that? Let's go!"
   },
   {
    "id": "000d56",
@@ -59,7 +59,7 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "よく勝ち残ってきたな",
-   "en": ""
+   "en": "You've done well to get this far--"
   },
   {
    "id": "000d7e",
@@ -67,21 +67,21 @@
    "speaker": "九条",
    "joined": "before",
    "jp": "琴音もなかなか見事だ",
-   "en": ""
+   "en": "Kotone's done splendidly, too."
   },
   {
    "id": "000da1",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "しかし、まだまだお前らに[n]後れをとるわけにイカンぞ",
-   "en": ""
+   "en": "But I can't afford to lose to you[n]two just yet."
   },
   {
    "id": "000e30",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "くひぃー、ぶしゅうう[n]おくれをとるわけにいくぞー",
-   "en": ""
+   "en": "Hmph-hmph! Pshhhhh! You CAN afford[n]to looose!"
   },
   {
    "id": "000e6f",
@@ -89,7 +89,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "あーや、かくごじゃ！",
-   "en": ""
+   "en": "Aaya, prepare to dieee!"
   },
   {
    "id": "000e97",
@@ -97,74 +97,74 @@
    "speaker": "琴音",
    "joined": "before",
    "jp": "も、ぢこくいきなのだー",
-   "en": ""
+   "en": ", you're going to hell, toooo!"
   },
   {
    "id": "000f02",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……かかって来い！",
-   "en": ""
+   "en": "...Come at me!"
   },
   {
    "id": "000f43",
    "kind": "condition",
    "jp": "昇段演武（天照館・武道館）",
-   "en": ""
+   "en": "Promotion Bouts (Tenshoukan Martial Arts Hall)"
   },
   {
    "id": "000f5e",
    "kind": "condition",
    "jp": "対戦者を倒せ！",
-   "en": ""
+   "en": "Defeat your opponents!"
   },
   {
    "id": "000f6e",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "15dbbd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "マジかよ……",
-   "en": ""
+   "en": "You're kidding me..."
   },
   {
    "id": "15dc08",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お見事です[n]その力、日々の精進の賜でしょう",
-   "en": ""
+   "en": "Splendidly done. Such strength must[n]be the fruit of your daily efforts."
   },
   {
    "id": "15dc71",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "く、くやしぃ～[n]う、恨んでやる……",
-   "en": ""
+   "en": "Th-this sucks so baaad![w]F-forget what I said about no hard[n]feelings..."
   },
   {
    "id": "15dd11",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "油断？[n]いや、それがお前の実力……",
-   "en": ""
+   "en": "Did I let my guard down? No, this is[n]simply how strong you are..."
   },
   {
    "id": "15dd72",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ぶぅううう[n]琴、まけちゃった……",
-   "en": ""
+   "en": "Boooo... Koto lost..."
   },
   {
    "id": "15dda1",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "つよいぞぉ！！",
-   "en": ""
+   "en": "You're strooong!!"
   },
   {
    "id": "15ddee",
@@ -172,7 +172,7 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "ふぅ……素直に負けを認めるか",
-   "en": ""
+   "en": "Phew... I'll admit it, I lost."
   },
   {
    "id": "15de1e",
@@ -180,14 +180,14 @@
    "speaker": "九条",
    "joined": "before",
    "jp": "、おめでとう",
-   "en": ""
+   "en": ", congratulations."
   },
   {
    "id": "15de69",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "おめでとぉ～！！",
-   "en": ""
+   "en": "Congratulaaations!!"
   }
  ]
 }

@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "呉先生を救出後、[n]月詠学院長・森准一郎は、[w]嘉瀬審議官によって身柄を拘束され[n]神祇庁に送致された[w]私たちは飛河さんと合流後、[n]法眼の捜索をしたが、[w]その気は、ようとして探れなかった[n]そして、風間師範も……[w]やむなく一旦、[n]私たちは探査を打ち切った[w]一方、呉先生は、[n]郷の地脈と朱砂の共鳴を調査するために[w]嘉瀬審議官と共に天照郷へ入った",
-   "en": ""
+   "en": "After Kure-sensei's rescue,[w]Commissioner Kaze took Jun'ichirou Mori, the[n]Headmaster of Tsukuyomi Academy,[w]into custody and sent him to the Divine Affairs[n]Agency.[w]We joined Hikawa-san and the others and searched[n]for Hougen,[w]but there was no trace of his presence to be found.[n]Nor of Master Kazama's...[w]We had no choice but to break off the search for the[n]time being.[w]Kure-sensei, meanwhile, came to Tenshou Village[n]together with Commissioner Kaze[w]to study the resonance between the village's ley[n]lines and the cinnabar."
   },
   {
    "id": "000297",
@@ -26,34 +26,34 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "……ん？",
-   "en": ""
+   "en": "...Hm?"
   },
   {
    "id": "000394",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "大丈夫、[c:ff340000]君よ[n]彼なら問題ないんじゃない？",
-   "en": ""
+   "en": "It's fine, it's [c:ff340000]-kun. No harm in him[n]hearing this, is there?"
   },
   {
    "id": "0003d9",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そうね……[p:20]彼には知る権利……[n]いえ、義務があるのかもしれないわね",
-   "en": ""
+   "en": "I suppose not...[p:20] He may have the right to know...[n]No, perhaps even the duty."
   },
   {
    "id": "00043d",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "どうかしら？[w]今回の騒動の一端でしかないけど[n]法眼のこと、聞いていく？",
-   "en": ""
+   "en": "How about it?[w]It's only one piece of this whole mess, but do you[n]want to stay and hear about Hougen?"
   },
   {
    "id": "000484",
    "kind": "choice",
    "jp": "もちろん聞く",
-   "en": ""
+   "en": "Of course I want to hear it."
   },
   {
    "id": "000496",
@@ -66,56 +66,56 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "じゃあ……[w][c:ff6a1c0100]……[p:20][c:ff6a1c0200]法眼はね、元々“ネオ・ゲノム”と[n]呼ばれた遺伝子工学プロジェクトから[c:ff7820001e0080][w]スピンオフした実験体を[n]基盤にしているの",
-   "en": ""
+   "en": "Well, then...[w][c:ff6a1c0100]...[p:20][c:ff6a1c0200]Hougen, you see, is based on an experimental[n]body, a spin-off[c:ff7820001e0080][w]of the genetic engineering project that was[n]originally called \"Neo Genome.\""
   },
   {
    "id": "00056f",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "あの肉体は、ヒトゲノムの情報から、[n]ムダを省いて造られた、[w]降魔用のクローンだったワケ[p:20][n]ベースになったのは……[w][c:ff691d0103]天照郷出身の“神子”候補だった[n]鎮守人から採取された細胞らしいわ",
-   "en": ""
+   "en": "They took the data from the human genome,[n]trimmed off the waste,[w]and built that body as a clone for subduing[n]demons, get it?[p:20] And the cells they used...?[w][c:ff691d0103]Apparently,[w]they came from a shizumori from Tenshou Village,[n]one who'd been a candidate for \"Divine Child.\""
   },
   {
    "id": "000640",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "強力な能力……[p:20]験力を扱うには、精神や[n]肉体の素養が大事だったというわけね[w]ところが、この郷で[n]神子と呼ばれたほどの存在には[w]残酷な運命が待ち受けている……",
-   "en": ""
+   "en": "To handle abilities that strong,[p:20][w]to handle gen power, the right makeup of mind[n]and body was essential, you see.[w]And yet for those who were called Divine Children[n]in this village,[w]a cruel fate lies in wait..."
   },
   {
    "id": "0006e8",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "記録を紐解いた学院長の資料によれば[n]彼らは非常な短命であること……",
-   "en": ""
+   "en": "According to the files of the Headmaster,[w]who had pored over the records, they are terribly[n]short-lived..."
   },
   {
    "id": "000736",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "肉体や精神の[r:オーバー]酷[r:　ロード]使が原因なんだけど[n]運命的に逝ってしまう例も多いようね[w][c:ff691c0103]そんな事故までも、ＤＮＡに[n]埋め込まれている事なのかどうか……",
-   "en": ""
+   "en": "The cause is overload, of both body and mind. But[n]many also seem to die in accidents, as if by fate.[w][c:ff691c0103]I wonder whether even those accidents are written[n]into their DNA..."
   },
   {
    "id": "0007f0",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そこで遺伝子操作の出番ってワケ",
-   "en": ""
+   "en": "And that's where genetic manipulation comes in."
   },
   {
    "id": "00081a",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "でもね、あまりにもＤＮＡを[n]いじり倒したもんだから[w]今度は人間として[n]機能しなくなっちゃってさ[w]魂が宿らなかったって、オチ……[w][c:ff691d0103]そこで学院長は、[n]ＲＮＡを持つウィルスを使い、[w][c:ff78ffff780080]既製の人間に、簡単な遺伝子操作を[n]施術した……[w][c:ff691d0203]そのイージータイプが、ナギ君達なの",
-   "en": ""
+   "en": "Except they'd tinkered with the DNA so much[w]that now the thing wouldn't function as a human[n]being.[w]No soul would settle in it. Some punch line, huh...?[w][c:ff691d0103]So the Headmaster took a virus that carries RNA[w][c:ff78ffff780080]and used it to make a few simple genetic changes[n]to existing humans...[w][c:ff691d0203]Nagi-kun and his friends? They're that simplified[n]version."
   },
   {
    "id": "000949",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ところが、風間　康胤という[n]霊能力者が現れた……",
-   "en": ""
+   "en": "But then a man with spiritual powers came along,[n]one Yasutane Kazama..."
   },
   {
    "id": "000985",
@@ -123,105 +123,105 @@
    "speaker": "呉",
    "joined": "after",
    "jp": "とある邪神が彼の肉体を媒介とし、[n]パーフェクトボディへと取憑き、[w]ついには蘇生させた……",
-   "en": ""
+   "en": "A certain evil god used his body as a medium, took[n]possession of the Perfect Body,[w]and in the end brought it to life..."
   },
   {
    "id": "0009ed",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それが、今、法眼と名乗る男……",
-   "en": ""
+   "en": "And that is the man who now calls himself[n]Hougen..."
   },
   {
    "id": "000a25",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "え？　[p:20]それ、聞いてないわよ、梨華！[w]ちょっと待って！[n]じゃあ、法眼は邪神の傀儡だと？",
-   "en": ""
+   "en": "Huh?[p:20] You never told me that, Li Hua![w]Wait a minute! You're saying Hougen's the puppet[n]of an evil god?"
   },
   {
    "id": "000a96",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "その言い方が正しいかどうかは[n]別として……[p:20]そうね……",
-   "en": ""
+   "en": "Whether that's the right way to put it is another[n]matter...[p:20] but yes, I suppose so..."
   },
   {
    "id": "000ada",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "彼が、強力な“[r:　セ]第[r:ブン]七[r:スア]の[r:イ　]目”を持つ、[n]超発展型の霊力マシンであることは[w]確かだわね",
-   "en": ""
+   "en": "What is certain is that he's an ultra-advanced spirit[n]power machine[w]with a mighty \"Seventh Eye.\""
   },
   {
    "id": "000b69",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "身も心も人間じゃなかったとは、[n]さすがに驚いた……",
-   "en": ""
+   "en": "So he's not human in body or soul. Okay, even I'm[n]shocked..."
   },
   {
    "id": "000bab",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そう？　そこのボウヤは[n]もっと驚いてるみたいだけど",
-   "en": ""
+   "en": "Are you? The boy over there looks a good deal more[n]shocked."
   },
   {
    "id": "000be6",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "強敵ね",
-   "en": ""
+   "en": "Hougen's going to be a tough opponent."
   },
   {
    "id": "000bfa",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ええ、再び姿を見せるのは近いわね[n]それに……",
-   "en": ""
+   "en": "Yes, and it won't be long before he shows himself[n]again. Besides..."
   },
   {
    "id": "000c40",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "朱砂の共鳴……か",
-   "en": ""
+   "en": "The cinnabar resonance... right?"
   },
   {
    "id": "000c5c",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "いいんじゃない、いずれ、[n]向こうも勝手に動いてくれるわよ",
-   "en": ""
+   "en": "Why worry? Sooner or later the other side will[n]make a move all on its own."
   },
   {
    "id": "000ca0",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "[c:ff340000]君も、今は……[n]ゆっくり休みなさい",
-   "en": ""
+   "en": "You too, [c:ff340000]-kun. For now... get some rest."
   },
   {
    "id": "000ce0",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "気楽なものね",
-   "en": ""
+   "en": "How carefree you are."
   },
   {
    "id": "000cf8",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ココまで来てしまったのだから[n]リアクションで対応するしかないし……",
-   "en": ""
+   "en": "Well, now that it's come this far, all we can do is[n]react to whatever happens..."
   },
   {
    "id": "000d46",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "法眼と風間では、[n]目的を違えてしまった……？",
-   "en": ""
+   "en": "Have Hougen and Kazama come to want different[n]things, I wonder...?"
   },
   {
    "id": "000d8c",
@@ -235,63 +235,63 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "正義の味方をやるにしても、[n][c:ff340000]君達が[w]無駄に消費することは無意味ね[w][c:ff6a1d0100]……",
-   "en": ""
+   "en": "Even if you're going to play the heroes, there's no[n]point in [c:ff340000]-kun and the rest of you[w]wearing yourselves out for nothing.[w][c:ff6a1d0100]..."
   },
   {
    "id": "000e07",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "じゃ、私は行くわ、[n]仕事ができたしね",
-   "en": ""
+   "en": "Well, I'm off. I've got work to do now."
   },
   {
    "id": "000e67",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "法眼に朱砂か……[n]やっかいねぇ、ほんとに",
-   "en": ""
+   "en": "Hougen, and now the cinnabar... What a nuisance.[n]Honestly."
   },
   {
    "id": "000ec5",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そうだ、[n]あなたに聞いてもらおうかしら？",
-   "en": ""
+   "en": "I know. Perhaps I could ask you to hear me out?"
   },
   {
    "id": "000ef4",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そう？　[p:20]じゃあ、私は行くわ、[n]仕事ができたし……またね",
-   "en": ""
+   "en": "Is that so?[p:20] Then I'll be going. I have work to do[n]now... See you again."
   },
   {
    "id": "000f87",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "あ、[p:20]待って、[c:ff340000]君",
-   "en": ""
+   "en": "Oh,[p:20] wait, [c:ff340000]-kun."
   },
   {
    "id": "000fd0",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "私には、もう何の力もないから[n]あの子達のことをお願いしたいの……[w]悲しい運命を背負ったあの子たちを[n]戦いから解き放ってあげて……",
-   "en": ""
+   "en": "I no longer have any power at all, so I want to ask[n]you to look after those children...[w]They carry such a sad fate. Please, set them free[n]from fighting..."
   },
   {
    "id": "001060",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "自分の運命に戸惑っているあなたに[n]頼むのは酷かも知れない[w]でも……[p:20]ほかにいないの",
-   "en": ""
+   "en": "You're bewildered by your own fate. It may be cruel[n]of me to ask this of you.[w]But...[p:20] there's no one else."
   },
   {
    "id": "0010c4",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "選ばれし神子、[n][c:ff340000]　[c:ff340100]くん……[p:20][w]頼んだわよ",
-   "en": ""
+   "en": "Chosen Divine Child, [c:ff340100] [c:ff340000]-kun...[p:20][w]I'm counting on you."
   }
  ]
 }

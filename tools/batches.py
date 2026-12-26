@@ -197,7 +197,7 @@ def problems(u, en, terms):
     if re.search(r"%\.?\d*[ds](st|nd|rd|th)\b", en):
         out.append("ordinal suffix after a number the game fills in")
     jp_text, en_text = TOKEN.sub("", jp), bare(en).lower()
-    jp_text = re.sub(r"【(・[^】]*|[^】]*・)】|￥￥.*", "", jp_text)    # the writers' placeholders for the hero's name, and notes
+    jp_text = re.sub(r"【(・[^】]*|[^】]*・)】|￥￥.*|※.*（吉岡）", "", jp_text)    # the writers' placeholders for the hero's name, and notes
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_text, j) for j in jps)
         if hit and not ens[0].endswith("*") and not any(e.lower() in en_text for e in ens):
@@ -315,7 +315,7 @@ def phase_check(entries, terms):
     failed = lint(entries, terms)
     manifest = ROOT / "work/qa/story/manifest.tsv"
     steps = [["tools/run_skill.py", "qa_gate.py", "check", str(manifest), str(ROOT / "work/qa/story/verdicts")],
-             ["tools/gfx.py", "check"]]
+             ["tools/gfx.py", "check"], ["tools/movies.py", "check"]]
     for step in steps:
         failed |= subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT).returncode != 0
     return int(failed)

@@ -19,14 +19,14 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20][c:ff6a170200]あの子は、決断しようとしています[w][c:ff69170103]そして、他の子らも、[n]それに従おうとしている",
-   "en": ""
+   "en": "...[p:20][c:ff6a170200]That boy is on the verge of making his decision.[w][c:ff69170103]And the other children mean to follow his lead."
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "我々が行動を起こす前に[n]彼らは動き始めているのです[w][c:ff69170103]この郷を守るために……[w][c:ff69170203]ことを成そうとする若者を助けることが[n]我々、古い者の役目かと",
-   "en": ""
+   "en": "Before we have taken any action, they are already[n]on the move.[w][c:ff69170103]To protect this village...[w][c:ff69170203]I believe it falls to us old hands to help these young[n]people see their task through."
   },
   {
    "id": "00025c",
@@ -40,28 +40,28 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "大津様！！",
-   "en": ""
+   "en": "Ootsu-sama!!"
   },
   {
    "id": "00029f",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ワシの心は、すでに決まっておる",
-   "en": ""
+   "en": "My mind is already made up."
   },
   {
    "id": "0002d8",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……それでは……",
-   "en": ""
+   "en": "...Then..."
   },
   {
    "id": "0002f6",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "うむ、すべては石見、[n]お前の予見通りに……",
-   "en": ""
+   "en": "Aye, Iwami. All is just as you foresaw..."
   }
  ]
 }

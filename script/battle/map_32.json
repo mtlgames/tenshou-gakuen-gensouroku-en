@@ -7,14 +7,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……本当にやるんだね",
-   "en": ""
+   "en": "...You're really gonna do this, huh."
   },
   {
    "id": "002880",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "何度も、うるさいね[n]もう……止められないんだよ……",
-   "en": ""
+   "en": "You do go on, don't you? It can't be[n]stopped... not anymore..."
   },
   {
    "id": "0028c1",
@@ -22,7 +22,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
-   "en": ""
+   "en": "Right--"
   },
   {
    "id": "0028d7",
@@ -30,21 +30,21 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
-   "en": ""
+   "en": "-kun?"
   },
   {
    "id": "00291a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "勝てるの……？[n]もう１人の神子に……",
-   "en": ""
+   "en": "Can we win...? Against the other[n]Divine Child..."
   },
   {
    "id": "00296b",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "考えてもしょうがないよ[n]もう戦いは始まっているんだから……",
-   "en": ""
+   "en": "There's no use thinking about it.[n]The fight's already begun, you know?"
   },
   {
    "id": "0029b4",
@@ -52,7 +52,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
-   "en": ""
+   "en": "Right--"
   },
   {
    "id": "0029ca",
@@ -60,21 +60,21 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
-   "en": ""
+   "en": "-kun?"
   },
   {
    "id": "002a0d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "さて、やるか……",
-   "en": ""
+   "en": "Now. Let's begin..."
   },
   {
    "id": "002a4a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いさぎいいよね、ナギさん[n]それじゃ、さっさと終わらせようか？",
-   "en": ""
+   "en": "You certainly don't hesitate, do[n]you, Nagi-san?[w]Well, shall we get this over with?"
   },
   {
    "id": "002a95",
@@ -82,7 +82,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
-   "en": ""
+   "en": "Right--"
   },
   {
    "id": "002aab",
@@ -90,21 +90,21 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
-   "en": ""
+   "en": "-kun?"
   },
   {
    "id": "002aee",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "榊原ちゃん……[n]怪我しないうちに帰んな",
-   "en": ""
+   "en": "Sakakibara-chan... Go home before[n]you get hurt."
   },
   {
    "id": "002b41",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ふふふ、そうだね[n]僕もできればそうしたいんだけど",
-   "en": ""
+   "en": "Heh... You're right. I'd like to do[n]that, too, if I could..."
   },
   {
    "id": "002b80",
@@ -112,7 +112,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
-   "en": ""
+   "en": "Right--"
   },
   {
    "id": "002b96",
@@ -120,21 +120,21 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
-   "en": ""
+   "en": "-kun?"
   },
   {
    "id": "002bd9",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく、神子だとか、寵児だとか[n]ぽこぽこ現れて……",
-   "en": ""
+   "en": "Honestly, Divine Children, chosen[n]ones...[w]They pop up one after another..."
   },
   {
    "id": "002c3a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そういう時代なんだよ、今は[n]悪いけど……",
-   "en": ""
+   "en": "That's the age we live in now, you[n]know? I'm sorry, but..."
   },
   {
    "id": "002c71",
@@ -142,7 +142,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
-   "en": ""
+   "en": "Right--"
   },
   {
    "id": "002c87",
@@ -150,21 +150,21 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
-   "en": ""
+   "en": "-kun?"
   },
   {
    "id": "002cca",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "また、立ちふさがるんか！？[n]単なる興味あるって理由だけで！！",
-   "en": ""
+   "en": "You're gettin' in our way again!?[n]Just 'cause you're curious!!"
   },
   {
    "id": "002d33",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そうみたいだね[n]僕も我慢ができないんだ",
-   "en": ""
+   "en": "So it seems. I can't hold myself[n]back, either."
   },
   {
    "id": "002d68",
@@ -172,7 +172,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "ね、",
-   "en": ""
+   "en": "Right--"
   },
   {
    "id": "002d7e",
@@ -180,32 +180,32 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "くん",
-   "en": ""
+   "en": "-kun?"
   },
   {
    "id": "002dbb",
    "kind": "condition",
    "jp": "もう１人の神子（天照郷・富士洞穴内部）",
-   "en": ""
+   "en": "The Other Divine Child (Tenshou: Inside the Fuji Cave)"
   },
   {
    "id": "002de2",
    "kind": "condition",
    "jp": "榊原を倒せ！！",
-   "en": ""
+   "en": "Defeat Sakakibara!!"
   },
   {
    "id": "002df2",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "1a26ac",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ま、まさか……[n]すごいよ……キミたち……",
-   "en": ""
+   "en": "I-it can't be... You're amazing...[n]all of you..."
   }
  ]
 }

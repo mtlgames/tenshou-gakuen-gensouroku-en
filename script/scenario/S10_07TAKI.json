@@ -116,7 +116,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ところで、[c:ff32030009000000][c:ff340300]……[w]門の結界が破れたとき、不覚にも[n]キミの暴走がまた始まったのかと思った[w][c:ff69090103][c:ff6a090100]……[p:20][c:ff6a090200]いや、何故か似た波動を[n]感じたのでね",
-   "en": "By the way, [c:ff32030009000000][c:ff340300]...[w]When the gate's barrier broke, I wrongly assumed[n]you had lost control again.[w][c:ff69090103][c:ff6a090100]...[p:20][c:ff6a090200]No. For some reason, the waves felt similar."
+   "en": "By the way, [c:ff32030009000000][c:ff340300]...[w]When the gate's barrier broke, I wrongly assumed[n]you had lost control again.[w][c:ff69090103][c:ff6a090100]...[p:20][c:ff6a090200]For some reason, the waves felt similar."
   },
   {
    "id": "0005a0",
@@ -143,7 +143,7 @@
    "kind": "dlg",
    "speaker": "？",
    "jp": "早く……[p:20]顔が見たいなあ……",
-   "en": "I want to see your face...[p:20] soon..."
+   "en": "I can't wait...[p:20] to see your face..."
   },
   {
    "id": "0008e9",
@@ -409,7 +409,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "きっとね……[p:80]神子ってのは、[p:70][n]キミなんだと思うよ",
-   "en": "I'm sure of it...[p:80] The Divine Child...[p:70][n]I think that's you, you know?"
+   "en": "You know...[p:80] I really do think[p:70][n]the Divine Child is you."
   },
   {
    "id": "00169f",

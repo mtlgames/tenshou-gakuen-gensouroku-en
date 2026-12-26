@@ -7,14 +7,14 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ぐぁああああ",
-   "en": ""
+   "en": "Gwaaaaaah!"
   },
   {
    "id": "000111",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "観念なさい！　あなたは、地の神として[n]再び地鎮されればよいのです",
-   "en": ""
+   "en": "Submit! You need only be laid to rest in the earth[n]once more, as a god of the land."
   },
   {
    "id": "00016b",
@@ -22,7 +22,7 @@
    "speaker": "法眼",
    "joined": "after",
    "jp": "シズナは……[p:20]もう……",
-   "en": ""
+   "en": "Shizuna has...[p:20] already..."
   },
   {
    "id": "000191",
@@ -30,7 +30,7 @@
    "speaker": "法眼",
    "joined": "before",
    "jp": "その役目を終え……[p:20]目覚を……[w][c:ff69120103]我も……[p:20]もう鬼王には戻れぬ……[n]風間の……",
-   "en": ""
+   "en": "fulfilled her purpose...[p:20] and now... her awakening...[w][c:ff69120103]I, too...[p:20] can no longer go back to being a Demon[n]King... Kazama's..."
   },
   {
    "id": "0001ee",
@@ -44,21 +44,21 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "し……[p:20]知っているはずだ……[w]風間が今……[p:20]シズナを……[n]天照の守護を解き……[w]真世紀の天孫を……[p:20][n]誕生させようと……[p:20]していることを……",
-   "en": ""
+   "en": "Y-[p:20]you must know it...[w]That even now, Kazama...[p:20] Shizuna...[n]He is undoing Tenshou's protection...[w]and trying...[p:20] to bring forth...[p:20] the heavenly heir of[n]the True Century..."
   },
   {
    "id": "0002ac",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "なおのこと、彼の地での守護者[n]八鬼王として地に縛られなされ！",
-   "en": ""
+   "en": "All the more reason for you to be bound to the[n]earth in that land,[w]as one of its guardians, the Eight Demon Kings!"
   },
   {
    "id": "000303",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]お逝きなさい！",
-   "en": ""
+   "en": "...[p:20]Depart!"
   },
   {
    "id": "000368",
@@ -66,7 +66,7 @@
    "speaker": "法眼",
    "joined": "after",
    "jp": "ぐばぁ……",
-   "en": ""
+   "en": "Gbwah..."
   },
   {
    "id": "000382",
@@ -74,7 +74,7 @@
    "speaker": "法眼",
    "joined": "both",
    "jp": "よせ、連れて行くな……[w]まさか……どおおおおお",
-   "en": ""
+   "en": "Stop, do not drag me away...[w]It cannot be... Masa... KADOOOOO!!"
   },
   {
    "id": "0003bd",
@@ -82,42 +82,42 @@
    "speaker": "法眼",
    "joined": "before",
    "jp": "うぉおおおおおおおおおおおお",
-   "en": ""
+   "en": "Uooooooooooooooooooh!"
   },
   {
    "id": "00056b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おっ、瘴気が晴れてくで",
-   "en": ""
+   "en": "Hey, the miasma's clearin' up!"
   },
   {
    "id": "00058a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "将門様が……法眼を[n]黄泉國へ導いてくれたようですね",
-   "en": ""
+   "en": "It seems Masakado-sama... has led Hougen away to[n]the land of Yomi."
   },
   {
    "id": "0005d0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あのコワいおっちゃん、[n]あないなドッキリフェイスやのに[w]まだ正気が残ってたんやな……",
-   "en": ""
+   "en": "That scary old guy, with a shocker of a face like[n]that...[w]and he still had some of his marbles left, huh..."
   },
   {
    "id": "000642",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]でも、この街が元に戻るには[n]ちょっと時間が掛かりそうだね……",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200]But it looks like it'll take this city a while to get[n]back to normal..."
   },
   {
    "id": "0006b7",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "浄化……[p:20]という意味では、この騒ぎ……[n]予定調和だったのかもしれない",
-   "en": ""
+   "en": "As a purification...[p:20] this disturbance may have been[n]preordained."
   },
   {
    "id": "00080a",
@@ -136,14 +136,14 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20][c:ff6a170200]あの子は、決断しようとしています[w][c:ff69170103]そして、他の子らも、[n]それに従おうとしている",
-   "en": ""
+   "en": "...[p:20][c:ff6a170200]That boy is on the verge of making his decision.[w][c:ff69170103]And the other children mean to follow his lead."
   },
   {
    "id": "00091f",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "我々が行動を起こす前に[n]彼らは動き始めているのです[w][c:ff69170103]この郷を守るために……[w][c:ff69170203]ことを成そうとする若者を助けることが[n]我々、古い者の役目かと",
-   "en": ""
+   "en": "Before we have taken any action, they are already[n]on the move.[w][c:ff69170103]To protect this village...[w][c:ff69170203]I believe it falls to us old hands to help these young[n]people see their task through."
   },
   {
    "id": "0009b8",
@@ -157,28 +157,28 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "大津様！！",
-   "en": ""
+   "en": "Ootsu-sama!!"
   },
   {
    "id": "0009fb",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ワシの心は、すでに決まっておる",
-   "en": ""
+   "en": "My mind is already made up."
   },
   {
    "id": "000a34",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……それでは……",
-   "en": ""
+   "en": "...Then..."
   },
   {
    "id": "000a52",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "うむ、すべては石見、[n]お前の予見通りに……",
-   "en": ""
+   "en": "Aye, Iwami. All is just as you foresaw..."
   }
  ]
 }

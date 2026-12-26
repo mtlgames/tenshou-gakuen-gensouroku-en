@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "後で聞いたのよ[n]宗家さんとあなたのおかげだって",
-   "en": "I heard about it later. That it was thanks to you and[n]Kujou-san, the main house guy."
+   "en": "I heard about it later.[n]That it was thanks to Kujou-san and you."
   },
   {
    "id": "000fb3",
@@ -397,7 +397,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "この場をお借りして、[p:20]方々に物申します",
-   "en": "With your leave,[p:20] I have something to say to all of[n]you here."
+   "en": "I shall take this opportunity[p:20] to speak plainly to all[n]of you here."
   },
   {
    "id": "001265",
@@ -537,14 +537,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そのための導き手たることこそ[p:60][n]執行部が……",
-   "en": "To be the ones who lead the way there:[p:60][n]that is the mission of the Committee..."
+   "en": "For leading the way into that future[p:60][n]is the duty the Committee..."
   },
   {
    "id": "0019e6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "この、[p:25]紫上　結奈が受け継いだ[p:20][n]使命だからです",
-   "en": "and the mission[p:25] that I, Yuina Shinokami,[p:20][n]have inherited."
+   "en": "the duty[p:25] that I, Yuina Shinokami,[p:20][n]have inherited."
   },
   {
    "id": "001a38",
@@ -593,7 +593,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私はもう一度、彼に決意を尋ねた",
-   "en": "Once more, I asked him about his resolve."
+   "en": "Once more, I asked the one beside me about his[n]resolve."
   },
   {
    "id": "001d1c",
@@ -973,7 +973,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "九条さんの“誠”……[p:20]そして僕の“誠”[w]これは皆さんと共にあらんことを[n]望んでいます",
-   "en": "Kujou-san's \"makoto,\" his true heart...[p:20] And my own[n]\"makoto,\" the one I'm named for...[w]I hope they'll both be with all of you."
+   "en": "Kujou-san's \"makoto,\" his sincerity...[p:20] And mine, the[n]\"makoto\" I carry in my name...[w]I hope they'll both be with all of you."
   },
   {
    "id": "003018",
@@ -1070,7 +1070,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "同胞のガキに、自分ごと[n]俺を撃ち抜かせたどころか[w]身体と魂が切り離される瞬間[p:20][n]あの九条は、自らの魂を抜き[w]この俺を黄泉へ鎮めようとしおった[w]この鬼王をだぞ！[p:20][n]まったくデタラメな男だった",
-   "en": "He had one of his own brats shoot clean through[n]the both of us.[w]And that was not all. In the instant when body and[n]soul are cut apart,[p:20] that Kujou drew out his own soul[w]and dared to try to quell me, down in Yomi.[w]Me, the Demon King![p:20][n]The man was utterly preposterous."
+   "en": "He had that brat, his own comrade, shoot clean[n]through us both.[w]And that was not all. In the instant when body and[n]soul are cut apart,[p:20] that Kujou drew out his own soul[w]and dared to try to quell me, down in Yomi.[w]Me, the Demon King![p:20][n]The man was utterly preposterous."
   },
   {
    "id": "0037c6",

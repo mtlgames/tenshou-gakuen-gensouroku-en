@@ -6,124 +6,124 @@
    "id": "005eb1",
    "kind": "condition",
    "jp": "討魔（天照郷の森）",
-   "en": ""
+   "en": "Quelling (Tenshou Village Forest)"
   },
   {
    "id": "005ec4",
    "kind": "condition",
    "jp": "全天魔を鎮めろ！",
-   "en": ""
+   "en": "Quell all the tenma!"
   },
   {
    "id": "005ed6",
    "kind": "condition",
    "jp": "味方の戦闘不能",
-   "en": ""
+   "en": "An ally is down"
   },
   {
    "id": "0ecb29",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "総代！　至急、館へ！！",
-   "en": ""
+   "en": "President! To the school, at once!!"
   },
   {
    "id": "0ecb7e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ああ！！",
-   "en": ""
+   "en": "Right!!"
   },
   {
    "id": "0ecbf2",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "くっ、数が多いわね、まったく！！",
-   "en": ""
+   "en": "Ngh, there are simply too many of[n]them!!"
   },
   {
    "id": "0ecc1d",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "那須乃さん！　避けて！！",
-   "en": ""
+   "en": "Nasuno-san! Look out!!"
   },
   {
    "id": "0ecc89",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ぐッ……！！",
-   "en": ""
+   "en": "Ngh...!!"
   },
   {
    "id": "0ecca0",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "！！[n]……はっ！？　若林！！",
-   "en": ""
+   "en": "!![n]...Ah!? Wakabayashi!!"
   },
   {
    "id": "0eccc7",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "貴様～ッ！！[n]……させるかぁ！！",
-   "en": ""
+   "en": "You monster!![n]...Not on my watch!!"
   },
   {
    "id": "0ecd37",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "結！　誠を……！！",
-   "en": ""
+   "en": "Yui! See to Makoto...!!"
   },
   {
    "id": "0ecd86",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はいっ！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "0ece3c",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "残ったものは、[n]天魔の鎮魂を最優先とする！！",
-   "en": ""
+   "en": "The rest of you, make laying these[n]tenma to rest your top priority!!"
   },
   {
    "id": "0ece77",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "心配するな！！　[w]結がなんとかしてくれる！！",
-   "en": ""
+   "en": "Don't worry!![w]Yui will take care of him!!"
   },
   {
    "id": "0eceb1",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "美沙紀！！　お前も下がっていろ！！",
-   "en": ""
+   "en": "Misaki!! You fall back, too!!"
   },
   {
    "id": "0ecf20",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "し、しかし……御前……",
-   "en": ""
+   "en": "B-but... Your Excellency..."
   },
   {
    "id": "0ecf83",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "美沙紀！！　いうとおりにしろ！！",
-   "en": ""
+   "en": "Misaki!! Do as I say!!"
   },
   {
    "id": "0ecff0",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "は、はい……",
-   "en": ""
+   "en": "Y-yes..."
   }
  ]
 }

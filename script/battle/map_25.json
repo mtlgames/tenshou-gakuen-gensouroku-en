@@ -8,7 +8,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "あっ！　いた！！[n]おい！！　",
-   "en": ""
+   "en": "Ah! There he is!![n]Hey--"
   },
   {
    "id": "0023a3",
@@ -23,67 +23,67 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんだよ……[n]気が付かないで行っちゃった",
-   "en": ""
+   "en": "What the... He went right by and[n]didn't even notice."
   },
   {
    "id": "002469",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "徐々にあの気が濃くなっている[n]……危険だな",
-   "en": ""
+   "en": "That aura is slowly thickening.[n]...Dangerous."
   },
   {
    "id": "002503",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "間に合った？",
-   "en": ""
+   "en": "Did we make it?"
   },
   {
    "id": "00256e",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "いや、先に行ったようだ……",
-   "en": ""
+   "en": "Nope, looks like they went on[n]ahead..."
   },
   {
    "id": "0025e7",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ぼ、僕たちも急ぎましょう！[n]嫌な予感がします！！",
-   "en": ""
+   "en": "W-we should hurry, too! I've got a[n]bad feeling about this!!"
   },
   {
    "id": "002753",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……邪魔が入ったかぁ！！",
-   "en": ""
+   "en": "...And here come the party[n]crashers!!"
   },
   {
    "id": "002786",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ザコにはかまうな……[n]行くぞ……",
-   "en": ""
+   "en": "Ignore the small fry... Move out..."
   },
   {
    "id": "0027c3",
    "kind": "condition",
    "jp": "侵入者（天照館・東側廊下）",
-   "en": ""
+   "en": "Intruders (Tenshoukan: East Hallway)"
   },
   {
    "id": "0027de",
    "kind": "condition",
    "jp": "廊下を抜けろ！",
-   "en": ""
+   "en": "Get through the hallway!"
   },
   {
    "id": "0027ee",
    "kind": "condition",
    "jp": "味方全員の戦闘不能",
-   "en": ""
+   "en": "All allies are down"
   },
   {
    "id": "002802",
@@ -97,7 +97,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ごめん、先行くね[n]あたし、",
-   "en": ""
+   "en": "Sorry, I'm going on ahead![n]I've gotta help--"
   },
   {
    "id": "1333c0",
@@ -105,63 +105,63 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "を……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "13347b",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "たどり着いたか……[n]かまうな！！　行け！",
-   "en": ""
+   "en": "You made it through... Ignore us!![n]Go!"
   },
   {
    "id": "1334ec",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "で、でも……",
-   "en": ""
+   "en": "B-but..."
   },
   {
    "id": "133549",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "バカ！！[n]はやく行けってんだよ",
-   "en": ""
+   "en": "Idiot!! Get moving already!"
   },
   {
    "id": "133588",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "を……助けるんだよ！！",
-   "en": ""
+   "en": "... Go save him, dammit!!"
   },
   {
    "id": "1335f5",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "レディーファースト[n]お先にどうぞ",
-   "en": ""
+   "en": "Ladies first, baby. After you!"
   },
   {
    "id": "133624",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "あとのことはオレッちにまかせな",
-   "en": ""
+   "en": "Leave the rest to yours truly."
   },
   {
    "id": "133699",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "一之瀬さん、先に行ってください！！[n]ここは、まかせて！！",
-   "en": ""
+   "en": "Ichinose-san, please go on ahead!![n]Leave this to us!!"
   },
   {
    "id": "133716",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "もたもたするな！！[n]アイツは……この戦いの、この郷の要だ",
-   "en": ""
+   "en": "Stop dawdling!! He is... the key to[n]this fight. To this village."
   },
   {
    "id": "133797",
@@ -169,7 +169,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ごめん、先行くね[n]あたし、",
-   "en": ""
+   "en": "Sorry, I'm going on ahead![n]I've gotta help--"
   },
   {
    "id": "1337c3",
@@ -177,70 +177,70 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "を……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "13384a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
-   "en": ""
+   "en": "Now. Time to clean up here..."
   },
   {
    "id": "1338b9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
-   "en": ""
+   "en": "All righty... Let's take out what's[n]left of 'em!"
   },
   {
    "id": "133932",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
-   "en": ""
+   "en": "...I won't let you get in the way.[n]Please prepare yourselves!!"
   },
   {
    "id": "1339ad",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
-   "en": ""
+   "en": "Like, how many of you ARE there?[w]You're so annoying! You can just[n]drop dead now!"
   },
   {
    "id": "133a38",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
-   "en": ""
+   "en": "Fighting to save my friends... Mmm,[n]man, am I one cool guy!"
   },
   {
    "id": "133b14",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……先に、行きます！[n]でも、必ず、戻ってきます！！",
-   "en": ""
+   "en": "...I'm going on ahead! But I'll come[n]back, I promise!!"
   },
   {
    "id": "133bfb",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まいったなぁ[n]いいとこ持ってかれたぜ！！",
-   "en": ""
+   "en": "Aw, man, you stole my big scene!!"
   },
   {
    "id": "133c32",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "はやいとこ、行きな！",
-   "en": ""
+   "en": "Get going, quick!"
   },
   {
    "id": "133c8f",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "いえ、僕も最後まで戦います！！",
-   "en": ""
+   "en": "No, I'll fight to the end, too!!"
   },
   {
    "id": "133cfe",
@@ -248,7 +248,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "マコっちゃん！　ダメダメ！！[n]先行って、",
-   "en": ""
+   "en": "Makocchan! No, no, no!![n]You go on ahead--"
   },
   {
    "id": "133d38",
@@ -256,28 +256,28 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "を助けてやって！！",
-   "en": ""
+   "en": "'s waiting on your help!!"
   },
   {
    "id": "133da1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "心根の弱い男だ……[n]今、自分が成すべきことを考えろ",
-   "en": ""
+   "en": "You're too soft... Think about what[n]you should be doing now."
   },
   {
    "id": "133e2a",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あんたに頼るほど、か弱くないのぉ[n]邪魔なんだよ、消えろな……",
-   "en": ""
+   "en": "I'm not sooo helpless that I need[n]YOU. You're in my way. Get lost..."
   },
   {
    "id": "133eab",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ヒュー、かっこいいねぇ[n]でもな、よく考えるんだ……",
-   "en": ""
+   "en": "Whew, cool line, baby. But hey,[n]think it over..."
   },
   {
    "id": "133eec",
@@ -285,7 +285,7 @@
    "speaker": "京羅樹",
    "joined": "after",
    "jp": "お前のするべきことを",
-   "en": ""
+   "en": "What you've gotta do is save"
   },
   {
    "id": "133f14",
@@ -293,63 +293,63 @@
    "speaker": "京羅樹",
    "joined": "before",
    "jp": "を救え……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "133f67",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……先に、行きます！[n]でも、必ず、戻ってきます！！",
-   "en": ""
+   "en": "...I'm going on ahead! But I'll come[n]back, I promise!!"
   },
   {
    "id": "13401a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
-   "en": ""
+   "en": "Now. Time to clean up here..."
   },
   {
    "id": "134089",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
-   "en": ""
+   "en": "All righty... Let's take out what's[n]left of 'em!"
   },
   {
    "id": "134102",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
-   "en": ""
+   "en": "...I won't let you get in the way.[n]Please prepare yourselves!!"
   },
   {
    "id": "13417d",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
-   "en": ""
+   "en": "Like, how many of you ARE there?[w]You're so annoying! You can just[n]drop dead now!"
   },
   {
    "id": "134208",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
-   "en": ""
+   "en": "Fighting to save my friends... Mmm,[n]man, am I one cool guy!"
   },
   {
    "id": "134314",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "待っていろ……",
-   "en": ""
+   "en": "Wait for me..."
   },
   {
    "id": "1343d7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やったね！！[n]飛河君、先に行って！！",
-   "en": ""
+   "en": "We did it!! Hikawa-kun, you go on[n]ahead!!"
   },
   {
    "id": "134444",
@@ -363,35 +363,35 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ナギ……お前らしくもない[n]さっさと行けよ",
-   "en": ""
+   "en": "Nagi... This isn't like you. Go on,[n]get moving."
   },
   {
    "id": "1344d0",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "これは、戦術的効率を考えた結果だ……[n]アンダスタン？",
-   "en": ""
+   "en": "\"This is the result of considering[n]tactical efficiency...\"[w]Understand, baby?"
   },
   {
    "id": "13455b",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "なにやってんの？！",
-   "en": ""
+   "en": "What are you DOING!?"
   },
   {
    "id": "13457c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "さっさと行って、[n]私のダーリン助けてきな！！",
-   "en": ""
+   "en": "Hurry up and go save my Darling!!"
   },
   {
    "id": "1345ff",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "行ってください！[n]ここは食い止めて見せます！！",
-   "en": ""
+   "en": "Please go! We'll hold them off here,[n]just watch!!"
   },
   {
    "id": "134672",
@@ -399,7 +399,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "なにモタモタしてんの！",
-   "en": ""
+   "en": "What's taking you so long!?"
   },
   {
    "id": "13469c",
@@ -407,56 +407,56 @@
    "speaker": "伽月",
    "joined": "before",
    "jp": "がアブないんだ！！",
-   "en": ""
+   "en": "'s in danger here!!"
   },
   {
    "id": "1346bd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "早く行け！！",
-   "en": ""
+   "en": "Hurry up and go!!"
   },
   {
    "id": "134712",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "すまない……[n]必ず戻る……",
-   "en": ""
+   "en": "Thank you... I will be back..."
   },
   {
    "id": "1347ad",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
-   "en": ""
+   "en": "Now. Time to clean up here..."
   },
   {
    "id": "13481c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
-   "en": ""
+   "en": "All righty... Let's take out what's[n]left of 'em!"
   },
   {
    "id": "134895",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
-   "en": ""
+   "en": "...I won't let you get in the way.[n]Please prepare yourselves!!"
   },
   {
    "id": "134910",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
-   "en": ""
+   "en": "Like, how many of you ARE there?[w]You're so annoying! You can just[n]drop dead now!"
   },
   {
    "id": "13499b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
-   "en": ""
+   "en": "Fighting to save my friends... Mmm,[n]man, am I one cool guy!"
   },
   {
    "id": "134a94",
@@ -472,14 +472,14 @@
    "speaker": "姫宮",
    "joined": "before",
    "jp": "まあ、あたしが助けてやるか",
-   "en": ""
+   "en": "Guess I'll go save him, then."
   },
   {
    "id": "134ad5",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "アイツだけだと、なんか頼りないしね",
-   "en": ""
+   "en": "I mean, he's kinda not that reliable[n]on his own."
   },
   {
    "id": "134bac",
@@ -487,7 +487,7 @@
    "speaker": "若林",
    "joined": "after",
    "jp": "姫宮さん！[n]早く、",
-   "en": ""
+   "en": "Himemiya-san![n]Hurry--"
   },
   {
    "id": "134bd0",
@@ -495,56 +495,56 @@
    "speaker": "若林",
    "joined": "before",
    "jp": "を追ってください！",
-   "en": ""
+   "en": "'s up ahead! Go after him!"
   },
   {
    "id": "134c2b",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "いわれなくても、そうするよ！！",
-   "en": ""
+   "en": "I was gonna do that anyway!!"
   },
   {
    "id": "134c9a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "じゃあ、回れ右！[n]向いてる方向が逆だよ！！",
-   "en": ""
+   "en": "Then about-face! You're looking the[n]wrong way!!"
   },
   {
    "id": "134cd3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "早く！！　走って！！",
-   "en": ""
+   "en": "Quick!! Run!!"
   },
   {
    "id": "134d3e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "振り返るな！[n]お前は、アイツの側で……戦ってやれ",
-   "en": ""
+   "en": "Don't look back! You should be at[n]his side... fighting."
   },
   {
    "id": "134dc5",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "心配するな[n]あとから現れて、助けてやるって！",
-   "en": ""
+   "en": "Don't sweat it! We'll show up later[n]and save your skin!"
   },
   {
    "id": "134e36",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "なにしてるんです！！",
-   "en": ""
+   "en": "What are you doing!!"
   },
   {
    "id": "134e59",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "もたもたしないで、[n]彼を救ってください！！",
-   "en": ""
+   "en": "Please, stop dawdling and save him!!"
   },
   {
    "id": "134ecc",
@@ -560,182 +560,182 @@
    "speaker": "姫宮",
    "joined": "before",
    "jp": "まあ、あたしが助けてやるか",
-   "en": ""
+   "en": "Guess I'll go save him, then."
   },
   {
    "id": "134f0d",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "アイツだけだと、なんか頼りないしね",
-   "en": ""
+   "en": "I mean, he's kinda not that reliable[n]on his own."
   },
   {
    "id": "134fb8",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
-   "en": ""
+   "en": "Now. Time to clean up here..."
   },
   {
    "id": "135027",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
-   "en": ""
+   "en": "All righty... Let's take out what's[n]left of 'em!"
   },
   {
    "id": "1350a0",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
-   "en": ""
+   "en": "...I won't let you get in the way.[n]Please prepare yourselves!!"
   },
   {
    "id": "13511b",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
-   "en": ""
+   "en": "Like, how many of you ARE there?[w]You're so annoying! You can just[n]drop dead now!"
   },
   {
    "id": "1351a6",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
-   "en": ""
+   "en": "Fighting to save my friends... Mmm,[n]man, am I one cool guy!"
   },
   {
    "id": "135294",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……ここは信条を[n]曲げて行かせてもらうぜ",
-   "en": ""
+   "en": "...Guess I'll break my own rule and[n]go first, just this once."
   },
   {
    "id": "1352cb",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "すまねぇ",
-   "en": ""
+   "en": "Sorry, baby."
   },
   {
    "id": "135388",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "タカ！　先行きな！！",
-   "en": ""
+   "en": "Taka! You go on ahead!!"
   },
   {
    "id": "1353e5",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "おい、おい[n]レディを残して行くわけないだろ！？",
-   "en": ""
+   "en": "Whoa, whoa! Like I'd ever go and[n]leave a lady behind!?"
   },
   {
    "id": "135464",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "行ってください！！[n]お、女の子は……僕が守ります！！",
-   "en": ""
+   "en": "Please go!! The g-girls... I'll[n]protect them!!"
   },
   {
    "id": "1354d7",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "へー、ゆーねぇ",
-   "en": ""
+   "en": "Ooh, listen to youuu."
   },
   {
    "id": "1354f4",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "んじゃ、[n]あたしは彼に守ってもらおうっと",
-   "en": ""
+   "en": "Okay, then I'm gonna have HIM[n]protect me!"
   },
   {
    "id": "135573",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははは、ごめんね",
-   "en": ""
+   "en": "Ahaha, sorry!"
   },
   {
    "id": "135592",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "守ってもらうほど……[n]ヤワじゃないんだよねぇ",
-   "en": ""
+   "en": "I'm not so fragile... that I need[n]somebody protecting me, y'know?"
   },
   {
    "id": "135615",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ここは、まかせてもらおうか[n]これは効率を考えた作戦だ……",
-   "en": ""
+   "en": "Leave this place to us. This plan[n]was devised for efficiency..."
   },
   {
    "id": "135692",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "もたもたすんじゃない！",
-   "en": ""
+   "en": "Quit dawdling!"
   },
   {
    "id": "1356b7",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "タカ……お願い……[n]アイツを助けてやって……",
-   "en": ""
+   "en": "Taka... please... Go save him for[n]me..."
   },
   {
    "id": "13572c",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……ここは信条を[n]曲げて行かせてもらうぜ",
-   "en": ""
+   "en": "...Guess I'll break my own rule and[n]go first, just this once."
   },
   {
    "id": "135763",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "すまねぇ",
-   "en": ""
+   "en": "Sorry, baby."
   },
   {
    "id": "1357ec",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "さて、こちらは掃除を始めるか…",
-   "en": ""
+   "en": "Now. Time to clean up here..."
   },
   {
    "id": "13585b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さてと……[n]残った敵をやっちゃいますか！",
-   "en": ""
+   "en": "All righty... Let's take out what's[n]left of 'em!"
   },
   {
    "id": "1358d4",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……邪魔はさせません[n]覚悟してください！！",
-   "en": ""
+   "en": "...I won't let you get in the way.[n]Please prepare yourselves!!"
   },
   {
    "id": "13594f",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "よくまぁ、次から次へと[n]うざいんだよ！　逝っちゃっていいよ",
-   "en": ""
+   "en": "Like, how many of you ARE there?[w]You're so annoying! You can just[n]drop dead now!"
   },
   {
    "id": "1359da",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "仲間を助けるために……[n]うーん、オレっちてば、クールだねぇ～",
-   "en": ""
+   "en": "Fighting to save my friends... Mmm,[n]man, am I one cool guy!"
   }
  ]
 }

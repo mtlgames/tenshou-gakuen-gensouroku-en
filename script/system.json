@@ -2010,13 +2010,13 @@
    "id": "00f17c",
    "kind": "system",
    "jp": "Ａコンボゼ",
-   "en": "Attaque Compos"
+   "en": "Composee"
   },
   {
    "id": "00f1b8",
    "kind": "system",
    "jp": "Ａコンボゼゴア",
-   "en": "Compos Gore"
+   "en": "Composee Gore"
   },
   {
    "id": "00f1f4",
@@ -3234,7 +3234,7 @@
    "id": "0140b4",
    "kind": "system",
    "jp": "もえちゃえ地獄",
-   "en": "Burn Baby Hell"
+   "en": "Burny Hell"
   },
   {
    "id": "0140f0",
@@ -6246,7 +6246,7 @@
    "id": "023242",
    "kind": "system",
    "jp": "【攻・超】Ａコンボゼを強化。吹き飛び効果上昇",
-   "en": "Super Attack: Improved Attaque Compos. More knockback."
+   "en": "Super Attack: Improved Composee. More knockback."
   },
   {
    "id": "02326f",
@@ -7356,7 +7356,7 @@
    "id": "025365",
    "kind": "system",
    "jp": "【攻撃・無】月の力、死と再生の霊気を借りる",
-   "en": "Neutral Attack: Borrows the moon's power, the aura of death and rebirth."
+   "en": "Neutral Attack: Calls on the moon, spirit energy of death and rebirth."
   },
   {
    "id": "025390",

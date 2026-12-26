@@ -7,281 +7,281 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "こんな低級天魔は[n]鎮めてやらないと後で祟るからね",
-   "en": ""
+   "en": "You gotta quell these low-level[n]tenma,[w]or they come back to haunt you."
   },
   {
    "id": "0016b5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ヤバ！[n]通り過ぎちゃった……",
-   "en": ""
+   "en": "Crap! I went right past it..."
   },
   {
    "id": "0016ea",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ばらっち～[n]平気？",
-   "en": ""
+   "en": "Baracchiii! You okay?"
   },
   {
    "id": "001759",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "00176c",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "こっちのヤツは、[n]なんとかなると思います",
-   "en": ""
+   "en": "I think I can manage the ones over[n]here."
   },
   {
    "id": "0017e9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "頼れるねぇ～",
-   "en": ""
+   "en": "Ooh, somebody we can count on!"
   },
   {
    "id": "001804",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それじゃ、まかせたよ[n]ばらっち！",
-   "en": ""
+   "en": "They're all yours, then, Baracchi!"
   },
   {
    "id": "00187b",
    "kind": "condition",
    "jp": "転校生歓迎会！？（天照郷・社の森）",
-   "en": ""
+   "en": "New Student Welcome Party!? (Tenshou: Shrine Forest)"
   },
   {
    "id": "00189e",
    "kind": "condition",
    "jp": "全天魔を鎮めろ！",
-   "en": ""
+   "en": "Quell all the tenma!"
   },
   {
    "id": "0018b0",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "1d22f2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やりぃ～[n]楽勝だったね",
-   "en": ""
+   "en": "Woo-hoo! That was a piece of cake!"
   },
   {
    "id": "1d235c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そういえば、[n]なんか説明し忘れてたような……",
-   "en": ""
+   "en": "Come to think of it, feels like I[n]forgot to explain something..."
   },
   {
    "id": "1d2397",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "！　験力回復だ！！[n]ばらっちはさ、「技」をよく使うだろ？",
-   "en": ""
+   "en": "Oh! Restoring gen power!! Baracchi,[n]you use \"Skill\" a lot, right?"
   },
   {
    "id": "1d23de",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "消費した験力を回復する方法[n]教えとくね",
-   "en": ""
+   "en": "Lemme teach you how to get back the[n]gen power you use up."
   },
   {
    "id": "1d2413",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "験力を回復するには、",
-   "en": ""
+   "en": "To restore your gen power,"
   },
   {
    "id": "1d2436",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんにも行動しないで[n]その場で「待機」を選択するんだよ",
-   "en": ""
+   "en": "you don't do anything. Just stay[n]where you are and pick \"Wait\"!"
   },
   {
    "id": "1d247b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ごめんね、結構重要だったよね[n]……まっ、勝ったんだから、いっか？",
-   "en": ""
+   "en": "Sorry, that was kinda important,[n]huh? ...Well, we won, so who cares?"
   },
   {
    "id": "1d2532",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっと待った",
-   "en": ""
+   "en": "Hold up a sec!"
   },
   {
    "id": "1d2565",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ばらっちは初めてだから説明…[n]必要かな？",
-   "en": ""
+   "en": "It's your first time, Baracchi,[n]so... you want me to explain stuff?"
   },
   {
    "id": "1d258f",
    "kind": "choice",
    "jp": "説明を聞く\u0000",
-   "en": ""
+   "en": "Listen to the explanation"
   },
   {
    "id": "1d25a0",
    "kind": "choice",
    "jp": "説明を聞かない\u0000",
-   "en": ""
+   "en": "Skip the explanation"
   },
   {
    "id": "1d25c3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "戦闘では、敵味方関係なく[n]「瞬発力」が高いヤツから行動するの",
-   "en": ""
+   "en": "In a fight,[w]whoever's got the highest \"Speed\"[n]goes first, friend or foe."
   },
   {
    "id": "1d260e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "順番が回ってきたら[n]自動でコマンド群が表示されるよ",
-   "en": ""
+   "en": "When your turn comes around, the[n]commands pop up on their own."
   },
   {
    "id": "1d264f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "えーっと、とりあえず[n]「移動」「攻撃」の説明だけしちゃうね",
-   "en": ""
+   "en": "Ummm, for now, I'll just explain[n]\"Move\" and \"Attack,\" okay?"
   },
   {
    "id": "1d2698",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まず「移動」",
-   "en": ""
+   "en": "First, \"Move.\""
   },
   {
    "id": "1d26b3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "コマンドカーソルを[n]「移動」にあわせて[c:ff750800020080404080]○[c:ff750800020080808080]（決定）ボタン",
-   "en": ""
+   "en": "Put the command cursor on \"Move\" and[n]press the [c:ff750800020080404080]○[c:ff750800020080808080] button to confirm."
   },
   {
    "id": "1d2716",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "緑色[c:ff750800020080808080]の[c:ff750800020040804080]移動範囲[c:ff750800020080808080]内で",
-   "en": ""
+   "en": "Green[c:ff750800020080808080] shows your [c:ff750800020040804080]movement range[c:ff750800020080808080].[n]Inside that area,"
   },
   {
    "id": "1d2755",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "移動したいマスに[n]カーソルをあわせて[c:ff750800020080404080]○[c:ff750800020080808080]ボタン",
-   "en": ""
+   "en": "put the cursor on the square you[n]wanna go to and press [c:ff750800020080404080]○[c:ff750800020080808080]."
   },
   {
    "id": "1d27a4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "これで移動できるからね",
-   "en": ""
+   "en": "And that's how you move!"
   },
   {
    "id": "1d27c9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もし、移動場所を変更したかったら[n][c:ff750800020040408080]×[c:ff750800020080808080]（キャンセル）ボタンだよ",
-   "en": ""
+   "en": "If you wanna change where you moved[n]to, press [c:ff750800020040408080]×[c:ff750800020080808080] to cancel."
   },
   {
    "id": "1d2828",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "わかった？",
-   "en": ""
+   "en": "Got it?"
   },
   {
    "id": "1d2841",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "次は、攻撃ね",
-   "en": ""
+   "en": "Attacking's next!"
   },
   {
    "id": "1d285c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "敵にダメージを与えるには[n]「攻撃」か「技」コマンドを使うんだよ",
-   "en": ""
+   "en": "To do damage to an enemy, you use[n]the \"Attack\" or \"Skill\" command."
   },
   {
    "id": "1d28a9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "コマンドカーソルを[n]「攻撃」か「技」にあわせて[c:ff750800020080404080]○[c:ff750800020080808080]ボタン",
-   "en": ""
+   "en": "Put the command cursor on \"Attack\"[n]or \"Skill\" and press [c:ff750800020080404080]○[c:ff750800020080808080]."
   },
   {
    "id": "1d2902",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "「技」を選んだ場合は[n]技リストから好きな技を選んで[c:ff750800020080404080]○[c:ff750800020080808080]ボタン",
-   "en": ""
+   "en": "If you went with \"Skill,\" choose one[n]you like from the list and press [c:ff750800020080404080]○[c:ff750800020080808080]."
   },
   {
    "id": "1d2969",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "赤色[c:ff750800020080808080]の[c:ff750800020080404080]攻撃範囲[c:ff750800020080808080]内に[n]敵が入るようカーソルを動かして……",
-   "en": ""
+   "en": "Red[c:ff750800020080808080] shows your [c:ff750800020080404080]attack range[c:ff750800020080808080].[w]Move the cursor so an enemy's inside[n]it..."
   },
   {
    "id": "1d29d6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "○[c:ff750800020080808080]ボタンを押しちゃえ！！",
-   "en": ""
+   "en": "○[c:ff750800020080808080]! Just smash that button!!"
   },
   {
    "id": "1d2a07",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちなみに「攻撃」の時は技選択はなくて[n]いきなり攻撃対象の指定になるからね",
-   "en": ""
+   "en": "By the way, with \"Attack\" there's no[n]skill list.[w]You go right to picking a target."
   },
   {
    "id": "1d2a5e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "戦闘については、以上！",
-   "en": ""
+   "en": "And that's all there is to fighting!"
   },
   {
    "id": "1d2a83",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さてさて、[n]ばらっちのお手並み拝見といきますか！",
-   "en": ""
+   "en": "Now then, Baracchi, let's see what[n]you can do!"
   },
   {
    "id": "1d2af8",
    "kind": "dlg",
    "jp": "ごめーん、心配しすぎ？",
-   "en": ""
+   "en": "Sorryyy! Am I worrying too much?"
   }
  ]
 }

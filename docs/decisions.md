@@ -30,3 +30,5 @@ D13-D17 were made by the agent under D6 (nobody to ask); the owner may overrule 
 | D15 | 2026-12-26 | Logo | keep, redraw | The art stays (no official English logo, D5); its tiny kana reading becomes "Tenshou Gakuen Gensouroku" in every picture and movie |
 | D16 | 2026-12-26 | Names in the skill movies | leave, caption, redraw | Standing names are rubbed out and redrawn in English; where the kanji fly about as the effect itself (combination skills) they stay and an English caption shows |
 | D17 | 2026-12-26 | Form of speaker and character names | shorter names, smaller letters | Names in full; the name plate at 18 px, battle 20, shop 20, party menu 17 (`asm/vwf.asm`) |
+| D18 | 2026-12-26 | Accents of Mikami and Houzouin | as each episode's translator had it, one form | Mikami drops his g's ("goin'"); Houzouin keeps them and says "ye", but "my", never "me own" (four story reviewers heard a pirate) |
+| D19 | 2026-12-26 | Credits whose reading isn't certain | leave Japanese, most likely reading | Most likely reading, marked `?` in `docs/credits.md`; the user can correct them there and in `gfx/movies/credits.json` |

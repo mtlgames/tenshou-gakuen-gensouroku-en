@@ -13,97 +13,97 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "なあになあに？　[c:ff32030006000000][c:ff340300]",
-   "en": ""
+   "en": "What is it, what is it, [c:ff32030006000000][c:ff340300]?"
   },
   {
    "id": "0000d3",
    "kind": "dlg",
    "jp": "　これからの真田　琴音について聞く",
-   "en": ""
+   "en": "          Ask what lies ahead for Kotone Sanada"
   },
   {
    "id": "000135",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、[p:20]これからすっごくすっごく[n][c:ff7817001e0080][p:5]おっきくなるぅ～！",
-   "en": ""
+   "en": "Koto's[p:20] gonna get really, really,[c:ff7817001e0080][p:5] REALLY biiig!"
   },
   {
    "id": "000194",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "？？？　[p:40]え？　[p:50]ちがうの？[p:90][n]じゃあじゃあ……[p:60]うんと……[p:60]えっと……",
-   "en": ""
+   "en": "???[p:40] Huh?[p:50] That's not it?[p:90] Then, then...[p:60] ummm...[p:60][n]uhhh..."
   },
   {
    "id": "000204",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あ、そおだ！　[p:60]ずっとず～っと[p:40][n]いっしょにいるよ！",
-   "en": ""
+   "en": "Oh, Koto knows![p:60] Koto's gonna stay with you forever[p:40][n]and ever and EVER!"
   },
   {
    "id": "00025a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あ、[p:20]あれ……[p:30]なんでだろ？[p:50][n]なみだが……[p:30]でてきちゃう……",
-   "en": ""
+   "en": "H-[p:20]Huh...?[p:30] How come...?[p:50] There's tears...[p:30] coming out..."
   },
   {
    "id": "0002b8",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "なんだかとっても……[p:40]こわいよ……[p:70][n]おむねのまんなかが……[p:40]いたいよ……",
-   "en": ""
+   "en": "It's really, really...[p:40] scary...[p:70] Right in the middle of[n]Koto's chest...[p:40] it hurts..."
   },
   {
    "id": "000320",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴のこと……[p:60]おいてかないよね？[p:90][n]ひとりぼっちにしないよね？",
-   "en": ""
+   "en": "You're not gonna[p:60] leave Koto behind, are you?[p:90][n]You're not gonna leave Koto all alone?"
   },
   {
    "id": "000380",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ずっとず～っと、[p:30]いっしょだよね！？[p:60][n]おやくそく……[p:30]したもんね？",
-   "en": ""
+   "en": "We'll be together[p:30] forever and ever, right!?[p:60] You...[p:30][n]You promised, right?"
   },
   {
    "id": "00043b",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……でもね、[p:40]琴、[p:30]しってるよ……",
-   "en": ""
+   "en": "...But, you know,[p:40] Koto[p:30] knows..."
   },
   {
    "id": "000479",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いつかきっと、[p:60][n]かえってきてくれるでしょ？",
-   "en": ""
+   "en": "Someday, for sure,[p:60] you'll come back home, won't[n]you?"
   },
   {
    "id": "0004bf",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "それまでね、[p:50]琴ね、[p:50][n]いいこにしてまってるね！",
-   "en": ""
+   "en": "And until then,[p:50] Koto's[p:50] gonna be good and wait for[n]you!"
   },
   {
    "id": "000506",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "だから……[p:40]だから、[p:20]わすれないでね！[p:70][n]ぜったいぜったい、[p:40]おむかえにきてね！",
-   "en": ""
+   "en": "So...[p:40] so[p:20] don't forget, okay?[p:70] You've gotta, gotta,[n]GOTTA[p:40] come and get Koto!"
   },
   {
    "id": "000571",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いつまでもずっと……[p:80]だ～いすきよっ！",
-   "en": ""
+   "en": "For always and always...[p:80] Koto looooves you!"
   }
  ]
 }

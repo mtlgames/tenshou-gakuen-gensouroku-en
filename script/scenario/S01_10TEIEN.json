@@ -206,7 +206,7 @@
    "id": "000d71",
    "kind": "dlg",
    "jp": "注目！！[w]えー、お早うございます[w]いよいよ胆力の行が開始されますが[w]皆さんコンディションはいかがですか？[w]毎年恒例の精神修養なので、[w]特に説明は必要ないでしょうが…[w]なんだかな～[n]洞窟巡りに何の意味があるんだー",
-   "en": "Your attention, please!![w]Ahem, good morning, everyone.[w]The Trial of Courage is about to begin at last. Are[n]we all in good condition?[w]It is our customary yearly exercise in mental[n]discipline,[w]so I daresay it needs no particular explanation...[w]I dunno, man...[n]What's the point of a tour of some caves?"
+   "en": "Your attention, please!![w]Ahem, good morning, everyone.[w]The Trial of Courage is about to begin at last. Are[n]we all in good condition?[w]It is our customary yearly exercise in mental[n]discipline,[w]so I daresay it needs no particular explanation...[w](I dunno, man...[n]What's the point of a tour of some caves?)"
   },
   {
    "id": "000e44",
@@ -444,7 +444,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "おっ、刻限だの…[p:20]それでは[n]これから行の開始と参ろうか！",
-   "en": "Oh, 'tis the appointed hour...[p:20][n]Then let us commence the trial!"
+   "en": "Oh! Is it that time already...?[p:20][n]Well then, let us get this trial underway!"
   },
   {
    "id": "0018bf",

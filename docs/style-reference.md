@@ -10,7 +10,7 @@ A line any speaker could have said is a mistake. The markers on the left must tu
 | Takumi Sakakibara (M) | 僕/ボク, polite | soft, considerate, apologetic; from episode 6 the same softness turns eerie: "you know?", quiet chuckles | Ichinose-san, Kujou-san, Kanae-san |
 | Misaki Nasuno (F) | わたくし, ですわ, ますの, ほっほっほ | grand lady: "I shall", "you may", "How vulgar", "Ohohoho!" | Your Excellency (Ayahito), Wakabayashi (bare), "that monkey" (Kazuki), Shinokami |
 | Makoto Wakabayashi (M) | 僕, あっ…すいません, trivia | hesitant: "Um", "S-sorry", unfinished sentences; lectures brighten him up; roars once he is a sports announcer | Nasuno-san, President |
-| Kanae Houzouin (M, 20) | ワシ, じゃい, わい, ぞい, 喝ッ, がっはっは | booming old-timer (keeps his g's): "lad", "lass", "I tell ye", "by thunder", "HAH!", "Gahaha!" | Ayahito, Misa, Yui-chan, "you there" |
+| Kanae Houzouin (M, 20) | ワシ, じゃい, わい, ぞい, 喝ッ, がっはっは | booming old-timer (keeps his g's; "ye", but "my", never "me own"): "lad", "lass", "I tell ye", "by thunder", "HAH!", "Gahaha!" | Ayahito, Misa, Yui-chan, "you there" |
 | Kotone Sanada (F, first-year) | 琴, all kana, にゃはは, ～ぅ | small child: "Koto wants...", simple words, stretched vowels, "Nyahaha" | Onii-chan, Takkun, Yuu-chan, Kazuu, Kanae-chan, Waka |
 | Kou Mikami (M) | ワイ, オノレ, Kansai, ～でっせ | loud joker: "ain't", "gonna", "pal", "lemme tell ya", drops g's ("goin'"); serious lines drop the jokes, not the accent | President-han, Kazu-han, Yuina-han, Waka, Raggy, Hime |
 | Nagi Hikawa (M) | 僕, clipped, military | shortest sentence that works; no emotion words; reports ("Mission complete. Returning.") | Kou, "you" |

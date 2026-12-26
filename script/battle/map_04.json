@@ -7,101 +7,101 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "道が分かれてるねぇ～[n]おい、どっち進めばいいんだよ",
-   "en": ""
+   "en": "The path splits up here. Hey, which[n]way are we supposed to go?"
   },
   {
    "id": "002330",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……さぁ？",
-   "en": ""
+   "en": "...Who can say?"
   },
   {
    "id": "002355",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁ？[n]って、どういう意味だよ！！",
-   "en": ""
+   "en": "\"Who can say\"? What's THAT supposed[n]to mean!!"
   },
   {
    "id": "002392",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "頭使う前に、[n]体使った方がいいですわよ",
-   "en": ""
+   "en": "You would do better to put your legs[n]to work before taxing your brain."
   },
   {
    "id": "0023c7",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "どうせ、使う頭もないことですし",
-   "en": ""
+   "en": "Not that you have one to tax."
   },
   {
    "id": "002400",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちゃんと調べとけよ……",
-   "en": ""
+   "en": "You could've at least looked it up[n]first..."
   },
   {
    "id": "002431",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ふん、全滅させれば[n]ゆっくりと調べられますわよ！！",
-   "en": ""
+   "en": "Hmph.[w]Once we have annihilated them all,[n]we may look into it at our leisure!!"
   },
   {
    "id": "0024b0",
    "kind": "condition",
    "jp": "異変（京都・鞍馬山山中）",
-   "en": ""
+   "en": "Disturbance (Kyoto: Slopes of Mt. Kurama)"
   },
   {
    "id": "0024c9",
    "kind": "condition",
    "jp": "森を抜けろ！",
-   "en": ""
+   "en": "Get through the forest!"
   },
   {
    "id": "0024d7",
    "kind": "condition",
    "jp": "味方（１人）の戦闘不能",
-   "en": ""
+   "en": "Any one ally is down"
   },
   {
    "id": "0e8adc",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "これで全員のようですわね[n]先を急がなくては……",
-   "en": ""
+   "en": "That would appear to be all of them.[n]We must make haste..."
   },
   {
    "id": "0e8b72",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんだ？　行き止まり？[n]正解は右かぁ……",
-   "en": ""
+   "en": "What the? A dead end? So right was[n]right..."
   },
   {
    "id": "0e8bf9",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "左は行き止まりのようですね……",
-   "en": ""
+   "en": "The left path would appear to be a[n]dead end..."
   },
   {
    "id": "0e8c76",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "行き止まり……ですね",
-   "en": ""
+   "en": "It's a dead end... isn't it?"
   },
   {
    "id": "0e8cb7",
    "kind": "dlg",
    "jp": "行き止まりのようだ……",
-   "en": ""
+   "en": "Looks like a dead end..."
   }
  ]
 }

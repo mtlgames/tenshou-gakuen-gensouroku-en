@@ -7,371 +7,371 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "石見先生……[p:15]って、[p:5]あれ？[p:40][n]他の人たちも！？",
-   "en": ""
+   "en": "Iwami-sensei...[p:15] Wait,[p:5] huh?[p:40] The others, too!?"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "やぁ、一之瀬さん……[p:30][n]ご無事でしたか",
-   "en": ""
+   "en": "Ah, Ichinose-san...[p:30] You're unharmed, then."
   },
   {
    "id": "0001a3",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "いやはや、何よりです",
-   "en": ""
+   "en": "Dear me, I couldn't be happier."
   },
   {
    "id": "0001d2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何よりって……どうしたの？[p:40][n]そんな物々しいカッコで……",
-   "en": ""
+   "en": "Couldn't be happier? What's going on?[p:40] What's with[n]the heavy-duty gear...?"
   },
   {
    "id": "000238",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "やーねー、伽月ちゃん！",
-   "en": ""
+   "en": "Oh, come ooon, Kazuki-chan!"
   },
   {
    "id": "000261",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "神子が命賭けて動き出したってのに[p:50][n]黙ってられないでしょ",
-   "en": ""
+   "en": "The Divine Child is on the move and risking his[n]life![p:50][w]We can't just sit around twiddling our thumbs, now[n]can we?"
   },
   {
    "id": "0002c7",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "仮にもあたしらは、[p:70][n]鎮守人だったりするんだよね",
-   "en": ""
+   "en": "Believe it or not,[p:70] we're shizumori ourselves, ya[n]know."
   },
   {
    "id": "000311",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まぁ、[p:30]鎮守人でも[r:おん]隠[r:みつ]密[r:か　]家[r:ぎょう]業が常だから、[p:60][n]認知度、低いけど……",
-   "en": ""
+   "en": "Well,[p:30] even as shizumori go, we work undercover,[p:60] so[n]not many folks know about us..."
   },
   {
    "id": "00038d",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "その道の世界じゃ、[p:45][n]ちょっとした有名人だよ",
-   "en": ""
+   "en": "But in our line of work,[p:45] we got ourselves a bit of a[n]name."
   },
   {
    "id": "0003d6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "えー！？　[p:30]そうだったの？[p:35][n]でも、全然見えないよ、ホント……",
-   "en": ""
+   "en": "Whaaat!?[p:30] You ARE?[p:35] But you guys don't look it at[n]all, seriously..."
   },
   {
    "id": "000433",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "普段は、[p:20]世を忍ぶ仮の姿だからねー",
-   "en": ""
+   "en": "That's because our everyday selves[p:20] are just a[n]disguise to fool the wooorld!"
   },
   {
    "id": "00047d",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "……[p:40]お前は、[p:20]いつもその調子だろ",
-   "en": ""
+   "en": "...[p:40]You're like that[p:20] the whole damn time."
   },
   {
    "id": "0004cf",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "風間の不始末は、[p:20][n]そもそも私と彩女が……",
-   "en": ""
+   "en": "This mess of Kazama's...[p:20] It all goes back to Ayame[n]and me,"
   },
   {
    "id": "000514",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "彼を救えなかったことに[p:10][n]端を発していましてね……",
-   "en": ""
+   "en": "and the fact[p:10] that we failed to save him..."
   },
   {
    "id": "000574",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "あいつさ、[p:85]どうも郷ハズレの壊れた社で[p:80][n]邪心に憑かれたらしいんだよ",
-   "en": ""
+   "en": "Seems the man[p:85] got himself possessed by somethin'[n]evil,[p:80][w]in some broken-down shrine on the edge of the[n]village."
   },
   {
    "id": "0005e7",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ま、[p:30]風間のダークサイドを[n]産んでしまったこと自体、",
-   "en": ""
+   "en": "Well,[p:30] the fact that we let Kazama's dark side be[n]born at all,"
   },
   {
    "id": "000630",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "あたしらの不始末なんだけどね",
-   "en": ""
+   "en": "that's our mess to answer for."
   },
   {
    "id": "000678",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "今さら、詮無いことですよ",
-   "en": ""
+   "en": "There's no use going over that now."
   },
   {
    "id": "0006a8",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それが風間さんの[n]選んだ世界だったんですから……",
-   "en": ""
+   "en": "That was the world Kazama-san chose for himself..."
   },
   {
    "id": "000704",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ですが我々は、[p:60]彼の始めた[r:に]丹[r:う]生の活性を[n]止めねばなりません",
-   "en": ""
+   "en": "Nevertheless,[p:60] we must stop the cinnabar veins he[n]has stirred to life."
   },
   {
    "id": "000778",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "このまま土が燃え続けると、[p:60][n]起きてはならないお方が",
-   "en": ""
+   "en": "If the ground goes on burnin' like this,[p:60] somebody[n]who must never wake up"
   },
   {
    "id": "0007c1",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "目を[p:20]覚ましてしまうってわけさ",
-   "en": ""
+   "en": "is gonna open[p:20] her eyes."
   },
   {
    "id": "00080d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……シズナ……ね！？",
-   "en": ""
+   "en": "...Shizuna... right!?"
   },
   {
    "id": "000852",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "今さら間に合うかは解らないけど……",
-   "en": ""
+   "en": "Can't say if there's still time..."
   },
   {
    "id": "00088c",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "天照の柱……[p:80]シズナを[n][r:め]発[r:ざめ]動させるワケにはいかないんだよ",
-   "en": ""
+   "en": "but Tenshou's pillar...[p:80] We can't let Shizuna wake."
   },
   {
    "id": "000900",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……というわけで、[p:45][n]風間は、あなた達に任せます",
-   "en": ""
+   "en": "...And so,[p:45] we leave Kazama to all of you."
   },
   {
    "id": "000950",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "私達は、[p:20]丹生の火を消しに……",
-   "en": ""
+   "en": "As for us,[p:20] we're off to put out the fires in the[n]cinnabar veins..."
   },
   {
    "id": "00099c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "火を消すって……",
-   "en": ""
+   "en": "Put out the fire? Hang on..."
   },
   {
    "id": "0009bf",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "広域で[r:す]呪[r:そ]詛[r:きょう]共[r:　めい]鳴してるんでしょ！？[p:20][n]あの鉱石……",
-   "en": ""
+   "en": "But there's a curse resonating over this whole huge[n]area, right!?[p:20] Through that ore..."
   },
   {
    "id": "000a3d",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "やーね、[p:20]伽月ちゃん！[p:60][n]燃えるモノは、[p:60]水で消すんだってば！",
-   "en": ""
+   "en": "Oh, come on,[p:20] Kazuki-chan![p:60] When something's[n]burning,[p:60] you put it out with WATER, silly!"
   },
   {
    "id": "000aad",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "シズナへ続く洞穴には、[p:20][n]もうひとつの仕掛けがあるんです",
-   "en": ""
+   "en": "There is one more mechanism[p:20] built into the caves[n]that lead to Shizuna."
   },
   {
    "id": "000afa",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "聞いたことがあるでしょう？[p:50][n]富士五湖が地下洞でつながってるって",
-   "en": ""
+   "en": "You must have heard this one.[p:50] How the Fuji Five[n]Lakes are all joined by caves underground."
   },
   {
    "id": "000b68",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "天照郷はね、[p:40]その[p:10]地下の[p:10]水脈を[n]守護する者でもあるのよ",
-   "en": ""
+   "en": "Tenshou Village[p:40] also guards those[p:10] underground[p:10][n]waterways, you see."
   },
   {
    "id": "000bd4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "つまり……[p:40][n]富士五湖の栓を抜くってこと？",
-   "en": ""
+   "en": "So you mean...[p:40] you're gonna pull the plug on the[n]Fuji Five Lakes?"
   },
   {
    "id": "000c1e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "マジ？　[p:35]どうやって……",
-   "en": ""
+   "en": "Seriously?[p:35] How...?"
   },
   {
    "id": "000c64",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "篭目に包囲された、[p:50][n]郷の最後のリセット機能……",
-   "en": ""
+   "en": "The village is ringed by a hexagram, a kagome...[p:50][n]and this is its last reset switch."
   },
   {
    "id": "000cae",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "郷司から預かった呪で印を解けば、[p:60][n]効果的に朱砂の[r:えん]焔[r:ばく]爆[r:れん]連[r:さ]鎖が起きるんです",
-   "en": ""
+   "en": "If we undo the seal with the spell the Chief gave us,[p:60][w]it will set off a flame-burst chain in the cinnabar,[n]to great effect."
   },
   {
    "id": "000d39",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……で、[p:40]ここは富士五湖の大量の水で[p:50][n]水没ということに……",
-   "en": ""
+   "en": "...And then,[p:40] all that water from the Fuji Five Lakes[p:50][n]will flood this whole place..."
   },
   {
    "id": "000da5",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "郷司が、ボケた頭で伝え聞いてる、[p:50][n]カビ臭い伝承らしいから",
-   "en": ""
+   "en": "So goes some musty old legend[p:50] that's rattlin'[n]around in the Chief's addled head, anyhow."
   },
   {
    "id": "000df4",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "アテにはなんないけど……[p:80][n]指くわえてるよりはマシってわけさ",
-   "en": ""
+   "en": "Can't say I'd bank on it...[p:80] but it beats sittin' around[n]suckin' our thumbs."
   },
   {
    "id": "000e5e",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……おっと、[p:10]話はこれくらいにして……",
-   "en": ""
+   "en": "...Dear me,[p:10] that's quite enough chatter..."
   },
   {
    "id": "000e99",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "あとは、お互い生き抜いた時に……[p:20][n]では！",
-   "en": ""
+   "en": "Let's save the rest for when we have all come out of[n]this alive...[p:20] Until then!"
   },
   {
    "id": "000ef1",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "後、[p:10]頼んだよ！[p:50][n]いいかい、[p:40]あんまり時間はないからな！",
-   "en": ""
+   "en": "We're countin' on ya![p:50] And listen,[p:40] there ain't much[n]time, got it!?"
   },
   {
    "id": "000f52",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっと、センセー達……[n]水あふれ出すのはいいけど、[p:20][r:かえ]退[r:り]路は？",
-   "en": ""
+   "en": "Hang on, you guys... Flooding the place is great and[n]all,[p:20] but what about the way back out?"
   },
   {
    "id": "0010c9",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "頼みましたよ！　急いでくださいね！",
-   "en": ""
+   "en": "We're counting on you! Do please hurry!"
   },
   {
    "id": "001106",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "執行部をお願いね！",
-   "en": ""
+   "en": "Take care of the Committee for me!"
   },
   {
    "id": "00112b",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "場合によっては、[n]風間さんを放置して退却！！",
-   "en": ""
+   "en": "If it comes to that, leave Kazama-san behind and[n]get out of there!!"
   },
   {
    "id": "00116a",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "これが、[p:10]せんせーからの[n]最後の命令です！",
-   "en": ""
+   "en": "That's Teacher's final order!"
   },
   {
    "id": "0011b1",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "運が良かったらまた会えるさ！",
-   "en": ""
+   "en": "If our luck holds, we'll see each other again!"
   },
   {
    "id": "0011e0",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ちょっと戻りが[n]遅くなるかもしれないけどね",
-   "en": ""
+   "en": "Might be a little late gettin' back, though."
   },
   {
    "id": "00121d",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "そんときゃ、伽月！[p:40]　店番、頼んだよ！",
-   "en": ""
+   "en": "If so, Kazuki![p:40] Mind the shop for me!"
   },
   {
    "id": "001258",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "さて、[p:60]ザコ天魔をぶちのめしながら[p:35][n]行くよ！",
-   "en": ""
+   "en": "Right,[p:60] let's go,[p:35] and knock the stuffin' outta some[n]small-fry tenma on the way!"
   },
   {
    "id": "001336",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……そんな、[p:10]ウソでしょ……",
-   "en": ""
+   "en": "...No way.[p:10] This can't be real..."
   }
  ]
 }

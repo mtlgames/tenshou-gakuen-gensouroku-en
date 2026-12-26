@@ -33,13 +33,13 @@
    "id": "00026f",
    "kind": "dlg",
    "jp": "そこにはすでに行っている",
-   "en": "You have already been there."
+   "en": "I've already been there."
   },
   {
    "id": "000348",
    "kind": "place",
    "jp": "森",
-   "en": "Mori"
+   "en": "Forest"
   },
   {
    "id": "000376",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "総代？　[p:20]表情がすぐれませんが？",
-   "en": "President?[p:20] You don't look very happy."
+   "en": "President?[p:20] You look troubled. Is something wrong?"
   },
   {
    "id": "001872",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "自分で教えてくれたんだろ[n]あそこらは裏鬼門に当たるからってさ[w]迷い天魔の百やそこらは[n]おかしくないんじゃないの？",
-   "en": "You're the one who told us that area's the rear[n]Demon Gate, remember?[w]So what's weird about a hundred or so lost tenma[n]turning up?"
+   "en": "You're the one who told us that area's in the[n]unlucky direction, the rear Demon Gate, remember?[w]So what's weird about a hundred or so lost tenma[n]turning up?"
   },
   {
    "id": "001939",

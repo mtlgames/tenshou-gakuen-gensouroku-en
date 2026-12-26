@@ -6,19 +6,19 @@
    "id": "001800",
    "kind": "condition",
    "jp": "古井戸",
-   "en": ""
+   "en": "The Old Well"
   },
   {
    "id": "001807",
    "kind": "condition",
    "jp": "敵軍を殲滅せよ",
-   "en": ""
+   "en": "Wipe out the enemy!"
   },
   {
    "id": "001817",
    "kind": "condition",
    "jp": "%1戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   }
  ]
 }

@@ -13,49 +13,49 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "来たのか……",
-   "en": ""
+   "en": "So you have come..."
   },
   {
    "id": "0000d0",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ココまで仕掛けておいて[n]ボクだけ除け者はないでしょ",
-   "en": ""
+   "en": "You've gone to all this trouble to set the stage.[n]Leaving only me out of it isn't very nice, you know?"
   },
   {
    "id": "00011c",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "託宣を受けてやって来たのか？[p:20][n][c:ff690f0103]止めようとしても、無駄なことだ[w][c:ff690f0203]もはや、シズナの[r:め]発[r:ざめ]動は[n]始まっている",
-   "en": ""
+   "en": "Did the oracle bring you here?[p:20][n][c:ff690f0103]If you mean to stop this, it is no use.[w][c:ff690f0203]Shizuna's awakening has already begun."
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そんな無粋なことはしない[n]國津の神々は、まだ見守っているよ",
-   "en": ""
+   "en": "I'd never do anything that boorish. The earthly[n]gods are still only watching, you know."
   },
   {
    "id": "00022b",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふははは……[p:20]まさかお前が、本当に[n]國津の神子に定められていたとはな",
-   "en": ""
+   "en": "Hahaha...[p:20][w]To think that you, of all people, truly were destined[n]to be the Divine Child of the earthly gods."
   },
   {
    "id": "00028b",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "だからボクを月詠に呼び寄せたんだろ？[w]あのとき……[p:20]一之瀬さんがあなたを[n]揺り起こした時、ボクを看過して……",
-   "en": ""
+   "en": "That's why you called me to Tsukuyomi, isn't it?[w]That day...[p:20] when Ichinose-san shook you awake,[n]you overlooked me..."
   },
   {
    "id": "000325",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "鬼王とて、神と同じように[n]万能ではない[w]全てを見通しているわけではないのだ[w][c:ff690f0103]社が破壊され、[p:20]鬼王の魂が、[n]抜け殻だった私の心を満たした時から[w]全てが始まっていた、[p:20][c:ff690f0203]という偶然だ……",
-   "en": ""
+   "en": "Even a Demon King, like the gods, is not almighty.[w]He does not see through all things.[w][c:ff690f0103]The shrine was destroyed,[p:20] and the Demon King's[n]soul filled the empty shell that was my heart.[w]That everything began at that very moment[p:20] [c:ff690f0203]was[n]mere coincidence..."
   },
   {
    "id": "0003ed",
@@ -63,7 +63,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "鬼王の意思に憑かれるなんて、[n]誉れ高い霊力者の風間さんにしては[w]とんだ失態ですね、",
-   "en": ""
+   "en": "Letting a Demon King's will possess you... For a[n]man so renowned for his spirit power, Kazama-san,[w]that was quite a blunder, wasn't it?"
   },
   {
    "id": "000454",
@@ -71,35 +71,35 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "あははは",
-   "en": ""
+   "en": "Ahahaha."
   },
   {
    "id": "000470",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふふ……[p:20]あれがあったからこそ、[n]私は魂の共存をし、[w]鬼王の意思を読むことが出来た[w][c:ff690f0103]我が一族の恩讐と、シズナの意思が[n]結びついた瞬間だ",
-   "en": ""
+   "en": "Heh...[p:20] It is precisely because of that incident that[n]our souls came to coexist,[w]and that I could read the Demon King's will.[w][c:ff690f0103]That was the moment when my clan's debts and[n]grudges became one with the will of Shizuna."
   },
   {
    "id": "000527",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "で、[p:20]鬼王に法眼さんの肉体を与え……[w]あなたは、自らゲームの[n]ディーラーの座に……[w][c:ff69100103]まさか、[p:20]九条　綾人まで、[n]カードの一枚にしか過ぎなかったとはね[w][c:ff69100203]正気を失っているのかい？[w]邪な心で満たされたモノなど[n]邪の世界に戻るしかないんじゃない？",
-   "en": ""
+   "en": "And then[p:20] you gave Hougen-san's body to the[n]Demon King...[w]and took the dealer's seat in this game yourself...[w][c:ff69100103]Who'd have thought[p:20] that even Ayahito Kujou was[n]nothing more than one of your cards?[w][c:ff69100203]Have you lost your mind?[w]A thing filled up with a wicked heart can only go[n]back to the world of the wicked, you know?"
   },
   {
    "id": "000639",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふん……[p:20]できそこないの神子が[n]あまり鬼王をみくびらないことだ！",
-   "en": ""
+   "en": "Hmph...[p:20] A failure of a Divine Child would do well[n]not to take a Demon King so lightly!"
   },
   {
    "id": "0006a7",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いやだなあ、冷静に行こうよ[w]アセって進めたって、楽しみが少ないし[n]天津の神子にも会っていないんだろ？[w]何のためにボクが彼を目覚めさせたのか[n]解んなくなっちゃうじゃない",
-   "en": ""
+   "en": "Oh, don't be like that. Let's stay calm.[w]Where's the fun in rushing things?[w]You haven't even faced him as the Divine Child of[n]the heavenly gods yet, have you?[w]What would be the point of my waking him up,[n]then?"
   },
   {
    "id": "00076a",
@@ -113,42 +113,42 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "くくくっ[w][c:ff690f0203]大したプレーヤーだよ、[p:20]小僧[n]ゲームを楽しむ心を持っている",
-   "en": ""
+   "en": "Heh heh heh...[w][c:ff690f0203]You are quite a player,[p:20] boy. You understand the[n]pleasure of the game."
   },
   {
    "id": "000805",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "だったら、少しルール説明してよ[n]天照の柱についてさ",
-   "en": ""
+   "en": "Then how about letting me in on a few of the rules?[n]About the pillars of Tenshou, I mean."
   },
   {
    "id": "000843",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "夢見が悪いんだ、[n]かごめかごめがグルグルしててね[w]ボクも“[r:シズ]彼[r:ナ]女”に逢いたくてさ",
-   "en": ""
+   "en": "I've been having bad dreams, you see. Kagome[n]Kagome, going round and round and round...[w]I'd like to meet \"her,\" too. Shizuna, I mean."
   },
   {
    "id": "0008b8",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "いいだろう……[p:20]時間はまだ充分にある",
-   "en": ""
+   "en": "Very well...[p:20] We still have ample time."
   },
   {
    "id": "0008ea",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "いずれ、お前も知らねばならぬこと……[w]せっかくここまで来たんだ[n]駄賃として聞かせてやろう……",
-   "en": ""
+   "en": "It is something you, too, must learn sooner or[n]later...[w]You have come all this way. I shall tell you, as a[n]reward for your trouble..."
   },
   {
    "id": "000a89",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "法眼の足取りは、未だつかめていない[n]森というパトロンと離れたまま……[w]あの怪物は[n]何を仕掛けて来ようというのだ？[w]だが、今はこの緩やかな時の中に[n]この身を、たゆたわせるのもいい[w]私たちが、戦場に立つその瞬間まで……",
-   "en": ""
+   "en": "We still have no trace of where Hougen has gone.[n]He remains parted from Mori, his patron...[w]What does that monster intend to unleash upon[n]us?[w]And yet, for now, it is good to let myself drift upon[n]this gentle flow of time...[w]until the moment when we stand on the[n]battlefield..."
   }
  ]
 }

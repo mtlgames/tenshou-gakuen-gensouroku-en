@@ -13,243 +13,243 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "何の用だい？　[c:ff3203000c000000][c:ff340300]",
-   "en": ""
+   "en": "What can I do for you, [c:ff3203000c000000][c:ff340300]?"
   },
   {
    "id": "0000ae",
    "kind": "choice",
    "jp": "これからのことについて聞く",
-   "en": ""
+   "en": "Ask what happens from here on"
   },
   {
    "id": "0000ce",
    "kind": "choice",
    "jp": "これからの京羅樹　崇志について聞く",
-   "en": ""
+   "en": "Ask about Takashi Kyouragi's future"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "オレっちらは、[p:20]月詠に戻るわ[p:70][n]とりあえず、[p:40]一段落ついたことだしさぁ",
-   "en": ""
+   "en": "We're[p:20] heading back to Tsukuyomi.[p:70] For now,[p:40] things[n]have settled down, you know?"
   },
   {
    "id": "000180",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まあ、もっともオレっちは、[n]刺身のツマみたいなもんだったけど",
-   "en": ""
+   "en": "Mind you, I was never more than the parsley on the[n]plate, baby."
   },
   {
    "id": "0001d1",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "少しは[p:30]役にたったと[n]ユーが思ってくれれば、[p:30]それで満足",
-   "en": ""
+   "en": "But if you figure[p:30] I was a little bit of help,[p:30] I'm a[n]satisfied man."
   },
   {
    "id": "00022d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "やることやったら、さっさと去る！[p:30][n]これ、[p:25]スマートの秘訣ね",
-   "en": ""
+   "en": "Do what you came to do, then make a quick exit![p:30][n]That's[p:25] the secret to being smooth, baby."
   },
   {
    "id": "00028d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……というわけで、[p:40][n]お互い[p:30]元気でやろうぜ",
-   "en": ""
+   "en": "...So hey,[p:40] let's both[p:30] take it easy, you and me."
   },
   {
    "id": "0002ee",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "モチロン、東京に帰るっしょ",
-   "en": ""
+   "en": "Back to Tokyo, of course, baby."
   },
   {
    "id": "00032d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "学院の淑女たちも、[p:50][n]そろそろ寂しがってるだろうしねぇ",
-   "en": ""
+   "en": "The ladies at the Academy[p:50] must be getting lonely[n]by now."
   },
   {
    "id": "00037f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "戻ったら、待たせた分も、[n]タップリと、[p:20]かわいがってやらなきゃ",
-   "en": ""
+   "en": "When I get back, I gotta make up for all that[n]waiting[p:20] and give 'em plenty of love."
   },
   {
    "id": "0003df",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まぁ、[p:30]唯一の心残りといえば……",
-   "en": ""
+   "en": "Well,[p:30] if I've got one regret..."
   },
   {
    "id": "00041b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "郷の淑女たちを泣かせることになる[p:30][n]……って[p:20]トコかな",
-   "en": ""
+   "en": "it's that I'm gonna leave the ladies of the village in[n]tears.[p:30] ...Yeah,[p:20] that'd be it."
   },
   {
    "id": "00047a",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "はは[p:20]はは[p:20]はっ、なーんてね[p:55][n]この数カ月間、[p:40]結構楽しめたよ！",
-   "en": ""
+   "en": "Haha[p:20]haha[p:20]ha, just kidding![p:55] These last few months[p:40][n]were pretty fun!"
   },
   {
    "id": "0004f5",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "そうそう……",
-   "en": ""
+   "en": "Oh, yeah..."
   },
   {
    "id": "000516",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "濃密な人生を実感する[p:20]秘訣……[c:ff78ffff780080][p:60][n][p:5]……知ってる？",
-   "en": ""
+   "en": "The secret[p:20] to feeling truly alive...[c:ff78ffff780080][p:60] [p:5]...You know what[n]it is?"
   },
   {
    "id": "000575",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "スリルだよ！　[p:30]スリル……",
-   "en": ""
+   "en": "Thrills, baby![p:30] Thrills..."
   },
   {
    "id": "0005b6",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "アイツらの殺気を込めた巨大なツメが、[p:60][n]風を切り裂きながら向かってくる……",
-   "en": ""
+   "en": "Those giant claws, dripping with bloodlust,[p:60] come[n]ripping through the wind, right at you..."
   },
   {
    "id": "00061c",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ヤルかヤラれるか……",
-   "en": ""
+   "en": "Do or die..."
   },
   {
    "id": "000650",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ビリビリした[r:プレ]緊[r:ッシ]張[r:ャー]感の中を、[p:40][n]紙一重で回避していく……",
-   "en": ""
+   "en": "With the pressure crackling all around you,[p:40] you[n]dodge 'em by a hair..."
   },
   {
    "id": "0006c0",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "このゼロコンマ何秒という[p:20][r:サイ]刹[r:コー]那の時間[p:80][n]……たまんないよね、[p:30]ホント",
-   "en": ""
+   "en": "That split second,[p:20] zero point something of pure[n]bliss...[p:80] ...Man, I can't get enough of it,[p:30] for real."
   },
   {
    "id": "00072f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ゾクゾクする……",
-   "en": ""
+   "en": "Gives me the shivers..."
   },
   {
    "id": "00075f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……解らないとは言わせないぜ？",
-   "en": ""
+   "en": "...And don't tell me you don't get it, baby."
   },
   {
    "id": "000792",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "刹那の[p:20]時間の中で、",
-   "en": ""
+   "en": "Because inside[p:20] that split second,"
   },
   {
    "id": "0007bd",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "あの[p:20]独特な目の輝きをさせていたのは、[p:70][n]敵味方を通じて……[p:55]ユーだけだからな",
-   "en": ""
+   "en": "friend or foe,[p:20] the only one I ever saw[p:70] with that[n]gleam in his eyes...[p:55] was you."
   },
   {
    "id": "000831",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まぁ、せいぜい……[p:40]お互い、[n]命を落とさぬよう、[p:25]気をつけようや！",
-   "en": ""
+   "en": "Well, anyway...[p:40] let's both be careful[p:25] not to go and[n]get ourselves killed!"
   },
   {
    "id": "00090f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "同じ時を生きる者同士……[p:90][n]言葉の次元を超越した理解者……",
-   "en": ""
+   "en": "Two guys living in the same moment...[p:90] We get each[n]other on a level way beyond words..."
   },
   {
    "id": "000960",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "味方でいるのも悪かないけど……[p:65][n]一度、[p:45]本気で手合わせしてみたいね",
-   "en": ""
+   "en": "Being on your side isn't bad, but...[p:65] just once,[p:45] I'd like[n]to go a round with you for real."
   },
   {
    "id": "0009bd",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "今まで体感したことのない[n]バトルになるんだろうなぁ……",
-   "en": ""
+   "en": "I bet it'd be a battle like nothing I've ever felt[n]before..."
   },
   {
    "id": "000a08",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……といっても、[p:30]まぁ……[p:20]オレっちは、[n]ここらが[r:げん]潮[r:かい]時……[p:40]かも",
-   "en": ""
+   "en": "...But hey,[p:30] well...[p:20] maybe this is my limit.[p:40] Time to[n]bow out, huh..."
   },
   {
    "id": "000a73",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ついに[p:10]目が……[p:30]ね[p:60][n]覚悟はしてたんだけどさ……",
-   "en": ""
+   "en": "My eyes are finally...[p:10] well,[p:30] you know.[p:60] I knew it was[n]coming, but still..."
   },
   {
    "id": "000ac5",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "でも、[p:40]必ず[r:カム　]復[r:バック]活するよ",
-   "en": ""
+   "en": "But[p:40] I'll make a comeback, you can bet on it."
   },
   {
    "id": "000b06",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "それまでは東京で、[p:20][r:リハ]養[r:ビリ]生だ！！",
-   "en": ""
+   "en": "Till then, it's rehab[p:20] in Tokyo, baby!!"
   },
   {
    "id": "000b4b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "生まれ変わった京羅樹　崇志様を[n]乞うご期待あれ！！",
-   "en": ""
+   "en": "Stay tuned for the all-new Takashi Kyouragi-sama!!"
   },
   {
    "id": "000b92",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "それじゃ、[p:40]シーユーアゲイン！",
-   "en": ""
+   "en": "So long, baby.[p:40] See you again!"
   }
  ]
 }

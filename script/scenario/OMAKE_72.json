@@ -13,104 +13,104 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "どうしたんですか？　[c:ff32030004000000][c:ff340300]",
-   "en": ""
+   "en": "What is it, [c:ff32030004000000][c:ff340300]?"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "jp": "　　これからの若林　誠について聞く",
-   "en": ""
+   "en": "     Ask what lies ahead for Makoto Wakabayashi"
   },
   {
    "id": "000139",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ぼ、[p:20]僕ですか？[p:60][n]そうですね……",
-   "en": ""
+   "en": "M-[p:20]Me?[p:60] Let me see..."
   },
   {
    "id": "00017d",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "基本的には、[p:20]あんまり変わらないと[n]思います",
-   "en": ""
+   "en": "Basically,[p:20] I don't think I'll change all that much."
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "相変わらず那須乃さんに[n]仕えているでしょうし……[p:10]ははは",
-   "en": ""
+   "en": "I expect I'll be serving Nasuno-san, same as ever...[p:10][n]Hahaha."
   },
   {
    "id": "000220",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "でも僕は、[p:50]自分の弱さを知りました[p:90][n]そして、[p:60]人の強さを知りました",
-   "en": ""
+   "en": "But[p:50] I've come to know my own weakness.[p:90] And[p:60] I've[n]come to know how strong people are."
   },
   {
    "id": "000282",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "これは、[p:60]これからの僕にとって、[p:60][n]かけがえのない一歩となるでしょう",
-   "en": ""
+   "en": "As I go on from here,[p:60] I think that will prove to be[p:60] a[n]step I wouldn't trade for anything."
   },
   {
    "id": "0002e2",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そしてそれを教えてくれたのは、[p:40][n]他でもない……[p:40]あなたです",
-   "en": ""
+   "en": "And the one who taught me that[p:40] was none other[n]than...[p:40] you."
   },
   {
    "id": "00033a",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "たぶん……[p:50]近い将来、[p:80]あなたは、[n]この郷を飛び出していく",
-   "en": ""
+   "en": "I think...[p:50] someday soon,[p:80] you're going to fly away[n]from this village."
   },
   {
    "id": "000390",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "それは、[p:60][n]変えられない運命だと思います",
-   "en": ""
+   "en": "And I think[p:60] that's a destiny nobody can change."
   },
   {
    "id": "0003cd",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "でも、[p:80]迷わずその道を歩く[p:90][n][c:ff69040103]それが、[p:40]あなたの宿命でしょうから……",
-   "en": ""
+   "en": "But[p:80] you'll walk that road without wavering.[p:90][n][c:ff69040103]Because that[p:40] is what you were born to do..."
   },
   {
    "id": "00048d",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "その姿を[p:120]僕は……",
-   "en": ""
+   "en": "And when I see you walking that road,[p:120] I..."
   },
   {
    "id": "0004b9",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "常に[p:30]目標としていきたい",
-   "en": ""
+   "en": "I always want[p:30] to follow your example."
   },
   {
    "id": "0004e6",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そして僕は、[p:40]この郷を守ります",
-   "en": ""
+   "en": "And I[p:40] will protect this village."
   },
   {
    "id": "000519",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あなたが[p:60]安心して旅立てるように",
-   "en": ""
+   "en": "So that you[p:60] can set out on your journey without a[n]worry."
   }
  ]
 }

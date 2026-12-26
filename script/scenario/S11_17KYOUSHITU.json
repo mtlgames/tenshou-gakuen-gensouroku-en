@@ -13,13 +13,13 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "[c:ff3203000b000000][c:ff340300]、一緒に執行部室まで[n]つきあってくれない？",
-   "en": ""
+   "en": "[c:ff3203000b000000][c:ff340300], won't you, like, come with me[n]to the Committee Room?"
   },
   {
    "id": "000107",
    "kind": "choice",
    "jp": "了承する",
-   "en": ""
+   "en": "Sure."
   },
   {
    "id": "000115",
@@ -32,7 +32,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "やったぁ～！[w]ふふ、とってもいいものが見られるわよ[n]さぁ、早く行きましょ！",
-   "en": ""
+   "en": "Yaaay![w]Teehee, you're gonna see something, like, totally[n]amazing! C'mon, let's go, let's go!"
   },
   {
    "id": "000206",
@@ -45,252 +45,252 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、ええとこに来たな[p:30][n]今から姫宮がテレビに出るんやて",
-   "en": ""
+   "en": "[c:ff3203000a000000][c:ff340300], perfect timin'![p:30][n]Himemiya's about to be on TV!"
   },
   {
    "id": "0002c0",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ねえ、[c:ff3203000b000000][c:ff340300]、[n]あたしの優雅な演技を[p:20]観て観て～！",
-   "en": ""
+   "en": "Hey, [c:ff3203000b000000][c:ff340300], watch my elegant[n]performance![p:20] Watch, watch!"
   },
   {
    "id": "000326",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも、[p:20]すごいですね",
-   "en": ""
+   "en": "But[p:20] it truly is amazing."
   },
   {
    "id": "00034f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "高校総体の出場権をかけた大会で[p:50][n]優勝ですから",
-   "en": ""
+   "en": "This was the qualifying meet for the national high[n]school championships,[p:50] and you won it."
   },
   {
    "id": "00039a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お、[p:30]始まるでぇ！",
-   "en": ""
+   "en": "Ooh,[p:30] it's startin'!"
   },
   {
    "id": "0003e6",
    "kind": "dlg",
    "speaker": "解説",
    "jp": "次の選手は、[p:30]東京・月詠学院高等部の[p:40][n]姫宮[p:10]　伊織選手です",
-   "en": ""
+   "en": "Our next athlete[p:30] is from Tsukuyomi Academy High[n]School, Tokyo:[p:40] Iori[p:10] Himemiya!"
   },
   {
    "id": "0004b1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お綺麗ですね",
-   "en": ""
+   "en": "You look beautiful."
   },
   {
    "id": "0004d8",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そんなことないですよぉ",
-   "en": ""
+   "en": "Oh, stooop, I do not!"
   },
   {
    "id": "000509",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いやぁ、[p:40]ごっつキワドイなぁ！",
-   "en": ""
+   "en": "Wowza,[p:40] that outfit sure don't leave much to the[n]imagination!"
   },
   {
    "id": "000544",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あほミカミ……[p:40][n]どこ見とるんじゃ、ボケ！",
-   "en": ""
+   "en": "Mikami, you moron...[p:40] Where the hell do you think[n]you're looking, dammit!?"
   },
   {
    "id": "00058b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……テレビの中の人間と[p:60][n]同一人物とは思えんのー",
-   "en": ""
+   "en": "...Hard to believe[p:60][n]that's really you up there on TV..."
   },
   {
    "id": "0005d8",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ふふふ",
-   "en": ""
+   "en": "Teehee!"
   },
   {
    "id": "0005f1",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたし、[p:10]このとき……[p:20][n]ある人のことを考えて[p:10]演技してたんです",
-   "en": ""
+   "en": "You know,[p:10] the whole time...[p:20] I was performing[p:10] with,[n]like, a certain someone on my mind."
   },
   {
    "id": "0006be",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あのう、[c:ff3203000b000000][c:ff340300]、[n]どうですか、あたしの演技は？",
-   "en": ""
+   "en": "Um, sooo, [c:ff3203000b000000][c:ff340300], how was it? My[n]performance?"
   },
   {
    "id": "000756",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "なんかぁ、当たり障りのないお答え……[n]あたし、ちょっち寂しいなぁ",
-   "en": ""
+   "en": "That's, like, such a safe answer... I'm a teensy bit[n]hurt, you know..."
   },
   {
    "id": "0007b9",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "なんかぁ、当たり障りのないお答え……[n]あたし、ちょっち寂しいなぁ",
-   "en": ""
+   "en": "That's, like, such a safe answer... I'm a teensy bit[n]hurt, you know..."
   },
   {
    "id": "00083c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "やっぱりぃ、愛ですよねぇ、あい",
-   "en": ""
+   "en": "It's, like, gotta be love, right? L-O-V-E!"
   },
   {
    "id": "00089d",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "やっぱりぃ、愛ですよねぇ、あい",
-   "en": ""
+   "en": "It's, like, gotta be love, right? L-O-V-E!"
   },
   {
    "id": "0008de",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "なんかぁ、当たり障りのないお答え……[n]あたし、ちょっち寂しいなぁ",
-   "en": ""
+   "en": "That's, like, such a safe answer... I'm a teensy bit[n]hurt, you know..."
   },
   {
    "id": "000941",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "なんかぁ、当たり障りのないお答え……[n]あたし、ちょっち寂しいなぁ",
-   "en": ""
+   "en": "That's, like, such a safe answer... I'm a teensy bit[n]hurt, you know..."
   },
   {
    "id": "0009a4",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "喜んで頂けて、あたし、[n]とても嬉しいです",
-   "en": ""
+   "en": "You liked it! I'm, like, so, so happy!"
   },
   {
    "id": "0009ef",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "喜んで頂けて、あたし、[n]とても嬉しいです",
-   "en": ""
+   "en": "You liked it! I'm, like, so, so happy!"
   },
   {
    "id": "000a3a",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたしの演技、[n]どこがダメなんでしょうか？　コーチ！",
-   "en": ""
+   "en": "What was wrong with my performance? Tell me,[n]Coach!"
   },
   {
    "id": "000a91",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたしの演技、[n]どこがダメなんでしょうか？　コーチ！",
-   "en": ""
+   "en": "What was wrong with my performance? Tell me,[n]Coach!"
   },
   {
    "id": "000b0d",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……[p:20][c:ff6a0b0200]ちっ、だんまりかい……！！",
-   "en": ""
+   "en": "...[p:20][c:ff6a0b0200]Tch. The silent treatment, huh...!!"
   },
   {
    "id": "000b7c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……[p:20][c:ff6a0b0200]ちっ[n]ノーリアクションかい……！！",
-   "en": ""
+   "en": "...[p:20][c:ff6a0b0200]Tch. No reaction, huh...!!"
   },
   {
    "id": "000bee",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ふん…そうかい！",
-   "en": ""
+   "en": "Hmph... Is that so!?"
   },
   {
    "id": "000c41",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ふん…悪かったよ！",
-   "en": ""
+   "en": "Hmph... Well, excuuuse me!"
   },
   {
    "id": "000c76",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そ、そんなぁ……",
-   "en": ""
+   "en": "Oh, n-nooo..."
   },
   {
    "id": "000ca9",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そ、そんなぁ、ひどいですぅ……",
-   "en": ""
+   "en": "Oh, n-nooo, you're so meeean..."
   },
   {
    "id": "000cef",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……[p:20][c:ff6a0b0200]ととっ、何もナシかい！！",
-   "en": ""
+   "en": "...[p:20][c:ff6a0b0200]Whoa, what, you got nothing to say!?"
   },
   {
    "id": "000d2e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いやぁ～、エエもん見させてもろた",
-   "en": ""
+   "en": "Maaan, thanks for the show! That was really[n]something."
   },
   {
    "id": "000d84",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "本当に、心が洗われるような演技でした",
-   "en": ""
+   "en": "It truly was. Watching you perform was like a balm[n]for the soul."
   },
   {
    "id": "000db1",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……[p:20]ユイ、ちょっと、[c:ff3203000b000000][c:ff340300][n]借りるわよ",
-   "en": ""
+   "en": "...[p:20]Yui, I'm, like, borrowing [c:ff3203000b000000][c:ff340300] for a[n]sec."
   },
   {
    "id": "000df5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ？",
-   "en": ""
+   "en": "Pardon?"
   },
   {
    "id": "000e15",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "[c:ff3203000b000000][c:ff340300]、行こ！",
-   "en": ""
+   "en": "[c:ff3203000b000000][c:ff340300], let's go!"
   },
   {
    "id": "000e65",
@@ -304,7 +304,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おお！　なんか熱い展開や！",
-   "en": ""
+   "en": "Ooh! Things are heatin' up!"
   },
   {
    "id": "000f00",
@@ -317,349 +317,349 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ごめんなさい、急に……[n]ちょっと話、聞いてほしいなって……",
-   "en": ""
+   "en": "Sorry, dragging you off all of a sudden... I just, like,[n]wanted you to listen to me for a bit..."
   },
   {
    "id": "000f88",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたしさ、高校総体、[n]出なかったんです～",
-   "en": ""
+   "en": "You know the national high school championships?[n]I, like, didn't compete after all..."
   },
   {
    "id": "000fbc",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あの大会のあと、[n]それどころじゃなくなってね[w][c:ff690b0103]出場したかったんだけどなぁ……[n]もう一度、演技したかった……",
-   "en": ""
+   "en": "After that meet, things got so crazy I, like, couldn't[n]even think about it, you know?[w][c:ff690b0103]I so wanted to compete, though... I wanted to[n]perform one more time..."
   },
   {
    "id": "001043",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ねえ、この戦いはいつ終わるのかな？[n]キミ、神子なんでしょ？　教えてよ",
-   "en": ""
+   "en": "Hey, when's this fight gonna be over? You're, like,[n]the Divine Child, right? So tell me."
   },
   {
    "id": "0010eb",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "戦いが、続くかぎり[n]あたしを守ってね……ふふふ",
-   "en": ""
+   "en": "As long as the fighting goes on, you gotta protect[n]me, okay...? Teehee!"
   },
   {
    "id": "00113c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "戦いが、続くかぎり[n]あたしを守ってね……ふふふ",
-   "en": ""
+   "en": "As long as the fighting goes on, you gotta protect[n]me, okay...? Teehee!"
   },
   {
    "id": "00118d",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "わかないけど……[n]二人で頑張っていくのよ……ふふふ",
-   "en": ""
+   "en": "I dunno, either... but the two of us are gonna, like,[n]get through it together... Teehee!"
   },
   {
    "id": "0011e2",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そうよ、二人で苦難を[n]乗り越えていくのよ……ふふふ",
-   "en": ""
+   "en": "That's right, we'll, like, overcome every hardship,[n]just the two of us... Teehee!"
   },
   {
    "id": "00126c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……[p:20][c:ff6a0b0200]ありがと[n][c:ff3203000b000000][c:ff340300]にも解るワケないのにね",
-   "en": ""
+   "en": "...[p:20][c:ff6a0b0200]Thanks. Like, there's no way you could know,[n]either, [c:ff3203000b000000][c:ff340300]."
   },
   {
    "id": "0012f8",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ありがと……その言葉で充分よ[n][c:ff3203000b000000][c:ff340300]にも解らないんだもんね",
-   "en": ""
+   "en": "Thanks... That's all I needed to hear. Even you[n]don't know, huh, [c:ff3203000b000000][c:ff340300]?"
   },
   {
    "id": "001385",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "気楽になんて……でも…",
-   "en": ""
+   "en": "Take it easy, you say... But..."
   },
   {
    "id": "0013e8",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あなた～、ツラすぎるわよね",
-   "en": ""
+   "en": "Oh, dearest, it's, like, too much to bear, isn't it?"
   },
   {
    "id": "00141f",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そうだよね、そんな話[n]ホントのこと、解るわけないよね……",
-   "en": ""
+   "en": "Yeah, you're right... Like, there's no way anybody[n]could know the real answer to that..."
   },
   {
    "id": "001474",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そうだよね……[n]誰にも解らない話よね……",
-   "en": ""
+   "en": "Yeah, you're right... It's, like, something nobody[n]knows..."
   },
   {
    "id": "0014be",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……[p:20][c:ff6a0b0200]ゴメン[n]ヘンなコト聞いちゃって……",
-   "en": ""
+   "en": "...[p:20][c:ff6a0b0200]Sorry. That was, like, a weird thing to ask..."
   },
   {
    "id": "00150f",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……[p:20][c:ff6a0b0200]う～ん、ゴメン[n]その内、解ることだもんね！",
-   "en": ""
+   "en": "...[p:20][c:ff6a0b0200]Mmmm, sorry. We'll, like, find out sooner or[n]later, right?"
   },
   {
    "id": "001563",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そうだよね……今は、このまま……",
-   "en": ""
+   "en": "Yeah, you're right... For now, just like this..."
   },
   {
    "id": "0015a0",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そうだよね……流れに任せましょう",
-   "en": ""
+   "en": "Yeah, you're right... Let's just, like, go with the[n]flow..."
   },
   {
    "id": "0015dd",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ガーーン！[n]それが、運命なのかも",
-   "en": ""
+   "en": "Duh-duh-DUNNN! Maybe that's, like, destiny."
   },
   {
    "id": "00161a",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でもぉ……あたしたち[n]やっぱりハッピーエンドが良いよね……",
-   "en": ""
+   "en": "But, you know... I want us to have, like, a happy[n]ending after all..."
   },
   {
    "id": "001671",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ガーーン！[n]それが、運命なのかも",
-   "en": ""
+   "en": "Duh-duh-DUNNN! Maybe that's, like, destiny."
   },
   {
    "id": "0016b5",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ホントにメンゴ！[n]だってね、不安……なの",
-   "en": ""
+   "en": "I'm, like, super-duper sorry! It's just... I'm scared."
   },
   {
    "id": "0016e9",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でもでもぉ、キミが一緒に[n]戦ってくれるから……[w][c:ff690b0103]私の演技、今度は生で魅せたいから……",
-   "en": ""
+   "en": "But, but, you'll be fighting right there with me...[w][c:ff690b0103]And next time, I wanna dazzle you with a live[n]performance..."
   },
   {
    "id": "00175a",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "私、がんばってみるよ[n]どこまで通用するか、解んないけどね",
-   "en": ""
+   "en": "So I'm gonna give it my best shot. I dunno how far[n]I'll get, but still."
   },
   {
    "id": "001825",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そうですかぁ……残念ですぅ……",
-   "en": ""
+   "en": "Is that sooo...? What a bummerrr..."
   },
   {
    "id": "0018c3",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あら、[c:ff3203000b000000][c:ff340300][w]うふっ、やっぱり執行部室まで[n]一緒に行ってくれるのね？",
-   "en": ""
+   "en": "Oh, [c:ff3203000b000000][c:ff340300]![w]Teehee, so you ARE gonna come to the Committee[n]Room with me?"
   },
   {
    "id": "0019be",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "……[p:20]ばしゅだ・さらばたらま・すわ……[n]ばざろ・どはんばや・そわか……",
-   "en": ""
+   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro dohanbaya[n]sowaka..."
   },
   {
    "id": "001a1a",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "これで、全ての浄化をすませ、[n]天のご意思を魂に宿らせる準備は整った[w]よいか、[c:ff340000]　[c:ff340100]……[w]神子として魂を宿らせた者は……[n]その使命に殉じ、自らの意思を貫き、[w]郷であろうと、親兄弟であっても[n]背かねばならぬ日がくるやもしれぬ[w]その心得をお忘れなきよう……",
-   "en": ""
+   "en": "With this, all purification is complete, and thou art[n]ready to receive the will of Heaven into thy soul.[w]Hear me, [c:ff340100] [c:ff340000]...[w]He who hath taken that soul within him as the[n]Divine Child...[w]must give himself to his mission and hold fast to his[n]own will,[w]and the day may come when he must defy even his[n]village, even his own parents and siblings.[w]Forget not to be ready for that day..."
   },
   {
    "id": "001b28",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "それでは、降誕儀を……",
-   "en": ""
+   "en": "And now, the Rite of Advent..."
   },
   {
    "id": "001b68",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "本当に、よいのか？[p:80][n]後戻りはできんぞ？",
-   "en": ""
+   "en": "Are you truly sure of this?[p:80][n]There is no turning back, you know."
   },
   {
    "id": "001bed",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "迷いがなければ、それでよい",
-   "en": ""
+   "en": "If you have no doubts, then all is well."
   },
   {
    "id": "001c1a",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "今は、[p:40][r:おの]己が意思を[p:20]天の意思と[p:20][n]感じればよいのじゃ",
-   "en": ""
+   "en": "For now,[p:40] my boy, just trust that your own will[p:20] is the[n]will[p:20] of Heaven."
   },
   {
    "id": "001c77",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "よいか……[p:50]風間は、すでに[p:20][n]冥府魔道に堕ちている……",
-   "en": ""
+   "en": "Hear me...[p:50] Kazama has already[p:20][n]taken the road to perdition..."
   },
   {
    "id": "001cc4",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "油断めされるな",
-   "en": ""
+   "en": "Do not let down your guard."
   },
   {
    "id": "001ced",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "郷に封じられていた[p:30]鬼王の社が[p:30][n]破封していたのじゃ……",
-   "en": ""
+   "en": "The shrine of a Demon King[p:30] that was sealed in the[n]village...[p:30] Its seal had been broken..."
   },
   {
    "id": "001d3c",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "その鬼王こそ、[p:90][n]シズナが鎮めた[p:70]八鬼王の内の一柱……",
-   "en": ""
+   "en": "And that Demon King[p:90] is one of the Eight Demon[n]Kings[p:70] whom Shizuna quelled..."
   },
   {
    "id": "001d91",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "残留験力から手繰り寄せてみたが……",
-   "en": ""
+   "en": "We have tried to piece it together from the traces of[n]gen power left behind..."
   },
   {
    "id": "001dc6",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "風間は何らかの事故で、[p:50][n]鬼王の邪気を[p:20]帯びてしまい、",
-   "en": ""
+   "en": "Through some accident,[p:50][n]Kazama was tainted[p:20] by the Demon King's malice,"
   },
   {
    "id": "001e13",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "自らに取り込んでしまったようだ",
-   "en": ""
+   "en": "and it seems he took it into himself."
   },
   {
    "id": "001e50",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "あれほどの男がな……",
-   "en": ""
+   "en": "A man such as he..."
   },
   {
    "id": "001e77",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "しかし、[p:40]心のスキが、[p:20]邪気を[n][r:よ]喚んでしまったことは[p:10]明らかじゃ……",
-   "en": ""
+   "en": "Still,[p:40] one thing is clear.[p:20] A moment of weakness[n]is what called[p:10] that malice into his heart..."
   },
   {
    "id": "001eda",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "よいか、[p:55]くれぐれも[p:30]感情で[n]動くではないぞ",
-   "en": ""
+   "en": "Listen well.[p:55] Whatever you do,[p:30][n]do not act on your emotions."
   },
   {
    "id": "001f1d",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "お前には[p:50]風間と同じ道を[p:20][n]歩んでほしくないのじゃ……",
-   "en": ""
+   "en": "I do not want you[p:50] to walk[p:20][n]the same path as Kazama..."
   },
   {
    "id": "001f6a",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "水の流るるように[p:90][n]あるがままに[p:30][r:ほ]歩を進めよ……",
-   "en": ""
+   "en": "As the water flows,[p:90][n]just as you are,[p:30] walk on..."
   },
   {
    "id": "001fb7",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "では、[p:60]神器をこれに……",
-   "en": ""
+   "en": "Now,[p:60] bring forth the sacred regalia..."
   },
   {
    "id": "002070",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "頼む……[p:50]風間を……[p:80][n]康胤の[p:40]魔を祓ってやってくれ……",
-   "en": ""
+   "en": "I beg of you...[p:50] Kazama...[p:80][n]Exorcise the evil[p:40] within Yasutane..."
   },
   {
    "id": "00225d",
    "kind": "dlg",
    "jp": "　　　　　第十一話　首都燃ゆ[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 11: The Capital Burns[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   },
   {
    "id": "0022ec",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは……[p:20][n]この地に生まれ、この地に育った[w]これから起こるすべてのことは[n]定められていたのかもしれない[w]ただ、[p:20]どんな時でも笑顔を忘れず、[n]心のままに生きていこう[w]あの人がそうしていたように……",
-   "en": ""
+   "en": "We...[p:20] were born in this land, and we grew up in this[n]land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
   },
   {
    "id": "0023cb",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "やはり、あの少年しかおるまい……[w]酷じゃ、綾人と違い、[n]突然のことじゃ……[w]果たして、受け入れることが[n]できるか……",
-   "en": ""
+   "en": "It must be that boy after all...[w]A cruel thing, this. Ayahito had time to prepare. For[n]this boy, it's all so sudden...[w]Will he be able to accept it, I wonder...?"
   },
   {
    "id": "002455",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もし、彼が笑顔を忘れたときは、[n]私が代わりに……[p:20]笑ってあげよう[w]いつどこで、どんなことが[n]あろうとも……",
-   "en": ""
+   "en": "If he ever forgets how to smile, then I shall do it in[n]his place...[p:20] I will smile for him.[w]Whenever, wherever, and whatever may happen..."
   }
  ]
 }

@@ -13,49 +13,49 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おう！　[c:ff3203000a000000][c:ff340300]",
-   "en": ""
+   "en": "Yo! [c:ff3203000a000000][c:ff340300]!"
   },
   {
    "id": "000144",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "やっぱ、こういう田舎に[n]来たら、釣りだろ釣り",
-   "en": ""
+   "en": "When you're out in the country like this, there's[n]only one thing to do, baby. Fishing, fishing!"
   },
   {
    "id": "0001a3",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "だから、なぜ私が行くのだ？[n]薙だって、そう思っているはずだ",
-   "en": ""
+   "en": "As I said, why must I go? I am sure Nagi feels the[n]same way."
   },
   {
    "id": "0001fc",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]どちらでもかまわない",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]I don't mind either way."
   },
   {
    "id": "000237",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ほらな、カヅたんも来るって[n]言ってるんだから、いいじゃん",
-   "en": ""
+   "en": "See? Kazu-tan says she's coming, too, so why not?"
   },
   {
    "id": "00028a",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……[p:20]まったく",
-   "en": ""
+   "en": "...[p:20]Good grief."
   },
   {
    "id": "0002b4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいじゃないの、凛ちゃんも行こうよ",
-   "en": ""
+   "en": "C'mon, it'll be fun. You come too, Rin-chan!"
   },
   {
    "id": "0002f0",
@@ -63,7 +63,7 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "と、いうわけで、",
-   "en": ""
+   "en": "So there ya have it..."
   },
   {
    "id": "000314",
@@ -71,7 +71,7 @@
    "speaker": "御神",
    "joined": "before",
    "jp": "行くで、[c:ff3203000a000000][c:ff340300]！！",
-   "en": ""
+   "en": "Let's go, [c:ff3203000a000000][c:ff340300]!!"
   },
   {
    "id": "00032e",
@@ -83,21 +83,21 @@
    "id": "000338",
    "kind": "choice",
    "jp": "行かない",
-   "en": ""
+   "en": "I'm not going."
   },
   {
    "id": "000346",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おっしゃ、ノリがええな！",
-   "en": ""
+   "en": "All right, now that's the spirit!"
   },
   {
    "id": "00036a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ほな……みんな、[n]行くで行くで～！！",
-   "en": ""
+   "en": "Okay, then... Gang, let's go, let's gooo!!"
   },
   {
    "id": "000403",
@@ -110,84 +110,84 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "で、どこまで行くの",
-   "en": ""
+   "en": "So, how far are we going?"
   },
   {
    "id": "000449",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そら、あの滝やろ",
-   "en": ""
+   "en": "Those falls, of course."
   },
   {
    "id": "00046d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "滝って……[p:20]昇竜の？",
-   "en": ""
+   "en": "Falls...?[p:20] You mean Rising Dragon Falls?"
   },
   {
    "id": "00048c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ああ、そうや！　なんぞ、[n]マズいことでもあるんかいな？",
-   "en": ""
+   "en": "Yeah, those! Why, is that some kinda problem?"
   },
   {
    "id": "0004cb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そ、そりゃまずいって！！[n]あそこには龍神様がいるんだよ！？",
-   "en": ""
+   "en": "Uh, YEAH, it's a problem!! Dragon God-sama lives[n]there, you know!?"
   },
   {
    "id": "00051f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おお、そりゃ……",
-   "en": ""
+   "en": "Ooh, now that's..."
   },
   {
    "id": "000543",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "いいねぇ～！　コウちゃん！！",
-   "en": ""
+   "en": "Niiice! Right, Kou-chan!?"
   },
   {
    "id": "000568",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "モチや！！　狙うでぇ、大物！！",
-   "en": ""
+   "en": "Ya bet!! We're goin' for the big one!!"
   },
   {
    "id": "00058f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ま、まじぃ～？[n]や、やめといとほうがいいって[w]興和苑で鯉を釣ろうよ！",
-   "en": ""
+   "en": "F-for real? Y-you guys had better not...[w]Let's go fish for carp at Kouwaen!"
   },
   {
    "id": "0005e6",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なるほど、そうやな～…って！[n]そっちのほうがマズイやろ！！[w]それに、そないなエエ話聞いたら[n]やらんわけには、いかんやろ",
-   "en": ""
+   "en": "I see, yeah, good ide-- Hey! That's an even worse[n]idea!![w]Besides, now that I heard something that juicy, I[n]gotta do it, right?"
   },
   {
    "id": "00066f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "この郷のことだから、[n]もしかしたら[r:ウ]Ｕ[r:ー]Ｍ[r:マ]Ａかもよ",
-   "en": ""
+   "en": "Knowing this village, it could be a real live cryptid,[n]baby."
   },
   {
    "id": "0006da",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "こいつら……[p:20]子供か……",
-   "en": ""
+   "en": "What are they...[p:20] children...?"
   },
   {
    "id": "000702",
@@ -207,448 +207,448 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ねぇ、ちょっと！！[w]ぜ～ったい！[n]バチ当たるからヤメなって！！[w][c:ff32030003000000][c:ff340300]も止めなよ！！",
-   "en": ""
+   "en": "Hey, wait a minute!![w]You're DEFINITELY gonna get punished by the[n]gods, so quit it!![w][c:ff32030003000000][c:ff340300], help me stop these guys!!"
   },
   {
    "id": "000815",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "大丈夫や！！[n]ワイが保証したるわっ！",
-   "en": ""
+   "en": "It'll be fine!! Ya got my personal guarantee!"
   },
   {
    "id": "00084d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "へぇ～、面白そうだねぇ[n]龍神様とやらをＧＥＴしますか！",
-   "en": ""
+   "en": "Ohhh, sounds like fun. How about we reel in this[n]Dragon God-sama of yours, baby!"
   },
   {
    "id": "0008a3",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "私は、この辺を散歩してくる",
-   "en": ""
+   "en": "I shall take a walk around here."
   },
   {
    "id": "0008d7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "飛河君もさあ、このバカ、止めてよ！！",
-   "en": ""
+   "en": "Hikawa-kun, c'mon, help me stop this idiot!!"
   },
   {
    "id": "00090b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "さぁ、やるでやるでぇ～！",
-   "en": ""
+   "en": "Okay, here we go, here we gooo!"
   },
   {
    "id": "000938",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、あたし、帰るね……[w][c:ff69030203]こんなことしてたら、[n]あたしまで共犯者に……",
-   "en": ""
+   "en": "I-I'm gonna head home, okay...?[w][c:ff69030203]If I hang around for this, I'll be an accomplice,[n]too..."
   },
   {
    "id": "00099a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何、言うてんねん[n]逃がさへんで、カヅはん",
-   "en": ""
+   "en": "What're ya talkin' about? Ya ain't gettin' away,[n]Kazu-han!"
   },
   {
    "id": "0009d6",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "そうだぜ、カヅたん[n]もう、ユーは立派な共犯者！",
-   "en": ""
+   "en": "That's right, Kazu-tan. You're already a[n]full-fledged accomplice, baby!"
   },
   {
    "id": "000a11",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ほーら、釣り糸、垂らしちゃったもん",
-   "en": ""
+   "en": "See? The line's already in the water."
   },
   {
    "id": "000a43",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うわー、やめてくれ～",
-   "en": ""
+   "en": "Aaargh, cut it ouuut!"
   },
   {
    "id": "000a60",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "観念しいやぁ",
-   "en": ""
+   "en": "Just give it uuup!"
   },
   {
    "id": "000a76",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おっ、ふぃーーーーっしゅ！[c:ff781c001e0080][n]もう来たでぇ…………",
-   "en": ""
+   "en": "Ooh, fiiiiiish on![c:ff781c001e0080][n]Got a bite already..."
   },
   {
    "id": "000ac4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お、[p:20]お、[p:20]おおお！[p:20][n]何や、[p:25]ごっつうヒキ強いで！！",
-   "en": ""
+   "en": "Whoa,[p:20] whoa,[p:20] WHOA![p:20][n]Man,[p:25] this thing pulls like crazy!!"
   },
   {
    "id": "000b15",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ヤ、[p:10]ヤバイんちゃう！？",
-   "en": ""
+   "en": "Th-[p:10]this could be trouble, right!?"
   },
   {
    "id": "000b42",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、ラギー！！[p:5][n]ちょお、[p:5]手伝ってくれや！！",
-   "en": ""
+   "en": "[c:ff3203000a000000][c:ff340300], Raggy!![p:5][n]Gimme[p:5] a hand here!!"
   },
   {
    "id": "000b99",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、[p:5]あわわ……[p:50][n]もしかして……[p:30]龍神様？",
-   "en": ""
+   "en": "Oh,[p:5] oh, no...[p:50][n]Could that be...[p:30] Dragon God-sama?"
   },
   {
    "id": "000bde",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おい、[c:ff32030003000000][c:ff340300]、やめとけって",
-   "en": ""
+   "en": "Hey, [c:ff32030003000000][c:ff340300], leave it alone!"
   },
   {
    "id": "000c19",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "どや、[p:10]すっ、[p:5]すごいヒキやろ！？",
-   "en": ""
+   "en": "See?[p:10] It's one heck[p:5] of a pull, ain't it!?"
   },
   {
    "id": "000c5c",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "グ……[p:10]グレイト……！！[p:40][n]これは、[p:5]ホントに龍神様かもしれない",
-   "en": ""
+   "en": "Gr...[p:10] Great...!![p:40][n]This[p:5] might really be Dragon God-sama!"
   },
   {
    "id": "000cc8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……や……[p:30]やっぱり龍神様だぁ！！",
-   "en": ""
+   "en": "...I...[p:30] I knew it, it IS Dragon God-sama!!"
   },
   {
    "id": "000d42",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おわっ！？　こ……こらカヅキ！！",
-   "en": ""
+   "en": "Whoa!? H... Hey, Kazuki!!"
   },
   {
    "id": "000d75",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "この状況で……[p:20]押したら……[p:20][n]あか～んって！！",
-   "en": ""
+   "en": "Don't ya...[p:20] push us...[p:20][n]at a time like THIIIS!!"
   },
   {
    "id": "000dc6",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ちょ……[p:5]ちょっと……[p:5]コウちゃん！[p:70][n]……マジ！？",
-   "en": ""
+   "en": "Hey...[p:5] Whoa...[p:5] Kou-chan![p:70][n]...For real!?"
   },
   {
    "id": "000e42",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "この……アホ～ッ！！[n]何さらしとんねん！！",
-   "en": ""
+   "en": "Ya... BIG DUMMY!! What the heck do ya think[n]you're doin'!?"
   },
   {
    "id": "000e8d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "やれやれ……[p:50][n]水も滴る何とやら……[p:30]だね、[p:30]こりゃ",
-   "en": ""
+   "en": "Oh, brother...[p:50] Talk about dripping with charm...[p:30] or[n]something like that,[p:30] huh, baby?"
   },
   {
    "id": "000ee2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……ごめーん",
-   "en": ""
+   "en": "...Sorryyy!"
   },
   {
    "id": "000f09",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ゴメンやない！！",
-   "en": ""
+   "en": "Sorry don't cut it!!"
   },
   {
    "id": "000f93",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "でも、[p:5]コウちゃんも、[n]あの程度で、倒れちゃうなんて……",
-   "en": ""
+   "en": "Still,[p:5] Kou-chan, for you to go down from a little[n]thing like that..."
   },
   {
    "id": "000fe2",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ちょっと足腰、[p:10]弱ってるんじゃない？",
-   "en": ""
+   "en": "Getting a bit weak[p:10] in the knees, are we?"
   },
   {
    "id": "001023",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何やて！？[p:40][n]おい、ラギー！！",
-   "en": ""
+   "en": "What!?[p:40][n]Hey, Raggy!!"
   },
   {
    "id": "001056",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "それ言うなら、[p:40]オノレも一緒やないけ！",
-   "en": ""
+   "en": "Look who's talkin'![p:40] You went down too!"
   },
   {
    "id": "00109b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "オレっちのスマートなボディーじゃ[n]コウちゃんは、支えきれないって！",
-   "en": ""
+   "en": "There's no way this sleek body of mine could hold[n]up a guy like you, Kou-chan!"
   },
   {
    "id": "0010ff",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そら、[p:60]ワイがデブっちゅうことか！？",
-   "en": ""
+   "en": "Are ya sayin'[p:60] I'm FAT!?"
   },
   {
    "id": "001138",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "丁度ええ！！",
-   "en": ""
+   "en": "Fine by me!!"
   },
   {
    "id": "00115e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワレとは、一度、決着つけなアカンと[n]思っとったとこや！！",
-   "en": ""
+   "en": "I been thinkin' it's high time I settled things with ya[n]once and for all!!"
   },
   {
    "id": "0011b3",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "おいおい……[p:50]コウちゃんじゃ[p:20][n]オレっちの相手は務まらないぜ？",
-   "en": ""
+   "en": "Now, now...[p:50] You're no match[p:20][n]for a guy like me, Kou-chan."
   },
   {
    "id": "001297",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "何だ？　どうしたんだ？",
-   "en": ""
+   "en": "What is it? What happened?"
   },
   {
    "id": "0012b6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、何でもないよ[n]単に３人がビショ濡れになっただけ",
-   "en": ""
+   "en": "Oh, it's nothing. These three just got soaking wet,[n]that's all."
   },
   {
    "id": "001308",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "何だ……そんなことか",
-   "en": ""
+   "en": "Oh... Is that all?"
   },
   {
    "id": "00133b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何でもない？",
-   "en": ""
+   "en": "Nothing?"
   },
   {
    "id": "001364",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "そんなこと？",
-   "en": ""
+   "en": "Is that all?"
   },
   {
    "id": "001379",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "こらぁ！　そこの２人！！[n]そこで待っとれよ！　お前らも濡れぇ～",
-   "en": ""
+   "en": "Hey! You two over there!! Stay right where ya are![n]We're gonna get you wet, tooo!"
   },
   {
    "id": "0013d2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やめてぇ～！　近寄るなぁ～！[n]この寒いのに、誰が！",
-   "en": ""
+   "en": "Stop iiit! Don't come any closerrr! It's freezing, no[n]way!"
   },
   {
    "id": "001429",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……[p:20]？[c:ff6a0d0200]　どうした薙",
-   "en": ""
+   "en": "...[p:20]?[c:ff6a0d0200] What is it, Nagi?"
   },
   {
    "id": "00145e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ん？　ああ……",
-   "en": ""
+   "en": "Hm? Oh..."
   },
   {
    "id": "0015ea",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "くっ……[p:20]くっくっ、[p:20][n]はははっ、ふふふふふっ……",
-   "en": ""
+   "en": "Heh...[p:20] Heh heh,[p:20][n]hahaha, hehehehehe..."
   },
   {
    "id": "0016a7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "マ……マジかい……",
-   "en": ""
+   "en": "Y... Ya gotta be kiddin'..."
   },
   {
    "id": "0016d6",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ナギが……[p:80]笑ってる……[p:160][n]はははっ、[p:60]笑ってるよ！",
-   "en": ""
+   "en": "Nagi's...[p:80] laughing...[p:160][n]Hahaha,[p:60] he's laughing!"
   },
   {
    "id": "00172b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おい、飛河！！[p:20][n]オノレ、やればできるやないかい！",
-   "en": ""
+   "en": "Hey, Hikawa!![p:20][n]So ya can do it if ya try!"
   },
   {
    "id": "001772",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おい、一体どないしたんや！？",
-   "en": ""
+   "en": "Hey, what in the world's gotten into ya!?"
   },
   {
    "id": "0017a9",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……いや、[p:40]昔を思い出したら自然に……[p:100][n]何か変だったかな……",
-   "en": ""
+   "en": "...Nothing.[p:40] I remembered the old days, and it just[n]came out...[p:100] Was it strange...?"
   },
   {
    "id": "001806",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いや……変やない！[p:20][n]変なことあるかい！！",
-   "en": ""
+   "en": "No... It ain't strange![p:20][n]There ain't nothing strange about it!!"
   },
   {
    "id": "00184f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……また戻れるのかな、[p:80]俺達……",
-   "en": ""
+   "en": "...I wonder if we can go back...[p:80] to how we were..."
   },
   {
    "id": "00190e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]竿……いいのか？",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]What about... the fishing rod?"
   },
   {
    "id": "00193b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "へ？　ああっ！！　そやった！！",
-   "en": ""
+   "en": "Huh? Aaah!! Oh, yeah!!"
   },
   {
    "id": "001962",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "今日はもう、お開きだな……[n]竿はないし……",
-   "en": ""
+   "en": "Guess we'll call it a day... seeing as we've got no[n]rod..."
   },
   {
    "id": "0019b1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "３人は濡れ鼠、にしし……",
-   "en": ""
+   "en": "And you three are like drowned rats, heehee..."
   },
   {
    "id": "0019e4",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "貴重なものも見させてもらったしな",
-   "en": ""
+   "en": "And we were treated to a rare sight, too."
   },
   {
    "id": "001a0d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ん？　何だ？",
-   "en": ""
+   "en": "Hm? What?"
   },
   {
    "id": "001a2d",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "ふふふふ、[n]いや、こっちの話だ",
-   "en": ""
+   "en": "Hehe, no, never mind me."
   },
   {
    "id": "001a8a",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "はははは！　確かに、龍神よりも[n]お目にかかれないかもしれないぜ",
-   "en": ""
+   "en": "Hahahaha! True, that might be an even rarer sight[n]than the dragon god, baby."
   },
   {
    "id": "001ad1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なはははー！[n]そやな、まあよしとするか",
-   "en": ""
+   "en": "Nahahahaaa! Ya got that right. Well, I guess it was[n]worth it!"
   },
   {
    "id": "001b19",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "はよ帰ろう！　ふえっくしょん！！[n]風邪ひいてまうで～",
-   "en": ""
+   "en": "Let's hurry on home! Ah-CHOO!! We're all gonna[n]catch our deaths!"
   },
   {
    "id": "001bfa",
@@ -668,49 +668,49 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "もう着替え終わったのか？",
-   "en": ""
+   "en": "Finished changing already?"
   },
   {
    "id": "001c66",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "[c:ff32030009000000][c:ff340300]……[p:20]昔を思い出したよ[n]たまにはこんな日もいいな[w][c:ff69090203][c:ff32030009000000][c:ff340300]……[p:20]何のために戦う？[n][c:ff32030009000000][c:ff340300]……[p:20]僕は何のために戦う？",
-   "en": ""
+   "en": "[c:ff32030009000000][c:ff340300]...[p:20] I remembered the old days. A[n]day like this isn't bad, once in a while.[w][c:ff69090203][c:ff32030009000000][c:ff340300]...[p:20] What do you fight for?[n][c:ff32030009000000][c:ff340300]...[p:20] What do I fight for?"
   },
   {
    "id": "001d56",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "甘い……いや、暖かい答えだ……",
-   "en": ""
+   "en": "Soft... No. A warm answer..."
   },
   {
    "id": "001d91",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "甘い……いや、暖かい答えだ……",
-   "en": ""
+   "en": "Soft... No. A warm answer..."
   },
   {
    "id": "001dcc",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……それもいい",
-   "en": ""
+   "en": "I see... That's fine, too."
   },
   {
    "id": "001dfd",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そうか……それもいい",
-   "en": ""
+   "en": "I see... That's fine, too."
   },
   {
    "id": "001e46",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "少し、甘すぎやしないか……",
-   "en": ""
+   "en": "Isn't that a little too soft...?"
   },
   {
    "id": "001e95",
@@ -724,14 +724,14 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、答えなのか？",
-   "en": ""
+   "en": "Is that the answer?"
   },
   {
    "id": "001ef5",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "タカシのようなヤツだな……",
-   "en": ""
+   "en": "You're like Takashi..."
   },
   {
    "id": "001f32",
@@ -745,256 +745,256 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ふふ……",
-   "en": ""
+   "en": "Heh..."
   },
   {
    "id": "001f91",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]そうか",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]I see."
   },
   {
    "id": "001fcc",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]そうか",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]I see."
   },
   {
    "id": "00201a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ボクと近い[r:セン]感[r:ス]覚かもな……",
-   "en": ""
+   "en": "Maybe we see things the same way..."
   },
   {
    "id": "00207b",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミらしいかもな……",
-   "en": ""
+   "en": "Maybe that's just like you..."
   },
   {
    "id": "0020b7",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]そうか",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]I see."
   },
   {
    "id": "0020f2",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]それもいいだろう",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]That's fine, too."
   },
   {
    "id": "002137",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]謎のままか",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]So it stays a mystery."
   },
   {
    "id": "002177",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]僕は戦う[w][c:ff69090103]それが、何が正しいのかはわからないが[n]今はそれでいい気がする[w][c:ff69090203][c:ff6a090100]……[p:20][c:ff6a090200]それでいいんだろ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a090200]I will fight.[w][c:ff69090103]I don't know what's right. But for now, that feels[n]like enough.[w][c:ff69090203][c:ff6a090100]...[p:20][c:ff6a090200]That is enough, isn't it?"
   },
   {
    "id": "002286",
    "kind": "dlg",
    "jp": "何や、こういうのは人数多い方が[n]ええのに……",
-   "en": ""
+   "en": "Aw, with stuff like this, the more the merrier..."
   },
   {
    "id": "0022be",
    "kind": "dlg",
    "jp": "まあ、しゃあない、無理強いはせん[n]ほな、またな！",
-   "en": ""
+   "en": "Well, that's that. I ain't gonna twist your arm. See[n]ya later, then!"
   },
   {
    "id": "002362",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "３人は濡れ鼠、にしし……",
-   "en": ""
+   "en": "And you three are like drowned rats, heehee..."
   },
   {
    "id": "00239f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お、やっぱり戻ってきたな？[n]そうくると思っとったで[w]どや、ワイらと釣りに行かへんか？",
-   "en": ""
+   "en": "Oh, so ya came back after all? I had a feelin' ya[n]would.[w]How about it, wanna come fishin' with us?"
   },
   {
    "id": "0024a9",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "……[p:20]ばしゅだ・さらばたらま・すわ……[n]ばざろ・どはんばや・そわか……",
-   "en": ""
+   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro dohanbaya[n]sowaka..."
   },
   {
    "id": "002505",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "これで、全ての浄化をすませ、[n]天のご意思を魂に宿らせる準備は整った[w]よいか、[c:ff340000]　[c:ff340100]……[w]神子として魂を宿らせた者は……[n]その使命に殉じ、自らの意思を貫き、[w]郷であろうと、親兄弟であっても[n]背かねばならぬ日がくるやもしれぬ[w]その心得をお忘れなきよう……",
-   "en": ""
+   "en": "With this, all purification is complete, and thou art[n]ready to receive the will of Heaven into thy soul.[w]Hear me, [c:ff340100] [c:ff340000]...[w]He who hath taken that soul within him as the[n]Divine Child...[w]must give himself to his mission and hold fast to his[n]own will,[w]and the day may come when he must defy even his[n]village, even his own parents and siblings.[w]Forget not to be ready for that day..."
   },
   {
    "id": "002613",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "それでは、降誕儀を……",
-   "en": ""
+   "en": "And now, the Rite of Advent..."
   },
   {
    "id": "002653",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "本当に、よいのか？[p:80][n]後戻りはできんぞ？",
-   "en": ""
+   "en": "Are you truly sure of this?[p:80][n]There is no turning back, you know."
   },
   {
    "id": "0026d8",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "迷いがなければ、それでよい",
-   "en": ""
+   "en": "If you have no doubts, then all is well."
   },
   {
    "id": "002705",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "今は、[p:40][r:おの]己が意思を[p:20]天の意思と[p:20][n]感じればよいのじゃ",
-   "en": ""
+   "en": "For now,[p:40] my boy, just trust that your own will[p:20] is the[n]will[p:20] of Heaven."
   },
   {
    "id": "002762",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "よいか……[p:50]風間は、すでに[p:20][n]冥府魔道に堕ちている……",
-   "en": ""
+   "en": "Hear me...[p:50] Kazama has already[p:20][n]taken the road to perdition..."
   },
   {
    "id": "0027af",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "油断めされるな",
-   "en": ""
+   "en": "Do not let down your guard."
   },
   {
    "id": "0027d8",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "郷に封じられていた[p:30]鬼王の社が[p:30][n]破封していたのじゃ……",
-   "en": ""
+   "en": "The shrine of a Demon King[p:30] that was sealed in the[n]village...[p:30] Its seal had been broken..."
   },
   {
    "id": "002827",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "その鬼王こそ、[p:90][n]シズナが鎮めた[p:70]八鬼王の内の一柱……",
-   "en": ""
+   "en": "And that Demon King[p:90] is one of the Eight Demon[n]Kings[p:70] whom Shizuna quelled..."
   },
   {
    "id": "00287c",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "残留験力から手繰り寄せてみたが……",
-   "en": ""
+   "en": "We have tried to piece it together from the traces of[n]gen power left behind..."
   },
   {
    "id": "0028b1",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "風間は何らかの事故で、[p:50][n]鬼王の邪気を[p:20]帯びてしまい、",
-   "en": ""
+   "en": "Through some accident,[p:50][n]Kazama was tainted[p:20] by the Demon King's malice,"
   },
   {
    "id": "0028fe",
    "kind": "dlg",
    "speaker": "重役",
    "jp": "自らに取り込んでしまったようだ",
-   "en": ""
+   "en": "and it seems he took it into himself."
   },
   {
    "id": "00293b",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "あれほどの男がな……",
-   "en": ""
+   "en": "A man such as he..."
   },
   {
    "id": "002962",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "しかし、[p:40]心のスキが、[p:20]邪気を[n][r:よ]喚んでしまったことは[p:10]明らかじゃ……",
-   "en": ""
+   "en": "Still,[p:40] one thing is clear.[p:20] A moment of weakness[n]is what called[p:10] that malice into his heart..."
   },
   {
    "id": "0029c5",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "よいか、[p:55]くれぐれも[p:30]感情で[n]動くではないぞ",
-   "en": ""
+   "en": "Listen well.[p:55] Whatever you do,[p:30][n]do not act on your emotions."
   },
   {
    "id": "002a08",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "お前には[p:50]風間と同じ道を[p:20][n]歩んでほしくないのじゃ……",
-   "en": ""
+   "en": "I do not want you[p:50] to walk[p:20][n]the same path as Kazama..."
   },
   {
    "id": "002a55",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "水の流るるように[p:90][n]あるがままに[p:30][r:ほ]歩を進めよ……",
-   "en": ""
+   "en": "As the water flows,[p:90][n]just as you are,[p:30] walk on..."
   },
   {
    "id": "002aa2",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "では、[p:60]神器をこれに……",
-   "en": ""
+   "en": "Now,[p:60] bring forth the sacred regalia..."
   },
   {
    "id": "002b5b",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "頼む……[p:50]風間を……[p:80][n]康胤の[p:40]魔を祓ってやってくれ……",
-   "en": ""
+   "en": "I beg of you...[p:50] Kazama...[p:80][n]Exorcise the evil[p:40] within Yasutane..."
   },
   {
    "id": "002d48",
    "kind": "dlg",
    "jp": "　　　　　第十一話　首都燃ゆ[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": ""
+   "en": "                 Episode 11: The Capital Burns[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
   },
   {
    "id": "002dd7",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは……[p:20][n]この地に生まれ、この地に育った[w]これから起こるすべてのことは[n]定められていたのかもしれない[w]ただ、[p:20]どんな時でも笑顔を忘れず、[n]心のままに生きていこう[w]あの人がそうしていたように……",
-   "en": ""
+   "en": "We...[p:20] were born in this land, and we grew up in this[n]land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
   },
   {
    "id": "002eb6",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "やはり、あの少年しかおるまい……[w]酷じゃ、綾人と違い、[n]突然のことじゃ……[w]果たして、受け入れることが[n]できるか……",
-   "en": ""
+   "en": "It must be that boy after all...[w]A cruel thing, this. Ayahito had time to prepare. For[n]this boy, it's all so sudden...[w]Will he be able to accept it, I wonder...?"
   },
   {
    "id": "002f40",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もし、彼が笑顔を忘れたときは、[n]私が代わりに……[p:20]笑ってあげよう[w]いつどこで、どんなことが[n]あろうとも……",
-   "en": ""
+   "en": "If he ever forgets how to smile, then I shall do it in[n]his place...[p:20] I will smile for him.[w]Whenever, wherever, and whatever may happen..."
   }
  ]
 }

@@ -14,7 +14,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "他のみなさんは[n]まだ帰ってきていないのですね……[w][p:20]あっ、そういえば、すぐそこには[n]彰義隊のお墓があるんですよ",
-   "en": ""
+   "en": "The others aren't back yet, are they...[w][p:20]Oh, that reminds me, the graves of the Shougitai[n]are just over there!"
   },
   {
    "id": "000142",
@@ -49,14 +49,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "自分には何も出来なかった……[p:80][n]座してこのまま死を迎え……",
-   "en": "There was nothing I could do...[p:80] Only sit here, and[n]so meet my death..."
+   "en": "There was nothing I could do...[p:80] And now all I can[n]do is sit here and wait to die..."
   },
   {
    "id": "0004aa",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "この地でこれ以上……[p:50][n]血を流させてはいけない……",
-   "en": "On this ground, no more...[p:50] no more blood must be[n]shed..."
+   "en": "I can't let any more blood...[p:50] be spilled on this[n]ground..."
   },
   {
    "id": "0004f1",

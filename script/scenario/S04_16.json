@@ -12,7 +12,7 @@
    "id": "0001a5",
    "kind": "dlg",
    "jp": "　　　　　～準決勝　第２組～[w][c:ff4b0103][c:ff4b0400]傍観する真田をよそに、[w]奇しくも月詠代表というカタチになった[n]御神と宝蔵院の一騎打ちとなった[w]これは、実力者・宝蔵院の楽勝に[n]思われたが、組み合った途端、[w]真田のひのたまが炸裂！[w]不意をつかれた両名は[n]膝をつけられる格好になった",
-   "en": "                       -- Semifinal, Group 2 --[w]      [c:ff4b0103][c:ff4b0400]While Sanada looked on from the sidelines,[w] it came down to single combat between Houzouin[n]                                and Mikami,[w]    who, as chance would have it, now stood for all[n]                                 Tsukuyomi.[w]      An easy win was expected for the formidable[n] Houzouin, but the instant the two came to grips...[w]                    Sanada's Fireball exploded![w]  Caught off guard, both men were brought to their[n]                                      knees."
+   "en": "                       -- Semifinal, Group 2 --[w]        [c:ff4b0103][c:ff4b0400]With Sanada hanging back and watching,[w]    it came down to a duel between Houzouin and[n]                                    Mikami,[w]    who, as chance would have it, now stood for all[n]                                 Tsukuyomi.[w]      An easy win was expected for the formidable[n] Houzouin, but the instant the two came to grips...[w]                    Sanada's Fireball exploded![w]  Caught off guard, both men were brought to their[n]                                      knees."
   },
   {
    "id": "0002f8",
@@ -74,7 +74,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人の本気は[n]誰も見たコトないからね……",
-   "en": "Nobody's ever seen that guy get serious, though..."
+   "en": "Thing is, nobody's ever seen the President go all[n]out..."
   },
   {
    "id": "0006bc",
@@ -89,7 +89,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "演武など、[p:20]しょせん“演”だから……",
-   "en": "\"Exhibition bouts[p:20] are only an exhibition,[w]after all...\""
+   "en": "\"It's only an exhibition,[p:20] so I put on a show...\""
   },
   {
    "id": "000729",
@@ -152,7 +152,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
+   "en": "I've been waiting[p:40][n]for time to start moving for you..."
   },
   {
    "id": "000b39",
@@ -201,7 +201,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
+   "en": "That's right.[p:40] Maybe we're rivals, sworn enemies...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "000d7c",
@@ -276,7 +276,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人の本気は[n]誰も見たコトないからね……",
-   "en": "Nobody's ever seen that guy get serious, though..."
+   "en": "Thing is, nobody's ever seen the President go all[n]out..."
   },
   {
    "id": "0013ac",
@@ -291,7 +291,7 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "演武など、[p:20]しょせん“演”だから……",
-   "en": "\"Exhibition bouts[p:20] are only an exhibition,[w]after all...\""
+   "en": "\"It's only an exhibition,[p:20] so I put on a show...\""
   },
   {
    "id": "001419",
@@ -354,7 +354,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
+   "en": "I've been waiting[p:40][n]for time to start moving for you..."
   },
   {
    "id": "001829",
@@ -403,7 +403,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
+   "en": "That's right.[p:40] Maybe we're rivals, sworn enemies...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "001a6c",
@@ -520,7 +520,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
+   "en": "I've been waiting[p:40][n]for time to start moving for you..."
   },
   {
    "id": "0024b5",
@@ -569,7 +569,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
+   "en": "That's right.[p:40] Maybe we're rivals, sworn enemies...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "0026f8",

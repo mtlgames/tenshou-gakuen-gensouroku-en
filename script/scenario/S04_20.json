@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "待っていたんだ[p:40][n]アンタの[r:とき]刻が動き始めるのを……",
-   "en": "I've been waiting[p:40][n]for your clock to start ticking..."
+   "en": "I've been waiting[p:40][n]for time to start moving for you..."
   },
   {
    "id": "0001a7",
@@ -56,7 +56,7 @@
    "kind": "dlg",
    "speaker": "？(榊原)",
    "jp": "そう、[p:40]ボクらは[r:ライ]仇[r:バル]敵かもしれないし、[p:80][n][r:パー　]同[r:トナー]族なのかもしれないね……",
-   "en": "That's right.[p:40] Maybe we're bitter rivals...[p:80][n]or maybe we're partners, two of a kind..."
+   "en": "That's right.[p:40] Maybe we're rivals, sworn enemies...[p:80][n]or maybe we're partners, two of a kind..."
   },
   {
    "id": "0003ea",

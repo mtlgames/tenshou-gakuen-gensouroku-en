@@ -13,28 +13,28 @@
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "よう……",
-   "en": ""
+   "en": "Hey there..."
   },
   {
    "id": "0000c3",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ん？　どうかしたのかい？[n]何か暗いねぇ……",
-   "en": ""
+   "en": "Hm? Somethin' the matter? Ya look awful gloomy..."
   },
   {
    "id": "00010b",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まあ、何があったかは聞かないけど[n]あんまり気にするんじゃないよ[w][c:ff69190103]己を維持する気力があれば、[n]災厄は避けていくのが道理",
-   "en": ""
+   "en": "Well, I ain't gonna ask what happened, but don't[n]let it get to ya too much.[w][c:ff69190103]Long as ya got the grit to stay yourself, calamity[n]steers clear of ya. That's how it works."
   },
   {
    "id": "00019b",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まぁ、とりあえず買い物でもして[n]気晴らしするんだね",
-   "en": ""
+   "en": "Well, for starters, why not do some shoppin' and[n]take your mind off things?"
   }
  ]
 }

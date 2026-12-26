@@ -13,110 +13,110 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "何ですの？　[c:ff32030005000000][c:ff340300]",
-   "en": ""
+   "en": "What is it, [c:ff32030005000000][c:ff340300]?"
   },
   {
    "id": "0000b1",
    "kind": "choice",
    "jp": "これからの執行部について聞く",
-   "en": ""
+   "en": "Ask about the Committee's future"
   },
   {
    "id": "0000d3",
    "kind": "choice",
    "jp": "これからの那須乃　美沙紀について聞く",
-   "en": ""
+   "en": "Ask about Misaki Nasuno's future"
   },
   {
    "id": "000121",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "はぁ？　[p:60]何をとぼけたことを？",
-   "en": ""
+   "en": "I beg your pardon?[p:60] What sort of silly question is[n]that?"
   },
   {
    "id": "00015b",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく、[p:50]私は[p:5]それほど[p:5]暇では[n]ありませんわ",
-   "en": ""
+   "en": "Honestly,[p:50] I have[p:5] hardly[p:5] the time to spare."
   },
   {
    "id": "0001a6",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……まあ、[p:40]強いて言うならば……",
-   "en": ""
+   "en": "...Well,[p:40] if you insist on an answer..."
   },
   {
    "id": "0001ed",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私の目が[p:20]黒いうちは、",
-   "en": ""
+   "en": "So long as I[p:20] draw breath,"
   },
   {
    "id": "00021b",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あなたよりも優秀な人材を集めて、[n]発展させていくに決まってますわ",
-   "en": ""
+   "en": "I shall recruit people more capable than you and[n]make the Committee flourish.[w]That goes without saying."
   },
   {
    "id": "000270",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほほほ[p:20]ほ[p:10]ほ[p:10]ほほ",
-   "en": ""
+   "en": "Oho[p:20]ho[p:10]ho[p:10]hoho!"
   },
   {
    "id": "0002c5",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私のことなど、[c:ff7817001e0080][p:5][n]どうでもよいでしょう！！",
-   "en": ""
+   "en": "What does it matter[c:ff7817001e0080][p:5] what becomes of me!!"
   },
   {
    "id": "000312",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それより、あなた！！[p:20][n]もう少し、しっかりしてくださらないと",
-   "en": ""
+   "en": "Never mind that. YOU, sir!![p:20] Unless you pull yourself[n]together a little..."
   },
   {
    "id": "000375",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "いつまでたっても、[p:40][n]私のお荷物なんですから……",
-   "en": ""
+   "en": "you shall be nothing but[p:40] a burden to me for the rest[n]of your days..."
   },
   {
    "id": "0003df",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……いいこと？[p:80][n]これからは、[p:65]私に付き従い……",
-   "en": ""
+   "en": "...Now hear me.[p:80] From this day on,[p:65] you shall attend[n]upon me..."
   },
   {
    "id": "000428",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "一緒にいることを[p:20]命じますわ",
-   "en": ""
+   "en": "and I command you[p:20] to stay by my side."
   },
   {
    "id": "0004de",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "何をボーっとしているのです？[p:45][n]俗人にもかかわらず、[p:35]この私に……",
-   "en": ""
+   "en": "What are you gaping at?[p:45] Though you are but a[n]commoner,[p:35] it is I..."
   },
   {
    "id": "000539",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "那須乃　美沙紀に愛されることを[p:50][n]光栄に思いなさい！！",
-   "en": ""
+   "en": "it is Misaki Nasuno who loves you.[p:50] Consider it an[n]honor!!"
   }
  ]
 }

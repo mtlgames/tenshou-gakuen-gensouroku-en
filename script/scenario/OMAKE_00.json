@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "戻らば、[p:30]何かわかるんだろうが……[p:70][n][p:10]ワシも……[p:30]まだまだ未熟……",
-   "en": "I might learn more if I went back,[p:30] but...[p:70][n][p:10]I'm...[p:30] still green meself..."
+   "en": "I might learn more if I went back,[p:30] but...[p:70][n][p:10]I'm...[p:30] still green myself..."
   },
   {
    "id": "0008c4",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "あやつめの邪気が回る前に[p:55][n]ちくと長い眠りにつくかの…",
-   "en": "Before the beast's malice spreads through me,[p:55][n]I'd best lie down for a wee long sleep..."
+   "en": "Before the beast's malice spreads through me,[p:55][n]I'd best settle down for a good long sleep..."
   },
   {
    "id": "000a15",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "[r:てん　　]天[r:しょう]照[r:　めい　]明[r:きょう　]鏡[r:　りゅう]流[r:　おう]奥[r:ぎ]義[p:130][n][r:こん]金[r:ごう]剛……[p:90][r:りょう　]凌[p:65][r:じん]靭[p:65][r:しん]身[p:65][r:けっ]結[p:65][r:かい]界[p:65]…[p:20]…",
-   "en": ""
+   "en": "Secret art of the Tenshou Meikyou school![p:130][n]Adamant...[p:90] Unyielding...[p:65] Body...[p:65] Barrier..."
   }
  ]
 }

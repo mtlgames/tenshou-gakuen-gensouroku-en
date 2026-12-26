@@ -7,91 +7,91 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、ええとこに来たな[p:30][n]今から姫宮がテレビに出るんやて",
-   "en": ""
+   "en": "[c:ff3203000a000000][c:ff340300], perfect timin'![p:30][n]Himemiya's about to be on TV!"
   },
   {
    "id": "000114",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ねえ、[c:ff3203000b000000][c:ff340300]、[n]あたしの優雅な演技を[p:20]観て観て～！",
-   "en": ""
+   "en": "Hey, [c:ff3203000b000000][c:ff340300], watch my elegant[n]performance![p:20] Watch, watch!"
   },
   {
    "id": "00017a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも、[p:20]すごいですね",
-   "en": ""
+   "en": "But[p:20] it truly is amazing."
   },
   {
    "id": "0001a3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "高校総体の出場権をかけた大会で[p:50][n]優勝ですから",
-   "en": ""
+   "en": "This was the qualifying meet for the national high[n]school championships,[p:50] and you won it."
   },
   {
    "id": "0001ee",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お、[p:30]始まるでぇ！",
-   "en": ""
+   "en": "Ooh,[p:30] it's startin'!"
   },
   {
    "id": "00023a",
    "kind": "dlg",
    "speaker": "解説",
    "jp": "次の選手は、[p:30]東京・月詠学院高等部の[p:40][n]姫宮[p:10]　伊織選手です",
-   "en": ""
+   "en": "Our next athlete[p:30] is from Tsukuyomi Academy High[n]School, Tokyo:[p:40] Iori[p:10] Himemiya!"
   },
   {
    "id": "000305",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お綺麗ですね",
-   "en": ""
+   "en": "You look beautiful."
   },
   {
    "id": "00032c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そんなことないですよぉ",
-   "en": ""
+   "en": "Oh, stooop, I do not!"
   },
   {
    "id": "00035d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いやぁ、[p:40]ごっつキワドイなぁ！",
-   "en": ""
+   "en": "Wowza,[p:40] that outfit sure don't leave much to the[n]imagination!"
   },
   {
    "id": "000398",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あほミカミ……[p:40][n]どこ見とるんじゃ、ボケ！",
-   "en": ""
+   "en": "Mikami, you moron...[p:40] Where the hell do you think[n]you're looking, dammit!?"
   },
   {
    "id": "0003df",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……テレビの中の人間と[p:60][n]同一人物とは思えんのー",
-   "en": ""
+   "en": "...Hard to believe[p:60][n]that's really you up there on TV..."
   },
   {
    "id": "00042c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ふふふ",
-   "en": ""
+   "en": "Teehee!"
   },
   {
    "id": "000445",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたし、[p:10]このとき……[p:20][n]ある人のことを考えて[p:10]演技してたんです",
-   "en": ""
+   "en": "You know,[p:10] the whole time...[p:20] I was performing[p:10] with,[n]like, a certain someone on my mind."
   }
  ]
 }

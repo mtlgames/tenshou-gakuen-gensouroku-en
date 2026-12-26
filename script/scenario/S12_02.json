@@ -13,14 +13,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff340000]、紫上、入ります",
-   "en": ""
+   "en": "[c:ff340000] and Shinokami, reporting in."
   },
   {
    "id": "0000b9",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "みんな、集まってるわよ",
-   "en": ""
+   "en": "Everybody's already here!"
   },
   {
    "id": "000147",
@@ -33,224 +33,224 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "さてと、揃ったところで[n]やっちゃおうかな",
-   "en": ""
+   "en": "Okaaay, now that we've got the whole gang, let's[n]get this show on the road."
   },
   {
    "id": "00019b",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "軍隊ちっくなカタチで[n]話をしたくなかったんだけど……",
-   "en": ""
+   "en": "I didn't want to do this all army-style, but..."
   },
   {
    "id": "0001e9",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そらセンセ、郷の様子からすりゃ[n]何かやらなって気にもなりますやろ",
-   "en": ""
+   "en": "Well sure, Teach.[w]One look at the state of the village, and anybody'd[n]feel like they gotta do something."
   },
   {
    "id": "000243",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "口の重い老人衆が、ようやく全貌を[n]話してくれたわ",
-   "en": ""
+   "en": "Those tight-lipped old folks finally told us the[n]whole story."
   },
   {
    "id": "00027f",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "まったく、まいっちゃうわよね[n]この期に及んで、まだ体裁……",
-   "en": ""
+   "en": "Honestly, can you believe them? Even now, they're[n]still worried about appearances..."
   },
   {
    "id": "0002c5",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "まあ、せんせーにも隠し事がないって[n]言ったらウソになるけど[w][c:ff6a180100]……",
-   "en": ""
+   "en": "Well, Teacher would be fibbing if she said she[n]wasn't hiding anything herself...[w][c:ff6a180100]..."
   },
   {
    "id": "00031d",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それはいいとして……[w]今回は、あなたたち執行部を[n]前面に配置せざるを得ない……[w]そんな状況だってことが解ったのよ",
-   "en": ""
+   "en": "But never mind that...[w]This time, we have no choice but to put you kids in[n]the Committee on the front line...[w]It turns out that's how bad things have gotten."
   },
   {
    "id": "0003b7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "今さら何ができるの？　結局、ココまで[n]後手後手で来ちゃったんだよ！",
-   "en": ""
+   "en": "What are we supposed to do now? We've been one[n]step behind the whole way here!"
   },
   {
    "id": "000413",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "みんなはこれまで、[n]本当によくやってたわ！",
-   "en": ""
+   "en": "You've all done such a wonderful job up to now!"
   },
   {
    "id": "000449",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "でもね、大きな時流っていうヤツには[n]そうそう逆らえない……",
-   "en": ""
+   "en": "But you know, it's awfully hard to swim against the[n]tide of history..."
   },
   {
    "id": "00048f",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "でね、全員の賛成が取り付けられるなら[n]大一番のお役目が待ってるんだけど……",
-   "en": ""
+   "en": "So. If I can get every last one of you to agree,[n]there's a job waiting for you, and it's the big one..."
   },
   {
    "id": "0004f3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "鎮守人の方々の多くは、郷の防御に[n]回って、精一杯のようですから[w][c:ff6a010100]……[p:20][c:ff6a010200][c:ff69010103]仕方ないことでしょう",
-   "en": ""
+   "en": "Most of the shizumori are defending the village,[n]and that alone is all they can manage.[w][c:ff6a010100]...[p:20][c:ff6a010200][c:ff69010103]I suppose there is no other way."
   },
   {
    "id": "000566",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "この非常時に脱落者は出ないでしょ？",
-   "en": ""
+   "en": "Nobody's gonna drop out in an emergency like this,[n]right?"
   },
   {
    "id": "0005a2",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "心身ともに厳しい討魔になると思うの[w][c:ff6a180100]……",
-   "en": ""
+   "en": "I think this quelling is going to be hard on you,[n]body and soul.[w][c:ff6a180100]..."
   },
   {
    "id": "0005e2",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "じゃあ、話を進めるわね[n]時間がないから、オチから言うけど[w]天照郷は、「シズナ」という柱を[n]守護する使命もあるんだって",
-   "en": ""
+   "en": "Okay then, let's keep going. We're short on time, so[n]I'll skip right to the punch line.[w]It turns out Tenshou Village also has a mission to[n]guard a pillar called \"Shizuna.\""
   },
   {
    "id": "00065e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "それが、高エネルギー体の正体って[n]ワケでっか？",
-   "en": ""
+   "en": "So that's what this high-energy whatsit really is?"
   },
   {
    "id": "0006b8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それは神さま？　[p:20]ヒトなの？[p:20][w]“[r:　カ]ア[r:ンオ]ー[r:ケ　]ク”みたいなもの？[p:20][n]それとも最終兵器？",
-   "en": ""
+   "en": "Is that a god?[p:20] Or a person?[p:20][w]Or some kinda coffin, like the Lost Ark?[p:20] Or the[n]ultimate weapon?"
   },
   {
    "id": "00073d",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "誰も見たことがないから解らない……[w]でも、その秘密が、例の童謡にも[n]隠されていたとも言えるらしいけど",
-   "en": ""
+   "en": "Nobody's ever seen it, so nobody knows...[w]But they say the secret was hidden in that[n]children's song we all know, too."
   },
   {
    "id": "0007ba",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ロマンと思えば、ええ話やけど……[p:20][n]で、篭の中の[r:シズナ]鳥はいつ出やるんでっか？",
-   "en": ""
+   "en": "Makes a fine legend, I'll give ya that...[p:20][w]So, about Shizuna... \"The bird in the cage, when, oh[n]when will it come out?\""
   },
   {
    "id": "000828",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "逢魔が池の湖底は[n]黄泉への入り口のひとつなの[w]次元の断層が起きやすいのを[n]あの聖なる水で抑えていたんだけど",
-   "en": ""
+   "en": "The bottom of Ouma Pond is one of the entrances[n]to Yomi.[w]Dimensional rifts open up there really easily, and[n]that sacred water was holding them down."
   },
   {
    "id": "00089a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そん中にあるんだね、天照の柱が……",
-   "en": ""
+   "en": "And that's where Tenshou's pillar is, huh..."
   },
   {
    "id": "0008d0",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "郷の方針は、あくまでもシズナの発動を[n]止めることにあるわ",
-   "en": ""
+   "en": "The village's policy is to stop Shizuna from[n]awakening, no matter what."
   },
   {
    "id": "000922",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "我々のお役目は、シズナの発動に[n]関与していると思われる、[w]丹生の鎮め……[p:20]ですか？",
-   "en": ""
+   "en": "Then our duty is to quell the cinnabar veins that[n]seem to be involved in Shizuna's awakening...[p:20][w]is it not?"
   },
   {
    "id": "000996",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "ぶ～！　[p:20]丹生を操る人物の[r:ほふ]屠り……よ[w]で、みんなには逢魔が池近くの洞窟から[n]攻めてもらうわ",
-   "en": ""
+   "en": "Bzzzt![p:20] It's to slay the person controlling the[n]cinnabar veins...[w]So you're all going to attack from the cave near[n]Ouma Pond."
   },
   {
    "id": "000a02",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "屠り……[p:20]攻める、ですか？",
-   "en": ""
+   "en": "Slay...[p:20] Attack, you say?"
   },
   {
    "id": "000a3e",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "……[p:20][c:ff6a180200]とても、辛い任務よね[w][c:ff69180103]あたしや石見教官もいろいろ[n]考えたの……[w][c:ff69180203]でもね……[p:20]この役目、[n]あなたたち以外、考えられないの[w][c:ff69180103]風間さんの目的は、ただひとつ、[p:20][n][c:ff69180203]天照の柱、シズナの[r:め]発[r:ざめ]動……よ[w]だから、それを阻止してほしい！",
-   "en": ""
+   "en": "...[p:20][c:ff6a180200]It's an awfully cruel mission, isn't it...[w][c:ff69180103]Instructor Iwami and I thought and thought about[n]it...[w][c:ff69180203]But you know...[p:20] we can't think of anyone else for[n]this job but you.[w][c:ff69180103]Kazama-san has just one goal.[p:20] [c:ff69180203]To awaken Shizuna,[n]Tenshou's pillar...[w]So I want you to stop him!"
   },
   {
    "id": "000b5d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "失敗……[p:20]篭の鳥が外に出たら……[n]後ろの正面に立つのは誰でんの？[w]それが、神子なんでっか？",
-   "en": ""
+   "en": "And if we blow it...[p:20] if the bird gets outta the cage...[n]\"Who is it, right behind you?\"[w]Would that be the Divine Child?"
   },
   {
    "id": "000bd7",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "……[p:20]……[w][c:ff6a180200][c:ff69180103]天照の丑寅にそびえる富士……[p:20][n]霊峰と言われるだけあって[w]富士山にも様々な伝説があるんだけど[n][c:ff69180203]今回のは、その中でもド派手な方よね？",
-   "en": ""
+   "en": "...[p:20]...[w][c:ff6a180200][c:ff69180103]Mt. Fuji, towering to the northeast of Tenshou, in[n]the direction of the demon gate...[p:20][w]They don't call it a sacred peak for nothing.[w]There are all sorts of legends about Mt.[w]Fuji, but [c:ff69180203]this one's got to be one of the flashiest,[n]don't you think?"
   },
   {
    "id": "000c82",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "でもさ、例えば二合目には[n]役行者のお堂があるじゃない？[w][c:ff69180103]そこから先は、力が働いて[n]女人は入山できないとかナントカ……[w][c:ff69180203]だけど、この郷育ちだったら[n]知ってるはずよね、",
-   "en": ""
+   "en": "Take the second station, for example. There's a[n]shrine to En no Gyouja there, right?[w][c:ff69180103]And they say that past that point,[w]some power's at work and women can't climb any[n]higher, or something like that...[w][c:ff69180203]But anyone who grew up in this village ought to[n]know better."
   },
   {
    "id": "000d3a",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "そんなの、ただの伝説にすぎないって[w]だから……[p:20]今回のことも、みんなが[n]先駆者になって、[w]そのワケのわからない童謡を[n]ぶっ飛ばしてくれるコトを期待するわ！",
-   "en": ""
+   "en": "That's just an old legend, nothing more.[w]So this time, too...[p:20][w]Teacher's counting on you all to be pioneers and[n]blow that nonsensical old nursery rhyme sky-high!"
   },
   {
    "id": "000dee",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "丹生は、どういたしますか？",
-   "en": ""
+   "en": "What is to be done about the cinnabar veins?"
   },
   {
    "id": "000e22",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "丹生……[p:20]は……",
-   "en": ""
+   "en": "The cinnabar veins...[p:20] are..."
   },
   {
    "id": "000e40",
@@ -258,14 +258,14 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "丹生のことは、あなた達は[n]考えなくていいわ[w]風間さんと対面することに[n]全力を尽くしてね[w]それだけで、いいから……",
-   "en": ""
+   "en": "You don't need to think about the cinnabar veins.[w]Put everything you've got into facing Kazama-san.[w]Just that is enough..."
   },
   {
    "id": "000ebf",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "頼んだわよ、[c:ff340000]くん",
-   "en": ""
+   "en": "I'm counting on you, [c:ff340000]-kun."
   }
  ]
 }

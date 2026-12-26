@@ -7,567 +7,567 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]……次はさぁ、[n]ちゃんと残りの体力…気にしてよ……",
-   "en": ""
+   "en": "[c:ff32030003000000][c:ff340300]... Next time, keep an eye on[n]your HP, okay...?"
   },
   {
    "id": "0002f1",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "[c:ff32030008000000][c:ff340300]…ごめんなさい[n]僕、あんまり前に出ないようにします…",
-   "en": ""
+   "en": "[c:ff32030008000000][c:ff340300]... I'm sorry. I'll try not to go too[n]far forward..."
   },
   {
    "id": "000403",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[n]総代、「攻撃」には強いみたいだね",
-   "en": ""
+   "en": "[c:ff32030003000000][c:ff340300], looks like \"Attack\" barely fazes[n]the President, huh?"
   },
   {
    "id": "00044d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "[c:ff32030008000000][c:ff340300]、[n]「技」を使ったほうがいいみたいですよ",
-   "en": ""
+   "en": "[c:ff32030008000000][c:ff340300], it looks like we'd be better off[n]using \"Skill.\""
   },
   {
    "id": "00059b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[n]総代にまかせてみようか……？",
-   "en": ""
+   "en": "[c:ff32030003000000][c:ff340300], how about we try leaving it to[n]the President...?"
   },
   {
    "id": "0005e1",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "[c:ff32030008000000][c:ff340300]、[n]誰かをおとりにするとか…どうですか？",
-   "en": ""
+   "en": "[c:ff32030008000000][c:ff340300], what if we used somebody as a[n]decoy, or something like that...?"
   },
   {
    "id": "00062f",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "敵は無視してかまわない、[n]御封岩を目指せ！！",
-   "en": ""
+   "en": "Forget the enemy. Make for the Seal Rock!!"
   },
   {
    "id": "000675",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]、[n]回復しますからあまり前に出ないで……",
-   "en": ""
+   "en": "[c:ff32030001000000][c:ff340300], I will heal you, so please do not[n]go too far forward..."
   },
   {
    "id": "00079f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]、[n]陣形を整えて、戦おうか……",
-   "en": ""
+   "en": "[c:ff32030003000000][c:ff340300], let's get in formation before we[n]fight, okay...?"
   },
   {
    "id": "0007e3",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "[c:ff32030008000000][c:ff340300]、[n]森を抜けることに専念しましょう",
-   "en": ""
+   "en": "[c:ff32030008000000][c:ff340300], let's just concentrate on getting[n]through the forest."
   },
   {
    "id": "00082b",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "一体、なにをやっているのです！[n]個々の特性を把握しなさい！！",
-   "en": ""
+   "en": "What in the world are you doing! Do learn where[n]each of our strengths lies!!"
   },
   {
    "id": "00095d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]……[n]龍脈泉を拠点に戦おうか？",
-   "en": ""
+   "en": "[c:ff32030003000000][c:ff340300]... How about we use the dragon[n]vein spring as our base?"
   },
   {
    "id": "0009a1",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "[c:ff32030008000000][c:ff340300]、[n]とにかく、２人を守りましょう",
-   "en": ""
+   "en": "[c:ff32030008000000][c:ff340300], above all, let's protect those[n]two."
   },
   {
    "id": "0009e7",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "一体、なにをやっているのです！[n]きちんと守ってもらわないと困ります！",
-   "en": ""
+   "en": "What in the world are you doing! I must insist that[n]you protect us properly!"
   },
   {
    "id": "000b03",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "なんとか、[n]御封石までたどり着きましょう",
-   "en": ""
+   "en": "Um... let's try to make it to the Seal Stone, somehow[n]or other."
   },
   {
    "id": "000b45",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300][n]敵を避けて御封石を……",
-   "en": ""
+   "en": "[c:ff32030001000000][c:ff340300], please avoid the enemy and see[n]to the Seal Stone..."
   },
   {
    "id": "000c41",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕たち、どうすれば……",
-   "en": ""
+   "en": "Wh-what are we supposed to do...?"
   },
   {
    "id": "000c71",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300][n]龍脈泉で回復しながら戦ってみましょう",
-   "en": ""
+   "en": "[c:ff32030001000000][c:ff340300], let us try healing at the dragon[n]vein spring as we fight."
   },
   {
    "id": "000d75",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "[c:ff32030005000000][c:ff340300][n]あのバカに近づいて回復させるのです！",
-   "en": ""
+   "en": "[c:ff32030005000000][c:ff340300], get close to that fool and heal[n]him!"
   },
   {
    "id": "000dc1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイのことは気にすんなや[w]天魔に集中してくれ！！",
-   "en": ""
+   "en": "Don't ya worry about me.[w]Just focus on those tenma!!"
   },
   {
    "id": "000f10",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ホンマ、しゃあないなぁ[n]一緒に戦うヤツ、変えてみたらどうや？",
-   "en": ""
+   "en": "Man, ya really are hopeless. How about switchin' up[n]who ya fight with?"
   },
   {
    "id": "000f66",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "腕が落ちたんじゃないですか？[n][c:ff32010000000000][c:ff340100]くん……",
-   "en": ""
+   "en": "Haven't you gotten a little rusty?[n][c:ff32010000000000][c:ff340100]-kun..."
   },
   {
    "id": "000fb2",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ああ、何でこんな弱い奴らと[n]戦わなくちゃいけないの！！",
-   "en": ""
+   "en": "Ugh, why do I gotta fight alongside weaklings like[n]these!!"
   },
   {
    "id": "001002",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "しっかり、サポートしてくんなきゃあ[n]あんたら、弱いんだからさぁ",
-   "en": ""
+   "en": "You gotta give me some proper support, baby. I[n]mean, you guys ARE weak."
   },
   {
    "id": "001118",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "無理に戦う必要はない[n]なんとか持ちこたえるんだ",
-   "en": ""
+   "en": "There's no need to force a fight. Just hold out,[n]whatever it takes."
   },
   {
    "id": "001160",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワシや！[n]ワシを前に突っこませてくれ！！",
-   "en": ""
+   "en": "Me, pal! Lemme charge on in there up front!!"
   },
   {
    "id": "0012a8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……手強いね[n]自信なくすなぁ……",
-   "en": ""
+   "en": "...They're tough, huh. I'm kinda losing my[n]confidence here..."
   },
   {
    "id": "0012e2",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "不甲斐ない！！[n]ワシを出しとるか！？",
-   "en": ""
+   "en": "Pathetic!! Did ye even send me out there, lad!?"
   },
   {
    "id": "001320",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まずは前線の天魔に集中するのだ！[n]後ろの奴らは放っておけ！！",
-   "en": ""
+   "en": "Focus on the tenma on the front line first! Leave[n]the ones in back alone!!"
   },
   {
    "id": "001376",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あまり前に出過ぎないでください[n]できるだけ遠距離から攻撃しましょう",
-   "en": ""
+   "en": "Please do not go too far forward. Let us attack from[n]as great a distance as we can."
   },
   {
    "id": "0014ba",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この人数を維持しよう！[n]回復にも気を配るのだ！！",
-   "en": ""
+   "en": "Let's keep our numbers up! Pay attention to[n]healing, too!!"
   },
   {
    "id": "001504",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "くっそ……[n]足手まといがいるから負けたんだ！！",
-   "en": ""
+   "en": "Dammit... We only lost 'cause somebody was[n]dragging us down!!"
   },
   {
    "id": "00154c",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "我々は前に出ることしか知らん[n]お前たちがサポート役だ……",
-   "en": ""
+   "en": "We know only how to advance. You will provide[n]support..."
   },
   {
    "id": "00169e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "数、多いね……これ以上[n]天魔が増えるのはまずいかも……",
-   "en": ""
+   "en": "There's a lot of 'em, huh... If we get any more[n]tenma than this, we might be in trouble..."
   },
   {
    "id": "0016ee",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ザコにかまわず[n]イズナ倒すちゅうのはどや？",
-   "en": ""
+   "en": "Whaddaya say we forget the small fry and just take[n]down Izuna?"
   },
   {
    "id": "001732",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "イズナのマヒ攻撃か……[n]耐性の高いもので戦うぞ！！",
-   "en": ""
+   "en": "Izuna's paralyzing attack, is it... We'll fight with[n]those who resist it best!!"
   },
   {
    "id": "00177e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "敵を排出する御封石を破壊しましょう[n]戦いは、そこから……",
-   "en": ""
+   "en": "Let us destroy the Seal Stones that let the enemy[n]through. Only then does the real battle begin..."
   },
   {
    "id": "0018d0",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく、だらしない！！",
-   "en": ""
+   "en": "Honestly, what a disgraceful display!!"
   },
   {
    "id": "001902",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "すまん……[n]ワシが動けたら……",
-   "en": ""
+   "en": "Sorry, pal... If only I could move..."
   },
   {
    "id": "00193a",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ヤツの動きを止めるのだ[n]なんとしても！！",
-   "en": ""
+   "en": "Stop him from moving! Whatever it takes!!"
   },
   {
    "id": "00197c",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "じ、時間をかせいでください[n]わずかでもかまいません……",
-   "en": ""
+   "en": "P-please buy me some time... Even a moment will[n]do..."
   },
   {
    "id": "001acc",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私の射程範囲をご存じですの？",
-   "en": ""
+   "en": "Are you at all aware of how far I can shoot?"
   },
   {
    "id": "001b02",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "回復のための道具、[n]ぎょうさん持っていくか……",
-   "en": ""
+   "en": "Maybe we oughta haul along a whole pile of healin'[n]items..."
   },
   {
    "id": "001b4a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "不甲斐ない！！[n]ワシを出しとるか！？",
-   "en": ""
+   "en": "Pathetic!! Did ye even send me out there, lad!?"
   },
   {
    "id": "001b88",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "まずは、天魔の動きを見ましょう[w]攻撃はそれからです……",
-   "en": ""
+   "en": "First, let us watch how the tenma move.[w]We should attack only after that..."
   },
   {
    "id": "001cd7",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく！[n]私たちを待ちましたこと！？",
-   "en": ""
+   "en": "Honestly! Did you even wait for us to arrive!?"
   },
   {
    "id": "001d17",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ここはじっくり戦おうか……[n]あんまり焦ってもいいことないって",
-   "en": ""
+   "en": "Let's take our time fighting here, okay...? No good[n]ever comes from rushing it."
   },
   {
    "id": "001d6d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "この戦力的格差を埋めるには……",
-   "en": ""
+   "en": "To close this gap in strength..."
   },
   {
    "id": "001da5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "焦らないで……[n]私たちとともに戦いましょう",
-   "en": ""
+   "en": "Please do not rush... Fight alongside us."
   },
   {
    "id": "001ea7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "天魔は私にまかせといて[n]とにかく飛河君を前に……",
-   "en": ""
+   "en": "Leave the tenma to me. Just get Hikawa-kun up[n]ahead, no matter what..."
   },
   {
    "id": "001ef1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "敵は僕にまかせろ……[n]とにかく、[c:ff32030009000000][c:ff340300]を……",
-   "en": ""
+   "en": "Leave the enemy to me... Just get[n][c:ff32030009000000][c:ff340300] through..."
   },
   {
    "id": "001ff5",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私が援護します[n]さっさと廊下を抜けなさい！！",
-   "en": ""
+   "en": "I shall cover you. Kindly hurry up and get through[n]that hallway!!"
   },
   {
    "id": "00203b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "倒す敵は最小限や[n]突破口さえ作ればええ",
-   "en": ""
+   "en": "Take out as few of 'em as ya can. All we gotta do is[n]punch a hole."
   },
   {
    "id": "002157",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "天魔をかわして、[n]結界にたどり着けないかな……",
-   "en": ""
+   "en": "Wonder if we can dodge the tenma and make it to[n]the barrier..."
   },
   {
    "id": "00219f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "できるだけ早く、結界へ……[n]頼れるのは[c:ff32030001000000][c:ff340300]だけ……",
-   "en": ""
+   "en": "To the barrier, as quickly as you can...[w][c:ff32030001000000][c:ff340300], you are the only one I can[n]count on..."
   },
   {
    "id": "0021f3",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "みんなの努力、無駄にできん……[n]なんとか結界にたどりつくんや",
-   "en": ""
+   "en": "I ain't lettin' everybody's hard work go to waste...[n]We gotta get to that barrier somehow."
   },
   {
    "id": "002349",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私にかまうことはありません[n]天魔の排出を食い止めるのです！",
-   "en": ""
+   "en": "There is no need to trouble yourself over me. Stop[n]the tenma from pouring out!"
   },
   {
    "id": "00239d",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕は……[n]な、那須乃さんを守らなければ",
-   "en": ""
+   "en": "I... I have to protect N-Nasuno-san..."
   },
   {
    "id": "0023dd",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なんとしても[n]天魔の排出を止めるのだ",
-   "en": ""
+   "en": "Whatever it takes, stop the tenma from pouring[n]out!"
   },
   {
    "id": "00241b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私は後方に待機、回復に努めます",
-   "en": ""
+   "en": "I will stay in the rear and devote myself to healing."
   },
   {
    "id": "002553",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "敵を全滅させる[n]それしか生き残る道はない",
-   "en": ""
+   "en": "Annihilate the enemy. There is no other way to[n]survive."
   },
   {
    "id": "002595",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ちょっとぉ、ちゃんとわかってる？[n]私たちの能力！？",
-   "en": ""
+   "en": "Heeey, do you even get it? Like, what we can DO!?"
   },
   {
    "id": "0025e1",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "援軍を期待するなよ[n]これはオレっちらの戦いだぜ",
-   "en": ""
+   "en": "Don't count on reinforcements, baby. This fight's[n]all ours."
   },
   {
    "id": "002629",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "この広いロビー[n]まずは敵の動きを見るのが上策だな",
-   "en": ""
+   "en": "In a lobby this wide, the best strategy is to observe[n]the enemy's movements first."
   },
   {
    "id": "002773",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "こんなところで[n]立ち止まる訳には……",
-   "en": ""
+   "en": "We cannot afford to be stopped in a place like[n]this..."
   },
   {
    "id": "0027b1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "マジ……[n]ここで負けるなんて",
-   "en": ""
+   "en": "For real...? We lose HERE, of all places?"
   },
   {
    "id": "0027e7",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "不甲斐ない！！[n]ワシを出しとるか！？",
-   "en": ""
+   "en": "Pathetic!! Did ye even send me out there, lad!?"
   },
   {
    "id": "002825",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "冗談！[n]シャレにもならんわぁ……",
-   "en": ""
+   "en": "Ya gotta be kiddin'! This ain't even funny..."
   },
   {
    "id": "002965",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私の回復が間に合いません[n]近くの「龍脈泉」を使いましょう……",
-   "en": ""
+   "en": "My healing cannot keep up. Let us use the \"dragon[n]vein spring\" nearby..."
   },
   {
    "id": "0029bb",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "とにかく前に出てくる天魔を！",
-   "en": ""
+   "en": "First things first, take out the tenma coming at us!"
   },
   {
    "id": "0029f1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "進むばかりが戦いではない[n]ときには待つことも大切だ……",
-   "en": ""
+   "en": "Advancing isn't all there is to battle. Sometimes[n]you wait..."
   },
   {
    "id": "002a41",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "狙うんは、バラのみや[n]ほかはほっといたらええ！",
-   "en": ""
+   "en": "Just go for Bara! The rest of 'em ya can leave be!"
   },
   {
    "id": "002b89",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "た、耐えましょう[n]天魔の攻撃を……",
-   "en": ""
+   "en": "W-we must endure... the tenma's attacks..."
   },
   {
    "id": "002bc5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さすが師範だね[n]あの攻撃に耐えるには……",
-   "en": ""
+   "en": "That's Master Kazama for you. How're we gonna[n]hold out against that attack...?"
   },
   {
    "id": "002c07",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "不甲斐ない！！[n]ワシを出しとるか！？",
-   "en": ""
+   "en": "Pathetic!! Did ye even send me out there, lad!?"
   },
   {
    "id": "002c45",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私の弓を使いなさい！[n]天魔ども蹴散らしてくれます！！",
-   "en": ""
+   "en": "Make use of my bow! I shall scatter these tenma for[n]you!!"
   },
   {
    "id": "002d93",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "敵の攻撃は中央に集中しています[n]左右の「龍脈泉」で回復できるはず……",
-   "en": ""
+   "en": "The enemy is concentrating its attacks on the[n]center.[w]We should be able to heal at the \"dragon vein[n]springs\" on either side..."
   },
   {
    "id": "002df1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ただ突っこむだけ……[n]じゃダメみたいだね……",
-   "en": ""
+   "en": "Looks like just charging in... isn't gonna cut it[n]here..."
   },
   {
    "id": "002e37",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "攻撃を避けられる場所があるはずや[n]そこで回復するんや……",
-   "en": ""
+   "en": "There's gotta be a spot where their attacks can't[n]reach. That's where we heal up..."
   },
   {
    "id": "002e89",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "敵の攻撃範囲を考えなさい！",
-   "en": ""
+   "en": "Do consider the enemy's attack range!"
   },
   {
    "id": "002fbd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "狙うのは法眼のみ、です",
-   "en": ""
+   "en": "Our only target is Hougen."
   },
   {
    "id": "002fed",
@@ -575,21 +575,21 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "天魔に近づくときは[w]攻撃範囲を調べよっか？",
-   "en": ""
+   "en": "When you're closing in on a tenma,[w]how about checking its attack range first?"
   },
   {
    "id": "003031",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "長期戦は危険だ……[w]目標のみ狙う！",
-   "en": ""
+   "en": "A long battle is dangerous...[w]Aim for the target alone!"
   },
   {
    "id": "00306c",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "わ、私がこの程度で……[w]もう、一度！！",
-   "en": ""
+   "en": "M-me, undone by the likes of this...[w]Once more!!"
   }
  ]
 }

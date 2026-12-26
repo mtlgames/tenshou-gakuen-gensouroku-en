@@ -41,6 +41,7 @@ map question	px	468	work/qa/shots/boxes/map question.png	-
 memory card message	px	650	work/qa/shots/boxes/memory card message.png	-
 name label	px	62	work/qa/shots/boxes/name label.png	-
 nickname label	px	104	work/qa/shots/boxes/nickname label.png	-
+party count	px	160	work/qa/shots/boxes/party count.png	top right of the party setup before a battle
 place name	px	236	work/qa/shots/boxes/place name.png	-
 rank	px	104	work/qa/shots/boxes/rank.png	-
 ranking name	px	260	work/qa/shots/boxes/ranking name.png	-

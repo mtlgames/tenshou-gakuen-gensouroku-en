@@ -120,7 +120,9 @@ def encode(data, raw, changed):
     for k, cell in enumerate(sorted(range(64), key=lambda i: (s := i // 8 + i % 8, i // 8 if s % 2 else i % 8))):
         matrix[cell] = head[12 + k]
     rate = RATES[head[7] & 15]
-    keys = "+".join(f"eq(n,{g[2]})" for g in gops[:-1])
+    keys = [f"eq(n,{g[2]})" for g in gops[:-1]]
+    while len(keys) > 1:                                    # a tree: ffmpeg refuses a flat sum of 100 terms
+        keys = [f"({'+'.join(keys[i:i + 2])})" for i in range(0, len(keys), 2)]
     intra = all(p[1] == "I" for p in was)
     progressive = head[head.index(b"\0\0\1\xb5") + 5] >> 3 & 1
     # The B pictures that lead a GOP also build on the last P picture before it, three frames before its I picture.
@@ -131,7 +133,7 @@ def encode(data, raw, changed):
             es = Path(tmp) / "v.m2v"
             cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", f"{rate[0]}/{rate[1]}",
                    "-i", str(raw), "-c:v", "mpeg2video", "-q:v", str(q),
-                   *(("-g", "1") if intra else ("-g", "600", "-bf", "2", "-force_key_frames", "expr:" + keys)), "-sc_threshold", "1000000000",
+                   *(("-g", "1") if intra else ("-g", "600", "-bf", "2", "-force_key_frames", "expr:" + keys[0])), "-sc_threshold", "1000000000",
                    "-inter_matrix", ",".join(map(str, matrix)), "-threads", "1", "-fps_mode", "passthrough"]
             if not progressive:
                 cmd += ["-flags", "+ildct+ilme", "-vf", "setfield=bff"]

@@ -14,35 +14,35 @@
    "speaker": "菊宮",
    "joined": "after",
    "jp": "おっと、いらっしゃ……",
-   "en": ""
+   "en": "Whoops, welco..."
   },
   {
    "id": "0000bd",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "何だ、[c:ff340100]かい[w]鎮守人達が一斉に帰ってきただろ？",
-   "en": ""
+   "en": "Oh, it's just [c:ff340100].[w]Ya know how the shizumori all came home at once?"
   },
   {
    "id": "000104",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "商売繁盛は、いいんだけど……[n]忙しくって、たまったもんじゃないよ",
-   "en": ""
+   "en": "It's nice that business is boomin' and all... but I'm[n]so damn busy I can't stand it."
   },
   {
    "id": "000155",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "アタシは、暇が好きなんだ……[n]それだけ世の中、平和ってことだからね[w][c:ff6a190100]……",
-   "en": ""
+   "en": "I like things slow... 'Cause that means the world's at[n]peace, see.[w][c:ff6a190100]..."
   },
   {
    "id": "0001b5",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "っと、あまりの忙しさに[n]ガラにもなく感慨に浸っちまったよ[w]さてと……",
-   "en": ""
+   "en": "Whoops. All this runnin' around's got me gettin'[n]sentimental. Ain't like me at all.[w]Now then..."
   }
  ]
 }

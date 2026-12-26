@@ -28,35 +28,35 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すみません、ボーッとしてしまって……[n]一区切りつきましたので……[w][c:ff69010103]今までのこと……[p:20]これからのこと……[p:20][n]いろいろ考えていました[w][c:ff69010203]でも今は、あの激戦の中、[n]誰ひとりとして欠けることのない現状に[w]安堵の胸をなで下ろすばかり……",
-   "en": ""
+   "en": "I am sorry, my mind was wandering... Now that we[n]have reached a turning point,[w][c:ff69010103]all that has happened until now...[p:20] and all that lies[n]ahead...[p:20] I was thinking about so many things.[w][c:ff69010203]But for now, knowing that not a single one of us[n]was lost in that fierce battle...[w]I can only breathe a sigh of relief."
   },
   {
    "id": "0001d0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふっ、結局のところ考えは、何ひとつ[n]まとまっていないんですけどね",
-   "en": ""
+   "en": "Hehe, in the end, I still have not managed to sort[n]out my thoughts at all."
   },
   {
    "id": "00021e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あ、でも、ひとつだけ……[w][c:ff69010103]私たちは……[p:20]生きているかぎり[n]討魔と闘いの日々が続きます……",
-   "en": ""
+   "en": "Ah, but there is just one thing...[w][c:ff69010103]For us...[p:20] as long as we live, the days of quelling and[n]battle will go on..."
   },
   {
    "id": "000288",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも今は、平和な時間を楽しみたい……",
-   "en": ""
+   "en": "But for now, I want to enjoy this time of peace..."
   },
   {
    "id": "0002bd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いつまで続くか解らないけれど……[p:20][n][c:ff69010103]たとえそれが、束の間であっても……",
-   "en": ""
+   "en": "We do not know how long it will last...[p:20] [c:ff69010103]and even if[n]it is only a fleeting moment..."
   },
   {
    "id": "00037e",
@@ -69,201 +69,201 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "災厄は全て、五湖の地下水脈中に没し[n]天照郷は遅い春を迎え……[w]我が天照館高等学校でも、卒業生を[n]壮行の宴で送り出そうとしている……",
-   "en": ""
+   "en": "Every calamity has sunk into the underground[n]waterways beneath the five lakes,[w]and a late spring comes to Tenshou Village...[w]Here at our own Tenshoukan High School,[w]too, we're about to see the graduates off with a[n]farewell banquet..."
   },
   {
    "id": "000548",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "……[p:20]はずだったが、[w]ある卦はオレに、在校生であるはずの[n]彼との別れを告げるように命じた",
-   "en": ""
+   "en": "...[p:20]Or so it was supposed to be.[w]But a certain sign told me to say goodbye to him,[w]too, even though he's not one of those leaving[n]school."
   },
   {
    "id": "000635",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "やっぱり黙って行こうとしてたね",
-   "en": ""
+   "en": "So you WERE gonna go without saying a word."
   },
   {
    "id": "00065f",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "天津に神託を預かりし者……[p:20][n][c:ff340000]　[c:ff340100]……[w][c:ff69130103]決めちゃったんだね、自分の使命を……[w][c:ff69130203]だけどさ、壮行の宴くらい、[n]出てから行けばいいのに！",
-   "en": ""
+   "en": "The one entrusted with the oracle of Heaven...[p:20][n][c:ff340100] [c:ff340000]...[w][c:ff69130103]You've gone and settled on it, huh? Your mission...[w][c:ff69130203]But man, you could at least come to the farewell[n]banquet before you go!"
   },
   {
    "id": "00070e",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "そりゃ、答えてはいただけないっすよね[w]宿命とは言え、半ば強制的に[n]鎮守人になったんですし……[w][c:ff69130203]でも、神子を受け入れた時に、[n]それが避けては通れない……[w]先輩が背負ってしまった[n]“業”みたいっすよ[w][c:ff69130103]ここではない地で、[n]次のお役目が待っている……[w][c:ff69130203]でもさ、一緒に討魔った方々には、[n]バイバイくらいして行きなよ、先輩",
-   "en": ""
+   "en": "Yeah, figures you wouldn't give me an answer.[w]Fate or not, you were pretty much forced into being[n]a shizumori...[w][c:ff69130203]But once you accepted being the Divine Child, there[n]was no getting around it...[w]It's like the \"karma\" you took on your back, Senpai.[w][c:ff69130103]Somewhere far from here, your next duty is[n]waiting...[w][c:ff69130203]But hey, at least go say bye-bye to everybody who[n]went out quelling with you, Senpai."
   },
   {
    "id": "00085a",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "それとも、もう誰かと約束でも？",
-   "en": ""
+   "en": "Or did you already promise to meet somebody?"
   },
   {
    "id": "000895",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "最後に会えて光栄でしたよ[w][c:ff69130103]オレはここで[n]見送らせていただくけど",
-   "en": ""
+   "en": "It was an honor to see you one last time.[w][c:ff69130103]This is as far as I go, though. I'll see you off from[n]here."
   },
   {
    "id": "0008e3",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "本当に、お元気で……",
-   "en": ""
+   "en": "Take care of yourself. I really mean it..."
   },
   {
    "id": "00091a",
    "kind": "dlg",
    "jp": "藍碧台に呼び出す人物を選択して下さい",
-   "en": ""
+   "en": "Choose the person you want to call to Ranpeki[n]Heights."
   },
   {
    "id": "000940",
    "kind": "choice",
    "jp": "紫上に声をかける",
-   "en": ""
+   "en": "Ask Shinokami"
   },
   {
    "id": "000956",
    "kind": "choice",
    "jp": "一之瀬に声をかける",
-   "en": ""
+   "en": "Ask Ichinose"
   },
   {
    "id": "000976",
    "kind": "choice",
    "jp": "若林に声をかける",
-   "en": ""
+   "en": "Ask Wakabayashi"
   },
   {
    "id": "00098c",
    "kind": "choice",
    "jp": "他の人にする",
-   "en": ""
+   "en": "Someone else"
   },
   {
    "id": "00099e",
    "kind": "dlg",
    "jp": "藍碧台に呼び出す人物を選択して下さい",
-   "en": ""
+   "en": "Choose the person you want to call to Ranpeki[n]Heights."
   },
   {
    "id": "0009c4",
    "kind": "choice",
    "jp": "那須乃に声をかける",
-   "en": ""
+   "en": "Ask Nasuno"
   },
   {
    "id": "0009e4",
    "kind": "choice",
    "jp": "真田に声をかける",
-   "en": ""
+   "en": "Ask Sanada"
   },
   {
    "id": "0009fa",
    "kind": "choice",
    "jp": "宝蔵院に声をかける",
-   "en": ""
+   "en": "Ask Houzouin"
   },
   {
    "id": "000a12",
    "kind": "choice",
    "jp": "他の人にする",
-   "en": ""
+   "en": "Someone else"
   },
   {
    "id": "000a24",
    "kind": "dlg",
    "jp": "藍碧台に呼び出す人物を選択して下さい",
-   "en": ""
+   "en": "Choose the person you want to call to Ranpeki[n]Heights."
   },
   {
    "id": "000a4a",
    "kind": "choice",
    "jp": "飛河に声をかける",
-   "en": ""
+   "en": "Ask Hikawa"
   },
   {
    "id": "000a60",
    "kind": "choice",
    "jp": "御神に声をかける",
-   "en": ""
+   "en": "Ask Mikami"
   },
   {
    "id": "000a7e",
    "kind": "choice",
    "jp": "姫宮に声をかける",
-   "en": ""
+   "en": "Ask Himemiya"
   },
   {
    "id": "000a94",
    "kind": "choice",
    "jp": "他の人にする",
-   "en": ""
+   "en": "Someone else"
   },
   {
    "id": "000ab3",
    "kind": "dlg",
    "jp": "藍碧台に呼び出す人物を選択して下さい",
-   "en": ""
+   "en": "Choose the person you want to call to Ranpeki[n]Heights."
   },
   {
    "id": "000ae1",
    "kind": "choice",
    "jp": "京羅樹に声をかける",
-   "en": ""
+   "en": "Ask Kyouragi"
   },
   {
    "id": "000b01",
    "kind": "choice",
    "jp": "鳳翔に声をかける",
-   "en": ""
+   "en": "Ask Houshou"
   },
   {
    "id": "000b17",
    "kind": "choice",
    "jp": "他の人にする",
-   "en": ""
+   "en": "Someone else"
   },
   {
    "id": "000b36",
    "kind": "dlg",
    "jp": "藍碧台に呼び出す人物を選択して下さい",
-   "en": ""
+   "en": "Choose the person you want to call to Ranpeki[n]Heights."
   },
   {
    "id": "000b64",
    "kind": "choice",
    "jp": "京羅樹に声をかける",
-   "en": ""
+   "en": "Ask Kyouragi"
   },
   {
    "id": "000b84",
    "kind": "choice",
    "jp": "鳳翔に声をかける",
-   "en": ""
+   "en": "Ask Houshou"
   },
   {
    "id": "000b9a",
    "kind": "choice",
    "jp": "他の人にする",
-   "en": ""
+   "en": "Someone else"
   },
   {
    "id": "001230",
    "kind": "dlg",
    "speaker": "？",
    "jp": "よう、[p:20]ますます[n]できるようになったんじゃないか？",
-   "en": ""
+   "en": "Hey.[p:20] You've gotten better and better, haven't you?"
   },
   {
    "id": "0013dc",
@@ -279,7 +279,7 @@
    "speaker": "？(紫上)",
    "joined": "before",
    "jp": "私も……[p:60]私も連れて行って……",
-   "en": ""
+   "en": "Me, too...[p:60] Please, take me with you, too..."
   },
   {
    "id": "001582",
@@ -287,7 +287,7 @@
    "speaker": "？",
    "joined": "after",
    "jp": "ねぇ、",
-   "en": ""
+   "en": "Hey,"
   },
   {
    "id": "00159a",
@@ -302,35 +302,35 @@
    "kind": "dlg",
    "speaker": "？(伽月)",
    "jp": "まったく、まだまだだよな～[p:65][n]やっぱり、あたしがいないとダメだろ？",
-   "en": ""
+   "en": "Jeez, you've still got a long way to go![p:65] See? You're[n]hopeless without me, huh?"
   },
   {
    "id": "001777",
    "kind": "dlg",
    "speaker": "？(若林)",
    "jp": "[c:ff32030004000000][c:ff340300][p:20][n]いや、[p:40]みんなが行ってこいって……",
-   "en": ""
+   "en": "[c:ff32030004000000][c:ff340300]...[p:20] Um, well,[p:40] everybody told me[n]to go with you..."
   },
   {
    "id": "0017c0",
    "kind": "dlg",
    "speaker": "？(若林)",
    "jp": "え？　いっ……いえ……[p:60][n]当然、[p:10]那須乃さんには内緒ですけど……",
-   "en": ""
+   "en": "Huh? N-No, um...[p:60] of course,[p:10] I'm keeping it a secret[n]from Nasuno-san, but..."
   },
   {
    "id": "001817",
    "kind": "dlg",
    "speaker": "？(若林)",
    "jp": "……すみません",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "001838",
    "kind": "dlg",
    "speaker": "？(若林)",
    "jp": "足手まといにならないように、[p:25][n]がんばります",
-   "en": ""
+   "en": "I'll do my best[p:25] not to drag you down."
   },
   {
    "id": "0019e0",
@@ -344,28 +344,28 @@
    "kind": "dlg",
    "speaker": "？(那須乃)",
    "jp": "あなた、[p:50]私の話を[n]聞いてませんでしたの？",
-   "en": ""
+   "en": "Were you[p:50] not listening to a word I said?"
   },
   {
    "id": "001a44",
    "kind": "dlg",
    "speaker": "？(那須乃)",
    "jp": "いいこと？　[p:40]二度は、言いませんわ！！",
-   "en": ""
+   "en": "Hear me well.[p:40] I shall not say it twice!!"
   },
   {
    "id": "001a81",
    "kind": "dlg",
    "speaker": "？(那須乃)",
    "jp": "あなたが、私のそばを[p:50][n]離れると言うのなら……",
-   "en": ""
+   "en": "If you insist[p:50] on leaving my side..."
   },
   {
    "id": "001ac6",
    "kind": "dlg",
    "speaker": "？(那須乃)",
    "jp": "これからは私が、[p:80][n]一生、[p:5]あなたに付き従いますわ！！",
-   "en": ""
+   "en": "then from now on, it is I[p:80] who shall follow you, for[n]as long[p:5] as I live!!"
   },
   {
    "id": "001c78",
@@ -379,21 +379,21 @@
    "kind": "dlg",
    "speaker": "？(琴音)",
    "jp": "じゃ～ん！！[p:55][n]にゃはは～！　[p:5]きちゃった～！",
-   "en": ""
+   "en": "Ta-daaa!![p:55] Nyahahaaa![p:5] Koto's heeere!"
   },
   {
    "id": "001ce1",
    "kind": "dlg",
    "speaker": "？(琴音)",
    "jp": "だってだって、[p:40]ずっとず～っと[p:10][n]いっしょだって、いったもん！[p:30]　ね！？",
-   "en": ""
+   "en": "'Cause, 'cause,[p:40] we said we'd be together forever[p:10] and[n]ever and EVER![p:30] Right!?"
   },
   {
    "id": "001d42",
    "kind": "dlg",
    "speaker": "？(琴音)",
    "jp": "ねぇねぇ、[p:60]アルもつれてっていい？",
-   "en": ""
+   "en": "Hey, hey,[p:60] can Al come, too?"
   },
   {
    "id": "001ee0",
@@ -407,14 +407,14 @@
    "kind": "dlg",
    "speaker": "？(宝蔵院)",
    "jp": "旅は道連れ、[p:30]世は情け！[p:70][n]さぁ、[p:30]ともに[p:30]鎮守人の道を[p:10]歩もうかの！",
-   "en": ""
+   "en": "A traveler needs a companion,[p:30] and we all need a[n]wee bit of kindness![p:70][w]Come,[p:30] lad, let us walk[p:30] the shizumori's path[p:10][n]together!"
   },
   {
    "id": "001f68",
    "kind": "dlg",
    "speaker": "？(宝蔵院)",
    "jp": "が[p:10]は[p:10]は[p:10]は[p:10]は[p:10]は[p:10]は[p:10]は！！",
-   "en": ""
+   "en": "Ga[p:10]ha[p:10]ha[p:10]ha[p:10]ha[p:10]ha[p:10]ha[p:10]ha!!"
   },
   {
    "id": "0020fe",
@@ -430,28 +430,28 @@
    "speaker": "？(飛河)",
    "joined": "before",
    "jp": "キミの戦場は、[p:50]僕の戦場でもある",
-   "en": ""
+   "en": "Your battlefield[p:50] is my battlefield."
   },
   {
    "id": "002153",
    "kind": "dlg",
    "speaker": "？(飛河)",
    "jp": "僕の背中を任せることができる人間は、[p:70][n]キミしかいない……",
-   "en": ""
+   "en": "There is only one person I trust to watch my back.[p:70][n]You..."
   },
   {
    "id": "0021a2",
    "kind": "dlg",
    "speaker": "？(飛河)",
    "jp": "ともに行こう……",
-   "en": ""
+   "en": "We go together..."
   },
   {
    "id": "0021c5",
    "kind": "dlg",
    "speaker": "？(飛河)",
    "jp": "新たなる戦いが、[n]僕たちを待っている",
-   "en": ""
+   "en": "A new battle is waiting for us."
   },
   {
    "id": "002361",
@@ -465,28 +465,28 @@
    "kind": "dlg",
    "speaker": "？(御神)",
    "jp": "な、[p:40]何や何や、[p:30]水くさいやないかい！[p:50][n]困った時は、お互い様やろ？",
-   "en": ""
+   "en": "Hey,[p:40] what's this, what's this,[p:30] leavin' me out in the[n]cold, pal!?[p:50][w]When one of us is in a jam, we help each other out,[n]right?"
   },
   {
    "id": "0023df",
    "kind": "dlg",
    "speaker": "？(御神)",
    "jp": "ん？　[p:35]どないしてん？[p:60][n]約束したやないかい！",
-   "en": ""
+   "en": "Hm?[p:35] What's the matter?[p:60] We made a promise, didn't[n]we?"
   },
   {
    "id": "002424",
    "kind": "dlg",
    "speaker": "？(御神)",
    "jp": "……早すぎる？[p:50][n]何、細かいこと言うとんねん！",
-   "en": ""
+   "en": "...It's too soon?[p:50] Aw, quit sweating the small stuff!"
   },
   {
    "id": "002467",
    "kind": "dlg",
    "speaker": "？(御神)",
    "jp": "さぁ、[p:40]最強タッグ再結成や！！[p:50][n]行くで行くで～！！",
-   "en": ""
+   "en": "All right,[p:40] the greatest tag team of all time is back[n]together!![p:50] Here we go, here we gooo!!"
   },
   {
    "id": "002605",
@@ -500,21 +500,21 @@
    "kind": "dlg",
    "speaker": "？(姫宮)",
    "jp": "思ったとおり……[p:45]あなたの顔を見て、[p:45][n]胸のつかえが取れたわ！",
-   "en": ""
+   "en": "Just like I thought...[p:45] One look at your face,[p:45] and all[n]my worries, like, totally melted away!"
   },
   {
    "id": "00267b",
    "kind": "dlg",
    "speaker": "？(姫宮)",
    "jp": "今度は、[p:5]絶対に離れない！[p:60][n]あなたに、[p:5]何て言われたって……",
-   "en": ""
+   "en": "This time,[p:5] I'm never letting go![p:60] I don't care[p:5] what[n]you say to me..."
   },
   {
    "id": "0026d2",
    "kind": "dlg",
    "speaker": "？(姫宮)",
    "jp": "ぜ～ったい離れないんだからっ！！",
-   "en": ""
+   "en": "I'm never, EVER letting you go!!"
   },
   {
    "id": "00286c",
@@ -528,7 +528,7 @@
    "kind": "dlg",
    "speaker": "？(京羅樹)",
    "jp": "ハロー、[p:40]奇遇だねぇ……[p:60][n]また同じ時を[p:20]楽しもうぜ！！",
-   "en": ""
+   "en": "Hello, baby.[p:40] Fancy meeting you here...[p:60] Let's live it[n]up[p:20] in the same moment again!!"
   },
   {
    "id": "002a33",
@@ -542,7 +542,7 @@
    "kind": "dlg",
    "speaker": "？(鳳翔)",
    "jp": "自分の気持ちに正直に生きようと思う[p:130][n]これからは、[p:70]ともに……",
-   "en": ""
+   "en": "I intend to live true to my own feelings.[p:130] From now[n]on,[p:70] together with you..."
   },
   {
    "id": "002f6e",
@@ -555,138 +555,138 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "どうしたの？　[c:ff32030001000000][c:ff340300]",
-   "en": ""
+   "en": "Is something the matter, [c:ff32030001000000][c:ff340300]?"
   },
   {
    "id": "002fc9",
    "kind": "choice",
    "jp": "これからの執行部について聞く",
-   "en": ""
+   "en": "Ask about the Committee's future"
   },
   {
    "id": "002feb",
    "kind": "choice",
    "jp": "これからの紫上　結奈について聞く",
-   "en": ""
+   "en": "Ask about Yuina Shinokami's future"
   },
   {
    "id": "003028",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それはね",
-   "en": ""
+   "en": "Well, you see..."
   },
   {
    "id": "003048",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "今までと変わらない[p:60][n]いえ、[p:40]私が変わらせない",
-   "en": ""
+   "en": "It will be just as it has always been.[p:60] No,[p:40] I will not[n]let it change."
   },
   {
    "id": "003098",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "これからも、みんなでがんばりましょう[p:100][n][r:あやひ　]総[r:　とさま]代同様、[p:60]私もあなたに[p:50]期待しています",
-   "en": ""
+   "en": "Let us go on doing our best together, all of us.[p:100][w]Just as Ayahito-sama did when he was President,[p:60] I[n]too[p:50] expect great things of you."
   },
   {
    "id": "003135",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ",
-   "en": ""
+   "en": "Hehehe."
   },
   {
    "id": "003159",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "急にそんなこと聞くなんて……[p:130][n]……私は、[p:50]みんなを引っ張っていきたい",
-   "en": ""
+   "en": "What a thing to ask me, all of a sudden...[p:130] ...I[p:50] want[n]to be the one who leads everyone."
   },
   {
    "id": "0031c1",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "まだまだ総代としては[p:50][n]未熟な私ですけど……",
-   "en": ""
+   "en": "I still have so much to learn as President,[p:50] but..."
   },
   {
    "id": "003207",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "戦いの犠牲になった人たちが、[p:80][n]守りたかったものが、",
-   "en": ""
+   "en": "Everything that those who fell in battle[p:80][n]wished to protect..."
   },
   {
    "id": "003250",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そして[p:20]これからも、[p:70][n]この[p:30]郷が残るように……",
-   "en": ""
+   "en": "I want it all to live on,[p:20] for all time to come,[p:70][n]together with this[p:30] village..."
   },
   {
    "id": "0032a9",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だから、[p:90]これからも[n]よろしくお願いします",
-   "en": ""
+   "en": "And so,[p:90] I hope I may go on relying on you."
   },
   {
    "id": "003306",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でもね[p:70][n]もし……[p:90]もしもですよ",
-   "en": ""
+   "en": "But, you know,[p:70] if...[p:90] and I do mean if..."
   },
   {
    "id": "00334d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたが、[p:50]ここを去るようなことが[n]あっても、",
-   "en": ""
+   "en": "if the day should ever come[p:50] when you leave this[n]place,"
   },
   {
    "id": "003390",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私は止めません",
-   "en": ""
+   "en": "I will not stop you."
   },
   {
    "id": "0033b6",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私は、[p:60]この一年……[p:70][n]あなたと[p:60]部で過ごしたこの一年間で、",
-   "en": ""
+   "en": "Because in this one year...[p:60] this one year[p:70] I spent with[n]you[p:60] on the Committee,"
   },
   {
    "id": "00340b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "勇気という言葉を[p:20]覚えたから……",
-   "en": ""
+   "en": "I learned[p:20] what the word courage means..."
   },
   {
    "id": "00344b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ありがとう……[p:90][n]私に[p:10]勇気をくれた人",
-   "en": ""
+   "en": "Thank you...[p:90] You are the one[p:10] who gave me courage."
   },
   {
    "id": "00350b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "最後に……",
-   "en": ""
+   "en": "There is one last thing..."
   },
   {
    "id": "003528",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私、[p:60]生徒自治執行部総代[p:80]・紫上　結奈は[p:160][n]あなたのことが[p:140]好きです",
-   "en": ""
+   "en": "I,[p:60] Yuina Shinokami,[p:80] President of the Student[n]Executive Committee,[p:160] am...[p:140] in love with you."
   },
   {
    "id": "003672",
@@ -699,61 +699,61 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "どうしたの？　[c:ff32030003000000][c:ff340300]",
-   "en": ""
+   "en": "What's up, [c:ff32030003000000][c:ff340300]?"
   },
   {
    "id": "0036cd",
    "kind": "choice",
    "jp": "これからの執行部について聞く",
-   "en": ""
+   "en": "Ask about the Committee's future"
   },
   {
    "id": "0036ef",
    "kind": "choice",
    "jp": "これからの一之瀬　伽月について聞く",
-   "en": ""
+   "en": "Ask about Kazuki Ichinose's future"
   },
   {
    "id": "003734",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何、言ってんの？",
-   "en": ""
+   "en": "What're you talking about?"
   },
   {
    "id": "003762",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いろいろあったけどさ、[p:40][n]これからも[p:20]変わらないよ",
-   "en": ""
+   "en": "A lot of stuff happened, but[p:40] nothing's gonna[p:20][n]change from here on."
   },
   {
    "id": "0037ab",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "変わるなんて、あたしが許さない！",
-   "en": ""
+   "en": "'Cause I'm not gonna LET it change!"
   },
   {
    "id": "0037fc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……実はね、[p:50]今回の騒ぎ……",
-   "en": ""
+   "en": "...Y'know,[p:50] this whole mess..."
   },
   {
    "id": "00382d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……途中から解ってたんだ……[p:35][n]あたしのせいだって……",
-   "en": ""
+   "en": "...Partway through, I figured it out...[p:35] that it was[n]because of me..."
   },
   {
    "id": "00387d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "でも……[p:50]自分でも、[p:10][n]どうしようもなくって……",
-   "en": ""
+   "en": "But...[p:50] there wasn't anything[p:10] I could do about it..."
   },
   {
    "id": "0038c4",
@@ -761,14 +761,14 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "ホント……[p:20]情けないよ",
-   "en": ""
+   "en": "Man...[p:20] How pathetic is that?"
   },
   {
    "id": "0038f2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "だからさ、[p:30]今度は、[p:10]あたしが守るんだ",
-   "en": ""
+   "en": "So[p:30] this time,[p:10] I'm gonna be the one who does the[n]protecting."
   },
   {
    "id": "00392f",
@@ -776,77 +776,77 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "これ以上、何も変わらないように……",
-   "en": ""
+   "en": "So that nothing else has to change..."
   },
   {
    "id": "003962",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "大丈夫だって！",
-   "en": ""
+   "en": "Hey, it'll be okay!"
   },
   {
    "id": "003983",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あんたも守ってやるから！[p:55][n]これからも、ずっと……",
-   "en": ""
+   "en": "I'm gonna protect you, too![p:55] From now on, always..."
   },
   {
    "id": "0039e6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、あたし？　[p:40]あたしは変わらないよ",
-   "en": ""
+   "en": "M-Me?[p:40] I'm not gonna change."
   },
   {
    "id": "003a35",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ほら、[p:10]一年前、[p:30]この丘で言ったこと、[p:10][n]覚えてる？",
-   "en": ""
+   "en": "Hey,[p:10] a year ago,[p:30] what I said up on this hill...[p:10] You[n]remember?"
   },
   {
    "id": "003a82",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしさ、[p:30]これからはその言葉に[n]ウソがないようにしたいんだ",
-   "en": ""
+   "en": "Well,[p:30] from now on, I wanna make sure those words[n]never turn into a lie."
   },
   {
    "id": "003ad8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "今度こそ……[p:30]絶対に……",
-   "en": ""
+   "en": "This time...[p:30] for real..."
   },
   {
    "id": "003b1d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あっ……[p:10]でも、[p:5]ひとつだけ……",
-   "en": ""
+   "en": "Oh...[p:10] but[p:5] there's just one thing..."
   },
   {
    "id": "003b59",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "これから……少しずつだけど、[p:20][n]変えたいものがある……[p:20]かな",
-   "en": ""
+   "en": "From here on... bit by bit,[p:20] there's one thing I do[n]wanna change...[p:20] I guess."
   },
   {
    "id": "003bbc",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へへっ、[p:30]なんだと思う？",
-   "en": ""
+   "en": "Heheh,[p:30] what do you think it is?"
   },
   {
    "id": "003be9",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……教えてほしい？",
-   "en": ""
+   "en": "...Want me to tell you?"
   },
   {
    "id": "003c13",
@@ -854,63 +854,63 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "えーっとねぇ……",
-   "en": ""
+   "en": "Weeell, it's..."
   },
   {
    "id": "003c34",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やっぱ、秘密！！　[p:10]にゃははは……",
-   "en": ""
+   "en": "Nah, it's a secret!![p:10] Nyahahaha..."
   },
   {
    "id": "003cee",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ……[p:30]よーし！[p:40][n]しょうがないから教えてやるよ！",
-   "en": ""
+   "en": "Phew...[p:30] Okaaay![p:40] Guess I got no choice, so I'll tell[n]you!"
   },
   {
    "id": "003d39",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それはね……[p:40]アンタとの[p:30]関係！！",
-   "en": ""
+   "en": "It's...[p:40] how things are[p:30] between you and me!!"
   },
   {
    "id": "003d72",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うひぃ～[p:40][n]はずかしいぃ～",
-   "en": ""
+   "en": "Eeeeek![p:40] That's so embarrassiiing!"
   },
   {
    "id": "003da1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmmm..."
   },
   {
    "id": "003dbe",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やっぱり、今のナシ！！[p:5][n]やり直し！！　[p:10]えっと……",
-   "en": ""
+   "en": "Nope, scratch that one!![p:5] Do-over!![p:10] Umm..."
   },
   {
    "id": "003e09",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたし……[p:50][n]アンタのこと、好きだよ！",
-   "en": ""
+   "en": "I...[p:50] I love you, y'know!"
   },
   {
    "id": "003e44",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "きゃ～、[p:5]言っちゃった～！！",
-   "en": ""
+   "en": "Aaah,[p:5] I saaaid it!!"
   },
   {
    "id": "003f64",
@@ -923,145 +923,145 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "どうしたんですか？　[c:ff32030004000000][c:ff340300]",
-   "en": ""
+   "en": "What is it, [c:ff32030004000000][c:ff340300]?"
   },
   {
    "id": "003fc5",
    "kind": "choice",
    "jp": "これからの執行部について聞く",
-   "en": ""
+   "en": "Ask about the Committee's future"
   },
   {
    "id": "003fe7",
    "kind": "choice",
    "jp": "これからの若林　誠について聞く",
-   "en": ""
+   "en": "Ask about Makoto Wakabayashi's future"
   },
   {
    "id": "004028",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ぼ、[p:10]僕に[p:30]そんなこと聞くんですか？[p:90][n]そういうことは[p:20]紫上さんのほうが……",
-   "en": ""
+   "en": "Y-You're[p:10] asking[p:30] ME that?[p:90] Um, for that sort of[n]thing,[p:20] Shinokami-san would be better..."
   },
   {
    "id": "00409a",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ははは……[p:30]以前の僕なら、[p:35][n]そんな風に言ってたかもしれません",
-   "en": ""
+   "en": "Hahaha...[p:30] The old me[p:35] might've said something like[n]that."
   },
   {
    "id": "0040fa",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "これでも少しは成長してるんですよ[p:80][n]執行部……[p:40]いえ、[p:65]この郷は変わりません",
-   "en": ""
+   "en": "I've grown a little, you know, even if it doesn't[n]show.[p:80][w]The Committee...[p:40] no,[p:65] this village won't change."
   },
   {
    "id": "004164",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "僕らのような若い世代が、[p:50][n]しっかりと[p:45]足を踏みしめていけば……",
-   "en": ""
+   "en": "As long as we young people[p:50] keep our feet planted[p:45][n]firmly on the ground..."
   },
   {
    "id": "0041c0",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "……いつまでも",
-   "en": ""
+   "en": "...it never will."
   },
   {
    "id": "0041fd",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ぼ、[p:20]僕ですか？[p:60][n]そうですね……",
-   "en": ""
+   "en": "M-[p:20]Me?[p:60] Let me see..."
   },
   {
    "id": "004241",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "基本的には、[p:20]あんまり変わらないと[n]思います",
-   "en": ""
+   "en": "Basically,[p:20] I don't think I'll change all that much."
   },
   {
    "id": "004287",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "相変わらず那須乃さんに[n]仕えているでしょうし……[p:10]ははは",
-   "en": ""
+   "en": "I expect I'll be serving Nasuno-san, same as ever...[p:10][n]Hahaha."
   },
   {
    "id": "0042e4",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "でも僕は、[p:50]自分の弱さを知りました[p:90][n]そして、[p:60]人の強さを知りました",
-   "en": ""
+   "en": "But[p:50] I've come to know my own weakness.[p:90] And[p:60] I've[n]come to know how strong people are."
   },
   {
    "id": "004346",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "これは、[p:60]これからの僕にとって、[p:60][n]かけがえのない一歩となるでしょう",
-   "en": ""
+   "en": "As I go on from here,[p:60] I think that will prove to be[p:60] a[n]step I wouldn't trade for anything."
   },
   {
    "id": "0043b9",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そしてそれを教えてくれたのは、[p:40][n]他でもない……[p:40]あなたです",
-   "en": ""
+   "en": "And the one who taught me that[p:40] was none other[n]than...[p:40] you."
   },
   {
    "id": "004411",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "たぶん……[p:50]近い将来、[p:80]あなたは、[n]この郷を飛び出していく",
-   "en": ""
+   "en": "I think...[p:50] someday soon,[p:80] you're going to fly away[n]from this village."
   },
   {
    "id": "004467",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "それは、[p:60][n]変えられない運命だと思います",
-   "en": ""
+   "en": "And I think[p:60] that's a destiny nobody can change."
   },
   {
    "id": "0044a4",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "でも、[p:80]迷わずその道を歩く[p:90][n][c:ff69040103]それが、[p:40]あなたの宿命でしょうから……",
-   "en": ""
+   "en": "But[p:80] you'll walk that road without wavering.[p:90][n][c:ff69040103]Because that[p:40] is what you were born to do..."
   },
   {
    "id": "004589",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "その姿を[p:120]僕は……",
-   "en": ""
+   "en": "And when I see you walking that road,[p:120] I..."
   },
   {
    "id": "0045b5",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "常に[p:30]目標としていきたい",
-   "en": ""
+   "en": "I always want[p:30] to follow your example."
   },
   {
    "id": "0045e2",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そして僕は、[p:40]この郷を守ります",
-   "en": ""
+   "en": "And I[p:40] will protect this village."
   },
   {
    "id": "004615",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あなたが[p:60]安心して旅立てるように",
-   "en": ""
+   "en": "So that you[p:60] can set out on your journey without a[n]worry."
   },
   {
    "id": "004739",
@@ -1074,110 +1074,110 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "何ですの？　[c:ff32030005000000][c:ff340300]",
-   "en": ""
+   "en": "What is it, [c:ff32030005000000][c:ff340300]?"
   },
   {
    "id": "004799",
    "kind": "choice",
    "jp": "これからの執行部について聞く",
-   "en": ""
+   "en": "Ask about the Committee's future"
   },
   {
    "id": "0047bb",
    "kind": "choice",
    "jp": "これからの那須乃　美沙紀について聞く",
-   "en": ""
+   "en": "Ask about Misaki Nasuno's future"
   },
   {
    "id": "004809",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "はぁ？　[p:60]何をとぼけたことを？",
-   "en": ""
+   "en": "I beg your pardon?[p:60] What sort of silly question is[n]that?"
   },
   {
    "id": "004843",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく、[p:50]私は[p:5]それほど[p:5]暇では[n]ありませんわ",
-   "en": ""
+   "en": "Honestly,[p:50] I have[p:5] hardly[p:5] the time to spare."
   },
   {
    "id": "00488e",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……まあ、[p:40]強いて言うならば……",
-   "en": ""
+   "en": "...Well,[p:40] if you insist on an answer..."
   },
   {
    "id": "0048d5",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私の目が[p:20]黒いうちは、",
-   "en": ""
+   "en": "So long as I[p:20] draw breath,"
   },
   {
    "id": "004903",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あなたよりも優秀な人材を集めて、[n]発展させていくに決まってますわ",
-   "en": ""
+   "en": "I shall recruit people more capable than you and[n]make the Committee flourish.[w]That goes without saying."
   },
   {
    "id": "004958",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほほほ[p:20]ほ[p:10]ほ[p:10]ほほ",
-   "en": ""
+   "en": "Oho[p:20]ho[p:10]ho[p:10]hoho!"
   },
   {
    "id": "0049ad",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私のことなど、[c:ff7817001e0080][p:5][n]どうでもよいでしょう！！",
-   "en": ""
+   "en": "What does it matter[c:ff7817001e0080][p:5] what becomes of me!!"
   },
   {
    "id": "0049fa",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それより、あなた！！[p:20][n]もう少し、しっかりしてくださらないと",
-   "en": ""
+   "en": "Never mind that. YOU, sir!![p:20] Unless you pull yourself[n]together a little..."
   },
   {
    "id": "004a5d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "いつまでたっても、[p:40][n]私のお荷物なんですから……",
-   "en": ""
+   "en": "you shall be nothing but[p:40] a burden to me for the rest[n]of your days..."
   },
   {
    "id": "004ac7",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……いいこと？[p:80][n]これからは、[p:65]私に付き従い……",
-   "en": ""
+   "en": "...Now hear me.[p:80] From this day on,[p:65] you shall attend[n]upon me..."
   },
   {
    "id": "004b10",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "一緒にいることを[p:20]命じますわ",
-   "en": ""
+   "en": "and I command you[p:20] to stay by my side."
   },
   {
    "id": "004bc6",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "何をボーっとしているのです？[p:45][n]俗人にもかかわらず、[p:35]この私に……",
-   "en": ""
+   "en": "What are you gaping at?[p:45] Though you are but a[n]commoner,[p:35] it is I..."
   },
   {
    "id": "004c21",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "那須乃　美沙紀に愛されることを[p:50][n]光栄に思いなさい！！",
-   "en": ""
+   "en": "it is Misaki Nasuno who loves you.[p:50] Consider it an[n]honor!!"
   },
   {
    "id": "004d5b",
@@ -1190,19 +1190,19 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "なあになあに？　[c:ff32030006000000][c:ff340300]",
-   "en": ""
+   "en": "What is it, what is it, [c:ff32030006000000][c:ff340300]?"
   },
   {
    "id": "004db8",
    "kind": "choice",
    "jp": "これからの郷について聞く",
-   "en": ""
+   "en": "Ask about the village's future"
   },
   {
    "id": "004dd6",
    "kind": "choice",
    "jp": "これからの真田　琴音について聞く",
-   "en": ""
+   "en": "Ask about Kotone Sanada's future"
   },
   {
    "id": "004e1e",
@@ -1216,112 +1216,112 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、[p:40]むずかしいこと、わかんないけど[p:60][n]みんなのこと、すきなのっ！",
-   "en": ""
+   "en": "Koto[p:40] doesn't get hard stuff, but[p:60] Koto loves[n]everybody!"
   },
   {
    "id": "004e97",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "だからね、[p:40]ずっとず～っと、[p:10][n]みんなといっしょにいるの！",
-   "en": ""
+   "en": "So[p:40] Koto's gonna stay with everybody[p:10] forever and[n]ever and EVER!"
   },
   {
    "id": "004ef3",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……なんで、そんなこときくの？[p:60][n]へんなの～！　[p:40]にゃははっ！",
-   "en": ""
+   "en": "...How come you're asking that?[p:60] You're so funnyyy![p:40][n]Nyahaha!"
   },
   {
    "id": "004f48",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "だってだって、[p:50]ずっとず～っと[n]いっしょだもんね！",
-   "en": ""
+   "en": "'Cause, 'cause,[p:50] we're gonna be together forever and[n]ever and EVER!"
   },
   {
    "id": "004fab",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、[p:20]これからすっごくすっごく[n][c:ff7817001e0080][p:5]おっきくなるぅ～！",
-   "en": ""
+   "en": "Koto's[p:20] gonna get really, really,[c:ff7817001e0080][p:5] REALLY biiig!"
   },
   {
    "id": "00500a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "？？？　[p:40]え？　[p:50]ちがうの？[p:90][n]じゃあじゃあ……[p:60]うんと……[p:60]えっと……",
-   "en": ""
+   "en": "???[p:40] Huh?[p:50] That's not it?[p:90] Then, then...[p:60] ummm...[p:60][n]uhhh..."
   },
   {
    "id": "00507a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あ、そおだ！　[p:60]ずっとず～っと[p:40][n]いっしょにいるよ！",
-   "en": ""
+   "en": "Oh, Koto knows![p:60] Koto's gonna stay with you forever[p:40][n]and ever and EVER!"
   },
   {
    "id": "0050e3",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あ、[p:20]あれ……[p:30]なんでだろ？[p:50][n]なみだが……[p:30]でてきちゃう……",
-   "en": ""
+   "en": "H-[p:20]Huh...?[p:30] How come...?[p:50] There's tears...[p:30] coming out..."
   },
   {
    "id": "005141",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "なんだかとっても……[p:40]こわいよ……[p:70][n]おむねのまんなかが……[p:40]いたいよ……",
-   "en": ""
+   "en": "It's really, really...[p:40] scary...[p:70] Right in the middle of[n]Koto's chest...[p:40] it hurts..."
   },
   {
    "id": "0051a9",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴のこと……[p:60]おいてかないよね？[p:90][n]ひとりぼっちにしないよね？",
-   "en": ""
+   "en": "You're not gonna[p:60] leave Koto behind, are you?[p:90][n]You're not gonna leave Koto all alone?"
   },
   {
    "id": "005209",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ずっとず～っと、[p:30]いっしょだよね！？[p:60][n]おやくそく……[p:30]したもんね？",
-   "en": ""
+   "en": "We'll be together[p:30] forever and ever, right!?[p:60] You...[p:30][n]You promised, right?"
   },
   {
    "id": "0052e9",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……でもね、[p:40]琴、[p:30]しってるよ……",
-   "en": ""
+   "en": "...But, you know,[p:40] Koto[p:30] knows..."
   },
   {
    "id": "005327",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いつかきっと、[p:60][n]かえってきてくれるでしょ？",
-   "en": ""
+   "en": "Someday, for sure,[p:60] you'll come back home, won't[n]you?"
   },
   {
    "id": "00536d",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "それまでね、[p:50]琴ね、[p:50][n]いいこにしてまってるね！",
-   "en": ""
+   "en": "And until then,[p:50] Koto's[p:50] gonna be good and wait for[n]you!"
   },
   {
    "id": "0053b4",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "だから……[p:40]だから、[p:20]わすれないでね！[p:70][n]ぜったいぜったい、[p:40]おむかえにきてね！",
-   "en": ""
+   "en": "So...[p:40] so[p:20] don't forget, okay?[p:70] You've gotta, gotta,[n]GOTTA[p:40] come and get Koto!"
   },
   {
    "id": "00541f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いつまでもずっと……[p:80]だ～いすきよっ！",
-   "en": ""
+   "en": "For always and always...[p:80] Koto looooves you!"
   },
   {
    "id": "005545",
@@ -1334,166 +1334,166 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なんだ？　[c:ff32030007000000][c:ff340300]",
-   "en": ""
+   "en": "Well now, what's on yer mind, [c:ff32030007000000][c:ff340300]?"
   },
   {
    "id": "00559e",
    "kind": "choice",
    "jp": "これからの郷について聞く",
-   "en": ""
+   "en": "Ask about the village's future"
   },
   {
    "id": "0055bc",
    "kind": "choice",
    "jp": "これからの宝蔵院　鼎について聞く",
-   "en": ""
+   "en": "Ask about Kanae Houzouin's future"
   },
   {
    "id": "005601",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "わは[p:20]は[p:20]は[p:20]は",
-   "en": ""
+   "en": "Wahaha[p:20]ha[p:20]ha[p:20]ha!"
   },
   {
    "id": "00562c",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "何を言い出すかと思えば、[p:50][n]そんなことか！",
-   "en": ""
+   "en": "Here I was wondering what ye'd come out with,[p:50] and[n]it's only that!"
   },
   {
    "id": "005678",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お主と結ちゃんがおれば、[p:30][n]ワシなどいなくても心配ないだろうが！",
-   "en": ""
+   "en": "With ye and Yui-chan here,[p:30] there's naught to fret[n]about, even without the likes of me!"
   },
   {
    "id": "0056da",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "生徒自治執行部は[p:20]安泰じゃい！[p:40][n]わっ[p:20]はっ[p:5]はっ[p:5]はっ[p:5]はっ[p:5]は！！",
-   "en": ""
+   "en": "The Student Executive Committee's[p:20] in safe hands, I[n]tell ye![p:40] Gah[p:20]ha[p:5]ha[p:5]ha[p:5]ha[p:5]ha!!"
   },
   {
    "id": "005754",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うん？　[p:40]ワシかぁ？[c:ff7817001e0080][p:60][n]ワシもいいかげん、[p:20]卒業せんとな！",
-   "en": ""
+   "en": "Hm?[p:40] Myself, ye mean?[c:ff7817001e0080][p:60] It's high time[p:20] I graduated,[n]too!"
   },
   {
    "id": "0057bb",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "出席率の関係上、[p:60][n]単位が微妙ではあるがな……",
-   "en": ""
+   "en": "Though with my attendance what it is,[p:60] it's touch[n]and go whether I've the credits..."
   },
   {
    "id": "00581e",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "卒業しても、[p:40]稼業は継がぬことにした！",
-   "en": ""
+   "en": "But I've decided. Even when I graduate,[p:40] I'll not be[n]taking on the family trade!"
   },
   {
    "id": "005860",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "オヤジ殿が、[p:40]郷のお偉方へ[p:40][n]どんなに圧力をかけようとも、",
-   "en": ""
+   "en": "No matter how hard my old man[p:40] leans on[p:40] the[n]village bigwigs,"
   },
   {
    "id": "0058b8",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "屈するわけにはいかなくなったからの",
-   "en": ""
+   "en": "I've good reason now not to knuckle under to him."
   },
   {
    "id": "0058fa",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ワシは、[p:30]鎮守人となり、[p:55][n]全国の治安を守り抜くぞ！",
-   "en": ""
+   "en": "I'll become[p:30] a shizumori,[p:55] and keep the peace the[n]whole country over!"
   },
   {
    "id": "005952",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お主もいつかは、[p:60]鎮守人になろう……",
-   "en": ""
+   "en": "One day[p:60] ye'll be a shizumori yerself, lad..."
   },
   {
    "id": "005998",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お互い、[p:60]その日を楽しみに[n]しようではないか！",
-   "en": ""
+   "en": "Let us both[p:60] look forward to that day, lad!"
   },
   {
    "id": "005a60",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "しかし、[p:60]お主も不思議な男よ",
-   "en": ""
+   "en": "Still,[p:60] ye're a strange one, lad."
   },
   {
    "id": "005a93",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お主と出会うてから一年未満だが……",
-   "en": ""
+   "en": "It's not been a year since I met ye..."
   },
   {
    "id": "005aca",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "数多の戦を通じ、[p:60]幾万もの言葉を[n]交わした気がする……",
-   "en": ""
+   "en": "but through all those battles,[p:60] I feel we've traded[n]words by the tens of thousands..."
   },
   {
    "id": "005b17",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ワシにとって、[p:60]お主はもはや、[p:65][n]一生涯のダチだわい",
-   "en": ""
+   "en": "To me,[p:60] ye're already[p:65] a friend for life."
   },
   {
    "id": "005b64",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "もしお主がこの先、[p:60]困難にぶち当たり、[p:60][n]どうしようもなくなったその時は……",
-   "en": ""
+   "en": "If ever ye run smack into trouble[p:60] on the road[n]ahead,[p:60] and there's naught more ye can do..."
   },
   {
    "id": "005bc9",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "この[p:20]宝蔵院　鼎、",
-   "en": ""
+   "en": "then I,[p:20] Kanae Houzouin,"
   },
   {
    "id": "005bf2",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "いかなることがあろうとも[p:25]馳せ参じ、[p:50][n]そなたの力となろう！",
-   "en": ""
+   "en": "will come running to ye, come what may,[p:25] and[p:50] lend[n]ye my strength!"
   },
   {
    "id": "005c47",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "戦いにおいては[p:40]お主の剣、[p:50][n]そして[p:30]盾となろうぞ！！",
-   "en": ""
+   "en": "In battle,[p:40] I'll be yer sword,[p:50] and[p:30] I'll be yer shield!!"
   },
   {
    "id": "005c98",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "……っと、[p:40]まずは[p:40]卒業だのー……",
-   "en": ""
+   "en": "...Ah, but[p:40] first[p:40] there's that wee matter of[n]graduating..."
   },
   {
    "id": "005dbc",
@@ -1506,145 +1506,145 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "何か用か？　[c:ff32030009000000][c:ff340300]",
-   "en": ""
+   "en": "You need something, [c:ff32030009000000][c:ff340300]?"
   },
   {
    "id": "005e15",
    "kind": "choice",
    "jp": "これからのことについて聞く",
-   "en": ""
+   "en": "Ask what happens from here on"
   },
   {
    "id": "005e35",
    "kind": "choice",
    "jp": "これからの飛河　薙について聞く",
-   "en": ""
+   "en": "Ask about Nagi Hikawa's future"
   },
   {
    "id": "005e70",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "何かと思えば……",
-   "en": ""
+   "en": "So that is all..."
   },
   {
    "id": "005e98",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕たちは月詠に戻る、[p:60]そして、[p:60][n]これまでと変わらぬ毎日を送るだろう",
-   "en": ""
+   "en": "We return to Tsukuyomi.[p:60] Then[p:60] our days go on as[n]they always have."
   },
   {
    "id": "005ef3",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミと戦ったこと、[p:20]忘れない[p:110][n]キミは僕を……[p:70]いや、[p:40]僕達を変えた",
-   "en": ""
+   "en": "I fought beside you. I will not[p:20] forget it.[p:110] You[n]changed me...[p:70] No.[p:40] You changed all of us."
   },
   {
    "id": "005f57",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それは……",
-   "en": ""
+   "en": "And that..."
   },
   {
    "id": "005f74",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "これから始まる、いつもと同じ毎日に、[p:60][n]少しだけ変化をもたらすだろう……",
-   "en": ""
+   "en": "will change our usual days from here on,[p:60] if only a[n]little..."
   },
   {
    "id": "005fe1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが良いことなのか、[p:60][n]悪いことなのか……",
-   "en": ""
+   "en": "Whether that is a good thing[p:60] or a bad thing..."
   },
   {
    "id": "006027",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "今の僕には、わからない……",
-   "en": ""
+   "en": "I don't know yet..."
   },
   {
    "id": "00606a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕は僕……",
-   "en": ""
+   "en": "I'm still me..."
   },
   {
    "id": "006092",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ただ、[p:50]キミと出会う前から比べると、[p:70][n]少しずつ…",
-   "en": ""
+   "en": "But[p:50] compared to before I met you,[p:70] slowly..."
   },
   {
    "id": "0060e0",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "だが、[p:60]確実に変化している……[p:120][n]こんな気分を味わうのも悪くない……",
-   "en": ""
+   "en": "but[p:60] surely, I am changing...[p:120] It's not a bad feeling..."
   },
   {
    "id": "006153",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "キミといると、[p:60]自分の中の、[p:20][n]遠い昔に失った大事なものを思い出す",
-   "en": ""
+   "en": "When I'm with you,[p:60] I remember something precious[p:20][n]that I lost a long time ago."
   },
   {
    "id": "0061b1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "もしかしたら僕は、[p:50]この郷での生活を[n]楽しんでいたのかもしれない……",
-   "en": ""
+   "en": "Perhaps[p:50] I enjoyed living in this village..."
   },
   {
    "id": "00628d",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "過去だけじゃない……",
-   "en": ""
+   "en": "It is not only the past..."
   },
   {
    "id": "0062b4",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "この短い時間の中で、[p:60][n]僕は、[p:20]新たな宝を手に入れた",
-   "en": ""
+   "en": "In this short time,[p:60] I[p:20] found a new treasure."
   },
   {
    "id": "0062ff",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それは、[p:60]キミと僕は……[p:90][n]紛れもなく戦友だったという事実",
-   "en": ""
+   "en": "The fact that[p:60] you and I...[p:90] were truly[n]comrades-in-arms."
   },
   {
    "id": "006350",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "この、何者にも覆せない事実を胸に、[p:80][n]僕は[p:20]僕の意志で戦場へ向かう",
-   "en": ""
+   "en": "Nobody can ever undo that fact. I carry it with me,[p:80][n]and I go into battle[p:20] of my own free will."
   },
   {
    "id": "0063a9",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "もう、[p:60]人形などと言わせない……",
-   "en": ""
+   "en": "Nobody[p:60] will call me a doll again..."
   },
   {
    "id": "0063de",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕は僕であり続けることが[p:20][n]できるのだから……",
-   "en": ""
+   "en": "Because I can go on[p:20] being myself..."
   },
   {
    "id": "00650c",
@@ -1657,131 +1657,131 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何や何や？　[c:ff3203000a000000][c:ff340300]",
-   "en": ""
+   "en": "What's up, what's up, [c:ff3203000a000000][c:ff340300]?"
   },
   {
    "id": "006565",
    "kind": "choice",
    "jp": "これからのことについて聞く",
-   "en": ""
+   "en": "Ask what happens from here on"
   },
   {
    "id": "006585",
    "kind": "choice",
    "jp": "これからの御神　晃について聞く",
-   "en": ""
+   "en": "Ask about Kou Mikami's future"
   },
   {
    "id": "0065c6",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あ～！！　[p:30]もしかして……[p:50]寂しんか？[p:50][n]ワイら、[p:10]東京に帰ってまうからなー",
-   "en": ""
+   "en": "Aaah!![p:30] Don't tell me...[p:50] you're gonna miss us?[p:50] What[n]with us[p:10] goin' back to Tokyo and all..."
   },
   {
    "id": "006638",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやかんや、あったけど……[p:60][n]一緒に戦った[p:10]仲間やさかいな",
-   "en": ""
+   "en": "We've been through a whole lotta stuff...[p:60] and we're[n]buddies[p:10] who fought side by side."
   },
   {
    "id": "00668b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "よー解るで、[p:30]ホンマ",
-   "en": ""
+   "en": "I know how ya feel, pal,[p:30] I really do."
   },
   {
    "id": "0066bf",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "でもな、[p:50]ワイらの間に[p:50]距離や時間なんぞ[n]関係あらへん！！",
-   "en": ""
+   "en": "But[p:50] between you and us,[p:50] time and distance don't[n]mean a thing!!"
   },
   {
    "id": "006710",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "会おうと思えばいつでも会える！！",
-   "en": ""
+   "en": "We can see each other any time we feel like it!!"
   },
   {
    "id": "00674e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "せめて、最後は、[p:40][n]笑顔で別れようやないか、[p:30]なぁ！！",
-   "en": ""
+   "en": "So at least at the end,[p:40] let's say goodbye with a[n]smile,[p:30] huh, pal!?"
   },
   {
    "id": "0067b7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "うーん、[p:50]実を言うと[p:30]ワイもな……[p:50][n]色々、[p:25]悩んだんや",
-   "en": ""
+   "en": "Hmmm...[p:50] Tell ya the truth,[p:30] I did...[p:50] a whole lotta[p:25][n]agonizin' over it, too."
   },
   {
    "id": "00681a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "一時は、ここに残ろうかとも[p:60][n]本気で思ったで！",
-   "en": ""
+   "en": "There was a time there when I thought[p:60] I might stay[n]here for good. I meant it, too!"
   },
   {
    "id": "00686d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……でもな、[p:60]あいつらと帰ることに[n]したんや！",
-   "en": ""
+   "en": "...But[p:60] I made up my mind to go home with those[n]guys!"
   },
   {
    "id": "0068bb",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイにも、[p:40]新しい目標が出来たからな[p:85][n]それはな……、",
-   "en": ""
+   "en": "See, I've got[p:40] a new goal now.[p:85] And that is..."
   },
   {
    "id": "006913",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "月詠を、[p:50]おてんとさんに顔向けできる[n]学院にすることや！！",
-   "en": ""
+   "en": "to turn Tsukuyomi[p:50] into a school that can face the[n]sun without a lick of shame!!"
   },
   {
    "id": "00696d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "それを教えてくれたんは、[p:20]お前らや！[p:80][n]ワイは、この一年を[p:65]一生忘れへんで！",
-   "en": ""
+   "en": "And the ones who taught me that[p:20] are you guys![p:80] I'm[n]never gonna forget this year,[p:65] not as long as I live!"
   },
   {
    "id": "0069dd",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "この気持ちを[p:40]ガッチリ胸に抱き、[p:60][n]花の都、[p:60]東京へ凱旋や！！",
-   "en": ""
+   "en": "I'm gonna hold this feelin'[p:40] tight to my heart,[p:60][w]and make my triumphant return[p:60] to the bright lights[n]of Tokyo!!"
   },
   {
    "id": "006a52",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しかし、オノレとは、[n]やけにウマが[r:お]合うたなあ",
-   "en": ""
+   "en": "Still, you and me sure hit it off like nobody's[n]business, huh?"
   },
   {
    "id": "006aa2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "もうちょいギャグセンスがあったら[p:20][n]迷うことなく漫才コンビ結成や！！",
-   "en": ""
+   "en": "If ya just had a little more of a sense of humor,[p:20] we'd[n]have made a comedy duo right on the spot!!"
   },
   {
    "id": "006b06",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "日本……[p:30]いや、[p:20]世界中に笑いを振りまく[p:30][n]怪物コンビになっとったかもしれんで！",
-   "en": ""
+   "en": "We mighta been a monster of a duo, spreadin'[n]laughs[p:30] all over Japan...[p:20] nah,[p:30] all over the world!"
   },
   {
    "id": "006b6f",
@@ -1789,42 +1789,42 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "なっ[p:15]はっ[p:15]はっ[p:15]はっ[p:15]はー……",
-   "en": ""
+   "en": "Nah[p:15]ha[p:15]ha[p:15]ha[p:15]ha..."
   },
   {
    "id": "006ba8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……お互い、[p:60]寂しくなるな……",
-   "en": ""
+   "en": "...It's gonna be lonesome[p:60] for the both of us..."
   },
   {
    "id": "006c5e",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……お前は、ホンマええ奴や……[p:90][n]ワイの心の友や！！",
-   "en": ""
+   "en": "...You're a real good guy, y'know that...?[p:90] You're the[n]best pal I ever had, heart and soul!!"
   },
   {
    "id": "006ca7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……生涯に[p:60]１人、おるかどうかのな",
-   "en": ""
+   "en": "...The kind ya meet[p:60] once in a lifetime, if you're[n]lucky."
   },
   {
    "id": "006cde",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そんなヤツに巡り会うただけで、[p:60][n]ワイは、幸せなんや……",
-   "en": ""
+   "en": "Just gettin' to run into a guy like that[p:60] makes me a[n]happy man..."
   },
   {
    "id": "006d2b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "でも、[p:50]いつかまた必ず会おうや！[p:100][n]……男と男の[p:40]約束やで！",
-   "en": ""
+   "en": "But[p:50] we're gonna meet again someday, no matter[n]what![p:100] ...That's a promise,[p:40] man to man!"
   },
   {
    "id": "006e6b",
@@ -1843,90 +1843,90 @@
    "id": "006ebd",
    "kind": "choice",
    "jp": "これからのことについて聞く",
-   "en": ""
+   "en": "Ask what happens from here on"
   },
   {
    "id": "006edd",
    "kind": "choice",
    "jp": "これからの姫宮　伊織について聞く",
-   "en": ""
+   "en": "Ask about Iori Himemiya's future"
   },
   {
    "id": "006f1a",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……月詠に帰ります",
-   "en": ""
+   "en": "...I'm going back to Tsukuyomi."
   },
   {
    "id": "006f44",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でも、[p:40]本当はあたし……[p:70][n]ここに残りたいなぁ",
-   "en": ""
+   "en": "But,[p:40] like, the truth is...[p:70] I wish I could stay here."
   },
   {
    "id": "006f94",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "だって、[p:40]みんな[p:20]とっても[n]親切だったんだもん",
-   "en": ""
+   "en": "'Cause[p:40] everybody was, like,[p:20] so totally nice to me."
   },
   {
    "id": "006fe4",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でもね、[p:40]みんな[p:30]東京に[n]帰る[p:10]って言うし……",
-   "en": ""
+   "en": "But, you know,[p:40] everybody[p:30] says[p:10] they're going back to[n]Tokyo..."
   },
   {
    "id": "007030",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あーあ、[p:60]ホントに楽しかったなぁ",
-   "en": ""
+   "en": "Ohhh,[p:60] it was, like, so much fun..."
   },
   {
    "id": "00706a",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "離ればなれになっちゃいますけど、[p:50][n]忘れないでくださいね？",
-   "en": ""
+   "en": "We're gonna be far apart, but[p:50] please don't forget[n]me, okay?"
   },
   {
    "id": "0070c4",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたしは、[p:50]絶対に忘れません",
-   "en": ""
+   "en": "'Cause I'll[p:50] never, ever forget you."
   },
   {
    "id": "00710b",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ここに残ります……[p:60][n]ずっと[p:40]あなたと一緒がいいの",
-   "en": ""
+   "en": "I'm staying here...[p:60] I want to be with you,[p:40] always."
   },
   {
    "id": "00716f",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……きゃ[p:10]は[p:10]はっ！[p:40][n]……っていう[p:10]ワガママもありかなー",
-   "en": ""
+   "en": "...Kya[p:10]ha[p:10]ha![p:40] ...Couldn't I, like,[p:10] be selfish like that?"
   },
   {
    "id": "0071cf",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でもまあ、[p:60]郷に迷惑かかるのも[p:40][n]解ってるしぃ",
-   "en": ""
+   "en": "But, well,[p:60] I totally know[p:40] I'd be a pain for the[n]village..."
   },
   {
    "id": "007219",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "やっぱり、[p:40]帰ることにしますね",
-   "en": ""
+   "en": "So I guess[p:40] I'm going home after all."
   },
   {
    "id": "007264",
@@ -1940,70 +1940,70 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……って、あんた！[p:5][n]何のリアクションもナシかい？",
-   "en": ""
+   "en": "...HEY, you![p:5] Not even a peep outta you!?"
   },
   {
    "id": "0072db",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "最後ぐらい[p:10]ハッキリしなよ！！",
-   "en": ""
+   "en": "Give me[p:10] a straight answer, at least at the end!!"
   },
   {
    "id": "007313",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そりゃねぇ、[p:40]最初は冗談だったよ！？",
-   "en": ""
+   "en": "I mean, yeah,[p:40] at first it was just a joke, okay!?"
   },
   {
    "id": "00734c",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ちょっと、山奥の猿でも[n]からかってやるかって……",
-   "en": ""
+   "en": "Like, \"Maybe I'll tease this monkey from the[n]boonies a little\"..."
   },
   {
    "id": "00739f",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でもね……",
-   "en": ""
+   "en": "But, you know..."
   },
   {
    "id": "0073bc",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でも[p:40]今は……",
-   "en": ""
+   "en": "But[p:40] now..."
   },
   {
    "id": "007462",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……今はもう……[p:30]本気なんだから！[p:50][n]……自分でもわからないの！",
-   "en": ""
+   "en": "...Now[p:30] I'm serious, okay!?[p:50] ...I don't even get it[n]myself!"
   },
   {
    "id": "0074b9",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……何でよ……[p:60][n]なんでこんなに……[p:50]苦しいの？",
-   "en": ""
+   "en": "...Why...[p:60] Why does it...[p:50] hurt this much?"
   },
   {
    "id": "007500",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……ねぇ……[p:10]どうして……",
-   "en": ""
+   "en": "...Tell me...[p:10] Why..."
   },
   {
    "id": "00752f",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたし……[p:70]あなたと離れるのが……[p:60][n]つらいよ",
-   "en": ""
+   "en": "I...[p:70] I can't bear it...[p:60] being apart from you."
   },
   {
    "id": "00765f",
@@ -2016,243 +2016,243 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "何の用だい？　[c:ff3203000c000000][c:ff340300]",
-   "en": ""
+   "en": "What can I do for you, [c:ff3203000c000000][c:ff340300]?"
   },
   {
    "id": "0076bc",
    "kind": "choice",
    "jp": "これからのことについて聞く",
-   "en": ""
+   "en": "Ask what happens from here on"
   },
   {
    "id": "0076dc",
    "kind": "choice",
    "jp": "これからの京羅樹　崇志について聞く",
-   "en": ""
+   "en": "Ask about Takashi Kyouragi's future"
   },
   {
    "id": "00771d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "オレっちらは、[p:20]月詠に戻るわ[p:70][n]とりあえず、[p:40]一段落ついたことだしさぁ",
-   "en": ""
+   "en": "We're[p:20] heading back to Tsukuyomi.[p:70] For now,[p:40] things[n]have settled down, you know?"
   },
   {
    "id": "00778e",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まあ、もっともオレっちは、[n]刺身のツマみたいなもんだったけど",
-   "en": ""
+   "en": "Mind you, I was never more than the parsley on the[n]plate, baby."
   },
   {
    "id": "0077df",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "少しは[p:30]役にたったと[n]ユーが思ってくれれば、[p:30]それで満足",
-   "en": ""
+   "en": "But if you figure[p:30] I was a little bit of help,[p:30] I'm a[n]satisfied man."
   },
   {
    "id": "00783b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "やることやったら、さっさと去る！[p:30][n]これ、[p:25]スマートの秘訣ね",
-   "en": ""
+   "en": "Do what you came to do, then make a quick exit![p:30][n]That's[p:25] the secret to being smooth, baby."
   },
   {
    "id": "00789b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……というわけで、[p:40][n]お互い[p:30]元気でやろうぜ",
-   "en": ""
+   "en": "...So hey,[p:40] let's both[p:30] take it easy, you and me."
   },
   {
    "id": "0078fc",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "モチロン、東京に帰るっしょ",
-   "en": ""
+   "en": "Back to Tokyo, of course, baby."
   },
   {
    "id": "00793b",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "学院の淑女たちも、[p:50][n]そろそろ寂しがってるだろうしねぇ",
-   "en": ""
+   "en": "The ladies at the Academy[p:50] must be getting lonely[n]by now."
   },
   {
    "id": "00798d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "戻ったら、待たせた分も、[n]タップリと、[p:20]かわいがってやらなきゃ",
-   "en": ""
+   "en": "When I get back, I gotta make up for all that[n]waiting[p:20] and give 'em plenty of love."
   },
   {
    "id": "0079ed",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まぁ、[p:30]唯一の心残りといえば……",
-   "en": ""
+   "en": "Well,[p:30] if I've got one regret..."
   },
   {
    "id": "007a29",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "郷の淑女たちを泣かせることになる[p:30][n]……って[p:20]トコかな",
-   "en": ""
+   "en": "it's that I'm gonna leave the ladies of the village in[n]tears.[p:30] ...Yeah,[p:20] that'd be it."
   },
   {
    "id": "007a88",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "はは[p:20]はは[p:20]はっ、なーんてね[p:55][n]この数カ月間、[p:40]結構楽しめたよ！",
-   "en": ""
+   "en": "Haha[p:20]haha[p:20]ha, just kidding![p:55] These last few months[p:40][n]were pretty fun!"
   },
   {
    "id": "007b03",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "そうそう……",
-   "en": ""
+   "en": "Oh, yeah..."
   },
   {
    "id": "007b24",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "濃密な人生を実感する[p:20]秘訣……[c:ff78ffff780080][p:60][n][p:5]……知ってる？",
-   "en": ""
+   "en": "The secret[p:20] to feeling truly alive...[c:ff78ffff780080][p:60] [p:5]...You know what[n]it is?"
   },
   {
    "id": "007b83",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "スリルだよ！　[p:30]スリル……",
-   "en": ""
+   "en": "Thrills, baby![p:30] Thrills..."
   },
   {
    "id": "007bc4",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "アイツらの殺気を込めた巨大なツメが、[p:60][n]風を切り裂きながら向かってくる……",
-   "en": ""
+   "en": "Those giant claws, dripping with bloodlust,[p:60] come[n]ripping through the wind, right at you..."
   },
   {
    "id": "007c2a",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ヤルかヤラれるか……",
-   "en": ""
+   "en": "Do or die..."
   },
   {
    "id": "007c5e",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ビリビリした[r:プレ]緊[r:ッシ]張[r:ャー]感の中を、[p:40][n]紙一重で回避していく……",
-   "en": ""
+   "en": "With the pressure crackling all around you,[p:40] you[n]dodge 'em by a hair..."
   },
   {
    "id": "007cce",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "このゼロコンマ何秒という[p:20][r:サイ]刹[r:コー]那の時間[p:80][n]……たまんないよね、[p:30]ホント",
-   "en": ""
+   "en": "That split second,[p:20] zero point something of pure[n]bliss...[p:80] ...Man, I can't get enough of it,[p:30] for real."
   },
   {
    "id": "007d3d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ゾクゾクする……",
-   "en": ""
+   "en": "Gives me the shivers..."
   },
   {
    "id": "007d6d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……解らないとは言わせないぜ？",
-   "en": ""
+   "en": "...And don't tell me you don't get it, baby."
   },
   {
    "id": "007da0",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "刹那の[p:20]時間の中で、",
-   "en": ""
+   "en": "Because inside[p:20] that split second,"
   },
   {
    "id": "007dcb",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "あの[p:20]独特な目の輝きをさせていたのは、[p:70][n]敵味方を通じて……[p:55]ユーだけだからな",
-   "en": ""
+   "en": "friend or foe,[p:20] the only one I ever saw[p:70] with that[n]gleam in his eyes...[p:55] was you."
   },
   {
    "id": "007e3f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まぁ、せいぜい……[p:40]お互い、[n]命を落とさぬよう、[p:25]気をつけようや！",
-   "en": ""
+   "en": "Well, anyway...[p:40] let's both be careful[p:25] not to go and[n]get ourselves killed!"
   },
   {
    "id": "007f1d",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "同じ時を生きる者同士……[p:90][n]言葉の次元を超越した理解者……",
-   "en": ""
+   "en": "Two guys living in the same moment...[p:90] We get each[n]other on a level way beyond words..."
   },
   {
    "id": "007f6e",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "味方でいるのも悪かないけど……[p:65][n]一度、[p:45]本気で手合わせしてみたいね",
-   "en": ""
+   "en": "Being on your side isn't bad, but...[p:65] just once,[p:45] I'd like[n]to go a round with you for real."
   },
   {
    "id": "007fcb",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "今まで体感したことのない[n]バトルになるんだろうなぁ……",
-   "en": ""
+   "en": "I bet it'd be a battle like nothing I've ever felt[n]before..."
   },
   {
    "id": "008016",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……といっても、[p:30]まぁ……[p:20]オレっちは、[n]ここらが[r:げん]潮[r:かい]時……[p:40]かも",
-   "en": ""
+   "en": "...But hey,[p:30] well...[p:20] maybe this is my limit.[p:40] Time to[n]bow out, huh..."
   },
   {
    "id": "008081",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ついに[p:10]目が……[p:30]ね[p:60][n]覚悟はしてたんだけどさ……",
-   "en": ""
+   "en": "My eyes are finally...[p:10] well,[p:30] you know.[p:60] I knew it was[n]coming, but still..."
   },
   {
    "id": "0080d3",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "でも、[p:40]必ず[r:カム　]復[r:バック]活するよ",
-   "en": ""
+   "en": "But[p:40] I'll make a comeback, you can bet on it."
   },
   {
    "id": "008114",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "それまでは東京で、[p:20][r:リハ]養[r:ビリ]生だ！！",
-   "en": ""
+   "en": "Till then, it's rehab[p:20] in Tokyo, baby!!"
   },
   {
    "id": "008159",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "生まれ変わった京羅樹　崇志様を[n]乞うご期待あれ！！",
-   "en": ""
+   "en": "Stay tuned for the all-new Takashi Kyouragi-sama!!"
   },
   {
    "id": "0081a0",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "それじゃ、[p:40]シーユーアゲイン！",
-   "en": ""
+   "en": "So long, baby.[p:40] See you again!"
   },
   {
    "id": "0082be",
@@ -2265,89 +2265,89 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "何だ？　[c:ff3203000d000000][c:ff340300]",
-   "en": ""
+   "en": "What is it, [c:ff3203000d000000][c:ff340300]?"
   },
   {
    "id": "008313",
    "kind": "choice",
    "jp": "これからのことについて聞く",
-   "en": ""
+   "en": "Ask what happens from here on"
   },
   {
    "id": "008333",
    "kind": "choice",
    "jp": "これからの鳳翔　凛について聞く",
-   "en": ""
+   "en": "Ask about Rin Houshou's future"
   },
   {
    "id": "00836e",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "すでに[p:10]事態は[p:10]収束しているからな",
-   "en": ""
+   "en": "The situation[p:10] has already[p:10] been resolved."
   },
   {
    "id": "0083a7",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "私達が[p:10]ここに留まる必要もない",
-   "en": ""
+   "en": "There is no need for us[p:10] to remain here."
   },
   {
    "id": "0083df",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "東京へ戻り、[p:40]我々の使命を[n]まっとうするだけだ",
-   "en": ""
+   "en": "We shall return to Tokyo[p:40] and carry out our mission.[n]Nothing more."
   },
   {
    "id": "008427",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "以上……",
-   "en": ""
+   "en": "That is all..."
   },
   {
    "id": "00845e",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "私がここに留まる理由も、[p:40][n]もはや無くなった",
-   "en": ""
+   "en": "The reason for me to remain here[p:40] no longer exists."
   },
   {
    "id": "0084aa",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "我らは、[p:10]明日にでも東京に帰る",
-   "en": ""
+   "en": "We return to Tokyo,[p:10] perhaps as early as tomorrow."
   },
   {
    "id": "0084e2",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "今回は、[p:40]姉妹校同士の交流も[p:60][n]結果的に成功と考えるべきだろう",
-   "en": ""
+   "en": "As for the exchange between our sister schools,[p:40] it[n]should, in the end,[p:60] be considered a success."
   },
   {
    "id": "008547",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "あなたたちの繁栄と健闘を[p:70][n]東京の空から祈っている",
-   "en": ""
+   "en": "I shall pray for your prosperity and success[p:70] beneath[n]the skies of Tokyo."
   },
   {
    "id": "0085a1",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……そうだ、[p:40]あなたにひとつ、[p:20][n]言っておくことがある",
-   "en": ""
+   "en": "...Ah, yes.[p:40] There is one thing[p:20] I must say to you."
   },
   {
    "id": "0085f9",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……何というか……[p:80]つまり、[p:60]だ",
-   "en": ""
+   "en": "...How should I put it...[p:80] That is,[p:60] I..."
   },
   {
    "id": "008630",
@@ -2355,112 +2355,112 @@
    "speaker": "鳳翔",
    "joined": "after",
    "jp": "す……",
-   "en": ""
+   "en": "I lo..."
   },
   {
    "id": "008647",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……隙あらばあなたを斬る！",
-   "en": ""
+   "en": "...look for openings! Show me one, and I will cut[n]you down!"
   },
   {
    "id": "00867f",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "あっ……[p:60]あなたの力は、[p:60]強力すぎる……",
-   "en": ""
+   "en": "Y-Your...[p:60] your power[p:60] is far too strong..."
   },
   {
    "id": "0086c3",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "もし、あなたが、力を悪しきことに[n]使おうとするなら……",
-   "en": ""
+   "en": "If you should ever try to use that power for evil..."
   },
   {
    "id": "00871c",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……遠慮はしない……ということだ",
-   "en": ""
+   "en": "...I will show no mercy... That is what I mean."
   },
   {
    "id": "00875a",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "しかし！　[p:70]あなたが[n]正しいことに使うのであれば、",
-   "en": ""
+   "en": "However![p:70] If you use it for what is right,"
   },
   {
    "id": "0087ac",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "協力は惜しまない……",
-   "en": ""
+   "en": "I will spare no effort to aid you..."
   },
   {
    "id": "0087d3",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "いつでも力になろう",
-   "en": ""
+   "en": "You may call on my strength at any time."
   },
   {
    "id": "00887b",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "ああー、[p:40]何を言っているのだ、私は！",
-   "en": ""
+   "en": "Aaargh,[p:40] what on earth am I saying!"
   },
   {
    "id": "0088b4",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……ちがうんだ……[p:50][n]私が言いたいのは……[p:60]つまり……",
-   "en": ""
+   "en": "...No, that is not it...[p:50] What I want to say...[p:60] that is..."
   },
   {
    "id": "008901",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "私は……[p:120]たぶん……[p:100]あなたのことを[p:60][n]あっ……[p:140]愛している……[p:60]ということだ",
-   "en": ""
+   "en": "I...[p:120] most likely...[p:100] I...[p:60] l-[p:140]love you...[p:60] That is what I[n]mean."
   },
   {
    "id": "00896c",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……ふぅ……[p:120][n]取り乱してすまなかった……",
-   "en": ""
+   "en": "...Whew...[p:120] Forgive me for losing my composure..."
   },
   {
    "id": "0089ab",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "実は、[p:80]こういう気持ちになったのは、[p:60][n]あなたが初めてなので……",
-   "en": ""
+   "en": "The truth is,[p:80] you are the first[p:60] who has ever made me[n]feel this way..."
   },
   {
    "id": "008a02",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "正直、[p:30]戸惑っている……",
-   "en": ""
+   "en": "To be honest,[p:30] I am at a loss..."
   },
   {
    "id": "008a2f",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "今、一度……[p:130][n]私は、[p:85]あなたを愛している！",
-   "en": ""
+   "en": "Let me say it once more...[p:130] I[p:85] love you!"
   },
   {
    "id": "008a72",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "世界中の誰よりも……[p:70]あなたを……",
-   "en": ""
+   "en": "More than anyone in all the world...[p:70] I love you..."
   },
   {
    "id": "008b8e",
@@ -2473,35 +2473,35 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "あら、[c:ff340000]くん、ただいま～",
-   "en": ""
+   "en": "Oh, [c:ff340000]-kun! Teacher's hooome!"
   },
   {
    "id": "008bdd",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "やっと出張から解放されたわ……[n]嘉瀬さんとね、お伊勢参りよ[w][c:ff69180103]朱砂と呪を使って、構造線まわりの[n]丹生中和をしてきたんだけどね……",
-   "en": ""
+   "en": "I'm finally free from that business trip... Kaze-san[n]and I went on a pilgrimage to Ise, you know.[w][c:ff69180103]We[w]used cinnabar and spells to go around neutralizing[n]the cinnabar veins along the tectonic line..."
   },
   {
    "id": "008c70",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "これで、ようやく少し落ち着いたみたい[w]久しぶりに、いっぱい呪詛唱えたから[n]もー、くたくたなのね[w][c:ff6a180100]……",
-   "en": ""
+   "en": "So it looks like things have finally settled down a[n]little.[w]It's been ages since I chanted that many curses, so I[n]am just pooped![w][c:ff6a180100]..."
   },
   {
    "id": "008ceb",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "えっ？　言ってなかったっけ？",
-   "en": ""
+   "en": "Huh? Didn't I tell you?"
   },
   {
    "id": "008d13",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "せんせーも結構、[n]使えちゃったりするのよ[w]頭脳派なんだって、私は！",
-   "en": ""
+   "en": "Teacher's actually pretty good with spells, you[n]know![w]I'm the brainy type, I'll have you know!"
   },
   {
    "id": "008d6d",
@@ -2515,63 +2515,63 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "あっ、信じてないな！[n][c:ff340100]ちゃん[w]富士でだって、[n]彩女さんの用意した朱砂を起爆剤にして[w]せんせーの呪で岩盤を共振させて、[n]柱自体の波を鎮めたんだから……",
-   "en": ""
+   "en": "Oh, you don't believe me, do you, [c:ff340100]-chan![w]Even at Fuji, we used the cinnabar Ayame-san got[n]ready for us as the detonator,[w]and it was Teacher's spell that made the bedrock[n]resonate and quelled the waves of the pillar itself..."
   },
   {
    "id": "008e27",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "物理で言う、波の干渉ってヤツかな……",
-   "en": ""
+   "en": "In physics, I guess they'd call it whatchamacallit...[n]wave interference."
   },
   {
    "id": "008e57",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "実は、湖の底に大穴空けて、[n]富士五湖の水を、[w]上から下から吹き出させたのは[n]副産物なのよ[w][c:ff69180103]焔爆連鎖は、波の打ち消しが[n]真の目的だからね[w]でも……[p:20][c:ff69180203]あれは最後の切り札じゃない？[n]あと何年も同じ手は使えないんだって",
-   "en": ""
+   "en": "To tell you the truth, punching a great big hole in[n]the bottom of the lake,[w]so the water of the Fuji Five Lakes came gushing[n]out from above and below, was just a side effect.[w][c:ff69180103]What the flame-burst chain was really for was[n]canceling out the waves, you see.[w]But...[p:20][w][c:ff69180203]that was our very last trump card, wasn't it? We[n]can't pull the same trick again for years and years."
   },
   {
    "id": "008f3e",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "近い内にあなたが[n]本当の使命を果たす日が来るかもね",
-   "en": ""
+   "en": "Before too long, the day may come when you have[n]to carry out your true mission."
   },
   {
    "id": "008f7c",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "でも、今、考えてもしょうがないし[n]執行部でガンバってこー！",
-   "en": ""
+   "en": "But there's no use worrying about it now, so let's go[n]get 'em with the Committee!"
   },
   {
    "id": "00914a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いや～、今年の卒業式は笑えたー[n]まさか、あの人が……",
-   "en": ""
+   "en": "Man, this year's graduation was hilarious! Who'd[n]have thought HE would..."
   },
   {
    "id": "009187",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それにしても、[c:ff32030001000000][c:ff340300]は……",
-   "en": ""
+   "en": "That aside, [c:ff32030001000000][c:ff340300] is..."
   },
   {
    "id": "0091c2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "こら～！　あんたー！[n]なんで、まだいるのよ[w]あっちに、帰ったんじゃないの？",
-   "en": ""
+   "en": "Hey, YOU! How come you're still here?[w]Didn't you go back over there?"
   },
   {
    "id": "009214",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "かぁ～～、水臭いお人やで！[w]宴会いえば、[n]ワイがおらんでどうすんのや",
-   "en": ""
+   "en": "Aw, that's cold, pal![w]When there's a banquet on, how're ya gonna do it[n]without me?"
   },
   {
    "id": "009272",
@@ -2585,35 +2585,35 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]にしても、早いよね～[w]去年のこの席で、総代が[n][c:ff32030003000000][c:ff340300]見つけたんだもんね",
-   "en": ""
+   "en": "...[p:20]Still, time sure flies, huh?[w]It was during last year's banquet that the President[n]first spotted [c:ff32030003000000][c:ff340300]."
   },
   {
    "id": "0092df",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "せやったんか～[p:20][n]じゃあ、今年の二年は……[p:20]どらどら……[w]おー、久々に頭ン中、電気が走ったで！",
-   "en": ""
+   "en": "That so?[p:20] Then this year's second-years are...[p:20] Lemme[n]see, lemme see...[w]Ooh, that's the first jolt I've felt in my brain in[n]ages!"
   },
   {
    "id": "009349",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "人のガッコ来て、萌えるなー！！",
-   "en": ""
+   "en": "Quit drooling over the second-years at MY school!!"
   },
   {
    "id": "009370",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ですから、皆さん、[n][c:ff32030001000000][c:ff340300]は……？",
-   "en": ""
+   "en": "As I was saying, everyone, where is[n][c:ff32030001000000][c:ff340300]...?"
   },
   {
    "id": "0093a1",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あらあら、また、落伍組が[n]お揃いで……",
-   "en": ""
+   "en": "Well, well, the dropouts are all assembled once[n]again, I see..."
   }
  ]
 }

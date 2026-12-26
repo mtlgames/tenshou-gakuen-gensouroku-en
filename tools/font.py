@@ -45,7 +45,7 @@ def glyphs():
     font = ImageFont.truetype(str(FONT), SIZE)
     out, widths = {}, [DIGIT] * 128
     for code in range(0x20, 0x7F):
-        px, widths[code] = draw(font, chr(code))
+        px, widths[code] = draw(font, chr(code).replace("`", ","))      # ` is the comma of CSV files (extract.stored)
         out[code] = bytes(px[i] | px[i + 1] << 4 for i in range(0, len(px), 2))
     widths[0x20] = 6
     del out[0x20]

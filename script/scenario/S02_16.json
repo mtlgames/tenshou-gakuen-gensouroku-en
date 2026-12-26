@@ -525,7 +525,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ああっ！　あの二十歳越えても[n]卒業できないっていう名物オヤジ！？",
-   "en": "Ohhh! You're that famous old geezer who's past[n]twenty and still can't graduate!?"
+   "en": "Ohhh! You're that famous old geezer who hit[n]twenty and STILL can't graduate!?"
   },
   {
    "id": "001ed0",
@@ -596,7 +596,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "封じたはずの天魔に逆襲を喰らってのう[w]とっさに金剛陣で自ら仮死状態となり[n]毒がまわるのを抑えていたというワケだ[w][c:ff69070103]この鼎……不覚をとったわい",
-   "en": "The tenma I thought I'd sealed struck back at me,[n]y'see.[w]Quick as I could,[w]I put meself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
+   "en": "The tenma I thought I'd sealed struck back at me,[n]y'see.[w]Quick as I could,[w]I put myself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
   },
   {
    "id": "002217",
@@ -770,7 +770,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "実はな、卒業してしまうと[n][r:う]道[r:ち]場を継がされるでの[w]自然と足の運びが鈍ったのかもしれん[w]行脚と師範代代理っちゅーことで[n]オヤジ殿には、許してもらっとるがの",
-   "en": "Truth is, once I graduate, I'll be made to take over[n]the family dojo.[w]Could be that's why I've been dragging me feet[n]without even knowing it.[w]Me old man lets it pass, what with the pilgrimages,[n]and me standing in as assistant master."
+   "en": "Truth is, once I graduate, I'll be made to take over[n]the family dojo.[w]Could be that's why I've been dragging my feet[n]without even knowing it.[w]My old man lets it pass, what with the pilgrimages,[n]and my standing in as assistant master."
   },
   {
    "id": "002ab6",
@@ -791,7 +791,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "それにな、神子の降臨は[n]自分の目で見届けたくての……",
-   "en": "Besides, I wanted to see the descent of the Divine[n]Child with me own eyes..."
+   "en": "Besides, I wanted to see the descent of the Divine[n]Child with my own eyes..."
   },
   {
    "id": "002b81",
@@ -805,14 +805,14 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "わはははは[p:20][n]金剛術まで使って窮地を逃れ、[w]後輩に助けられたとあっては[n]おめおめと家には戻れぬわ",
-   "en": "Wahahahaha![p:20] I had to use the Adamant art to get[n]out of a tight spot,[w]and then a bunch of underclassmen had to come to[n]me rescue.[w]How could I show me face at home after that?"
+   "en": "Wahahahaha![p:20] I had to use the Adamant art to get[n]out of a tight spot,[w]and then a bunch of underclassmen had to come to[n]my rescue.[w]How could I show my face at home after that?"
   },
   {
    "id": "002c20",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "夜叉より怖いオヤジ殿に殺される",
-   "en": "Me old man's scarier than any yaksha. He'd kill me!"
+   "en": "My old man's scarier than any yaksha. He'd kill me!"
   },
   {
    "id": "002c4a",

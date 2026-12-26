@@ -7,91 +7,91 @@
    "kind": "dlg",
    "speaker": "？(男)",
    "jp": "うおおおおおお！",
-   "en": ""
+   "en": "Uooooooooh!"
   },
   {
    "id": "00010c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なっ、何？　[p:30]今のうなり声は！",
-   "en": ""
+   "en": "Wh-what?[p:30] What was that howl just now!?"
   },
   {
    "id": "000170",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん、[p:40]ついに将門はんが[p:30][n]目を覚ましはった！！",
-   "en": ""
+   "en": "This is bad![p:40] Masakado-han's finally[p:30] gone and[n]woken up!!"
   },
   {
    "id": "0001c1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あれって、[p:50]もしかして怨霊？",
-   "en": ""
+   "en": "Hey, is that[p:50] a vengeful ghost or something?"
   },
   {
    "id": "0001f2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "将門って、[p:30]エラく祟るって聞いたこと[n]あるけど……[p:60]映画にもあったし",
-   "en": ""
+   "en": "I've heard[p:30] Masakado puts some nasty curses on[n]people...[p:60] It was in that movie, too."
   },
   {
    "id": "00024d",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、あたし、[p:30]バチがあたるようなこと[p:10][n]何もしてないからね……",
-   "en": ""
+   "en": "I-I never[p:30] did anything[p:10] to deserve divine[n]punishment, okay...?"
   },
   {
    "id": "0002aa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もともと[p:40]将門様は、[p:40][r:あずま]東[r:　うど]人にとって、[p:60][n]神様みたいなもの……",
-   "en": ""
+   "en": "To the people of the east,[p:40] Masakado-sama[p:40] has[n]always been[p:60] something like a god..."
   },
   {
    "id": "000313",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "東京自体を[p:20]呪っているような存在では[n]ないのです",
-   "en": ""
+   "en": "He is not a being[p:20] who would curse Tokyo itself."
   },
   {
    "id": "000358",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、[p:40]寝ているところを[p:40][n]無理に起こされれば……",
-   "en": ""
+   "en": "However,[p:40] if someone were to force him awake[p:40][n]while he was sleeping..."
   },
   {
    "id": "0003ac",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "結奈はん、[p:50]ノンキな解説はそこまでや！",
-   "en": ""
+   "en": "Yuina-han,[p:50] that's enough of the leisurely lecture!"
   },
   {
    "id": "0003e7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "早いトコ、[p:40]ここを鎮めんと、[p:40][n]取り返しのつかんことになるで！",
-   "en": ""
+   "en": "If we don't quell this place[p:40] on the double,[p:40][n]there's gonna be no fixin' it!"
   },
   {
    "id": "00043c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "大守護神様は、[p:60]ずいぶんと[n]寝起きが悪そうや……",
-   "en": ""
+   "en": "Looks like the great guardian god[p:60] ain't much of a[n]mornin' person..."
   },
   {
    "id": "000489",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……そうですね[p:50][n]まだ[p:25]法眼に惑っているようです",
-   "en": ""
+   "en": "...So it seems.[p:50][n]Hougen[p:25] still has him bewildered."
   },
   {
    "id": "0004d0",
@@ -105,7 +105,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "例のアイツ……[p:70]法眼か[p:70][n]……厄介なことになってきた……",
-   "en": ""
+   "en": "That guy again...[p:70] Hougen, huh?[p:70][n]...Now this is turning into a real pain..."
   }
  ]
 }

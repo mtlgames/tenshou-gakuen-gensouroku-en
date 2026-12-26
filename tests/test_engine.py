@@ -118,11 +118,13 @@ def test_rank_keeps_the_character_the_game_overwrites():
 
 
 @needs_disc
-def test_comma_is_refused_in_a_csv_title():
+def test_comma_in_a_csv_title_keeps_the_columns():
     name, layout, _, data = next(s for s in extract.sources() if s[2] == "omake/bgm")
     first = extract.csv(data)[0][0]
-    with pytest.raises(ValueError):
-        extract.rebuild(layout, data, {extract.ident(first): "One, two"})
+    new = extract.rebuild(layout, data, {extract.ident(first): "One, two"})
+    assert b"One` two" in new and new.count(b",") == data.count(b",")
+    glyphs, widths = font.glyphs()
+    assert glyphs[ord("`")] == glyphs[ord(",")] and widths[ord("`")] == widths[ord(",")]
 
 
 @needs_disc

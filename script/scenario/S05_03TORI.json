@@ -32,7 +32,7 @@
    "id": "000188",
    "kind": "choice",
    "jp": "しゃぁないなぁ……",
-   "en": "Aw, fine, have it your way..."
+   "en": "Aw, whaddaya gonna do..."
   },
   {
    "id": "0001ab",
@@ -1072,7 +1072,7 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "親不知[p:80][n]　　　子は[p:20]この浦の[p:40]　波まくら",
-   "en": "Oyashirazu...[p:80] Unknown to its parents,[n]the child[p:20] lies pillowed[p:40] on the waves of this bay,"
+   "en": "Oyashirazu...[p:80] Unbeknownst to its parents,[n]the child[p:20] lies pillowed[p:40] on the waves of this bay,"
   },
   {
    "id": "003479",
@@ -1399,7 +1399,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ところがオレらじゃ、ないんだよなー[p:20][n]ココの封印を切ったのはさ",
-   "en": "Thing is, baby, it wasn't us.[p:20][n]The ones who cut the seal here, I mean."
+   "en": "Thing is, baby,[p:20] we weren't the ones who broke this[n]seal."
   },
   {
    "id": "0043d0",
@@ -1769,7 +1769,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いくら、母校のツレだったとはいえ[n]邪道はワイも好かん……",
-   "en": "They may be my buddies from my old school, but I[n]can't stand dirty tricks..."
+   "en": "They may be my old school buddies, but dirty tricks[n]ain't my thing..."
   },
   {
    "id": "0057e8",
@@ -1923,7 +1923,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まさか、いくらあいつらでも[n]人様に手をかけるようなマネは……",
-   "en": "No way. Even those guys wouldn't go so far as to[n]hurt somebody..."
+   "en": "No way... Even those guys, they'd never go hurtin'[n]anybody..."
   },
   {
    "id": "0062a2",
@@ -2027,7 +2027,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "全くその通りだよ！[n]討魔って、バケモン祓うことだろ？",
-   "en": "That's exactly it![n]Quelling's about exorcising monsters, right?"
+   "en": "That's exactly it![n]Quelling's about driving out monsters, right?"
   },
   {
    "id": "006924",
@@ -2173,7 +2173,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "……残念だよ",
-   "en": "...That's too bad, man."
+   "en": "...You really let me down, man."
   },
   {
    "id": "007247",
@@ -2304,7 +2304,7 @@
    "speaker": "飛河",
    "joined": "before",
    "jp": "楽しくなってきた……",
-   "en": "This is getting fun..."
+   "en": "Now it's getting interesting..."
   },
   {
    "id": "007854",
@@ -2373,7 +2373,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "火事場のバカ力ってヤツじゃないの",
-   "en": "Y'know, like how people can lift anything when the[n]house is on fire?"
+   "en": "Maybe it was just one of those crazy bursts of[n]strength you get in a pinch?"
   },
   {
    "id": "007cf4",
@@ -2597,7 +2597,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほほほ……[n]今回は、か、借りにさせてあげますわ",
-   "en": "Ohohoho... This time, I shall p-permit myself to be[n]in your debt."
+   "en": "Ohohoho...[n]This time, I shall p-permit you to be in my debt."
   },
   {
    "id": "008a35",

@@ -7,60 +7,60 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "そなたらは、どうしても妾に[n]遊んでほしいようだね？",
-   "en": ""
+   "en": "So you simply insist that I play[n]with you, do you, my dears?"
   },
   {
    "id": "0035ee",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "正しき流れ、乱してはならぬ！[n]イズナどの、お覚悟召され",
-   "en": ""
+   "en": "The rightful flow must not be[n]disturbed![w]Izuna-dono, prepare yourself!"
   },
   {
    "id": "003692",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "これは、あなおかしや！",
-   "en": ""
+   "en": "Oh my, how terribly amusing!"
   },
   {
    "id": "0036d7",
    "kind": "condition",
    "jp": "黄泉路（島根・山中洞窟内）",
-   "en": ""
+   "en": "The Road to Yomi (Shimane: Mountain Cave)"
   },
   {
    "id": "0036f2",
    "kind": "condition",
    "jp": "イズナを鎮めろ！！",
-   "en": ""
+   "en": "Quell Izuna!!"
   },
   {
    "id": "003706",
    "kind": "condition",
    "jp": "%1、九条の戦闘不能",
-   "en": ""
+   "en": "%1 or Kujou is down"
   },
   {
    "id": "1a864a",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "妾に刃向かうとは、[n]愚かしいことを……",
-   "en": ""
+   "en": "To raise your blades against me...[n]Such foolish, foolish children..."
   },
   {
    "id": "1a86f2",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "妾に刃向かうとは、[n]愚かしいことを……",
-   "en": ""
+   "en": "To raise your blades against me...[n]Such foolish, foolish children..."
   },
   {
    "id": "1a878a",
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "な！　なぜ……妾が……[n]なぜだぁああああああああああ！！",
-   "en": ""
+   "en": "Wh-why...? Why am I...[n]WHYYYYYYYYYY!!"
   },
   {
    "id": "1a891f",

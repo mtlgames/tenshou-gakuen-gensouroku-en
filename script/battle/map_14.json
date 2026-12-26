@@ -6,40 +6,40 @@
    "id": "00215d",
    "kind": "condition",
    "jp": "幽囚（九条家御封地・廃神社）",
-   "en": ""
+   "en": "Captives (Kujou Sealed Ground: Ruined Shrine)"
   },
   {
    "id": "00217a",
    "kind": "condition",
    "jp": "ペンタファングを倒せ！",
-   "en": ""
+   "en": "Defeat the Penta Fang!"
   },
   {
    "id": "002192",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "1e71b0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "もうダメや！！[n]じれったい、突っこんだらぁ！！",
-   "en": ""
+   "en": "That's it!! I'm sick of waitin'! I'm[n]chargin' in!!"
   },
   {
    "id": "1e7228",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "待て！！",
-   "en": ""
+   "en": "Wait!!"
   },
   {
    "id": "1e72a0",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "くそったれ！！[n]ワイは不甲斐ない男やぁあああ！！",
-   "en": ""
+   "en": "Damn it all!! I ain't good for[n]ANYTHIIIING!!"
   }
  ]
 }

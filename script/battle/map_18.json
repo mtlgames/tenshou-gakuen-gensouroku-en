@@ -6,82 +6,82 @@
    "id": "001053",
    "kind": "condition",
    "jp": "豪快！　大棒如風倒伏戦！！（天照館・武道館）",
-   "en": ""
+   "en": "Ho! Great Pole Toppling! (Tenshoukan Martial Arts Hall)"
   },
   {
    "id": "001080",
    "kind": "condition",
    "jp": "先に白組の棒を倒せ！",
-   "en": ""
+   "en": "Topple the White team's pole first!"
   },
   {
    "id": "001096",
    "kind": "condition",
    "jp": "先に紅組の棒を倒される",
-   "en": ""
+   "en": "The Red team's pole is toppled first"
   },
   {
    "id": "16324f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ま、負けた！？[n]この最強メンバーで……",
-   "en": ""
+   "en": "W-we lost!? With this all-star[n]lineup...?"
   },
   {
    "id": "1632d2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おしゃあああ！[n]逆転や！！",
-   "en": ""
+   "en": "Hell yeah! What a comeback!!"
   },
   {
    "id": "16336c",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "おしゃあああ！[n]やった！！　ですね",
-   "en": ""
+   "en": "Hell yeah! We did it!! ...Didn't we?"
   },
   {
    "id": "16344f",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へへへへ、[n]当然の結果だね！！",
-   "en": ""
+   "en": "Heheheheh, was there ever any[n]doubt!!"
   },
   {
    "id": "1634ed",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ぬははは！[n]勝負にならん！！",
-   "en": ""
+   "en": "Wahahaha! That was no contest at[n]all!!"
   },
   {
    "id": "163589",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うむ、いい勝負だった",
-   "en": ""
+   "en": "Mm, that was a good match."
   },
   {
    "id": "1635f2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ぬぐぐぐぐぐ！[n]ワイとしたことが……",
-   "en": ""
+   "en": "Grrrrrrrgh! How'd I go and blow it[n]like that...?"
   },
   {
    "id": "163667",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "やはり、あのトリオには……",
-   "en": ""
+   "en": "I guess there's just no beating that[n]trio..."
   },
   {
    "id": "1636c2",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ああ！　なにやっとんのやぁああ！！",
-   "en": ""
+   "en": "Aagh! What are ya DOIN' out there!!"
   }
  ]
 }

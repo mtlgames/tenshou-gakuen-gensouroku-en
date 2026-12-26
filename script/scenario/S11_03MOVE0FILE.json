@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "よう！　今、帰ってきたんか？[n]ワイ、ちょっと出かけてくるわ！",
-   "en": ""
+   "en": "Yo! Ya just get back? I'm headin' out for a bit!"
   },
   {
    "id": "0000da",
@@ -27,14 +27,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんなぁ……[n]その……",
-   "en": ""
+   "en": "Listen, uh... The thing is..."
   },
   {
    "id": "00012b",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "一緒に来てくれへんか？",
-   "en": ""
+   "en": "Would ya come with me?"
   }
  ]
 }

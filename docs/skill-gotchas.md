@@ -12,3 +12,11 @@ One line each: the reference file it belongs in, then the fact.
 - `references/pipeline.md` §Extract: maps can hold further scripts at the end of the file, reached from a table of phases. A test that searches the rest of each file for kana (with pictures zeroed) finds them.
 - `references/pipeline.md` §Marker: a text wider than its box makes unsigned centring math wrap, so it lands off screen: an empty window in the marker build can mean "too wide", not "not drawn".
 - `references/pipeline.md` §Marker: tour every place a string is shown, not one per group: descriptions fitted their wrapped box but ran off the one-line battle banner.
+- `references/graphics.md` (video): MPEG-2 PSS can be edited in place: encode only the GOPs with changed frames (ffmpeg `-force_key_frames` at the old I pictures), start each picture at its old offset and fill with zeros. Size, audio and timing stay; the patch stays small. ffmpeg refuses a flat `eq(n,a)+eq(n,b)+..` of about 100 terms: bracket it as a tree.
+- `references/graphics.md` (video): PS2 movies may have irregular GOPs (an I picture one frame after another): don't assume a fixed distance; compare the I positions only, the P/B pattern at a GOP's end may differ.
+- `references/pipeline.md` §Extract: a "looks like a path" filter (`.*/[%d.]+$`) also drops texts like `部隊参加 %d/%d`. List what every filter throws away and read it once.
+- `references/pipeline.md` §Insert: texts in CSV files can't hold commas: store a spare ASCII code (`` ` ``) and draw it as a comma.
+- `references/translation.md` §Story pass: chapter files without ruby make reviewers report "reveals" the Japanese prints as ruby over the word: show ruby in the pairs, or give the second round the list of findings turned down and why.
+- `references/translation.md`: parallel translators drift apart on dialect details (dropped g's, "me/my"): fix them in the style reference before the first batch and count them per episode before the story pass.
+- `assets/batches.py`: importing a name list by Japanese overwrites places where the same word is something else (森: a person and a place). Allow a row per kind of box.
+- Agents that share a scratchpad overwrite each other's helper files: tell each to prefix its own.

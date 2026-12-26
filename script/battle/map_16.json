@@ -7,28 +7,28 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "…くっ、こいつら邪気を放っている",
-   "en": ""
+   "en": "...Ngh, these people are giving off[n]an evil aura."
   },
   {
    "id": "003ce3",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どけい、生身の者とはいえ[n]邪魔立てすると容赦はせんぞ！",
-   "en": ""
+   "en": "Out of the way![w]You may be flesh and blood, but if[n]you hinder us, I'll show no mercy!"
   },
   {
    "id": "003d3c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ど、どないなっとんねん！[n]コイツら…ウチの生徒かいな！？",
-   "en": ""
+   "en": "Wh-what the heck's goin' on!? These[n]guys... they're from my school!?"
   },
   {
    "id": "003d83",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おい！[n]オノレら、それくらいでやめとき！",
-   "en": ""
+   "en": "Hey! You punks, knock it off[n]already!"
   },
   {
    "id": "003ddc",
@@ -42,32 +42,32 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どうやら、交渉決裂のようだな…[n]しかたがない…やるぞ！！",
-   "en": ""
+   "en": "It seems negotiations have broken[n]down...[w]No helping it... Let's do this!!"
   },
   {
    "id": "003e52",
    "kind": "condition",
    "jp": "イズナ（大御封地・大神宮）",
-   "en": ""
+   "en": "Izuna (Great Sealed Ground: Grand Shrine)"
   },
   {
    "id": "003e6d",
    "kind": "condition",
    "jp": "月詠生を倒せ！",
-   "en": ""
+   "en": "Defeat the Tsukuyomi students!"
   },
   {
    "id": "003e7d",
    "kind": "condition",
    "jp": "%1の戦闘不能",
-   "en": ""
+   "en": "%1 is down"
   },
   {
    "id": "23a638",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "終わった……いや、この邪気……[n]イズナかっ！！",
-   "en": ""
+   "en": "It's over... No, this evil aura...[n]Izuna!!"
   }
  ]
 }

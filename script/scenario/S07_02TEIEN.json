@@ -409,7 +409,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "さぁて、[p:10]娘達…[p:45]お城へ行くぞい！[p:60][n]トンデレラ！",
-   "en": "Right, then,[p:10] me daughters...[p:45] Off to the castle with[n]us![p:60] Swinderella!"
+   "en": "Right, then,[p:10] my daughters...[p:45] Off to the castle with[n]us![p:60] Swinderella!"
   },
   {
    "id": "0010b3",
@@ -451,7 +451,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "（なっなに？[p:40]　それどころじゃないわい[p:10][n]　こっぱずかしい…）",
-   "en": "(Wh-What?[p:40] That's the least of me worries![p:10] I'm[n]mortified, I tell ye...)"
+   "en": "(Wh-What?[p:40] That's the least of my worries![p:10] I'm[n]mortified, I tell ye...)"
   },
   {
    "id": "00129f",
@@ -1017,7 +1017,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "[r:　ペ]学[r:ンタ]院[r:　フ]退[r:ァン]魔[r:グ]班、鳳翔　凛[w]まどろっこしい前置きは抜きにしよう[n]我々と共に……",
-   "en": "Rin Houshou, of the Penta Fang, the Academy's[n]exorcism squad.[w]Let us dispense with the long-winded preamble.[n]Together with us..."
+   "en": "Rin Houshou of the Academy's exorcism squad.[w]Let's skip the tedious preliminaries. Will you join[n]us and--"
   },
   {
    "id": "002f12",
@@ -1856,14 +1856,14 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "我々は、想念のみで動くに非ず……[n]とはいえ、今、彼らと理解しあうには、[w][c:ff69020103]それこそ、互いの験を通わせる事が[n]一番だと思ったのだが……",
-   "en": "We do not act on thought alone... Even so, if we are[n]to understand one another now,[w][c:ff69020103]I believed the best way of all was to reach out to[n]each other through our gen..."
+   "en": "Good intentions alone won't get us very far... And[n]yet,[w][c:ff69020103]I thought that if we reached out to each other[n]through our gen,[w]we might finally understand one another..."
   },
   {
    "id": "004c7d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "積年の、天と月の諍いは、簡単には[n]氷解できるものではないのだろうか？",
-   "en": "Heaven and the moon have been at odds for so[n]many years.[w]Perhaps that isn't something that can be mended so[n]easily?"
+   "en": "After all these years of bad blood,[w]perhaps the ice between Tenshou and Tsukuyomi[n]isn't something that thaws so easily?"
   },
   {
    "id": "004cc3",
@@ -2063,7 +2063,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "説明してもムダだ[p:80][n][r:コイ]天[r:ツら]照の討魔に、血は出ない……",
-   "en": "No use explaining.[p:80] When this Tenshou lot quell, no[n]blood is shed..."
+   "en": "No use explaining.[p:80] Tenshou's quellings are[n]bloodless..."
   },
   {
    "id": "00585d",
@@ -2140,7 +2140,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": "That[p:70] is how we of Tsukuyomi, the shadows, fight..."
+   "en": "That[p:70] is how we fight. Tsukuyomi, the yin to your[n]yang..."
   },
   {
    "id": "005baa",
@@ -2209,7 +2209,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": "That[p:70] is how we of Tsukuyomi, the shadows, fight..."
+   "en": "That[p:70] is how we fight. Tsukuyomi, the yin to your[n]yang..."
   },
   {
    "id": "0060b4",

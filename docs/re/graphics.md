@@ -1,8 +1,7 @@
 # Graphics text survey
 
 Static sweep of 2305 unique TIM2 pictures (`tools/tim2.py sheets work/arc work/sweep/tim2`; `index.tsv` there maps
-the numbers below to file and offset) and frame sheets of every `.PSS`. No marker-build tour yet: phase 6-8 must add
-anything a tour shows that is not here. All rows are in scope (D5) unless marked.
+the numbers below to file and offset) and frame sheets of every `.PSS`. Phase 8's tours must add anything that is not here. All rows are in scope (D5) unless marked.
 
 ## Textures
 
@@ -50,6 +49,11 @@ Kept as art (guess, revisit in phase 6): the `天` school crest on uniforms and 
 | `SUMMON/*.PSS` (22) | summoned-spirit names |
 | `BUMPER, HEIWA, HUNKA, KAGOME` | none (Latin logos only) |
 
-Replacing video means re-encoding MPEG-2 and remuxing the PSS with its audio: unproven, spike it early in phase 6.
+State: every row is redrawn or has a reason to stay (`gfx/rows.tsv`); recipes are `gfx/*.json` (`tools/gfx.py check`) and
+`gfx/movies/*.json` (`tools/movies.py check`), and the build applies both.
 
-Also unchecked: `BG/EV0205B.JPG`, any non-TIM2 texture data inside containers (the tour would show it).
+New pictures go into a movie with `tools/pss.py`. Only the GOPs that show a changed frame are encoded again (ffmpeg, I pictures
+at the old places, the movie's own non-intra matrix); each picture starts where its old one did, with zeros in between, so
+the file size, the audio packets and the timing stay as they were.
+
+Unchecked: any non-TIM2 texture data inside containers (the tour would show it).

@@ -7,256 +7,256 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ひゃ～、数が多いな……",
-   "en": ""
+   "en": "Yikes, that's a whole lot of 'em..."
   },
   {
    "id": "003408",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほほほ！　一之瀬伽月！！[n]しょせん、その程度ですのね",
-   "en": ""
+   "en": "Ohohoho! Kazuki Ichinose!! So that[n]is all you amount to."
   },
   {
    "id": "003457",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "な、なにおぉ！",
-   "en": ""
+   "en": "Wh-what'd you say!?"
   },
   {
    "id": "003474",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ばらっち！　しっかり援護、頼んだよ[n]突っこむからね！！",
-   "en": ""
+   "en": "Baracchi! I'm counting on you to[n]back me up! I'm going in!!"
   },
   {
    "id": "0034d7",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "は、はい！",
-   "en": ""
+   "en": "Y-yes!"
   },
   {
    "id": "00350e",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "そうそう、[n]１つ、よいことを教えて差し上げますわ",
-   "en": ""
+   "en": "Ah, yes. Allow me to tell you one[n]useful thing."
   },
   {
    "id": "00354d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "弱虫のあなたのために",
-   "en": ""
+   "en": "For the sake of a little coward such[n]as yourself."
   },
   {
    "id": "0035a4",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "このフィールドの中央にある小さな泉",
-   "en": ""
+   "en": "That little spring in the middle of[n]the field"
   },
   {
    "id": "0035d5",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あれは「龍脈泉」といって、[n]体力か験力を回復してくれる泉です",
-   "en": ""
+   "en": "is called a \"dragon vein spring.\"[w]It restores either your HP or your[n]gen power."
   },
   {
    "id": "003620",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "危なくなったら、[n]泉の上で「待機」しなさい",
-   "en": ""
+   "en": "Should you find yourself in danger,[n]\"Wait\" on top of the spring."
   },
   {
    "id": "003659",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "どちらかが回復するはずです",
-   "en": ""
+   "en": "One or the other ought to recover."
   },
   {
    "id": "0036a0",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あんた！[n]知ってたから、余裕あったんだろ！！",
-   "en": ""
+   "en": "Hey! You were only acting so cool[n]'cause you knew that!!"
   },
   {
    "id": "0036f9",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "さぁ、どうかしら？[n]ほほほほ！",
-   "en": ""
+   "en": "My, I wonder? Ohohoho!"
   },
   {
    "id": "00375c",
    "kind": "condition",
    "jp": "御封岩（京都・鞍馬山山中）",
-   "en": ""
+   "en": "Seal Rock (Kyoto: Slopes of Mt. Kurama)"
   },
   {
    "id": "003777",
    "kind": "condition",
    "jp": "一之瀬・那須乃を御封岩へ誘導せよ！",
-   "en": ""
+   "en": "Get Ichinose and Nasuno to the Seal Rock!"
   },
   {
    "id": "00379b",
    "kind": "condition",
    "jp": "一之瀬・那須乃の戦闘不能",
-   "en": ""
+   "en": "Ichinose or Nasuno is down"
   },
   {
    "id": "17d382",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "鞍馬を守りし[n]神々並びに鬼王の方々よ",
-   "en": ""
+   "en": "O ye gods and ye Demon Kings who[n]guard Kurama,"
   },
   {
    "id": "17d3b5",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "我が[r:しゅ]呪をもって[r:おん　]御[r:りょう]領に[n]再び久遠の静寂をもたらしめん！",
-   "en": ""
+   "en": "by this my spell,[w]let eternal silence return once more[n]unto your domain!"
   },
   {
    "id": "17d423",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "聞き届けたまえ……調！",
-   "en": ""
+   "en": "Hearken unto me... Attune!"
   },
   {
    "id": "17d62e",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "おそい！！　遅いぞ、皆の衆！",
-   "en": ""
+   "en": "Late!! Ye're late, the lot of ye!"
   },
   {
    "id": "17d659",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "ワシに目もくれず[n]討魔に没頭するとは……",
-   "en": ""
+   "en": "Lost in yer quelling, without so[n]much as a glance at me..."
   },
   {
    "id": "17d690",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "まったく薄情な奴らじゃい",
-   "en": ""
+   "en": "A cold-hearted bunch, the lot of ye!"
   },
   {
    "id": "17d6ef",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "さすがのワシもハラハラしたぞい",
-   "en": ""
+   "en": "Even I was on pins and needles[n]there, I tell ye!"
   },
   {
    "id": "17d74c",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あら……師範……",
-   "en": ""
+   "en": "Oh... Master..."
   },
   {
    "id": "17d76b",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "すっかり、忘れておりましたわ",
-   "en": ""
+   "en": "You had quite slipped my mind."
   },
   {
    "id": "17d796",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ごめんあそばせ[n]ほほほほほ！",
-   "en": ""
+   "en": "Do forgive me. Ohohohoho!"
   },
   {
    "id": "17d80d",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "いやぁ～、久々の討魔……[n]しくじったわい",
-   "en": ""
+   "en": "Aye, well, my first quelling in[n]ages...[w]and I made a right hash of it."
   },
   {
    "id": "17d88a",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "一体、なんのために助けたのやら[n]師範、しっかりしてもらわないと……",
-   "en": ""
+   "en": "Whatever did we rescue you for? Do[n]pull yourself together, Master..."
   },
   {
    "id": "17d90b",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "面目ない……",
-   "en": ""
+   "en": "I've no excuse..."
   },
   {
    "id": "17d99c",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "これですね……[n]世話を焼かせないでほしいですわ……",
-   "en": ""
+   "en": "So this is it... I do wish you would[n]not put me to such trouble..."
   },
   {
    "id": "17d9dd",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "解印！！",
-   "en": ""
+   "en": "Seal, release!!"
   },
   {
    "id": "17db17",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "んーー、おおおお！　よく寝たわい",
-   "en": ""
+   "en": "Mmmm, ohhhhh! What a grand sleep[n]that was!"
   },
   {
    "id": "17db8e",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "お！？　それに見えるは[n]まごうことなき、天照館の学友たち！",
-   "en": ""
+   "en": "Oho!? If it isn't my own schoolmates[n]from Tenshoukan!"
   },
   {
    "id": "17dbd7",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "んん？　なんと、[n]ミサが直々に来おったか！",
-   "en": ""
+   "en": "Hmm? By thunder, Misa's come for me[n]in person!"
   },
   {
    "id": "17dc40",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく……ひとつ貸しですわよ！",
-   "en": ""
+   "en": "Honestly... I shall consider you in[n]my debt!"
   },
   {
    "id": "17dc9f",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "抜かせ、倍返しに、しちゃるわい[n]さて、体慣らしに暴れるかいのう！",
-   "en": ""
+   "en": "Listen to ye![w]I'll pay it back double! Now, time[n]to run wild and limber up!"
   },
   {
    "id": "17dcee",
    "kind": "dlg",
    "speaker": "謎の男(宝蔵院)",
    "jp": "はぁあああああ！！[n]いざ！　参る！！",
-   "en": ""
+   "en": "HAAAAAAH!! Have at ye!!"
   }
  ]
 }

@@ -19,21 +19,21 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "[c:ff32030007000000][c:ff340300]か……",
-   "en": ""
+   "en": "Ah, [c:ff32030007000000][c:ff340300]..."
   },
   {
    "id": "000143",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "いくら地の利があるとはいえ……[n]後手に回りすぎたの[w]ワシらに歩があるとは、[n]思わん方がいいだろう",
-   "en": ""
+   "en": "We may know the lay of the land, but... we've been[n]a step behind for far too long.[w]Best not think the odds are with us, I tell ye."
   },
   {
    "id": "0001ae",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "それでも、郷をかけた今回の闘い……[n]負けるわけにはいかんの！",
-   "en": ""
+   "en": "Even so, the whole village rides on this fight... We[n]can't afford to lose it, lad!"
   },
   {
    "id": "00024e",
@@ -41,28 +41,28 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "そうだ、負けはありえん！",
-   "en": ""
+   "en": "Aye, losing's out of the question!"
   },
   {
    "id": "00028a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "そうだの！　負けはありえんだろ！！",
-   "en": ""
+   "en": "That's right! Losing's out of the question, by[n]thunder!!"
   },
   {
    "id": "0002cf",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お主に全てを[n]背負わせるつもりはないぞ！",
-   "en": ""
+   "en": "I've no mind to make ye carry it all on yer own[n]back!"
   },
   {
    "id": "00031a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "お主に全てを[n]背負わせるつもりはないぞ！",
-   "en": ""
+   "en": "I've no mind to make ye carry it all on yer own[n]back!"
   },
   {
    "id": "000365",
@@ -70,14 +70,14 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "あまり気合いが感じられんのー",
-   "en": ""
+   "en": "I can't say I feel much fire in ye..."
   },
   {
    "id": "000392",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "シャキッとせい！　シャキッと！！",
-   "en": ""
+   "en": "Straighten up, lad! Look alive!!"
   },
   {
    "id": "0003d5",
@@ -85,14 +85,14 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "あまり気合いが感じられんのー",
-   "en": ""
+   "en": "I can't say I feel much fire in ye..."
   },
   {
    "id": "000402",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ガンバらんかい！",
-   "en": ""
+   "en": "Put yer back into it, lad!"
   },
   {
    "id": "000435",
@@ -100,14 +100,14 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "あのな～、余裕もええが……",
-   "en": ""
+   "en": "Now looook here, lad...[w]It's all well and good to be relaxed..."
   },
   {
    "id": "000460",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "もう少し、締めていかんか！！",
-   "en": ""
+   "en": "But get yer head in the fight, will ye!!"
   },
   {
    "id": "00049f",
@@ -115,84 +115,84 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "余裕もええがの……",
-   "en": ""
+   "en": "It's all well and good to take things easy, lad, but..."
   },
   {
    "id": "0004c2",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "締めていかんとな……！！",
-   "en": ""
+   "en": "ye've got to buckle down, too...!!"
   },
   {
    "id": "0004fd",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "気が乗ってきているのぅ[n]だがな、妙な気負いはいらんぞ",
-   "en": ""
+   "en": "Ye're getting into the spirit of it. But mind ye don't[n]go getting overeager, lad."
   },
   {
    "id": "000554",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "気が乗ってきているのぅ[n]だがな、妙な気負いはいらんぞ",
-   "en": ""
+   "en": "Ye're getting into the spirit of it. But mind ye don't[n]go getting overeager, lad."
   },
   {
    "id": "0005b8",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "喝ーっ！　シャキッとせい、[n]何を考えとるんだ！",
-   "en": ""
+   "en": "HAAAH! Straighten up! What in blazes are ye[n]thinking!"
   },
   {
    "id": "000616",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "喝ーっ！　シャキッとせい、[n]何を考えとるんだ！",
-   "en": ""
+   "en": "HAAAH! Straighten up! What in blazes are ye[n]thinking!"
   },
   {
    "id": "00067f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ほう、気力十分ってところか……[n]今のお主に心配は無用だの！！",
-   "en": ""
+   "en": "Oho, brimming with spirit, are ye... I've no need to[n]fret over ye now, lad!!"
   },
   {
    "id": "0006f6",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ほう、気力十分ってところか……[n]今のお主に心配は無用だの！！",
-   "en": ""
+   "en": "Oho, brimming with spirit, are ye... I've no need to[n]fret over ye now, lad!!"
   },
   {
    "id": "000762",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "喝ーっ！",
-   "en": ""
+   "en": "HAAAH!"
   },
   {
    "id": "00079a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "喝ーっ！[n]ヌシがそれでどうする？！",
-   "en": ""
+   "en": "HAAAH! If YE carry on like that, where does it[n]leave the rest of us!?"
   },
   {
    "id": "000807",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ほう、気力十分ってところか……[n]今のお主に心配は無用だの！！",
-   "en": ""
+   "en": "Oho, brimming with spirit, are ye... I've no need to[n]fret over ye now, lad!!"
   },
   {
    "id": "00084f",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ほいじゃ、まあ……",
-   "en": ""
+   "en": "Well, then, I suppose..."
   },
   {
    "id": "0008d7",
@@ -211,63 +211,63 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "緯脈絶え、殺界陣を敷かれたこの地に[n]天魔は大挙して押し寄せておる[w][c:ff69160103]使える鎮守人は、全て前線へ出した……[w][c:ff69160203]今や魔に堕ち、魔の強大な[n]験力を振るう風間と、[w]対峙できる力を残しているのは[n]お前達だけだ……[c:ff69160103]されば……",
-   "en": ""
+   "en": "The cross veins are severed,[w]the Killing Field is laid upon us, and tenma are[n]pouring into this land in droves.[w][c:ff69160103]Every shizumori fit to fight, I have sent to the[n]front...[w][c:ff69160203]Kazama has fallen to evil, and wields its[n]tremendous gen power.[w]The only ones left with the strength to face him are[n]you young ones...[c:ff69160103] And so..."
   },
   {
    "id": "000a84",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "郷司……",
-   "en": ""
+   "en": "Chief..."
   },
   {
    "id": "000a98",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もとより、我々が温存されてきた真意は[n]各々、解っていたはずです",
-   "en": ""
+   "en": "Each of us has understood from the first why we[n]were being held in reserve."
   },
   {
    "id": "000ae2",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]もいます[w]何が起ころうとも、我らは今更[n]退けるはずもありません",
-   "en": ""
+   "en": "We have [c:ff32030001000000][c:ff340300] with us as well.[w]Whatever may happen, there can be no retreat for[n]us now."
   },
   {
    "id": "000b45",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "うむ……[n]戦いを討魔とは言いたくないが……[c:ff78ffff780080][w][c:ff69160103]郷の業とはいえ……[p:20]最後までワシは[n]決断できんかった……",
-   "en": ""
+   "en": "Mm... I'm loath to call this battle a quelling...[c:ff78ffff780080][w][c:ff69160103]Even if these are the village's own sins to bear...[p:20] to[n]the very last, I could not bring myself to decide..."
   },
   {
    "id": "000bd7",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "八百万、森羅万象、鬼であっても[n]全てを包み込む愛情か～[w]さすが郷司さまっ！",
-   "en": ""
+   "en": "Eight million gods, all creation, even demons... A[n]love that wraps its arms around everything, huh?[w]That's our Chief-sama for ya!"
   },
   {
    "id": "000c2c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "愛だろ愛！[n]愛の戦士、執行部だ！　まかせなさいっ",
-   "en": ""
+   "en": "It's love, man, love! Warriors of love, that's the[n]Committee! Just leave it to us!"
   },
   {
    "id": "000c76",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ふぁっはっは……",
-   "en": ""
+   "en": "Fah hah hah..."
   },
   {
    "id": "000c95",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "よし、行けい！[w]よいか、富士の洞穴の最深部で、奴は[n]シズナの[r:め]発[r:ざめ]動に念を弄しておるはず",
-   "en": ""
+   "en": "Very well, go![w]Now listen.[w]In the deepest part of the caverns of Fuji, he will be[n]pouring all his will into awakening Shizuna."
   },
   {
    "id": "000d10",
@@ -275,28 +275,28 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "その刻には……",
-   "en": ""
+   "en": "When that hour comes..."
   },
   {
    "id": "000d2f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]の意思に従います",
-   "en": ""
+   "en": "I shall abide by the will of [c:ff32030001000000][c:ff340300]."
   },
   {
    "id": "000d65",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "うむ……[p:20]みなまで言うまい……[w][c:ff69160103][c:ff340000]、託したぞ[n]人の思い、大地の思い……",
-   "en": ""
+   "en": "Mm...[p:20] I'll say no more...[w][c:ff69160103][c:ff340000], I leave them in your hands. The hopes[n]of the people, and the hopes of the earth..."
   },
   {
    "id": "000dcd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そういえば、夏っちゃんいないけど[n][c:ff32030003000000][c:ff340300]、知ってる？",
-   "en": ""
+   "en": "Come to think of it, Nacchan's not around.[n][c:ff32030003000000][c:ff340300], you know where she is?"
   },
   {
    "id": "000f26",
@@ -309,112 +309,112 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "どうやら、ここのようだな[n]朱砂も一番アツいぜ[w]目がイカれちまうくらい、[n]空間がよじれてる",
-   "en": ""
+   "en": "Looks like this is the place, baby. The cinnabar's at[n]its hottest here, too.[w]Space is so twisted up, it's enough to make your[n]eyes go haywire."
   },
   {
    "id": "000fed",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "いや～な感じ……",
-   "en": ""
+   "en": "This place is, like, totally creepy..."
   },
   {
    "id": "001006",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "この先に風間師範がおるというのか……",
-   "en": ""
+   "en": "So it's Master Kazama who lies ahead, is it..."
   },
   {
    "id": "001044",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "郷の方角もそうですが……[n]僕達も包囲され始めていますね",
-   "en": ""
+   "en": "It's, um, happening back toward the village, too,[n]but... they're starting to surround us as well."
   },
   {
    "id": "00108a",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20]天照郷の邪気も頂点だな……[w]敵も待ち構えているだけではないか[p:20][n]……[p:20]郷に未練はないんだな？",
-   "en": ""
+   "en": "...[p:20]The malice over Tenshou Village has peaked,[n]too...[w]The enemy may not simply lie in wait.[p:20] ...[p:20]No regrets[n]about leaving the village?"
   },
   {
    "id": "001110",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]……[p:20][c:ff78ffff780080][w][c:ff6a010200]郷は、鎮守人の方々が[n]守り抜いてくれると信じています[w][c:ff781f001e0080]私達は私達の責務を[n]全うすることが先決……[w][c:ff6a010100]……",
-   "en": ""
+   "en": "...[p:20]...[p:20][c:ff78ffff780080][w][c:ff6a010200]I believe that the shizumori will protect the village[n]to the end.[w][c:ff781f001e0080]What we must do first is fulfill the duty that is[n]ours...[w][c:ff6a010100]..."
   },
   {
    "id": "0011cb",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "行きましょう！",
-   "en": ""
+   "en": "Let us go!"
   },
   {
    "id": "001205",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "ふっ、強気だな[n]私も、その意見に賛成だ",
-   "en": ""
+   "en": "Heh, bold of you. I concur."
   },
   {
    "id": "001257",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いこう、いこう！！",
-   "en": ""
+   "en": "Let's go, let's gooo!!"
   },
   {
    "id": "001295",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "さーて、そうと決まれば、[n]一発ギラギラしに参るか！[w]なっ、[c:ff3203000a000000][c:ff340300]！",
-   "en": ""
+   "en": "Aaaright, if that's settled, let's go in there and blaze[n]like nobody's business![w]Right, [c:ff3203000a000000][c:ff340300]?"
   },
   {
    "id": "001312",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく、単純でよろしいですこと[n]もっと優雅に行けませんの？[w][c:ff69050103]伝統ある天照館の一員として……",
-   "en": ""
+   "en": "Honestly, how nice it must be to be so simple. Can[n]you not go about it with a little more elegance?[w][c:ff69050103]As a member of Tenshoukan and its proud[n]tradition..."
   },
   {
    "id": "00138c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんなあ、こういう時に燃えんで[n]いつ……",
-   "en": ""
+   "en": "Lemme tell ya something. If ya don't get fired up at[n]a time like this, then when the heck..."
   },
   {
    "id": "0013d5",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "って、誰もおらんのかよ！",
-   "en": ""
+   "en": "Hey, where'd everybody go!?"
   },
   {
    "id": "00140c",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ホラ、早くいらっしゃい、晃クン……",
-   "en": ""
+   "en": "Come along, hurry up now, Kou-kun..."
   },
   {
    "id": "00143c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "今さら、気味悪い呼び方すな！",
-   "en": ""
+   "en": "Don't go callin' me like that now of all times! It[n]gives me the creeps!"
   },
   {
    "id": "001492",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050200]何ですの……せっかく……",
-   "en": ""
+   "en": "...[p:20][c:ff6a050200]What is the matter with you... When I went to all[n]the trouble..."
   },
   {
    "id": "0015b7",
@@ -428,280 +428,280 @@
    "speaker": "安倍",
    "joined": "after",
    "jp": "ふむっ…………におわします……",
-   "en": ""
+   "en": "Hmm... Here it dwells..."
   },
   {
    "id": "00162b",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "……えぃえゃ！！",
-   "en": ""
+   "en": "...EIYAH!!"
   },
   {
    "id": "001654",
    "kind": "dlg",
    "speaker": "？(男)",
    "jp": "ごぁぁぁぁぁ……！",
-   "en": ""
+   "en": "Gwaaaaaagh...!"
   },
   {
    "id": "00169d",
    "kind": "dlg",
    "speaker": "？(大津)",
    "jp": "晴秋か……[p:70][c:ff7816001e0080][n]中等部の者が、[p:10]ここで何をしておる？",
-   "en": ""
+   "en": "Is that you, Haruaki...?[p:70][c:ff7816001e0080] What is a junior-high boy[p:10][n]doing in a place like this?"
   },
   {
    "id": "00170f",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "今は、そんなこと[n]言っている場合じゃないでしょ！",
-   "en": ""
+   "en": "This is no time to be worrying about that, okay!?"
   },
   {
    "id": "00175b",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "執行部や鎮守人のみんなが[p:30][n]がんばってるんだから……",
-   "en": ""
+   "en": "The Committee and the shizumori[p:30] are all out there[n]giving it everything they've got..."
   },
   {
    "id": "0017a4",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "各々が、やれることをやる……[p:40][n][c:ff69130203]当然でしょう！？",
-   "en": ""
+   "en": "So everybody does whatever they can do...[p:40] [c:ff69130203]Isn't that[n]obvious!?"
   },
   {
    "id": "001807",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "……そうじゃったな……",
-   "en": ""
+   "en": "...So it is..."
   },
   {
    "id": "001848",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "晴秋よ、[p:60]これよりワシは[p:60][n]禁魔自在結界を張る",
-   "en": ""
+   "en": "Haruaki,[p:60] I shall now[p:60] raise the Demon-Warding[n]Barrier of Perfect Freedom."
   },
   {
    "id": "00188d",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "お主の験力を[p:60]ワシの波動に併せ……",
-   "en": ""
+   "en": "Bring your gen power[p:60] into harmony with mine,[n]and..."
   },
   {
    "id": "0018cc",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "郷司、[p:90]オレも、その言霊……[p:70][n]知ってるよ",
-   "en": ""
+   "en": "Chief,[p:90] those words of power...[p:70] I know 'em, too."
   },
   {
    "id": "00191a",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "何！？",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "00193e",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "かっ[p:10]はっ[p:10]はっ[p:10]はっ[p:10]は！[p:70][n]なるほどのう……",
-   "en": ""
+   "en": "Hah[p:10] hah[p:10] hah[p:10] hah[p:10] hah![p:70] So that's how it is..."
   },
   {
    "id": "00198b",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "まったく、[p:30]末恐ろしいガキじゃわい",
-   "en": ""
+   "en": "Good heavens,[p:30] there's no telling what a force this[n]little rascal will grow into."
   },
   {
    "id": "0019db",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "さぁ、[p:40]始めましょ",
-   "en": ""
+   "en": "C'mon,[p:40] let's get started."
   },
   {
    "id": "001a6d",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "天地を往来し、[p:30]万物を司る、[p:60][n]大気の英霊たちに[p:10]願い賜う",
-   "en": ""
+   "en": "Ye spirits of the air,[p:30] who pass between heaven and[n]earth[p:60] and hold sway over all things,[p:10] hear our plea."
   },
   {
    "id": "001ac0",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "今、摂理乱るる時……[p:60][n]己が魂を解き放ち、[p:70]古の盟約を果たさん",
-   "en": ""
+   "en": "Now, in the hour when providence is in disarray,[p:60][w]we loose our very souls[p:70] and fulfill the ancient[n]covenant."
   },
   {
    "id": "001b15",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "その破魔の力を持ちて、[p:60][n]全ての邪を祓いたまえ！",
-   "en": ""
+   "en": "By your evil-breaking power,[p:60] cleanse this land of[n]all that is wicked!"
   },
   {
    "id": "001b5b",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "[r:よう]陽[p:20]・[p:20][r:りん]臨[p:20]・[p:20][r:れい]零[p:20]・[p:20][r:さ]鎖[p:20]・[p:20][r:めつ]滅[p:20]・[p:20][r:けつ]結！！",
-   "en": ""
+   "en": "You...[p:20] Rin...[p:20] Rei...[p:20] Sa...[p:20] Metsu...[p:20] KETSU!!"
   },
   {
    "id": "001c49",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ふぅ……[p:100][n]老いぼれにはキツイのう……",
-   "en": ""
+   "en": "Phew...[p:100] That's hard going for an old codger..."
   },
   {
    "id": "001c84",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "だが、[p:50]これでワシらの験力がつきるまで[p:50][n]郷内に天魔の進入を許すことも[p:10]あるまい",
-   "en": ""
+   "en": "But now,[p:50] until our gen power is spent,[p:50] no tenma[p:10][n]shall set foot in the village."
   },
   {
    "id": "001ced",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "……して、[p:10]晴秋よ[p:50][n]お主は、この流れ……[p:50]どう思う？",
-   "en": ""
+   "en": "...Now then,[p:10] Haruaki.[p:50] The way things are[n]unfolding...[p:50] What do you make of it?"
   },
   {
    "id": "001d44",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "……やっぱり、[p:80]暦はシズナの[r:め]発[r:ざめ]動を[n]望んではいないさ",
-   "en": ""
+   "en": "...I still think[p:80] the calendar doesn't want Shizuna to[n]awaken."
   },
   {
    "id": "001da3",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "そうか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "001dc0",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "しかし、[p:50]ワシはこの期に及んでも[p:30][n]俗人に過ぎんようじゃ",
-   "en": ""
+   "en": "And yet,[p:50] even now, at the last,[p:30] it seems I am but a[n]common man."
   },
   {
    "id": "001e0f",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "天や暦のさだめが、どうあろうとも……",
-   "en": ""
+   "en": "Whatever heaven or the calendar may decree..."
   },
   {
    "id": "001e46",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ワシはあの子達の無事を[p:30][n]祈願しておるのじゃ……",
-   "en": ""
+   "en": "here I am, praying[p:30] that those children come back[n]safe..."
   },
   {
    "id": "001e93",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "それって、[p:20]普通のことなんじゃない？",
-   "en": ""
+   "en": "Isn't that just...[p:20] normal?"
   },
   {
    "id": "001ecc",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "俗人とか関係ないよ",
-   "en": ""
+   "en": "Being a common man's got nothing to do with it."
   },
   {
    "id": "001ef1",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "よく、[p:40]天や時が時代を治めてるって[n]言うけど……",
-   "en": ""
+   "en": "People always say[p:40] it's heaven and time that rule the[n]ages..."
   },
   {
    "id": "001f36",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "それを築き、[p:40]育んでいくのは[p:35][n]やっぱり、人間なんだから……",
-   "en": ""
+   "en": "But the ones who build those ages up[p:40] and help[n]them grow,[p:35] well, that's us humans..."
   },
   {
    "id": "001f91",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "……そうじゃったな",
-   "en": ""
+   "en": "...So it is."
   },
   {
    "id": "001fbe",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "今はさ……[p:60]天照の業を[n]背負わなきゃならなかった執行部や、",
-   "en": ""
+   "en": "So right now...[p:60] for the Committee, who had to[n]shoulder Tenshou's sins,"
   },
   {
    "id": "00200d",
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "鎮守人のみんなの無事を[p:40]祈ろうよ",
-   "en": ""
+   "en": "and for all the shizumori,[p:40] let's pray they come back[n]safe."
   },
   {
    "id": "00204a",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "予兆の行く末がどうなるか？[p:70][n]天照の守護してきた[p:20][r:シズナ]柱が、どうなるか？",
-   "en": ""
+   "en": "Where will the omens lead?[p:70] What will become of[n]Shizuna,[p:20] the pillar Tenshou has guarded?"
   },
   {
    "id": "0020af",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "あまりにも、そのお役目に囚われ、[p:70][n]目の前にある大事に気付くのが遅すぎた",
-   "en": ""
+   "en": "I was so much a prisoner of that duty,[p:70] I was far too[n]slow to see the precious things before my very eyes."
   },
   {
    "id": "00210c",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "やはりこの大津、[p:60][n]ただの老いぼれであったわ",
-   "en": ""
+   "en": "So old Ootsu really is[p:60] nothing but an old codger[n]after all."
   },
   {
    "id": "00214d",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ほっほっほ……",
-   "en": ""
+   "en": "Hoh hoh hoh..."
   },
   {
    "id": "00216e",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "だが、[p:60]あやつらが無事、[p:25][n]戻ってくるまでは……",
-   "en": ""
+   "en": "But[p:60] until those young ones[p:25] come home safe..."
   },
   {
    "id": "0021b5",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "この老骨に[p:20]ムチ打ってでも[p:40][n]踏ん張らねばな！",
-   "en": ""
+   "en": "I'll drive these old bones[p:20] past their limit if I must,[p:40][n]but I shall hold my ground!"
   },
   {
    "id": "0022d3",
@@ -714,21 +714,21 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "洞穴の中に入って、ますます感じるよ[n]こりゃゴッツい邪気だ",
-   "en": ""
+   "en": "I can feel it even more now that we're in the cave.[n]Man, that is some heavy-duty malice."
   },
   {
    "id": "002362",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ここいらにいるんかいな？[w]暴走してる天照の柱だの、[n]風間はんは……",
-   "en": ""
+   "en": "Are they somewhere around here?[w]That pillar of Tenshou's that's goin' nuts, and[n]Kazama-han..."
   },
   {
    "id": "0023bd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "シズナが隠されているとすれば[n]もっと奥でしょう……",
-   "en": ""
+   "en": "If Shizuna is hidden here, it must be farther in..."
   },
   {
    "id": "0023fb",
@@ -736,14 +736,14 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "風間師範もシズナの近くにいるはずです",
-   "en": ""
+   "en": "Master Kazama should be near Shizuna as well."
   },
   {
    "id": "002430",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "皆さん、進みましょう！",
-   "en": ""
+   "en": "Everyone, let us press on!"
   },
   {
    "id": "002460",
@@ -751,49 +751,49 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "郷の近くで、思う存分[n]討魔ができるとは、燃えるぜぃ！[w][c:ff69030103]ううっ、武者震いぃ～～",
-   "en": ""
+   "en": "We get to quell to our hearts' content this close to[n]the village? Now I'm fired up![w][c:ff69030103]Ooooh,[w]I'm shaking, and it's not 'cause I'm scaaared!"
   },
   {
    "id": "0024cd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さあ行こっ！",
-   "en": ""
+   "en": "C'mon, let's go!"
   },
   {
    "id": "0024ff",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はっ！！　まって……[c:ff79013500][n]何か来る……？",
-   "en": ""
+   "en": "Huh!! Hold on...[c:ff79013500] Is something coming...?"
   },
   {
    "id": "00263c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "朱砂……[p:20]丹生鉱の共鳴は[n]ずいぶん進んでいるようやね",
-   "en": ""
+   "en": "Cinnabar...[p:20] Looks like the veins are resonatin'[n]something fierce already."
   },
   {
    "id": "00269e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "すでにシズナにも共振が[n]始まっているからな[w][c:ff69090103]風間を倒しても止められるかどうか……",
-   "en": ""
+   "en": "Shizuna is already resonating, too.[w][c:ff69090103]Even defeating Kazama may not stop it..."
   },
   {
    "id": "002722",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "カンニンやで、ホンマ[w]神の降臨か、最終兵器か解らへんが[n]こんな穴蔵でドカンはゴメンやで",
-   "en": ""
+   "en": "Oh, gimme a break, for real.[w]I dunno if it's the comin' of a god or the ultimate[n]weapon,[w]but I ain't gonna get blown sky-high in some hole[n]in the ground!"
   },
   {
    "id": "002791",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そのとき、[c:ff32030009000000][c:ff340300]に[n]何が託されているのか……？",
-   "en": ""
+   "en": "When that happens, what falls to[n][c:ff32030009000000][c:ff340300]...?"
   },
   {
    "id": "0027f4",
@@ -813,371 +813,371 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "石見先生……[p:15]って、[p:5]あれ？[p:40][n]他の人たちも！？",
-   "en": ""
+   "en": "Iwami-sensei...[p:15] Wait,[p:5] huh?[p:40] The others, too!?"
   },
   {
    "id": "0029c6",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "やぁ、一之瀬さん……[p:30][n]ご無事でしたか",
-   "en": ""
+   "en": "Ah, Ichinose-san...[p:30] You're unharmed, then."
   },
   {
    "id": "002a02",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "いやはや、何よりです",
-   "en": ""
+   "en": "Dear me, I couldn't be happier."
   },
   {
    "id": "002a31",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何よりって……どうしたの？[p:40][n]そんな物々しいカッコで……",
-   "en": ""
+   "en": "Couldn't be happier? What's going on?[p:40] What's with[n]the heavy-duty gear...?"
   },
   {
    "id": "002a97",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "やーねー、伽月ちゃん！",
-   "en": ""
+   "en": "Oh, come ooon, Kazuki-chan!"
   },
   {
    "id": "002ac0",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "神子が命賭けて動き出したってのに[p:50][n]黙ってられないでしょ",
-   "en": ""
+   "en": "The Divine Child is on the move and risking his[n]life![p:50][w]We can't just sit around twiddling our thumbs, now[n]can we?"
   },
   {
    "id": "002b26",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "仮にもあたしらは、[p:70][n]鎮守人だったりするんだよね",
-   "en": ""
+   "en": "Believe it or not,[p:70] we're shizumori ourselves, ya[n]know."
   },
   {
    "id": "002b70",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "まぁ、[p:30]鎮守人でも[r:おん]隠[r:みつ]密[r:か　]家[r:ぎょう]業が常だから、[p:60][n]認知度、低いけど……",
-   "en": ""
+   "en": "Well,[p:30] even as shizumori go, we work undercover,[p:60] so[n]not many folks know about us..."
   },
   {
    "id": "002bec",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "その道の世界じゃ、[p:45][n]ちょっとした有名人だよ",
-   "en": ""
+   "en": "But in our line of work,[p:45] we got ourselves a bit of a[n]name."
   },
   {
    "id": "002c35",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "えー！？　[p:30]そうだったの？[p:35][n]でも、全然見えないよ、ホント……",
-   "en": ""
+   "en": "Whaaat!?[p:30] You ARE?[p:35] But you guys don't look it at[n]all, seriously..."
   },
   {
    "id": "002c92",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "普段は、[p:20]世を忍ぶ仮の姿だからねー",
-   "en": ""
+   "en": "That's because our everyday selves[p:20] are just a[n]disguise to fool the wooorld!"
   },
   {
    "id": "002cdc",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "……[p:40]お前は、[p:20]いつもその調子だろ",
-   "en": ""
+   "en": "...[p:40]You're like that[p:20] the whole damn time."
   },
   {
    "id": "002d2e",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "風間の不始末は、[p:20][n]そもそも私と彩女が……",
-   "en": ""
+   "en": "This mess of Kazama's...[p:20] It all goes back to Ayame[n]and me,"
   },
   {
    "id": "002d73",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "彼を救えなかったことに[p:10][n]端を発していましてね……",
-   "en": ""
+   "en": "and the fact[p:10] that we failed to save him..."
   },
   {
    "id": "002dd3",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "あいつさ、[p:85]どうも郷ハズレの壊れた社で[p:80][n]邪心に憑かれたらしいんだよ",
-   "en": ""
+   "en": "Seems the man[p:85] got himself possessed by somethin'[n]evil,[p:80][w]in some broken-down shrine on the edge of the[n]village."
   },
   {
    "id": "002e46",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ま、[p:30]風間のダークサイドを[n]産んでしまったこと自体、",
-   "en": ""
+   "en": "Well,[p:30] the fact that we let Kazama's dark side be[n]born at all,"
   },
   {
    "id": "002e8f",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "あたしらの不始末なんだけどね",
-   "en": ""
+   "en": "that's our mess to answer for."
   },
   {
    "id": "002ed7",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "今さら、詮無いことですよ",
-   "en": ""
+   "en": "There's no use going over that now."
   },
   {
    "id": "002f07",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それが風間さんの[n]選んだ世界だったんですから……",
-   "en": ""
+   "en": "That was the world Kazama-san chose for himself..."
   },
   {
    "id": "002f63",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ですが我々は、[p:60]彼の始めた丹生の活性を[n]止めねばなりません",
-   "en": ""
+   "en": "Nevertheless,[p:60] we must stop the cinnabar veins he[n]has stirred to life."
   },
   {
    "id": "002fcb",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "このまま土が燃え続けると、[p:60][n]起きてはならないお方が",
-   "en": ""
+   "en": "If the ground goes on burnin' like this,[p:60] somebody[n]who must never wake up"
   },
   {
    "id": "003014",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "目を[p:20]覚ましてしまうってわけさ",
-   "en": ""
+   "en": "is gonna open[p:20] her eyes."
   },
   {
    "id": "003060",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……シズナ……ね！？",
-   "en": ""
+   "en": "...Shizuna... right!?"
   },
   {
    "id": "0030a5",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "今さら間に合うかは解らないけど……",
-   "en": ""
+   "en": "Can't say if there's still time..."
   },
   {
    "id": "0030df",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "天照の柱……[p:80]シズナを[n][r:め]発[r:ざめ]動させるワケにはいかないんだよ",
-   "en": ""
+   "en": "but Tenshou's pillar...[p:80] We can't let Shizuna wake."
   },
   {
    "id": "003153",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……というわけで、[p:45][n]風間は、あなた達に任せます",
-   "en": ""
+   "en": "...And so,[p:45] we leave Kazama to all of you."
   },
   {
    "id": "0031a3",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "私達は、[p:20]丹生の火を消しに……",
-   "en": ""
+   "en": "As for us,[p:20] we're off to put out the fires in the[n]cinnabar veins..."
   },
   {
    "id": "0031ef",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "火を消すって……",
-   "en": ""
+   "en": "Put out the fire? Hang on..."
   },
   {
    "id": "003212",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "広域で[r:す]呪[r:そ]詛[r:きょう]共[r:　めい]鳴してるんでしょ！？[p:20][n]あの鉱石……",
-   "en": ""
+   "en": "But there's a curse resonating over this whole huge[n]area, right!?[p:20] Through that ore..."
   },
   {
    "id": "003290",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "やーね、[p:20]伽月ちゃん！[p:60][n]燃えるモノは、[p:60]水で消すんだってば！",
-   "en": ""
+   "en": "Oh, come on,[p:20] Kazuki-chan![p:60] When something's[n]burning,[p:60] you put it out with WATER, silly!"
   },
   {
    "id": "003300",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "シズナへ続く洞穴には、[p:20][n]もうひとつの仕掛けがあるんです",
-   "en": ""
+   "en": "There is one more mechanism[p:20] built into the caves[n]that lead to Shizuna."
   },
   {
    "id": "00334d",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "聞いたことがあるでしょう？[p:50][n]富士五湖が地下洞でつながってるって",
-   "en": ""
+   "en": "You must have heard this one.[p:50] How the Fuji Five[n]Lakes are all joined by caves underground."
   },
   {
    "id": "0033bb",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "天照郷はね、[p:40]その[p:10]地下の[p:10]水脈を[n]守護する者でもあるのよ",
-   "en": ""
+   "en": "Tenshou Village[p:40] also guards those[p:10] underground[p:10][n]waterways, you see."
   },
   {
    "id": "003427",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "つまり……[p:40][n]富士五湖の栓を抜くってこと？",
-   "en": ""
+   "en": "So you mean...[p:40] you're gonna pull the plug on the[n]Fuji Five Lakes?"
   },
   {
    "id": "003471",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "マジ？　[p:35]どうやって……",
-   "en": ""
+   "en": "Seriously?[p:35] How...?"
   },
   {
    "id": "0034b7",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "篭目に包囲された、[p:50][n]郷の最後のリセット機能……",
-   "en": ""
+   "en": "The village is ringed by a hexagram, a kagome...[p:50][n]and this is its last reset switch."
   },
   {
    "id": "003501",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "郷司から預かった呪で印を解けば、[p:60][n]効果的に朱砂の[r:えん]焔[r:ばく]爆[r:れん]連[r:さ]鎖が起きるんです",
-   "en": ""
+   "en": "If we undo the seal with the spell the Chief gave us,[p:60][w]it will set off a flame-burst chain in the cinnabar,[n]to great effect."
   },
   {
    "id": "00358c",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……で、[p:40]ここは富士五湖の大量の水で[p:50][n]水没ということに……",
-   "en": ""
+   "en": "...And then,[p:40] all that water from the Fuji Five Lakes[p:50][n]will flood this whole place..."
   },
   {
    "id": "0035f8",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "郷司が、ボケた頭で伝え聞いてる、[p:50][n]カビ臭い伝承らしいから",
-   "en": ""
+   "en": "So goes some musty old legend[p:50] that's rattlin'[n]around in the Chief's addled head, anyhow."
   },
   {
    "id": "003647",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "アテにはなんないけど……[p:80][n]指くわえてるよりはマシってわけさ",
-   "en": ""
+   "en": "Can't say I'd bank on it...[p:80] but it beats sittin' around[n]suckin' our thumbs."
   },
   {
    "id": "0036b1",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……おっと、[p:10]話はこれくらいにして……",
-   "en": ""
+   "en": "...Dear me,[p:10] that's quite enough chatter..."
   },
   {
    "id": "0036ec",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "あとは、お互い生き抜いた時に……[p:20][n]では！",
-   "en": ""
+   "en": "Let's save the rest for when we have all come out of[n]this alive...[p:20] Until then!"
   },
   {
    "id": "003744",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "後、[p:10]頼んだよ！[p:50][n]いいかい、[p:40]あんまり時間はないからな！",
-   "en": ""
+   "en": "We're countin' on ya![p:50] And listen,[p:40] there ain't much[n]time, got it!?"
   },
   {
    "id": "0037a5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっと、センセー達……[n]水あふれ出すのはいいけど、[p:20][r:かえ]退[r:り]路は？",
-   "en": ""
+   "en": "Hang on, you guys... Flooding the place is great and[n]all,[p:20] but what about the way back out?"
   },
   {
    "id": "00391c",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "頼みましたよ！　急いでくださいね！",
-   "en": ""
+   "en": "We're counting on you! Do please hurry!"
   },
   {
    "id": "003959",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "執行部をお願いね！",
-   "en": ""
+   "en": "Take care of the Committee for me!"
   },
   {
    "id": "00397e",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "場合によっては、[n]風間さんを放置して退却！！",
-   "en": ""
+   "en": "If it comes to that, leave Kazama-san behind and[n]get out of there!!"
   },
   {
    "id": "0039bd",
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "これが、[p:10]せんせーからの[n]最後の命令です！",
-   "en": ""
+   "en": "That's Teacher's final order!"
   },
   {
    "id": "003a04",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "運が良かったらまた会えるさ！",
-   "en": ""
+   "en": "If our luck holds, we'll see each other again!"
   },
   {
    "id": "003a33",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ちょっと戻りが[n]遅くなるかもしれないけどね",
-   "en": ""
+   "en": "Might be a little late gettin' back, though."
   },
   {
    "id": "003a70",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "そんときゃ、伽月！[p:40]　店番、頼んだよ！",
-   "en": ""
+   "en": "If so, Kazuki![p:40] Mind the shop for me!"
   },
   {
    "id": "003aab",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "さて、[p:60]ザコ天魔をぶちのめしながら[p:35][n]行くよ！",
-   "en": ""
+   "en": "Right,[p:60] let's go,[p:35] and knock the stuffin' outta some[n]small-fry tenma on the way!"
   },
   {
    "id": "003b89",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……そんな、[p:10]ウソでしょ……",
-   "en": ""
+   "en": "...No way.[p:10] This can't be real..."
   },
   {
    "id": "003d12",
@@ -1190,14 +1190,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]行ってもうた[w][c:ff690a0103]それにしても、[p:20]あの人らも[n]ここまで[r:とう]韜[r:かい]晦してたとは人が悪い……[w]元々、[r:　　　や]討魔る方々やったんやね",
-   "en": ""
+   "en": "...[p:20][c:ff6a0a0200]And off they went.[w][c:ff690a0103]Still,[p:20] that's a dirty trick, playin' dumb on us all this[n]time...[w]So they've been in the quellin' business from the[n]get-go, huh?"
   },
   {
    "id": "003df4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの気迫……[w]いざというときのために[n]験力を溜めてらしたんですね……",
-   "en": ""
+   "en": "Such spirit...[w]They must have been saving up their gen power, in[n]case the worst should come..."
   },
   {
    "id": "003e56",
@@ -1211,392 +1211,392 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "迷いは禁物です、伽月さん",
-   "en": ""
+   "en": "We cannot afford to waver, Kazuki-san."
   },
   {
    "id": "003ea0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "先生方のためにも[n]今は踏んばり時ですよ",
-   "en": ""
+   "en": "For our teachers' sake as well, now is the time to[n]stand firm."
   },
   {
    "id": "003eec",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200][c:ff69030103]わかって…るさ",
-   "en": ""
+   "en": "...[p:20][c:ff6a030200][c:ff69030103]I... I know that."
   },
   {
    "id": "003f4c",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なっ！　[p:20]空気が変わった……[w]下って行けばもっと冷え込むんかと[n]覚悟しとったら、急に生暖かく……",
-   "en": ""
+   "en": "Whoa![p:20] The air just changed...[w]Here I was,[w]all braced to freeze my tail off the deeper we went,[n]and all of a sudden it's gone warm and clammy..."
   },
   {
    "id": "003fcc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "丹生が、共鳴を始めているせいかも[n]しれませんね……[w][c:ff69010103]違う、[p:20]こ、[p:20]これは……[p:20]強い霊威……[p:20][n][c:ff32030001000000][c:ff340300]に匹敵するほどの！[w][c:ff69010203]くっ……",
-   "en": ""
+   "en": "Perhaps the cinnabar veins have begun to[n]resonate...[w][c:ff69010103]No,[p:20] th-[p:20]this is...[p:20] a powerful spiritual presence...[p:20] One[n]to rival [c:ff32030001000000][c:ff340300]![w][c:ff69010203]Ngh..."
   },
   {
    "id": "004071",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "姿を現しなさい！",
-   "en": ""
+   "en": "Show yourself!"
   },
   {
    "id": "0040f9",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "[c:ff340100]くん……[p:20]来てしまったんだね[w]でも、[p:20]もう風間さんは止められないよ[p:20][n][c:ff69100103]あの人は、すでに鬼さ",
-   "en": ""
+   "en": "[c:ff340100]-kun...[p:20] So you came after all.[w]But[p:20] nobody can stop Kazama-san anymore, you[n]know?[p:20] [c:ff69100103]He's already become a demon."
   },
   {
    "id": "00416a",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うっ……[p:20]師範に何か言われたんだね？",
-   "en": ""
+   "en": "Oh, man...[p:20] The Master told you something, didn't[n]he?"
   },
   {
    "id": "00419e",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボクは彼の使者や代弁者でもなければ[n]擦り込まれているワケでもないよ[w][c:ff69100103]今、[p:20]キミ達と話しているのは紛れもない[n]ボク自身、[p:20]そして国津の託宣……",
-   "en": ""
+   "en": "I'm not his messenger, or his mouthpiece, and[n]nobody's brainwashed me, either.[w][c:ff69100103]The one who's talking to you now[p:20] is me, no one[n]else.[p:20][w]And what I'm telling you is the oracle of the earthly[n]gods..."
   },
   {
    "id": "004243",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でさ、[p:20]神様もね、[n]天から独立したがってるらしいんだよ[w]人々が、現世という戒めから[n]解き放たれたいようにね",
-   "en": ""
+   "en": "And, you know,[p:20] it seems the gods want their[n]independence from heaven, too.[w]Just as people long to be set free from the bonds of[n]this living world."
   },
   {
    "id": "0042c8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ばらっち、あんた……！[n]バカな事ばっかり言って……[w]いい加減にしないと……[p:20]怒るよ！",
-   "en": ""
+   "en": "Baracchi, you...! Quit talking such garbage...[w]If you don't knock it off...[p:20] I'm gonna get mad!"
   },
   {
    "id": "004337",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "怒ったって、どうにもならないさ[n]これはボクが決めた事じゃないもの",
-   "en": ""
+   "en": "Getting mad won't change anything. I'm not the[n]one who decided this, after all."
   },
   {
    "id": "004383",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "まさに、神の思し召しさ",
-   "en": ""
+   "en": "It truly is the will of the gods."
   },
   {
    "id": "0043b3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お退きなさい！[w]あなたとは今、争っている場合では[n]ないのです[w][c:ff69010103]天照郷は、いま……",
-   "en": ""
+   "en": "Stand aside![w]This is no time for us to be fighting with you.[w][c:ff69010103]Tenshou Village, at this very moment..."
   },
   {
    "id": "004420",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "わかっているよ[w]大事を前に純粋なニュートラル状態に[n]なってしまったんだろ？[w][c:ff69100103]大変だよね、霊的な均衡が[n]崩れてしまったんだから……[w][c:ff69100203]でもさ、ボクもシズナが目覚めると[n]どうなるのか見てみたい……",
-   "en": ""
+   "en": "I know.[w]Right on the brink of something so important, it's[n]been left in a state of pure neutrality, hasn't it?[w][c:ff69100103]It must be so hard, with the spiritual balance all in[n]ruins...[w][c:ff69100203]But, you know, I want to see it, too. What happens[n]when Shizuna wakes up..."
   },
   {
    "id": "0044f1",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "だから、それを邪魔されたくはないんだ",
-   "en": ""
+   "en": "So I'd rather nobody got in the way of that."
   },
   {
    "id": "00451e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんな理由で……[p:20]そんな理由で[n]あたしらと[r:や]討[r:ろう]魔っていうの",
-   "en": ""
+   "en": "That's your reason...?[p:20] For THAT, you're gonna go[n]up against us in a quelling?"
   },
   {
    "id": "00457a",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "理由？　理由なんてないさ[n]神にだって興味って感情があるようだよ",
-   "en": ""
+   "en": "Reason? There isn't any reason. Even gods seem to[n]get curious, you know?"
   },
   {
    "id": "0045c4",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "だから……[p:20]行くよ！",
-   "en": ""
+   "en": "So...[p:20] here I come!"
   },
   {
    "id": "0046f6",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "さすが……[p:60]でした",
-   "en": ""
+   "en": "You were...[p:60] every bit as good as I expected."
   },
   {
    "id": "004726",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……九条さんのいない執行部も[p:70][n]ダテじゃなかった……",
-   "en": ""
+   "en": "...Even without Kujou-san,[p:70] the Executive[n]Committee is still the real thing..."
   },
   {
    "id": "00477e",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ばらっち、[p:20]血……[p:50]血が出てるよ……",
-   "en": ""
+   "en": "Baracchi,[p:20] blood...[p:50] You're bleeding..."
   },
   {
    "id": "0047cc",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "来ないで！",
-   "en": ""
+   "en": "Stay back!"
   },
   {
    "id": "0047ee",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "来ないで下さい……[p:70][n]大丈夫ですから……",
-   "en": ""
+   "en": "Please, stay back...[p:70] I'm all right..."
   },
   {
    "id": "004833",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "004856",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "……[p:110]ボクは、[p:100]後悔していません",
-   "en": ""
+   "en": "...[p:110]I[p:100] have no regrets."
   },
   {
    "id": "00488d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "皆さんと出会ったことも、[p:60][n]月詠に行ったことも……",
-   "en": ""
+   "en": "That I met all of you,[p:60] that I went to Tsukuyomi..."
   },
   {
    "id": "0048d4",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そして、[p:60][r:くに]国[r:つ]津の[r:み]神[r:こ]子の[r:たく]託[r:せん]宣を[n]請けたことも、[p:65]すべて受け入れます",
-   "en": ""
+   "en": "and that I received the oracle[p:60] as Divine Child of the[n]earthly gods...[p:65] I accept all of it."
   },
   {
    "id": "004961",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんで、ばらっちが、あたしらと[n]戦わなきゃなんないの！？",
-   "en": ""
+   "en": "Why do you have to fight us, Baracchi!?"
   },
   {
    "id": "0049b8",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "[r:あま]天[r:つ]津が遣わし、[c:ff340000]さんが[p:60][n]ここに誕生したからです",
-   "en": ""
+   "en": "Because Heaven sent [c:ff340000]-san[p:60] to be born[n]here."
   },
   {
    "id": "004a0d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "同じ時代に[p:60]神子は二人いらない……[p:90][n]だから、[p:50]争わなければならないんです",
-   "en": ""
+   "en": "One age[p:60] has no need of two Divine Children...[p:90] And[n]so[p:50] we have to fight each other."
   },
   {
    "id": "004a74",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "真世紀という[p:60]未来を賭けて……",
-   "en": ""
+   "en": "With the future called the True Century[p:60] at stake..."
   },
   {
    "id": "004aa7",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも、[p:70][n]今はその時ではないようです",
-   "en": ""
+   "en": "But[p:70] it seems that time isn't now."
   },
   {
    "id": "004ae0",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "きっとあなた達は、[p:55][n]邪神に勝利するでしょう",
-   "en": ""
+   "en": "I'm sure that all of you[p:55] will triumph over the evil[n]god."
   },
   {
    "id": "004b21",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえ……[p:40]勝たねばなりません",
-   "en": ""
+   "en": "No...[p:40] You must triumph."
   },
   {
    "id": "004b52",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも……[p:50]もし、[p:35]失敗することになれば[p:80][n]ボクが奴を倒すでしょう……",
-   "en": ""
+   "en": "But...[p:50] if you should[p:35] fail,[p:80] then I'll bring him down[n]myself..."
   },
   {
    "id": "004baf",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "二人の神子が戦わねばならないのは[p:60][n]もっと[p:30][r:とき]刻が熟してから……",
-   "en": ""
+   "en": "The time for the two Divine Children to fight[p:60] will[n]come[p:30] when the hour is ripe..."
   },
   {
    "id": "004c0c",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも、[p:60]油断は禁物ですよ[p:130][n]シズナと風間さんは、[p:70]呼び合っています",
-   "en": ""
+   "en": "But[p:60] please don't let your guard down.[p:130] Shizuna and[n]Kazama-san[p:70] are calling to each other."
   },
   {
    "id": "004c67",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "邪神と化した風間さんには、[p:70][n]鬼王の危険な法威が残っていますから…",
-   "en": ""
+   "en": "Kazama-san has turned into an evil god,[p:70][w]and the perilous divine power of a Demon King is[n]still in him..."
   },
   {
    "id": "004cbe",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボクは、[p:70]ここを去ります……",
-   "en": ""
+   "en": "I'll[p:70] be leaving now..."
   },
   {
    "id": "004cef",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも、[p:60]またきっと違うカタチで、[p:70][n]お目に掛かることになるでしょう",
-   "en": ""
+   "en": "But[p:60] I'm sure we'll meet again,[p:70] in some other form."
   },
   {
    "id": "004d4c",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "一之瀬さんも……[p:90]ありがとう",
-   "en": ""
+   "en": "You too, Ichinose-san...[p:90] Thank you."
   },
   {
    "id": "004d7d",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "では、[p:80]また……",
-   "en": ""
+   "en": "Well then,[p:80] until we meet again..."
   },
   {
    "id": "004e25",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ばらっち、[p:40]ウソでしょ……",
-   "en": ""
+   "en": "Baracchi,[p:40] this can't be real..."
   },
   {
    "id": "004e54",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ねぇ……[p:10]待ちなよ！！[p:20][n]ちゃんと話せば……",
-   "en": ""
+   "en": "Hey...[p:10] Wait up!![p:20] If we just talk it out..."
   },
   {
    "id": "004e97",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ああああ……！！[n]どうしてよっ！",
-   "en": ""
+   "en": "Aaaaaargh...!! But WHY!"
   },
   {
    "id": "004eca",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんで……[p:30][n]なんで、みんな勝手に……！",
-   "en": ""
+   "en": "Why...[p:30] Why does everybody just go and decide[n]things on their own...!"
   },
   {
    "id": "00500a",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "泣き言は勝ってからになさいな[w][c:ff69050103]ふん、まったく……[n]榊原には榊原の生きる途があった[w][c:ff69050203]それだけのことでしょうに",
-   "en": ""
+   "en": "Save your sniveling until we have won.[w][c:ff69050103]Hmph, honestly... Sakakibara had a path of his own[n]to follow.[w][c:ff69050203]It is no more than that, surely."
   },
   {
    "id": "005096",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何よ、美沙紀！[n]この期に及んでケンカ売ってる？[w]だいたい、[c:ff32030003000000][c:ff340300]まで[n]戦い戦いって、[p:20]勝てばいいっての？[w]今はよくても、いつかは、ばらっちと[n]決着つけるって言うの？",
-   "en": ""
+   "en": "What's your problem, Misaki! You're picking a fight[n]NOW, of all times?[w]And now even [c:ff32030003000000][c:ff340300]'s going on about[n]fighting, fighting![p:20][w]So as long as we win, it's all good?[w]Maybe it's fine for now, but you're saying we're[n]gonna have to settle things with Baracchi someday?"
   },
   {
    "id": "00515a",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "議論するつもりは、ありませんわ[w]既に一年近く[n]執行部に籍を置きながらも……[w]そのあなたの覚悟のなさに[n]あきれてますのよ",
-   "en": ""
+   "en": "I have no intention of debating you.[w]You have been on the rolls of the Executive[n]Committee for almost a year...[w]and still you have no resolve whatsoever. That is[n]what appalls me."
   },
   {
    "id": "0051e8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんなあ……[w]励ますにしても気合い入れるにしても[n]もう少し言い方が……",
-   "en": ""
+   "en": "Now look here...[w]Whether you're cheerin' her up or firin' her up,[n]there's gotta be a nicer way to say it..."
   },
   {
    "id": "005253",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ちょっ……[p:20]ちょっと！？[n]なに……？？",
-   "en": ""
+   "en": "Hey...[p:20] hey, whoa!? What the...??"
   },
   {
    "id": "005295",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "なっ、何を……[p:20][n]さ、先を急ぎますわ[w]最深部が近いはず……[p:20]あっ",
-   "en": ""
+   "en": "Wh-What are you...[p:20] C-Come, we must hurry on.[w]The deepest part cannot be far...[p:20] Ah--"
   },
   {
    "id": "005370",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "みさきぃーーー！[n]どうした！",
-   "en": ""
+   "en": "Misakiiiii! What happened!?"
   },
   {
    "id": "0053b1",
    "kind": "dlg",
    "speaker": "？",
    "jp": "傷つけ合い[n]そしていたわり合う[w]さすがに若いな、諸君……",
-   "en": ""
+   "en": "You wound one another, and then you comfort one[n]another.[w]How very young you are, all of you..."
   },
   {
    "id": "005400",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "どこだ…地の底……？",
-   "en": ""
+   "en": "Where's that comin' from... Under the ground...?"
   },
   {
    "id": "005433",
@@ -1610,21 +1610,21 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "か、風間師範……",
-   "en": ""
+   "en": "M-Master Kazama..."
   },
   {
    "id": "00547d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "追いましょう！",
-   "en": ""
+   "en": "After him!"
   },
   {
    "id": "0054a5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "師範……[p:20]やっと話ができる……",
-   "en": ""
+   "en": "Master...[p:20] Finally, we can talk..."
   },
   {
    "id": "00552f",
@@ -1644,371 +1644,371 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ここは……逢魔が池！？[n]……じゃない……あの空洞……[w]はっ！？……那須乃！",
-   "en": ""
+   "en": "Is this... Ouma Pond!? ...No... This is that cavern...[w]Ah!? ...Nasuno!"
   },
   {
    "id": "0055f5",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……大丈夫……！[n]なっ……なんともありませんわ！",
-   "en": ""
+   "en": "...I am fine...! I am p-perfectly unharmed!"
   },
   {
    "id": "005646",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふっふっふ……[w]少々、待ちくたびれてしまってね[n]私のほうから招待させてもらったよ[w]諸君は、私の大事なゲストだ[n]美沙紀には、改めて非礼をわびよう",
-   "en": ""
+   "en": "Heh heh heh...[w]I grew somewhat weary of waiting, you see, so I[n]took the liberty of inviting you here myself.[w]You are my honored guests. Misaki, allow me to[n]apologize once more for my rudeness."
   },
   {
    "id": "0056ec",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "美沙紀だなんて……[w]なれなれしく[n]呼ばないでいただけます……",
-   "en": ""
+   "en": "\"Misaki,\" you say...[w]I will thank you not to address me with such[n]familiarity..."
   },
   {
    "id": "005741",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "諸君、ここが天照の柱だ[w]神子を始めとする[n]執行部は、実に良くやった",
-   "en": ""
+   "en": "Behold, all of you. This is Tenshou's pillar.[w]Divine Child, and all of you of the Committee, you[n]have done splendidly."
   },
   {
    "id": "00578e",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "これから始まる、[n]神聖な儀式を見物するに相応しい",
-   "en": ""
+   "en": "You are worthy to witness the sacred rite that is[n]about to begin."
   },
   {
    "id": "0057d8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "じゃあ、シズナが……[n]その先の縦穴に……[w]……師範、一体……！！",
-   "en": ""
+   "en": "Then Shizuna is... in that shaft over there...[w]...Master, what are you...!!"
   },
   {
    "id": "005831",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "……ふっはっはっは",
-   "en": ""
+   "en": "...Heh hah hah hah."
   },
   {
    "id": "00585d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "伽月さん、この方はもう……[n]黄泉と現世の狭間に堕ちたただの夜叉[w]……どういうおつもりです？[n]闇と地の間に空間をお造りになるとは！",
-   "en": ""
+   "en": "Kazuki-san, he is now... a mere yaksha, fallen into[n]the gulf between Yomi and the living world.[w]...What is the meaning of this? To have carved out[n]a space between the darkness and the earth!"
   },
   {
    "id": "0058f6",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "結、お前は強くなったようだな……[w]そして伽月、むき出しの感情で[n]天魔と向き合うのも悪くない……[w]刻は、シズナは……[n]…そういう感情の威を求めているのだ[w][c:ff340000]　[c:ff340100]、お前の存在も[n]その怒りも全てはこの刻のためにある…",
-   "en": ""
+   "en": "Yui, it seems you have grown strong...[w]And Kazuki, to face the tenma with your feelings[n]laid bare is no bad thing...[w]This hour, and Shizuna... seek the might of just[n]such feelings.[w][c:ff340100] [c:ff340000],[w]your very existence, and that rage of yours, all of it[n]is for the sake of this hour..."
   },
   {
    "id": "0059e3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すぐに郷への包囲陣を[n]解いて下さいませんか？[w]今なら、まだ……",
-   "en": ""
+   "en": "Will you not lift the encirclement of the village at[n]once?[w]Even now, it may yet..."
   },
   {
    "id": "005a3a",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふははははは、つまらん！[n]つまらんぞ、結！[w]それでは綾人の様ではないか！[n]それもこれもくだらん時間かせぎ……か",
-   "en": ""
+   "en": "Hahahahaha, how tiresome! How tiresome you are,[n]Yui![w]Why, you might be Ayahito himself! And all of it no[n]more than a paltry bid for time...?"
   },
   {
    "id": "005ac5",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "まったく……ん？",
-   "en": ""
+   "en": "Honestly... Hm?"
   },
   {
    "id": "005ae1",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "なっ、何をした……",
-   "en": ""
+   "en": "Wh-What have you done..."
   },
   {
    "id": "005b0d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "うふふ、ご存じありませんでしたか？[n]これが朱砂の焔爆連鎖ですよ[w]丹生のシズナへの共振はすでに……",
-   "en": ""
+   "en": "Hehehe, did you not know? This is the flame-burst[n]chain of the cinnabar.[w]The veins' resonance with Shizuna has already..."
   },
   {
    "id": "005be3",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "包囲陣も解けたようですね[w]この世の成り立ち…五行に[n]己の存在まで加えて六芒星としたまでは[w]素敵な浪漫でしたけれども[n]それも潰えました",
-   "en": ""
+   "en": "It seems the encirclement has been lifted as well.[w]The very workings of this world...[w]To the five phases you added your own existence,[n]and made of them a hexagram.[w]It was a lovely, romantic dream, but it has come to[n]nothing."
   },
   {
    "id": "005c7f",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふははははははは、解ったぞっ[n]そうか、彩女に隼人か……",
-   "en": ""
+   "en": "Hahahahahahaha, now I see! So it was Ayame, and[n]Hayato..."
   },
   {
    "id": "005cc9",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "まだだ……[n]まだ終わりじゃない……[w]丹生の鎮火には驚いたが、[n]少しばかり遅かったようだな[w]冥府の扉は、後一押しという[n]ところまできている……[w]そして、私の前に[n]お前達がいる……",
-   "en": ""
+   "en": "Not yet... It is not over yet...[w]I did not foresee the quenching of the cinnabar, but[n]I fear you were a little too late.[w]One last push, and the gates of the underworld will[n]open...[w]And here, before me, stand all of you..."
   },
   {
    "id": "005d82",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "これより、神子の魂をもって[n]シズナはこの風間の力で[r:めざ]起[r:め]動させん！",
-   "en": ""
+   "en": "Now, with the soul of the Divine Child, and by the[n]power of Kazama, I shall awaken Shizuna!"
   },
   {
    "id": "005def",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんた……[n]総代はんの師匠かなんか知らんけど……[w]いいトシこいて[n]未来を弄ぶような火遊びは[w]度を越しているどころか……[n]ちょっと、イタイ言動でっせ！",
-   "en": ""
+   "en": "Listen, you... I don't care if you're President-han's[n]master or what...[w]but a grown man your age, playin' with fire and[n]messin' with everybody's future?[w]That ain't just crossin' the line... Pal, it's downright[n]embarrassin'!"
   },
   {
    "id": "005e9b",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "くくくくっ[w]我が悲願の前に立ちはだからんとする[n]勇気ある若者達よ[w]未来を案ずるより[n]その身を守る難しさを教えてあげよう！",
-   "en": ""
+   "en": "Heh heh heh heh.[w]You brave young ones, who would stand in the way[n]of my dearest wish.[w]Before you fret over the future, let me teach you[n]how hard it is to protect your own lives!"
   },
   {
    "id": "005f2b",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "みなさん、験力を上げて！[n]邪の法威に呑み込まれないで！！",
-   "en": ""
+   "en": "Everyone, raise your gen power! Do not let his[n]wicked divine power swallow you!!"
   },
   {
    "id": "006080",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "くくくくっ……[p:180][n]ふははははは！",
-   "en": ""
+   "en": "Heh heh heh heh...[p:180] Hahahahaha!"
   },
   {
    "id": "0060c0",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "こうもカンタンにやられるとはな[p:80][n]さすがに[p:20]綾人の遺した者達だ",
-   "en": ""
+   "en": "To think I should be beaten so easily.[p:80] Truly,[p:20] you are[n]the ones Ayahito left behind."
   },
   {
    "id": "006115",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "それとも、[p:50]それがシズナの意思なのか？",
-   "en": ""
+   "en": "Or can it be[p:50] that this is Shizuna's will?"
   },
   {
    "id": "00615b",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "だが、そんなことは[n]もう、どうでもよい",
-   "en": ""
+   "en": "But such things no longer matter to me."
   },
   {
    "id": "006194",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "私の最期の力で、[p:40]シズナをゆりおこし[p:80][n]黄泉をこじ開けてみせん！",
-   "en": ""
+   "en": "With the last of my strength,[p:40] I shall shake Shizuna[n]from her sleep[p:80] and wrench open the gates of Yomi!"
   },
   {
    "id": "0061f6",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "今、一度、[p:50]真の力を持った私を[p:35][n]跪かせてみよ……",
-   "en": ""
+   "en": "Now I hold true power.[p:50] Come, bring me to my knees[p:35][n]once more, if you can..."
   },
   {
    "id": "00623f",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "それをもって貴様達は、[p:60][n]どちらが魔と呼ばれるに相応しいか……",
-   "en": ""
+   "en": "And when you have done so,[p:60] which of us deserves[n]to be called evil..."
   },
   {
    "id": "006292",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "思い知ることとなるであろう",
-   "en": ""
+   "en": "That, you will learn to your sorrow."
   },
   {
    "id": "0062c4",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "所詮、今の神々も、[p:60]この国を創るために[n]勝ち続けた者達なのだから……",
-   "en": ""
+   "en": "For the gods of today, too,[p:60] are only those who went[n]on winning, that they might make this land..."
   },
   {
    "id": "00632d",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "見よ、[p:70]わが法威を！",
-   "en": ""
+   "en": "Behold[p:70] my divine power!"
   },
   {
    "id": "006368",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "大地よ、[p:60]邪とされる力よ！[p:90][n]我に[r:かい　]開[r:びゃく]闢なす威力を与え賜わん",
-   "en": ""
+   "en": "O earth![p:60] O power that men call evil![p:90] Grant me the[n]might to begin the world anew!"
   },
   {
    "id": "006444",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "すばらしい……[p:80][n]これが[p:20]黄泉の力……",
-   "en": ""
+   "en": "Magnificent...[p:80] So this[p:20] is the power of Yomi..."
   },
   {
    "id": "006481",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "験力を突き詰めた究極の法威……[p:80][n]体が、[p:70]熱い……[p:70]焼けるようだっ！！",
-   "en": ""
+   "en": "Gen, pursued to its very end, the ultimate divine[n]power...[p:80][w]My body...[p:70] so hot...[p:70] It is as though I am burning[n]alive!!"
   },
   {
    "id": "0064e0",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ぐぉおおおお、うがああああ！！",
-   "en": ""
+   "en": "GROOOOOOH! UGAAAAAAGH!!"
   },
   {
    "id": "00658f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかん、もう自分を見失うとる",
-   "en": ""
+   "en": "It's no good. He ain't himself anymore."
   },
   {
    "id": "0065b4",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "もはや、屠る以外の[n]道は絶たれました……[w]覚悟は、よろしいですね？",
-   "en": ""
+   "en": "There is no path left to us now but to slay him...[w]Are you all resolved?"
   },
   {
    "id": "0065fe",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "師範……[w]せめて、あたしらの手で[n]“あっち”へ送ってあげるよ……",
-   "en": ""
+   "en": "Master...[w]At least let us be the ones to send you off to \"the[n]other side\"..."
   },
   {
    "id": "006646",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ぶはははははは",
-   "en": ""
+   "en": "BWAHAHAHAHAHAHA!"
   },
   {
    "id": "00665d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "全ては[c:ff32030001000000][c:ff340300]と共に……[w]行きましょう、[n]私達の真世紀のために……",
-   "en": ""
+   "en": "Whatever comes, we face it together with[n][c:ff32030001000000][c:ff340300]...[w]Let us go. For the sake of our own True Century..."
   },
   {
    "id": "00687f",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "むおおおおお、これで終焉……[p:40]なのか？[w]ぐわああ、[p:40]だが……[p:80][n]……だが、[p:40]しかし…………",
-   "en": ""
+   "en": "Nroooooh! Is this... how it ends...?[p:40][w]Gwaaaah![p:40] And yet...[p:80] And yet,[p:40] even so..."
   },
   {
    "id": "0068f4",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "師範……安らかに…………",
-   "en": ""
+   "en": "Master... Rest in peace..."
   },
   {
    "id": "0069c7",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あかんて！！[w]もう焔爆の連鎖と水が近くまで！？[p:20][n]シズナも見えんようになってしもうた",
-   "en": ""
+   "en": "Aw, crap!![w]The flame-burst chain and the water are almost on[n]top of us!?[p:20] I can't even see Shizuna anymore!"
   },
   {
    "id": "006a36",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……そうだ！[n]夏っちゃん達は……",
-   "en": ""
+   "en": "...Wait! What about Nacchan and the others...!?"
   },
   {
    "id": "006a70",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ここらもそろそろ限界や！[n]まず、脱出が先決やろ！！",
-   "en": ""
+   "en": "This place ain't gonna hold much longer! First[n]thing we do is get the heck outta here!!"
   },
   {
    "id": "006abc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]、[n]これでよかったんですよね……？",
-   "en": ""
+   "en": "[c:ff32030001000000][c:ff340300], this was the right thing to do...[n]was it not...?"
   },
   {
    "id": "006b08",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "離脱します……",
-   "en": ""
+   "en": "We are withdrawing..."
   },
   {
    "id": "006c5c",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うあああ、このぉー！[p:20][n][c:ff69030103]なっ、何だったんだよ……くそぉ！",
-   "en": ""
+   "en": "Aaaaargh, damn it![p:20] [c:ff69030103]Wh-What was it all FOR...[n]Dammit!"
   },
   {
    "id": "006cb5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "「困難の中に在ってこそ、[n]　すべからく心穏やかであれ」[w][c:ff69010103]天照館の教示でもあります[n]それが、師範の最期の教えなのでしょう",
-   "en": ""
+   "en": "\"In the midst of hardship, above all, be thou at[n]peace in thy heart.\"[w][c:ff69010103]So we are taught at Tenshoukan. I think that must[n]have been the Master's last lesson to us."
   },
   {
    "id": "006d38",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]どうして……[p:20]師範……",
-   "en": ""
+   "en": "...[p:20]Why...?[p:20] Master..."
   },
   {
    "id": "006d72",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "心の一部であるはずの闇に[n]覆われてしまった者の悲劇か……[w][c:ff69090103]それとも喜劇かな……",
-   "en": ""
+   "en": "Darkness is only one part of the heart. It swallowed[n]him whole. A tragedy...[w][c:ff69090103]Or perhaps a comedy..."
   },
   {
    "id": "006dcd",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "オノレは……[w]この状況で、よくそんな[n]デリカシーのないことが言えるな！",
-   "en": ""
+   "en": "Why, you...[w]How can ya be so damn tactless at a time like this!"
   },
   {
    "id": "006e3d",
@@ -2023,84 +2023,84 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "状況は終了、帰還する……",
-   "en": ""
+   "en": "Situation resolved. Returning..."
   },
   {
    "id": "006e96",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "また、それか[n]都合悪くなると、すぐ去りよる",
-   "en": ""
+   "en": "There he goes with that again. Soon as things get[n]awkward, he clears right out."
   },
   {
    "id": "006eda",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "違いますよ、御神君[n]飛河さんは飛河さんなりに、[w]みんなの心と師範の魂を救うために[n]あんな言い方をしたんだと思いますよ",
-   "en": ""
+   "en": "You are mistaken, Mikami-kun.[w]In his own way, Hikawa-san wished to save the[n]Master's soul, and all of our hearts, too.[w]I think that is why he put it as he did."
   },
   {
    "id": "006f67",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "せやろか？……[w]そうやったら、解りやすうに[n]言えばええのに……[w][c:ff690a0103]素直やないのぉ",
-   "en": ""
+   "en": "Ya think so...?[w]If that's it, he oughta just come out and say it[n]plain...[w][c:ff690a0103]The guy's just gotta be difficult."
   },
   {
    "id": "006fd2",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ん、あたしにも解るよ、結奈……[w]全部語り尽さなくても、さ[n]良い時だってあるもんね…[w][c:ff69030103]飛河君だからこそ、あたしらの気持ちを[n]言えたんだって……",
-   "en": ""
+   "en": "Yeah, I get it, too, Yuina...[w]You don't have to spell everything out, y'know.[n]Sometimes it's better that way...[w][c:ff69030103]'Cause it was Hikawa-kun, he could say what we[n]were all feeling..."
   },
   {
    "id": "007079",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それに…終わったらお腹空いたよ！[w]生きてる実感ってヤツかな？[c:ff781c001e0080][w]やり遂げたんだね、あたしら！[n]なっ、[c:ff32030003000000][c:ff340300]！",
-   "en": ""
+   "en": "And anyway... now that it's over, I'm starving![w]I guess this is what being alive feels like?[c:ff781c001e0080][w]We did it, you guys! We really did it! Right,[n][c:ff32030003000000][c:ff340300]!?"
   },
   {
    "id": "00710d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "立ち直り、はやっ！",
-   "en": ""
+   "en": "Man, you bounce back FAST!"
   },
   {
    "id": "007155",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "帰りましょう、[r:わ]天[r:が]照[r:や]郷へ[n]魂の戻る郷へ……",
-   "en": ""
+   "en": "Let us go home. To our own Tenshou Village, where[n]our souls return..."
   },
   {
    "id": "00729d",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "風魔と呼ばれた時代から数百年……[w]シズナを我が手にしようとした[n]一族の脱落者は、[r:み]三[r:たび]度葬られた[w]そして末裔であるあたしは……[n]嘉瀬と名乗っている現在でも[w]柱を守護する使命から[n]解かれていない……[w]かごめの唄は、永遠に[n]謎でなくてはならない",
-   "en": ""
+   "en": "Several hundred years have passed since the days[n]when they called us the Fuuma...[w]Three times, a renegade of our clan sought to make[n]Shizuna their own.[w]Three times, one was laid in the grave.[w]And I, a descendant of that clan, who goes by the[n]name of Kaze today...[w]have yet to be released from the mission of[n]guarding the pillar...[w]The song of Kagome must remain a riddle forever."
   },
   {
    "id": "0073a7",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そして……富士はまた、[n]その壮麗な雄姿を取り戻した",
-   "en": ""
+   "en": "And so... Fuji once more stood in all its majesty."
   },
   {
    "id": "007417",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "はぁ～～……[p:35][n]琴、[p:10]つかれた～……",
-   "en": ""
+   "en": "Haaaah...[p:35] Koto's[p:10] tiiired..."
   },
   {
    "id": "00745a",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふふ、[p:45][n]今日は大活躍だったものね",
-   "en": ""
+   "en": "Hehehe,[p:45] you were such a hero today, weren't you?"
   },
   {
    "id": "007489",
@@ -2116,49 +2116,49 @@
    "speaker": "琴音",
    "joined": "before",
    "jp": "琴、[p:60][n]だいかつやくぅ……",
-   "en": ""
+   "en": "Koto[p:60] was a heeero..."
   },
   {
    "id": "00752c",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わたしだって……",
-   "en": ""
+   "en": "I can do it, too..."
   },
   {
    "id": "00754f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "できるんだから……",
-   "en": ""
+   "en": "I can, you know..."
   },
   {
    "id": "007574",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "もう……[p:80]子供じゃない……",
-   "en": ""
+   "en": "I'm not...[p:80] a little kid anymore..."
   },
   {
    "id": "0075a3",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "仲間はずれは……[p:100]いや……",
-   "en": ""
+   "en": "Don't leave me out...[p:100] I don't like it..."
   },
   {
    "id": "0075da",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "えっ…！？[p:30][n]琴音ちゃん…？",
-   "en": ""
+   "en": "Oh...!?[p:30] Kotone-chan...?"
   },
   {
    "id": "007613",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ぐぅぅぅ………",
-   "en": ""
+   "en": "Zzzzzz..."
   },
   {
    "id": "00762a",
@@ -2174,35 +2174,35 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "寝てしまいましたね",
-   "en": ""
+   "en": "She has fallen asleep."
   },
   {
    "id": "007665",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふ、[p:20]それにしても、[p:55][n]気持ちよさそうな寝顔ですね",
-   "en": ""
+   "en": "Hehe,[p:20] just look at her.[p:55] She looks so peaceful in her[n]sleep."
   },
   {
    "id": "0076b0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "琴音ちゃん、[p:70][n]本当に[p:30]お疲れ様……",
-   "en": ""
+   "en": "Kotone-chan,[p:70] you worked[p:30] so very hard..."
   },
   {
    "id": "00788f",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あれから三日間……[p:20][n]私たちは魂が抜けたかのように眠り[w]そして、またいつもと変らぬ日々を[n]過ごしていた[w]でも少しだけ……[w]「[r:こう]庚[r:しん]辰[r:てん]天[r:ま]魔の[r:へん]変」と呼称されることに[n]なった今回の騒動がもたらした、[w]達成感と充実感は、めいめいに、ほんの[n]少しだけ、成長の証を感じさせていた[w]それがオトナへの階段かもしれない",
-   "en": ""
+   "en": "For three days after that...[p:20] we slept as though our[n]souls had slipped away.[w]And then we went back to spending our days just as[n]we always had.[w]Except that, just a little...[w]this turmoil, which had come to be called the[n]\"Koushin Tenma Incident,\"[w]had left us with a sense of accomplishment and[n]fulfillment.[w]In it, each of us could feel, if only faintly, a sign[n]that we had grown.[w]Perhaps those are the stairs one climbs to become[n]an adult."
   },
   {
    "id": "0079ee",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "やがて、私たちも三年になる……",
-   "en": ""
+   "en": "Before long, we too would be third-years..."
   },
   {
    "id": "007a83",
@@ -2215,14 +2215,14 @@
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "呼びつけるような非礼をお許し下され[p:20][n][c:ff69140103]何分にも、人目をはばかる事ゆえ……[w][c:ff6a140100]……[p:20][c:ff6a140200][c:ff69140200]神子どのは、[n]どうお考えでござりましょう？[w]此度の変、既に収束されたと[n]お感じでしょうか？[w][c:ff6a140100]……[p:20][c:ff6a140200][c:ff69140103]一神社の[r:ね]禰[r:ぎ]宜の私からは……[p:20][n]何も申せませんが……[w]もうひとりの寵児……[p:20]国津の神子……[p:20][n]動き始めてしまったシズナ……[w]そして、各地の動揺……[w][c:ff69140203]すでに、[c:ff340000]様でしたら[n]これからのお役目、お決めでしょうが…[w][c:ff6a140100]……[p:20][c:ff6a140200][c:ff69140103]ご無礼つかまつりました[w]神子……[p:20]いえ、[c:ff340000]様と[n]お話をさせていただきたかったもので…",
-   "en": ""
+   "en": "Pray forgive my rudeness in calling thee hither.[p:20] [c:ff69140103]It is[n]a matter that must be kept from the eyes of others...[w][c:ff6a140100]...[p:20][c:ff6a140200][c:ff69140200]What thinkest thou, Divine Child-dono?[w]Dost thou feel that the late upheaval hath already[n]come to its end?[w][c:ff6a140100]...[p:20][c:ff6a140200][c:ff69140103]I am but the priestess of a single shrine,[p:20] and it is[n]not my place to speak of it...[w]The other chosen one...[p:20] the Divine Child of the[n]earthly gods...[p:20] Shizuna, who hath begun to stir...[w]And the unrest throughout the land...[w][c:ff69140203]Surely [c:ff340000]-sama hath already settled upon[n]the duty that lieth ahead...[w][c:ff6a140100]...[p:20][c:ff6a140200][c:ff69140103]I beg pardon for mine intrusion.[w]It was only that I wished to speak with the Divine[n]Child...[p:20] nay, with [c:ff340000]-sama..."
   },
   {
    "id": "007d52",
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "……[p:20][c:ff6a140200][c:ff340100]の往く道に、[n]いつも神の光が照らされているよう[w]影ながらだけど、祈念していますよ",
-   "en": ""
+   "en": "...[p:20][c:ff6a140200]May the light of the gods shine always upon the[n]road that [c:ff340100] walks...[w]Though it be only from the shadows, I'll be praying[n]for you."
   },
   {
    "id": "007e61",
@@ -2235,61 +2235,61 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "……[p:20][c:ff6a1d0200]どう、覚悟決めた？[w][c:ff691d0103]キミが全て背負い込むことはないわ[w]確かに今回の“お役目”はキミ達にしか[n]出来ないことかもしれないけど……",
-   "en": ""
+   "en": "...[p:20][c:ff6a1d0200]So, have you made up your mind?[w][c:ff691d0103]You don't have to carry the whole thing by yourself.[w]Sure, maybe this \"duty\" is something nobody but[n]you kids can do..."
   },
   {
    "id": "007f3e",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "だからこそ、感じるままに、[n]験力の発露をさせればいい……",
-   "en": ""
+   "en": "But that's exactly why you should go with what you[n]feel and just let your gen out..."
   },
   {
    "id": "007f78",
    "kind": "choice",
    "jp": "力の限り戦う",
-   "en": ""
+   "en": "Fight with all my might"
   },
   {
    "id": "007f8a",
    "kind": "choice",
    "jp": "神子の力に委ねる",
-   "en": ""
+   "en": "Trust in the Divine Child's power"
   },
   {
    "id": "007fab",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そう……そうね[n]運命はキミ達が切り開けばいいのよ",
-   "en": ""
+   "en": "Right... That's right. Your fate is yours to carve out."
   },
   {
    "id": "007fe7",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "今回は何も出来ないけど、[n]健闘を祈っているわ、じゃあ……",
-   "en": ""
+   "en": "There's nothing I can do this time, but I'm rooting[n]for you. See you..."
   },
   {
    "id": "00803d",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "シズナはその力を見たがっているはず[n]ようやく思い出した……[w]邪を、黄泉を、鎮める力さえあれば[n]彼女は目覚めない……[w]かごめかごめに込められた[n]シズナの心……",
-   "en": ""
+   "en": "Shizuna must want to see that power. It's finally[n]come back to me...[w]As long as there's a power that can quell evil, that[n]can quell Yomi, she won't awaken...[w]Shizuna's heart, put into the words of \"Kagome,[n]kagome\"..."
   },
   {
    "id": "0080ef",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "えっ！　あっ、あたし？[w][c:ff691d0103]シズナの記憶を護りし[n]風魔一族の末裔……[w][c:ff6a1d0100]……",
-   "en": ""
+   "en": "Huh!? Oh, me?[w][c:ff691d0103]A descendant of the Fuuma clan, who guard the[n]memory of Shizuna...[w][c:ff6a1d0100]..."
   },
   {
    "id": "008156",
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "おしゃべりが過ぎたわね[n]執行部の健闘を祈っているわ、じゃあ",
-   "en": ""
+   "en": "I've talked too much. I'm rooting for the[n]Committee. See you."
   }
  ]
 }

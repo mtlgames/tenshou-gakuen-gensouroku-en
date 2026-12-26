@@ -14,165 +14,165 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "こちらで引きつけて[n]あのバカを逃がしますわよ！！",
-   "en": ""
+   "en": "We shall draw them to us and let[n]that fool get away!!"
   },
   {
    "id": "002091",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "アカン！[n]本気でタイムオーバーになるで！",
-   "en": ""
+   "en": "No way! We're gonna run out of time[n]for real!"
   },
   {
    "id": "0020c8",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ここは、ワイ一人でなんとかするから[n]早う、先に行けや！",
-   "en": ""
+   "en": "I'll handle things here on my own,[n]so you guys get goin', quick!"
   },
   {
    "id": "002153",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "疲労いっぱいの体でなにが出来ますの？",
-   "en": ""
+   "en": "And what do you imagine you can do,[n]as exhausted as you are?"
   },
   {
    "id": "002186",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それに……仮にも執行部のエースが[n]天魔に背を向けたとあっては",
-   "en": ""
+   "en": "Besides... were an ace of the[n]Committee to turn her back on tenma,"
   },
   {
    "id": "0021d1",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "那須乃の家名にドロを[n]塗ることになりますわ！",
-   "en": ""
+   "en": "it would be a stain upon the Nasuno[n]family name!"
   },
   {
    "id": "002252",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイのために……[n]あんたら、ホンマはええやっちゃ",
-   "en": ""
+   "en": "All that for me... You guys are real[n]good eggs, ain't ya?"
   },
   {
    "id": "0022c9",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほほほほっ[n]勘違いしないでくれます？",
-   "en": ""
+   "en": "Ohohoho! Kindly do not flatter[n]yourself."
   },
   {
    "id": "0022fc",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私は全て完璧にこなさないと[n]気がすまない[r:た]性[r:ち]格ですのよ",
-   "en": ""
+   "en": "It is simply my nature.[w]I cannot rest until everything is[n]done to perfection."
   },
   {
    "id": "00238b",
    "kind": "condition",
    "jp": "昇段試験予選（天照郷・試金石の森）",
-   "en": ""
+   "en": "Promotion Exam Qualifier (Tenshou: Touchstone Forest)"
   },
   {
    "id": "0023ae",
    "kind": "condition",
    "jp": "御神を森の出口まで誘導せよ！",
-   "en": ""
+   "en": "Get Mikami to the forest exit!"
   },
   {
    "id": "0023cc",
    "kind": "condition",
    "jp": "味方全員の戦闘不能",
-   "en": ""
+   "en": "All allies are down"
   },
   {
    "id": "1e1875",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "アカン！　もう一歩も動けん……",
-   "en": ""
+   "en": "No good! I can't move another[n]step..."
   },
   {
    "id": "1e18e8",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "むっきぃ～！！",
-   "en": ""
+   "en": "Grrrrrrrr!!"
   },
   {
    "id": "1e1905",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほんと！！　使えない男ね！！",
-   "en": ""
+   "en": "Honestly!! What a useless man you[n]are!!"
   },
   {
    "id": "1e197a",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "！[n]とりあえず、全天魔を鎮めます！",
-   "en": ""
+   "en": "! For now, we shall quell every last[n]tenma!"
   },
   {
    "id": "1e19ab",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "気合いいれなさい！！",
-   "en": ""
+   "en": "Put some spirit into it!!"
   },
   {
    "id": "1e19fe",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "めんぼくない……",
-   "en": ""
+   "en": "I got no excuse..."
   },
   {
    "id": "1e1a3b",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ふん！！",
-   "en": ""
+   "en": "Hmph!!"
   },
   {
    "id": "1e1a52",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私が全天魔を鎮める姿を[n]そこで見ていなさい！！",
-   "en": ""
+   "en": "You may sit there and watch as I[n]quell every last tenma!!"
   },
   {
    "id": "1e1afa",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……結構、時間がかかりましたね",
-   "en": ""
+   "en": "...That took rather a long while."
   },
   {
    "id": "1e1b4d",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "もう…タイムオーバーして……",
-   "en": ""
+   "en": "We're... already out of time..."
   },
   {
    "id": "1e1b96",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "あったり前です！！[n]ああ、この私が！！",
-   "en": ""
+   "en": "Well, of course we are!! Ohh, that I[n]of all people...!!"
   },
   {
    "id": "1e1bcb",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "那須乃家の私が……",
-   "en": ""
+   "en": "I, of the house of Nasuno..."
   },
   {
    "id": "1e1c32",
@@ -188,77 +188,77 @@
    "speaker": "御神",
    "joined": "before",
    "jp": "なんや、面倒な姉ちゃんやな",
-   "en": ""
+   "en": "Sheesh, this gal's a handful."
   },
   {
    "id": "1e1cb9",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "む！",
-   "en": ""
+   "en": "Hm!"
   },
   {
    "id": "1e1ccc",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "そこ！[n]一体誰のせいだと思っているのです！！",
-   "en": ""
+   "en": "You there! Whose fault do you[n]suppose this is!!"
   },
   {
    "id": "1e1d75",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "アカン！　もう一歩も動けん……",
-   "en": ""
+   "en": "No good! I can't move another[n]step..."
   },
   {
    "id": "1e1dfa",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "むっきぃ～！！",
-   "en": ""
+   "en": "Grrrrrrrr!!"
   },
   {
    "id": "1e1e17",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほんと！！　使えない男ね！！",
-   "en": ""
+   "en": "Honestly!! What a useless man you[n]are!!"
   },
   {
    "id": "1e1e8c",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "！[n]とりあえず、全天魔を鎮めます！",
-   "en": ""
+   "en": "! For now, we shall quell every last[n]tenma!"
   },
   {
    "id": "1e1ebd",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "気合いいれなさい！！",
-   "en": ""
+   "en": "Put some spirit into it!!"
   },
   {
    "id": "1e1f10",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "めんぼくない……",
-   "en": ""
+   "en": "I got no excuse..."
   },
   {
    "id": "1e1f4d",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ふん！！",
-   "en": ""
+   "en": "Hmph!!"
   },
   {
    "id": "1e1f64",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私が全天魔を鎮める姿を[n]そこで見ていなさい！！",
-   "en": ""
+   "en": "You may sit there and watch as I[n]quell every last tenma!!"
   }
  ]
 }

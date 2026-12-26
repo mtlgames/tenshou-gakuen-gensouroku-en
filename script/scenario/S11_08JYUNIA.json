@@ -13,20 +13,20 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　[c:ff32030006000000][c:ff340300]～！",
-   "en": ""
+   "en": "Yaaay! [c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "どこいくの？　どこいくの？[n]琴、いっしょする？",
-   "en": ""
+   "en": "Where are you going? Where are you going? Can[n]Koto come, too?"
   },
   {
    "id": "000147",
    "kind": "choice",
    "jp": "一緒に行く",
-   "en": ""
+   "en": "Go together."
   },
   {
    "id": "000157",
@@ -39,32 +39,32 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "やった～！　で？　で？[n]どこいく？　どこいく？",
-   "en": ""
+   "en": "Yippeee! So? So? Where are we going? Where are[n]we going?"
   },
   {
    "id": "0001be",
    "kind": "choice",
    "jp": "校庭に行く",
-   "en": ""
+   "en": "To the schoolyard."
   },
   {
    "id": "0001d6",
    "kind": "choice",
    "jp": "職員室に行く",
-   "en": ""
+   "en": "To the staff room."
   },
   {
    "id": "0001f0",
    "kind": "choice",
    "jp": "教室に行く",
-   "en": ""
+   "en": "To the classroom."
   },
   {
    "id": "000210",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　いこいこ！",
-   "en": ""
+   "en": "Yaaay! Let's go, let's go!"
   },
   {
    "id": "0002bd",
@@ -77,70 +77,70 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "るるる～！　きょうは～[n][c:ff32030006000000][c:ff340300]と～、おさんぽぉ～[w]アルは～、おうちで～、おひるね～[w]るるる～！　きょうは～[n][c:ff32030006000000][c:ff340300]と～、おさんぽぉ～[w]でも～、でも～、どうしたんだあ～？[n]げんきがないぞぉ～、くらいぞぉ～",
-   "en": ""
+   "en": "Lalala! Todaaay, with [c:ff32030006000000][c:ff340300], Koto[n]takes a waaalk![w]Al's at hooome, having a naaap![w]Lalala! Todaaay, with [c:ff32030006000000][c:ff340300], Koto[n]takes a waaalk![w]But, but, what's the matterrr? You're all drooopy![n]You're all glooomy!"
   },
   {
    "id": "0003c3",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ねえねえ、[c:ff32030006000000][c:ff340300]、[n]さいきん、わらってる？",
-   "en": ""
+   "en": "Hey, hey, [c:ff32030006000000][c:ff340300], have you been[n]smiling lately?"
   },
   {
    "id": "000457",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃははは～",
-   "en": ""
+   "en": "Nyahahaaa!"
   },
   {
    "id": "000486",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃははは～",
-   "en": ""
+   "en": "Nyahahaaa!"
   },
   {
    "id": "0004b5",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴はげんき～！",
-   "en": ""
+   "en": "Koto's feeling greaaat!"
   },
   {
    "id": "0004e6",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴はげんき～！",
-   "en": ""
+   "en": "Koto's feeling greaaat!"
   },
   {
    "id": "00053f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、琴ね、[c:ff32030006000000][c:ff340300]の[n]そのおかお、だ～いすき！",
-   "en": ""
+   "en": "Koto, Koto just looooves that face of yours,[n][c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "0005be",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、琴ね、[c:ff32030006000000][c:ff340300]の[n]そのおかお、だ～いすき！",
-   "en": ""
+   "en": "Koto, Koto just looooves that face of yours,[n][c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "00063d",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、琴ね、[c:ff32030006000000][c:ff340300]の[n]そのおかお、だ～いすき！",
-   "en": ""
+   "en": "Koto, Koto just looooves that face of yours,[n][c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "0006bc",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、琴ね、[c:ff32030006000000][c:ff340300]の[n]そのおかお、だ～いすき！",
-   "en": ""
+   "en": "Koto, Koto just looooves that face of yours,[n][c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "000713",
@@ -161,49 +161,49 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ありゃ？　[c:ff32030006000000][c:ff340300]？",
-   "en": ""
+   "en": "Huuuh? [c:ff32030006000000][c:ff340300]?"
   },
   {
    "id": "0007cc",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ありゃ？　[c:ff32030006000000][c:ff340300]？",
-   "en": ""
+   "en": "Huuuh? [c:ff32030006000000][c:ff340300]?"
   },
   {
    "id": "00082f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　そんなおかおしたら、[n]琴、かなし～",
-   "en": ""
+   "en": "Waaah! When you make a face like that, Koto gets[n]saaad!"
   },
   {
    "id": "0008a6",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　そんなおかおしたら、[n]琴、かなし～",
-   "en": ""
+   "en": "Waaah! When you make a face like that, Koto gets[n]saaad!"
   },
   {
    "id": "00091d",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　そんなおかおしたら、[n]琴、かなし～",
-   "en": ""
+   "en": "Waaah! When you make a face like that, Koto gets[n]saaad!"
   },
   {
    "id": "000994",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　そんなおかおしたら、[n]琴、かなし～",
-   "en": ""
+   "en": "Waaah! When you make a face like that, Koto gets[n]saaad!"
   },
   {
    "id": "0009e3",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "うう……おへんじがありませぇん……",
-   "en": ""
+   "en": "Ohhh... Nobody's answeriiing..."
   },
   {
    "id": "000a11",
@@ -211,14 +211,14 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "でもねでもね、だいじょうぶよ！[n]だってだって、琴、いっしょだもん！[w]いっしょならね、なにがあってもね、[n][c:ff32030006000000][c:ff340300]はね、げんきになるの！[w]ほんとだぞ！　だから……",
-   "en": ""
+   "en": "But, but, it's okay! 'Cause, 'cause, Koto's with you![w]When we're together, no matter what happens,[n][c:ff32030006000000][c:ff340300] gets all cheered up![w]Really and truly! So..."
   },
   {
    "id": "000ac0",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わらって！　ねっ！！",
-   "en": ""
+   "en": "Smile! Okay!?"
   },
   {
    "id": "000af5",
@@ -226,7 +226,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "う～！　たのしくなってきたあ！[n]ほかのとこ、いこっ！",
-   "en": ""
+   "en": "Ooooh! This is getting fuuun! Let's go someplace[n]else!"
   },
   {
    "id": "000b3f",
@@ -234,7 +234,7 @@
    "speaker": "琴音",
    "joined": "before",
    "jp": "しょくいんしつ～？[n]琴、しょくいんしつきらいだじょ～！",
-   "en": ""
+   "en": "The staff rooom? Koto doesn't like the staff rooom!"
   },
   {
    "id": "000c0e",
@@ -247,175 +247,175 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ねえねえ、[c:ff32030006000000][c:ff340300]、[n]あれって、ここだよね？",
-   "en": ""
+   "en": "Hey, hey, [c:ff32030006000000][c:ff340300], that was here, right?"
   },
   {
    "id": "000cd6",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "そうなの～！　はじめてあったとこ～！[n]わ～い！　おぼえてた～！",
-   "en": ""
+   "en": "That's riiight! This is where we fiiirst met! Yaaay![n]You remembered!"
   },
   {
    "id": "000d44",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "そうなの～！　はじめてあったとこ～！[n]わ～い！　おぼえてた～！",
-   "en": ""
+   "en": "That's riiight! This is where we fiiirst met! Yaaay![n]You remembered!"
   },
   {
    "id": "000db2",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "そうなの～！　はじめてあったとこ～！[n]わ～い！　おぼえてた～！",
-   "en": ""
+   "en": "That's riiight! This is where we fiiirst met! Yaaay![n]You remembered!"
   },
   {
    "id": "000e20",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "そうなの～！　はじめてあったとこ～！[n]わ～い！　おぼえてた～！",
-   "en": ""
+   "en": "That's riiight! This is where we fiiirst met! Yaaay![n]You remembered!"
   },
   {
    "id": "000e8e",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "そうなの～！　はじめてあったとこ～！[n]わ～い！　おぼえてた～！",
-   "en": ""
+   "en": "That's riiight! This is where we fiiirst met! Yaaay![n]You remembered!"
   },
   {
    "id": "000efc",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "そうなの～！　はじめてあったとこ～！[n]わ～い！　おぼえてた～！",
-   "en": ""
+   "en": "That's riiight! This is where we fiiirst met! Yaaay![n]You remembered!"
   },
   {
    "id": "000f6a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "そうなの～！　はじめてあったとこ～！[n]わ～い！　おぼえてた～！",
-   "en": ""
+   "en": "That's riiight! This is where we fiiirst met! Yaaay![n]You remembered!"
   },
   {
    "id": "000fd8",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "そうなの～！　はじめてあったとこ～！[n]わ～い！　おぼえてた～！",
-   "en": ""
+   "en": "That's riiight! This is where we fiiirst met! Yaaay![n]You remembered!"
   },
   {
    "id": "001039",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ほわあ～！　おっきなこえ～！[n]どしたの？　[c:ff32030006000000][c:ff340300]",
-   "en": ""
+   "en": "Whoaaa! That was a biiig voice! What's wrong,[n][c:ff32030006000000][c:ff340300]?"
   },
   {
    "id": "001092",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ほわあ～！　おっきなこえ～！[n]どしたの？　[c:ff32030006000000][c:ff340300]",
-   "en": ""
+   "en": "Whoaaa! That was a biiig voice! What's wrong,[n][c:ff32030006000000][c:ff340300]?"
   },
   {
    "id": "001103",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　琴、しょっく～！！",
-   "en": ""
+   "en": "Waaah! Koto's shoooocked!!"
   },
   {
    "id": "00115a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　琴、しょっく～！！",
-   "en": ""
+   "en": "Waaah! Koto's shoooocked!!"
   },
   {
    "id": "0011b1",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　琴、しょっく～！！",
-   "en": ""
+   "en": "Waaah! Koto's shoooocked!!"
   },
   {
    "id": "001208",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　琴、しょっく～！！",
-   "en": ""
+   "en": "Waaah! Koto's shoooocked!!"
   },
   {
    "id": "001247",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "おりょ？",
-   "en": ""
+   "en": "Huuuh?"
   },
   {
    "id": "001272",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "おりょ？",
-   "en": ""
+   "en": "Huuuh?"
   },
   {
    "id": "0012a5",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～ん！　琴、しょっく～！！",
-   "en": ""
+   "en": "Waaah! Koto's shoooocked!!"
   },
   {
    "id": "0012cd",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、琴ね、おさんぽしててね、ここで[n][c:ff32030006000000][c:ff340300]とはじめてあったの～！",
-   "en": ""
+   "en": "Koto was, Koto was taking a walk, and this is where[n]Koto first met [c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "001321",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "えっと……[p:20]あんときから……[n]どんくらいたったかな……",
-   "en": ""
+   "en": "Ummm...[p:20] Since then... how long's it been...?"
   },
   {
    "id": "00136a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "え～っと……[p:20]う～んと……[n]そんなにまえじゃないような……[w]でもでも、[n]ずう～っとまえだったような……",
-   "en": ""
+   "en": "Ummm...[p:20] Hmmm... It feels like it wasn't so long[n]ago...[w]But, but, it feels like it was a looong, looong time[n]ago, too..."
   },
   {
    "id": "0013e2",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "なんかね、なんかね、[n][c:ff32030006000000][c:ff340300]といっしょだとね、",
-   "en": ""
+   "en": "You know what? You know what? When Koto's with[n][c:ff32030006000000][c:ff340300],"
   },
   {
    "id": "001422",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "とってもとっても、たのしいのっ！[n]み～んないっしょで、うれしいのっ！",
-   "en": ""
+   "en": "it's really, really, really fun! We're aaall together,[n]and it makes Koto so happy!"
   },
   {
    "id": "001472",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あ～やは……[p:20]いないけど……",
-   "en": ""
+   "en": "Aaya's...[p:20] not here, but..."
   },
   {
    "id": "00149c",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ねえねえ、[c:ff32030006000000][c:ff340300]は[n]いなくなったりしないよね？[w]琴のこと、おいていったりしないよね？",
-   "en": ""
+   "en": "Hey, hey, [c:ff32030006000000][c:ff340300], you won't go away,[n]will you?[w]You won't leave Koto behind, will you?"
   },
   {
    "id": "001521",
@@ -423,7 +423,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "よおし！　もっともっと[n]ほかのとこ、いっちゃおうっ！",
-   "en": ""
+   "en": "Okaaay! Let's go to lots and lots more places!"
   },
   {
    "id": "00156b",
@@ -431,7 +431,7 @@
    "speaker": "琴音",
    "joined": "before",
    "jp": "わ～い！　いこいこ！",
-   "en": ""
+   "en": "Yaaay! Let's go, let's go!"
   },
   {
    "id": "001618",
@@ -444,140 +444,140 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　わ～い！[n][c:ff32030006000000][c:ff340300]のきょうしつだ～！[w]ゆ～ちゃんも、かづぅも、ワカも[n]おんなじくらすなんだよねっ！",
-   "en": ""
+   "en": "Yaaay! Yaaay! It's [c:ff32030006000000][c:ff340300]'s classrooom![w]Yuu-chan and Kazuu and Waka are all in the same[n]class, right?"
   },
   {
    "id": "0016cc",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いいなあ……",
-   "en": ""
+   "en": "Lucky youuu..."
   },
   {
    "id": "0016f6",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴ね、琴ね、もうすぐね、[n]にねんせいになるんだってっ！[w]そしたらさ、琴、[c:ff32030006000000][c:ff340300]と[n]おんなじくらすだねっ！",
-   "en": ""
+   "en": "Koto's, Koto's gonna be a second-year reeeal soon,[n]they said![w]And then Koto will be in the same class as[n][c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "0017bc",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ね、ねっ！　くらすめいどだねっ！",
-   "en": ""
+   "en": "Right, right? We'll be classmaids!"
   },
   {
    "id": "0017f4",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ね、ねっ！　くらすめいどだねっ！",
-   "en": ""
+   "en": "Right, right? We'll be classmaids!"
   },
   {
    "id": "001844",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　らいねん、いっしょ～！",
-   "en": ""
+   "en": "Yaaay! Next year, we'll be togetherrr!"
   },
   {
    "id": "001894",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　らいねん、いっしょ～！",
-   "en": ""
+   "en": "Yaaay! Next year, we'll be togetherrr!"
   },
   {
    "id": "0018d7",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "りうねん？　[c:ff32030006000000][c:ff340300]が[n]りうねんせいにならないと、だめなの？",
-   "en": ""
+   "en": "Held baaack? If [c:ff32030006000000][c:ff340300] isn't a[n]held-backer, it won't work?"
   },
   {
    "id": "00192f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "りうねん？　[c:ff32030006000000][c:ff340300]が[n]りうねんせいにならないと、だめなの？",
-   "en": ""
+   "en": "Held baaack? If [c:ff32030006000000][c:ff340300] isn't a[n]held-backer, it won't work?"
   },
   {
    "id": "00199f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　らいねん、いっしょ～！",
-   "en": ""
+   "en": "Yaaay! Next year, we'll be togetherrr!"
   },
   {
    "id": "0019ef",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　らいねん、いっしょ～！",
-   "en": ""
+   "en": "Yaaay! Next year, we'll be togetherrr!"
   },
   {
    "id": "001a32",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ほわあ！　なんでおっきなこえ、[n]だすの？",
-   "en": ""
+   "en": "Whoaaa! Why are you talking so louuud?"
   },
   {
    "id": "001a7d",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ほわあ！　なんでおっきなこえ、[n]だすの？",
-   "en": ""
+   "en": "Whoaaa! Why are you talking so louuud?"
   },
   {
    "id": "001ac8",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "どしたの？　おんなじくらす、[n]なれないの？",
-   "en": ""
+   "en": "What's wrong? We can't be in the same class?"
   },
   {
    "id": "001b15",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "どしたの？　おんなじくらす、[n]なれないの？",
-   "en": ""
+   "en": "What's wrong? We can't be in the same class?"
   },
   {
    "id": "001b62",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "どしたの？　おんなじくらす、[n]なれないの？",
-   "en": ""
+   "en": "What's wrong? We can't be in the same class?"
   },
   {
    "id": "001baf",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "どしたの？　おんなじくらす、[n]なれないの？",
-   "en": ""
+   "en": "What's wrong? We can't be in the same class?"
   },
   {
    "id": "001c14",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴、いっしょ……いや？",
-   "en": ""
+   "en": "Don't you want... to be with Koto?"
   },
   {
    "id": "001c65",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴、いっしょ……いや？",
-   "en": ""
+   "en": "Don't you want... to be with Koto?"
   },
   {
    "id": "001cb6",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴、いっしょ……いや？",
-   "en": ""
+   "en": "Don't you want... to be with Koto?"
   },
   {
    "id": "001cd8",
@@ -585,7 +585,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "ん？　ちがうの？",
-   "en": ""
+   "en": "Huh? That's not it?"
   },
   {
    "id": "001d05",
@@ -593,14 +593,14 @@
    "speaker": "琴音",
    "joined": "before",
    "jp": "……？？　[p:20][c:ff6a060200]琴、わかんない[w][c:ff32030006000000][c:ff340300]が、かなえちゃんになると[n]琴、おんなじくらす？",
-   "en": ""
+   "en": "...??[p:20] [c:ff6a060200]Koto doesn't get it.[w]If [c:ff32030006000000][c:ff340300] turns into Kanae-chan, can[n]Koto be in the same class?"
   },
   {
    "id": "001d6d",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "しょえ～っ！[w][c:ff32030006000000][c:ff340300]、かなえちゃんに[n]なっちゃうの？　むきむきになるの？",
-   "en": ""
+   "en": "Whaaaat!?[w][c:ff32030006000000][c:ff340300], are you gonna turn into[n]Kanae-chan? Are you gonna get all muscly-muscly?"
   },
   {
    "id": "001dcb",
@@ -608,7 +608,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "むむむ……[p:20]琴、こまったぞ……",
-   "en": ""
+   "en": "Hmmmm...[p:20] Koto's in a pickle..."
   },
   {
    "id": "001dff",
@@ -616,49 +616,49 @@
    "speaker": "琴音",
    "joined": "before",
    "jp": "え～っと……う～んと……",
-   "en": ""
+   "en": "Ummm... Hmmmm..."
   },
   {
    "id": "001e48",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはは～！[n]わかんなくなっちゃった～！[w]いいもんっ！　あとでアルといっしょに[n]かんがえるもんっ！　ほかいこっ！",
-   "en": ""
+   "en": "Nyahahaaa! Now Koto's all mixed uuup![w]Who cares! Koto and Al will think about it later![n]Let's go someplace else!"
   },
   {
    "id": "001ec5",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "う～！　たのしくなってきたあ！",
-   "en": ""
+   "en": "Ooooh! This is getting fuuun!"
   },
   {
    "id": "001efd",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "よおし！　もっともっと[n]ほかのとこ、いっちゃおうっ！",
-   "en": ""
+   "en": "Okaaay! Let's go to lots and lots more places!"
   },
   {
    "id": "001f4b",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはは～！[n]わかんなくなっちゃった～！[w]いいもんっ！　あとでアルといっしょに[n]かんがえるもんっ！　ほかいこっ！",
-   "en": ""
+   "en": "Nyahahaaa! Now Koto's all mixed uuup![w]Who cares! Koto and Al will think about it later![n]Let's go someplace else!"
   },
   {
    "id": "001fd1",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "あっ！　琴ね、琴ね、[n]おか、いきたいっ！",
-   "en": ""
+   "en": "Oh! Koto, Koto wants to go to the hill!"
   },
   {
    "id": "002005",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "おさと、ぜ～んぶみえるとこっ！[n]ね、ね、いいでしょ？　いこ、いこっ！",
-   "en": ""
+   "en": "The place where you can see aaall the village![n]Okay, okay? Can we? Let's go, let's go!"
   },
   {
    "id": "0020e9",
@@ -671,7 +671,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "うひぃ～！　がぜがづめだいねえ～",
-   "en": ""
+   "en": "Eeeek! The wind's s-so c-c-cooold!"
   },
   {
    "id": "002154",
@@ -679,154 +679,154 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "[c:ff32030006000000][c:ff340300]、[c:ff32030006000000][c:ff340300][n]おてて、おててっ！[w]おてて、さわってみてっ！",
-   "en": ""
+   "en": "[c:ff32030006000000][c:ff340300], [c:ff32030006000000][c:ff340300]! Hands,[n]hands![w]Feel Koto's hands!"
   },
   {
    "id": "0021ac",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ほらほら、つめたいね～っ！",
-   "en": ""
+   "en": "See, see? They're so cooold!"
   },
   {
    "id": "00221f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ほわあ～！　おててつなぐと、[n]あったいかいね～！",
-   "en": ""
+   "en": "Whoaaa! When we hold hands, it's all waaarm!"
   },
   {
    "id": "002267",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ほわあ～！　おててつなぐと、[n]あったいかいね～！",
-   "en": ""
+   "en": "Whoaaa! When we hold hands, it's all waaarm!"
   },
   {
    "id": "0022d2",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはっ！　そんなに、ぎゅってしたら[n]くすぐったいぞお！",
-   "en": ""
+   "en": "Nyaha! Koto gets all tickly when you squeeze so[n]tight!"
   },
   {
    "id": "002345",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはっ！　そんなに、ぎゅってしたら[n]くすぐったいぞお！",
-   "en": ""
+   "en": "Nyaha! Koto gets all tickly when you squeeze so[n]tight!"
   },
   {
    "id": "0023ad",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "[c:ff32030006000000][c:ff340300]のおてて、あったかいね～",
-   "en": ""
+   "en": "Your hands are so waaarm, [c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "002401",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "[c:ff32030006000000][c:ff340300]のおてて、あったかいね～",
-   "en": ""
+   "en": "Your hands are so waaarm, [c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "00243d",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　[c:ff32030006000000][c:ff340300]と[n]おててつないじゃったぁ！",
-   "en": ""
+   "en": "Yaaay! Koto's holding hands with[n][c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "002487",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　[c:ff32030006000000][c:ff340300]と[n]おててつないじゃったぁ！",
-   "en": ""
+   "en": "Yaaay! Koto's holding hands with[n][c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "0024d1",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはは～！　てれてるぅ～！",
-   "en": ""
+   "en": "Nyahahaaa! You're all shyyy!"
   },
   {
    "id": "002505",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはは～！　てれてるぅ～！",
-   "en": ""
+   "en": "Nyahahaaa! You're all shyyy!"
   },
   {
    "id": "002539",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはは～！　てれてるぅ～！",
-   "en": ""
+   "en": "Nyahahaaa! You're all shyyy!"
   },
   {
    "id": "00256d",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "にゃはは～！　てれてるぅ～！",
-   "en": ""
+   "en": "Nyahahaaa! You're all shyyy!"
   },
   {
    "id": "0025c9",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……[p:20][c:ff6a060200]琴と、おててつなぐの……イヤ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a060200]You don't wanna... hold hands with Koto?"
   },
   {
    "id": "002634",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……[p:20][c:ff6a060200]琴と、おててつなぐの……イヤ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a060200]You don't wanna... hold hands with Koto?"
   },
   {
    "id": "00269f",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……[p:20][c:ff6a060200]琴と、おててつなぐの……イヤ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a060200]You don't wanna... hold hands with Koto?"
   },
   {
    "id": "00270a",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……[p:20][c:ff6a060200]琴と、おててつなぐの……イヤ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a060200]You don't wanna... hold hands with Koto?"
   },
   {
    "id": "002775",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "……[p:20][c:ff6a060200]琴と、おててつなぐの……イヤ？",
-   "en": ""
+   "en": "...[p:20][c:ff6a060200]You don't wanna... hold hands with Koto?"
   },
   {
    "id": "0027b1",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ううっ……やっぱし、さむいね～[n]にがつだもんね～",
-   "en": ""
+   "en": "Brrr... It really is cooold! It's February, after aaall!"
   },
   {
    "id": "0027f2",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "でもでも、もうすぐ、[n]あったかくなるんだよねっ？",
-   "en": ""
+   "en": "But, but, pretty soon it'll get warm, right?"
   },
   {
    "id": "002835",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "そしたら、またみんなで[n]いろんなとこ、いけるねっ！",
-   "en": ""
+   "en": "Then we can all go to lots of places together again!"
   },
   {
    "id": "002887",
@@ -840,34 +840,34 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "むむっ……[p:20]だめだ……[n]ひえた……[p:20]と、といれ……いきたい……",
-   "en": ""
+   "en": "Mmmmph...[p:20] Uh-oh... Koto's all chilly...[p:20] N-need...[n]the potty..."
   },
   {
    "id": "0028ff",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "[c:ff32030006000000][c:ff340300]、琴ね、といれに[n]いきたくなったから、さきかえるね！",
-   "en": ""
+   "en": "[c:ff32030006000000][c:ff340300], Koto needs to go potty now, so[n]Koto's going home first!"
   },
   {
    "id": "00294b",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ばいば～い！　またあしたね～っ！",
-   "en": ""
+   "en": "Bye-byeee! See you tomorrooow!"
   },
   {
    "id": "002a0f",
    "kind": "dlg",
    "jp": "ううう……だめなのぉ……[n]琴、しょんぼり……",
-   "en": ""
+   "en": "Ohhh... No gooood...? Koto's saaad..."
   },
   {
    "id": "002acd",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　[c:ff32030006000000][c:ff340300]～！[n]やっぱし琴と、いっしょする？",
-   "en": ""
+   "en": "Yaaay! [c:ff32030006000000][c:ff340300]! So you do wanna come[n]with Koto?"
   },
   {
    "id": "002bd4",
@@ -880,49 +880,49 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "来たのか……",
-   "en": ""
+   "en": "So you have come..."
   },
   {
    "id": "002c42",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ココまで仕掛けておいて[n]ボクだけ除け者はないでしょ",
-   "en": ""
+   "en": "You've gone to all this trouble to set the stage.[n]Leaving only me out of it isn't very nice, you know?"
   },
   {
    "id": "002c8e",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "託宣を受けてやって来たのか？[p:20][n][c:ff690f0103]止めようとしても、無駄なことだ[w][c:ff690f0203]もはや、シズナの[r:め]発[r:ざめ]動は[n]始まっている",
-   "en": ""
+   "en": "Did the oracle bring you here?[p:20][n][c:ff690f0103]If you mean to stop this, it is no use.[w][c:ff690f0203]Shizuna's awakening has already begun."
   },
   {
    "id": "002d37",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "そんな無粋なことはしない[n]國津の神々は、まだ見守っているよ",
-   "en": ""
+   "en": "I'd never do anything that boorish. The earthly[n]gods are still only watching, you know."
   },
   {
    "id": "002d9d",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふははは……[p:20]まさかお前が、本当に[n]國津の神子に定められていたとはな",
-   "en": ""
+   "en": "Hahaha...[p:20][w]To think that you, of all people, truly were destined[n]to be the Divine Child of the earthly gods."
   },
   {
    "id": "002dfd",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "だからボクを月詠に呼び寄せたんだろ？[w]あのとき……[p:20]一之瀬さんがあなたを[n]揺り起こした時、ボクを看過して……",
-   "en": ""
+   "en": "That's why you called me to Tsukuyomi, isn't it?[w]That day...[p:20] when Ichinose-san shook you awake,[n]you overlooked me..."
   },
   {
    "id": "002e97",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "鬼王とて、神と同じように[n]万能ではない[w]全てを見通しているわけではないのだ[w][c:ff690f0103]社が破壊され、[p:20]鬼王の魂が、[n]抜け殻だった私の心を満たした時から[w]全てが始まっていた、[p:20][c:ff690f0203]という偶然だ……",
-   "en": ""
+   "en": "Even a Demon King, like the gods, is not almighty.[w]He does not see through all things.[w][c:ff690f0103]The shrine was destroyed,[p:20] and the Demon King's[n]soul filled the empty shell that was my heart.[w]That everything began at that very moment[p:20] [c:ff690f0203]was[n]mere coincidence..."
   },
   {
    "id": "002f5f",
@@ -930,7 +930,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "鬼王の意思に憑かれるなんて、[n]誉れ高い霊力者の風間さんにしては[w]とんだ失態ですね、",
-   "en": ""
+   "en": "Letting a Demon King's will possess you... For a[n]man so renowned for his spirit power, Kazama-san,[w]that was quite a blunder, wasn't it?"
   },
   {
    "id": "002fc6",
@@ -938,35 +938,35 @@
    "speaker": "榊原",
    "joined": "before",
    "jp": "あははは",
-   "en": ""
+   "en": "Ahahaha."
   },
   {
    "id": "002fe2",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふふ……[p:20]あれがあったからこそ、[n]私は魂の共存をし、[w]鬼王の意思を読むことが出来た[w][c:ff690f0103]我が一族の恩讐と、シズナの意思が[n]結びついた瞬間だ",
-   "en": ""
+   "en": "Heh...[p:20] It is precisely because of that incident that[n]our souls came to coexist,[w]and that I could read the Demon King's will.[w][c:ff690f0103]That was the moment when my clan's debts and[n]grudges became one with the will of Shizuna."
   },
   {
    "id": "003099",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "で、[p:20]鬼王に法眼さんの肉体を与え……[w]あなたは、自らゲームの[n]ディーラーの座に……[w][c:ff69100103]まさか、[p:20]九条　綾人まで、[n]カードの一枚にしか過ぎなかったとはね[w][c:ff69100203]正気を失っているのかい？[w]邪な心で満たされたモノなど[n]邪の世界に戻るしかないんじゃない？",
-   "en": ""
+   "en": "And then[p:20] you gave Hougen-san's body to the[n]Demon King...[w]and took the dealer's seat in this game yourself...[w][c:ff69100103]Who'd have thought[p:20] that even Ayahito Kujou was[n]nothing more than one of your cards?[w][c:ff69100203]Have you lost your mind?[w]A thing filled up with a wicked heart can only go[n]back to the world of the wicked, you know?"
   },
   {
    "id": "0031ab",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふん……[p:20]できそこないの神子が[n]あまり鬼王をみくびらないことだ！",
-   "en": ""
+   "en": "Hmph...[p:20] A failure of a Divine Child would do well[n]not to take a Demon King so lightly!"
   },
   {
    "id": "003219",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いやだなあ、冷静に行こうよ[w]アセって進めたって、楽しみが少ないし[n]天津の神子にも会っていないんだろ？[w]何のためにボクが彼を目覚めさせたのか[n]解んなくなっちゃうじゃない",
-   "en": ""
+   "en": "Oh, don't be like that. Let's stay calm.[w]Where's the fun in rushing things?[w]You haven't even faced him as the Divine Child of[n]the heavenly gods yet, have you?[w]What would be the point of my waking him up,[n]then?"
   },
   {
    "id": "0032dc",
@@ -980,42 +980,42 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "くくくっ[w][c:ff690f0203]大したプレーヤーだよ、[p:20]小僧[n]ゲームを楽しむ心を持っている",
-   "en": ""
+   "en": "Heh heh heh...[w][c:ff690f0203]You are quite a player,[p:20] boy. You understand the[n]pleasure of the game."
   },
   {
    "id": "003377",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "だったら、少しルール説明してよ[n]天照の柱についてさ",
-   "en": ""
+   "en": "Then how about letting me in on a few of the rules?[n]About the pillars of Tenshou, I mean."
   },
   {
    "id": "0033b5",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "夢見が悪いんだ、[n]かごめかごめがグルグルしててね[w]ボクも“[r:シズ]彼[r:ナ]女”に逢いたくてさ",
-   "en": ""
+   "en": "I've been having bad dreams, you see. Kagome[n]Kagome, going round and round and round...[w]I'd like to meet \"her,\" too. Shizuna, I mean."
   },
   {
    "id": "00342a",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "いいだろう……[p:20]時間はまだ充分にある",
-   "en": ""
+   "en": "Very well...[p:20] We still have ample time."
   },
   {
    "id": "00345c",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "いずれ、お前も知らねばならぬこと……[w]せっかくここまで来たんだ[n]駄賃として聞かせてやろう……",
-   "en": ""
+   "en": "It is something you, too, must learn sooner or[n]later...[w]You have come all this way. I shall tell you, as a[n]reward for your trouble..."
   },
   {
    "id": "0035fb",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "法眼の足取りは、未だつかめていない[n]森というパトロンと離れたまま……[w]あの怪物は[n]何を仕掛けて来ようというのだ？[w]だが、今はこの緩やかな時の中に[n]この身を、たゆたわせるのもいい[w]私たちが、戦場に立つその瞬間まで……",
-   "en": ""
+   "en": "We still have no trace of where Hougen has gone.[n]He remains parted from Mori, his patron...[w]What does that monster intend to unleash upon[n]us?[w]And yet, for now, it is good to let myself drift upon[n]this gentle flow of time...[w]until the moment when we stand on the[n]battlefield..."
   }
  ]
 }

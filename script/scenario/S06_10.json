@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイ……[p:20][n]あんなん見たことあらへん……[w]ワイらだけやと思っとった……[n][r:とう]作[r:ま]戦をこなす生徒は……",
-   "en": "I...[p:20][n]I never seen anythin' like that...[w]I thought we were the only ones...[n]The only students they sent out to fight tenma..."
+   "en": "I...[p:20][n]I never seen anythin' like that...[w]I thought we were the only ones... The only[n]students they sent out on tenma missions..."
   },
   {
    "id": "0003cb",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20]……[p:20][c:ff6a020200]わからん[w][c:ff69020200]だが伽月、[p:20]お前も言ったとおり、[n]あの目や邪気は、尋常じゃない……[w]作戦をこなす……[p:20]と言うより、[n]操られている……[p:20]と言った方が[w]正しいのではないか……？",
-   "en": "...[p:20]...[p:20] [c:ff6a020200]I don't know.[w][c:ff69020200]But, Kazuki,[p:20] it's as you said. Those eyes, that[n]malice, they were anything but normal...[w]Rather than carrying out an operation...[p:20][n]wouldn't it be closer to the truth to say...[p:20][w]that they were being controlled...?"
+   "en": "...[p:20]...[p:20] [c:ff6a020200]I don't know.[w][c:ff69020200]But, Kazuki,[p:20] it's as you said. Those eyes, that[n]malice, they were anything but normal...[w]Carrying out missions, you say...?[p:20][n]Wouldn't it be closer to the truth to say...[p:20][w]that they were being controlled...?"
   },
   {
    "id": "0004ea",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "だよね～！[p:20][n][c:ff69030103]アイツら、なんか気取ってるし！",
-   "en": "I knooow, right!?[p:20][n][c:ff69030103]They're, like, all stuck-up!"
+   "en": "I knooow, right!?[p:20][n][c:ff69030103]Those guys act like they're so high and mighty!"
   },
   {
    "id": "000c72",
@@ -245,7 +245,7 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "あっ、それから……[w]烈[r:　　た]士[r:　　い]曲[r:　　い]水四[r:く　　]龍[r:さ　　]聖[r:い　　]ノ宴は[n]サスペンデッドになってるわん[w]だって、そうでしょ？",
-   "en": "Oh, and one more thing...[w]The Banquet[w]of the Four Dragon Saints--that's the Sports[n]Festival to you and me--is officially \"suspended\"![w]Well, of course it is, right?"
+   "en": "Oh, and one more thing...[w]The Banquet of the Four Dragon Saints is officially[n]\"suspended\"![w]Well, of course it is, right?"
   },
   {
    "id": "000f50",

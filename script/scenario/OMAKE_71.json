@@ -13,69 +13,69 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "どうしたの？　[c:ff32030003000000][c:ff340300]",
-   "en": ""
+   "en": "What's up, [c:ff32030003000000][c:ff340300]?"
   },
   {
    "id": "0000d1",
    "kind": "dlg",
    "jp": "　これからの一之瀬　伽月について聞く",
-   "en": ""
+   "en": "          Ask what lies ahead for Kazuki Ichinose"
   },
   {
    "id": "000135",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、あたし？　[p:40]あたしは変わらないよ",
-   "en": ""
+   "en": "M-Me?[p:40] I'm not gonna change."
   },
   {
    "id": "000184",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ほら、[p:10]一年前、[p:30]この丘で言ったこと、[p:10][n]覚えてる？",
-   "en": ""
+   "en": "Hey,[p:10] a year ago,[p:30] what I said up on this hill...[p:10] You[n]remember?"
   },
   {
    "id": "0001d1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしさ、[p:30]これからはその言葉に[n]ウソがないようにしたいんだ",
-   "en": ""
+   "en": "Well,[p:30] from now on, I wanna make sure those words[n]never turn into a lie."
   },
   {
    "id": "000227",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "今度こそ……[p:30]絶対に……",
-   "en": ""
+   "en": "This time...[p:30] for real..."
   },
   {
    "id": "000259",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あっ……[p:10]でも、[p:5]ひとつだけ……",
-   "en": ""
+   "en": "Oh...[p:10] but[p:5] there's just one thing..."
   },
   {
    "id": "000295",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "これから……少しずつだけど、[p:20][n]変えたいものがある……[p:20]かな",
-   "en": ""
+   "en": "From here on... bit by bit,[p:20] there's one thing I do[n]wanna change...[p:20] I guess."
   },
   {
    "id": "0002f8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へへっ、[p:30]なんだと思う？",
-   "en": ""
+   "en": "Heheh,[p:30] what do you think it is?"
   },
   {
    "id": "000325",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……教えてほしい？",
-   "en": ""
+   "en": "...Want me to tell you?"
   },
   {
    "id": "00034f",
@@ -83,63 +83,63 @@
    "speaker": "伽月",
    "joined": "after",
    "jp": "えーっとねぇ……",
-   "en": ""
+   "en": "Weeell, it's..."
   },
   {
    "id": "000370",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やっぱ、秘密！！　[p:10]にゃははは……",
-   "en": ""
+   "en": "Nah, it's a secret!![p:10] Nyahahaha..."
   },
   {
    "id": "000405",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ……[p:30]よーし！[p:40][n]しょうがないから教えてやるよ！",
-   "en": ""
+   "en": "Phew...[p:30] Okaaay![p:40] Guess I got no choice, so I'll tell[n]you!"
   },
   {
    "id": "000450",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それはね……[p:40]アンタとの[p:30]関係！！",
-   "en": ""
+   "en": "It's...[p:40] how things are[p:30] between you and me!!"
   },
   {
    "id": "000489",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うひぃ～[p:40][n]はずかしいぃ～",
-   "en": ""
+   "en": "Eeeeek![p:40] That's so embarrassiiing!"
   },
   {
    "id": "0004b8",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmmm..."
   },
   {
    "id": "0004d5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やっぱり、今のナシ！！[p:5][n]やり直し！！　[p:10]えっと……",
-   "en": ""
+   "en": "Nope, scratch that one!![p:5] Do-over!![p:10] Umm..."
   },
   {
    "id": "000520",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたし……[p:50][n]アンタのこと、好きだよ！",
-   "en": ""
+   "en": "I...[p:50] I love you, y'know!"
   },
   {
    "id": "00055b",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "きゃ～、[p:5]言っちゃった～！！",
-   "en": ""
+   "en": "Aaah,[p:5] I saaaid it!!"
   }
  ]
 }
