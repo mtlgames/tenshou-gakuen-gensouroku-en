@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/14.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "00215d",
+   "kind": "condition",
+   "jp": "幽囚（九条家御封地・廃神社）",
+   "en": ""
+  },
+  {
+   "id": "00217a",
+   "kind": "condition",
+   "jp": "ペンタファングを倒せ！",
+   "en": ""
+  },
+  {
+   "id": "002192",
+   "kind": "condition",
+   "jp": "%1の戦闘不能",
+   "en": ""
+  }
+ ]
+}

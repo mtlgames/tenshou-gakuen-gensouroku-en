@@ -1,0 +1,52 @@
+{
+ "file": "RES/BATTLE/MAP/33.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "005fd0",
+   "kind": "dlg",
+   "speaker": "#20",
+   "jp": "さて、宴の準備が整ったようだ[n]始めようか……天照のものたちよ",
+   "en": ""
+  },
+  {
+   "id": "00601b",
+   "kind": "dlg",
+   "speaker": "#20",
+   "jp": "そして……神子・",
+   "en": ""
+  },
+  {
+   "id": "006033",
+   "kind": "dlg",
+   "speaker": "#20",
+   "jp": "　",
+   "en": ""
+  },
+  {
+   "id": "00603d",
+   "kind": "dlg",
+   "speaker": "#20",
+   "jp": "！！",
+   "en": ""
+  },
+  {
+   "id": "006070",
+   "kind": "condition",
+   "jp": "風間　康胤（天照郷・富士洞穴内部）",
+   "en": ""
+  },
+  {
+   "id": "006093",
+   "kind": "condition",
+   "jp": "風間を救え！！",
+   "en": ""
+  },
+  {
+   "id": "0060a3",
+   "kind": "condition",
+   "jp": "%1の戦闘不能",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/08.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "005eb1",
+   "kind": "condition",
+   "jp": "討魔（天照郷の森）",
+   "en": ""
+  },
+  {
+   "id": "005ec4",
+   "kind": "condition",
+   "jp": "全天魔を鎮めろ！",
+   "en": ""
+  },
+  {
+   "id": "005ed6",
+   "kind": "condition",
+   "jp": "味方の戦闘不能",
+   "en": ""
+  }
+ ]
+}

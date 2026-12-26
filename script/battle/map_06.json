@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/06.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "00074d",
+   "kind": "condition",
+   "jp": "腕試し（天照館・武道館）",
+   "en": ""
+  },
+  {
+   "id": "000766",
+   "kind": "condition",
+   "jp": "宝蔵院　鼎を倒せ！",
+   "en": ""
+  },
+  {
+   "id": "00077a",
+   "kind": "condition",
+   "jp": "%1の戦闘不能",
+   "en": ""
+  }
+ ]
+}

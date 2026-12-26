@@ -1,0 +1,19 @@
+{
+ "file": "RES/SCRIPT/S01_06TENSYO.BIN",
+ "layout": "scenario",
+ "entries": [
+  {
+   "id": "000027",
+   "kind": "dlg",
+   "jp": "ちょっと、何よー！！[w]まだ大丈夫だって、言ってるでしょ！",
+   "en": ""
+  },
+  {
+   "id": "00006b",
+   "kind": "dlg",
+   "speaker": "伽月",
+   "jp": "さぁ、別の場所へ行くよ！！",
+   "en": ""
+  }
+ ]
+}

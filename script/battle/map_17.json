@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/17.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "001800",
+   "kind": "condition",
+   "jp": "古井戸",
+   "en": ""
+  },
+  {
+   "id": "001807",
+   "kind": "condition",
+   "jp": "敵軍を殲滅せよ",
+   "en": ""
+  },
+  {
+   "id": "001817",
+   "kind": "condition",
+   "jp": "%1戦闘不能",
+   "en": ""
+  }
+ ]
+}

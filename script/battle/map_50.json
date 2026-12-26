@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/50.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "001ae4",
+   "kind": "condition",
+   "jp": "第一暦明練（天照郷・暦明洞）",
+   "en": ""
+  },
+  {
+   "id": "001b01",
+   "kind": "condition",
+   "jp": "全天魔を鎮めろ！",
+   "en": ""
+  },
+  {
+   "id": "001b13",
+   "kind": "condition",
+   "jp": "味方全員の戦闘不能",
+   "en": ""
+  }
+ ]
+}

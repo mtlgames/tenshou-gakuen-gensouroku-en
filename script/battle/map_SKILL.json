@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/SKILL.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "001738",
+   "kind": "condition",
+   "jp": "技テスト",
+   "en": ""
+  },
+  {
+   "id": "001741",
+   "kind": "condition",
+   "jp": "コマンド選択時に左右でキャラクター選択",
+   "en": ""
+  },
+  {
+   "id": "001768",
+   "kind": "condition",
+   "jp": "技選択時に左右で技のレベル選択",
+   "en": ""
+  }
+ ]
+}

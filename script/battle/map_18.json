@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/18.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "001053",
+   "kind": "condition",
+   "jp": "豪快！　大棒如風倒伏戦！！（天照館・武道館）",
+   "en": ""
+  },
+  {
+   "id": "001080",
+   "kind": "condition",
+   "jp": "先に白組の棒を倒せ！",
+   "en": ""
+  },
+  {
+   "id": "001096",
+   "kind": "condition",
+   "jp": "先に紅組の棒を倒される",
+   "en": ""
+  }
+ ]
+}

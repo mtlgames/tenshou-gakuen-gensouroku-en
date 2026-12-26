@@ -1,0 +1,25 @@
+{
+ "file": "RES/SCRIPT/S02_12MOVE0FILE.BIN",
+ "layout": "scenario",
+ "entries": [
+  {
+   "id": "00004a",
+   "kind": "place",
+   "jp": "弁天橋",
+   "en": ""
+  },
+  {
+   "id": "000078",
+   "kind": "dlg",
+   "jp": "やっと見つけた～[n][c:ff340000]クン、榊原くん、[w]何やってるの？[n]朱雀大門に集合って言ったのに～",
+   "en": ""
+  },
+  {
+   "id": "0000dd",
+   "kind": "dlg",
+   "speaker": "九条",
+   "jp": "さぁ、行きましょ",
+   "en": ""
+  }
+ ]
+}

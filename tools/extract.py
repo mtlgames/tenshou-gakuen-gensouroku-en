@@ -1,0 +1,344 @@
+"""Extract every translatable string to script/ and put it back.
+
+    python -X utf8 tools/extract.py dump     # script/**.json from the original disc; keeps existing English
+
+A source is one file of the game. layout(kind, data) gives its text spans and the fields that point across them;
+rebuild() swaps the spans for new text and fixes the pointers. tests/test_extract.py checks that rebuilding with the
+extracted Japanese gives the original bytes, and that no Japanese is left outside the spans.
+"""
+import json
+import re
+import struct
+import sys
+from pathlib import Path
+from typing import NamedTuple
+
+import arc
+import batl
+import scr
+import textfmt
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = ROOT / "script"
+ELF_LBA, ELF_SIZE = 286, 903612
+
+
+class Span(NamedTuple):
+    start: int
+    end: int
+    jp: str
+    kind: str            # dlg, choice, place, name, menu, system, text, condition
+    speaker: str = ""
+    form: str = "scn"    # textfmt kind
+    wrap: str = ""       # how the bytes are stored: "" as is, "len8" / "len32" length-prefixed, "fixed" zero-padded
+
+
+JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
+
+# Developer leftovers no game code loads (docs/re/text.md).
+SKIP_SCRIPT = re.compile(r"SCR[12]_|S02_OP_")
+SKIP_BATTLE = {"YTEST_001.BIN"}
+
+# Speaker ids of the window command (ff 50), as named by the voice lines that follow them.
+SPEAKERS = {1: "紫上", 2: "九条", 3: "伽月", 4: "若林", 5: "那須野", 6: "琴音", 7: "宝蔵院", 8: "榊原", 9: "飛河",
+            10: "御神", 11: "姫宮", 12: "京羅樹", 13: "鳳翔", 15: "風間", 17: "イズナ", 18: "法眼", 19: "安倍",
+            22: "大津", 23: "石見", 24: "九条", 25: "宗近", 27: "森", 28: "呉", 29: "嘉瀬", 45: "琴音"}
+
+# Commands that sit inside a sentence; any other command ends the string.
+INLINE = {0x32, 0x33, 0x34, 0x49, 0x4B, 0x4C, 0x58, 0x69, 0x6A, 0x78, 0x79}
+
+# Executable text (file offsets). Left out: the name-entry keyboard grid at 0xC2700-0xC5120 (kana rows and the kanji
+# table, replaced by engine work) and the voice-file paths mixed into the later ranges.
+EXE_TEXT = ((0xA8A80, 0xA8AA0), (0xAD000, 0xAD200), (0xBEB18, 0xBEB28), (0xBF5C0, 0xC2700), (0xC5120, 0xD4280),
+            (0xD9750, 0xDB690))
+EXE_KEYBOARD = (0xC2700, 0xC5120)
+EXE_BASE = 0xFF000  # address = file offset + this
+PATH = re.compile(r".*/[0-9A-Za-z_.%]+$")
+KANA = re.compile(r"[぀-ヿ]")
+
+
+def script_units(data, instructions, form, inline):
+    """(start, end, instructions) of each run of characters and inline codes."""
+    targets = {j[1] for i in instructions for j in i.jumps}
+    unit = []
+
+    def ruby(i):
+        return i.op == 0x4B and data[i.at + 2] == 3 and form == "scn"
+
+    def close():
+        last = max((k for k, i in enumerate(unit) if i.kind == "char"), default=None)
+        if last is not None:
+            first = next(k for k, i in enumerate(unit) if i.kind == "char")
+            while first and ruby(unit[first - 1]):  # the reading is written before its kanji
+                first -= 1
+            yield unit[first].at, unit[last].end, unit[first:last + 1]
+        unit.clear()
+
+    for i in instructions:
+        if i.at in targets:
+            yield from close()
+        if i.kind in ("char", "nl") or (i.kind == "end" and form == "btl") or (i.kind == "cmd" and i.op in inline):
+            unit.append(i)
+        else:
+            yield from close()
+    yield from close()
+
+
+def unit_text(data, unit, form):
+    out, run = [], bytearray()
+    for i in unit:
+        if i.kind == "char":
+            run += data[i.at:i.end]
+            continue
+        out.append(textfmt.chars(bytes(run)))
+        run.clear()
+        if i.kind == "nl":
+            out.append("[n]")
+        elif i.kind == "end":
+            out.append("[c:0a]")
+        else:
+            out.append(textfmt.command(data[i.at:i.end]))
+    return "".join(out) + textfmt.chars(bytes(run))
+
+
+def scenario(data):
+    ins = scr.parse(data)
+    spans, refs = [], [(at, at + 4, target) for i in ins for at, target in i.jumps]
+    # speaker: the voice line since the window opened, else the window's character id
+    speaker_at, window, voice = [], "", ""
+    for i in ins:
+        if i.kind == "cmd" and i.op == 0x50:
+            ident = data[i.at + 3]
+            window, voice = SPEAKERS.get(ident, f"#{ident}" if ident else ""), ""
+        elif i.kind == "cmd" and i.op == 0x56:
+            window, voice = "", ""
+        elif i.kind == "cmd" and i.op == 0x7A and i.strings:
+            _, start, end = i.strings[0]
+            voice = data[start:end].decode("cp932").split("/")[0]
+        speaker_at.append((i.at, voice or window))
+        for at, start, end in i.strings:
+            if i.op in (0x16, 0x18, 0x59):
+                kind = "place" if i.op == 0x59 else "choice"
+                spans.append(Span(at, end, textfmt.plain(data[start:end], "exe"), kind, "", "exe", "len8"))
+    speaker_at = dict(speaker_at)
+    for start, end, unit in script_units(data, ins, "scn", INLINE):
+        spans.append(Span(start, end, unit_text(data, unit, "scn"), "dlg", speaker_at[unit[0].at]))
+    return sorted(spans), refs
+
+
+def battle(data):
+    ins = batl.parse(data)
+    spans, refs = [], [(at, at + 4, target) for i in ins for at, target in i.jumps]
+    speaker_at, speaker = {}, ""
+    for i in ins:
+        if i.kind == "cmd" and i.op == 0x84:
+            ident = struct.unpack_from("<H", data, i.at + 6)[0]
+            speaker = "" if ident == 0xFFFF else SPEAKERS.get(ident, f"#{ident}")
+        speaker_at[i.at] = speaker
+        for at, start, end in i.strings:
+            spans.append(Span(at, end, textfmt.plain(data[start:end], "exe"), "choice", "", "exe", "len8"))
+    for start, end, unit in script_units(data, ins, "btl", set()):
+        while unit[-1].kind != "char":
+            unit = unit[:-1]
+        spans.append(Span(start, unit[-1].end, unit_text(data, unit, "btl"), "dlg", speaker_at[unit[0].at], "btl"))
+    for _, start, end in batl.strings(data):
+        if end > start:
+            spans.append(Span(start, end, textfmt.plain(data[start:end], "exe"), "condition", "", "exe"))
+    refs += [(4 * i, 0, batl.header(data, i)) for i in (*batl.STRINGS, batl.END)]
+    return sorted(spans), refs
+
+
+# cp932 text up to its NUL. A field may follow binary data with no NUL between (SYSTEM.DAT "タイプ19" after a byte
+# array, ELF "シナリオの開始に..." after a table), so a run starts wherever the bytes stop being text.
+NUL_TEXT = re.compile(rb"(?:[\x81-\x9f\xe0-\xfc][\x40-\x7e\x80-\xfc]|[\x20-\x7e\x0a\x0d])+(?![^\x00])")
+
+
+def nul_strings(data, low, high, pointed=frozenset()):
+    """(start, end) of each NUL-terminated run in data[low:high] that is Japanese text.
+    pointed: offsets the file's pointer words name, which mark the real start of a string glued to binary data."""
+    for m in NUL_TEXT.finditer(data, low, high):
+        start, end = m.span()
+        if start and data[start - 1]:  # glued: the first bytes may be the tail of a number that reads as text
+            named = next((at for at in range(start, end) if at in pointed), None)
+            if named is None:
+                while start < end and data[start] < 0x80:
+                    start += 1
+                if not KANA.search(data[start:end].decode("cp932", "replace")):
+                    continue
+            else:
+                start = named
+        try:
+            s = data[start:end].decode("cp932")
+        except UnicodeError:
+            continue
+        if re.search(r"[\ue000-\uf8ff]", s) or not re.search(r"[^\x00-\x7f]", s):
+            continue
+        yield start, end
+
+
+def system(data):
+    spans = [Span(a, b, textfmt.plain(data[a:b], "exe"), "system", "", "exe", "fixed")
+             for a, b in nul_strings(data, 0, len(data))]
+    return spans, []
+
+
+def pointers(data):
+    """File offsets named by an aligned pointer word of the executable."""
+    words = struct.unpack(f"<{len(data) // 4}I", data[:len(data) // 4 * 4])
+    return {w - EXE_BASE for w in words if EXE_BASE <= w < EXE_BASE + len(data)}
+
+
+def executable(data):
+    spans, pointed = [], pointers(data)
+    for low, high in EXE_TEXT:
+        for a, b in nul_strings(data, low, high, pointed):
+            jp = textfmt.plain(data[a:b], "exe")
+            if not PATH.match(jp) and "[x:" not in jp:  # [x:: float data that happens to decode
+                spans.append(Span(a, b, jp, "menu", "", "exe", "fixed"))
+    return spans, []
+
+
+def advlist(data):
+    """Character names, each with a u32 byte length before it, between numbers and .bin file names."""
+    spans = []
+    for m in re.finditer(rb"(?:[\x81-\x9f\xe0-\xfc][\x40-\xfc])+", data):
+        a, b = m.span()
+        if a >= 4 and struct.unpack_from("<I", data, a - 4)[0] == b - a:
+            spans.append(Span(a - 4, b, textfmt.plain(m.group(), "exe"), "name", "", "exe", "len32"))
+    return spans, []
+
+
+def csv(data):
+    """First column of each row after the header: the title or name. The other columns are ids and file paths."""
+    spans, at = [], data.index(b"\n") + 1
+    for line in data[at:].split(b"\n"):
+        field = line.split(b",")[0].rstrip(b"\r")
+        if JAPANESE.search(field.decode("cp932")):
+            spans.append(Span(at, at + len(field), textfmt.plain(field, "exe"), "name", "", "exe"))
+        at += len(line) + 1
+    return spans, []
+
+
+def text_file(data):
+    return [Span(0, len(data), textfmt.plain(data, "txt"), "text", "", "txt")], []
+
+
+LAYOUT = {"scenario": scenario, "battle": battle, "system": system, "exe": executable, "advlist": advlist,
+          "csv": csv, "text": text_file}
+
+
+def classify(name):
+    """(layout, script/ path without .json) of an IMAGE.BIN entry, or None."""
+    upper = name.upper().replace("\\", "/")
+    folder, _, file = upper.rpartition("/")
+    stem, _, ext = file.rpartition(".")
+    if folder == "RES/SCRIPT" and ext == "BIN" and not SKIP_SCRIPT.match(file):
+        return "scenario", f"scenario/{stem}"
+    if folder == "RES/BATTLE/MAP" and ext == "BIN" and file not in SKIP_BATTLE:
+        return "battle", f"battle/map_{stem}"
+    if upper == "RES/SYSTEM.DAT":
+        return "system", "system"
+    if file == "ADVLIST.BIN":
+        return "advlist", f"advlist_{folder.split('/')[-1].lower()}"
+    if folder == "RES/OMAKE" and file in ("ALBUM.CSV", "BGM.CSV", "CHARACTER.CSV", "SE.CSV", "VOICE.CSV"):
+        return "csv", f"omake/{stem.lower()}"
+    if folder == "RES/OMAKE/TEXT" and stem.startswith("BU"):
+        return "text", f"omake/{stem.lower()}"
+    return None
+
+
+def sources(iso=arc.ISO):
+    """(game file name, layout, script/ stem, original bytes) of every file with text; the executable last."""
+    with open(iso, "rb") as f:
+        for entry in arc.entries(f):
+            found = classify(entry[0])
+            if found:
+                yield (entry[0], *found, arc.read(f, entry))
+        f.seek(ELF_LBA * 2048)
+        yield "SLPM_655.98", "exe", "exe", f.read(ELF_SIZE)
+
+
+def ident(span):
+    return f"{span.start:06x}"
+
+
+def stored(span, text):
+    """The bytes that replace data[span.start:span.end] for this text."""
+    raw = textfmt.encode(text, span.form)
+    if span.wrap == "len8":
+        if len(raw) > 255:
+            raise ValueError(f"{ident(span)}: {len(raw)} bytes in a string with a one-byte length")
+        return bytes([len(raw)]) + raw
+    if span.wrap == "len32":
+        return struct.pack("<I", len(raw)) + raw
+    if span.wrap == "fixed":
+        room = span.end - span.start
+        if len(raw) > room:
+            raise ValueError(f"{ident(span)}: {len(raw)} bytes in a {room}-byte field")
+        return raw + bytes(room - len(raw))
+    return raw
+
+
+def rebuild(layout, data, texts):
+    """data with each span named in texts ({id: text}) replaced, and every pointer across a change updated."""
+    spans, refs = LAYOUT[layout](data)
+    unknown = set(texts) - {ident(s) for s in spans}
+    if unknown:
+        raise ValueError(f"no such string: {sorted(unknown)[:5]}")
+    edits = [(s.start, s.end, stored(s, texts[ident(s)])) for s in spans if ident(s) in texts]
+    if layout == "battle":  # the sections after the strings stay 16-aligned
+        end = batl.header(data, batl.END)
+        grown = sum(len(new) - (b - a) for a, b, new in edits)
+        edits.append((end, end, bytes(-grown % 16)))
+    out, at = bytearray(), 0
+    for start, end, new in edits:
+        assert start >= at, f"overlap at {start:#x}"
+        out += data[at:start] + new
+        at = end
+    out += data[at:]
+
+    def moved(x):
+        assert not any(a < x < b for a, b, _ in edits), f"a pointer lands inside a string at {x:#x}"
+        return x + sum(len(new) - (b - a) for a, b, new in edits if b <= x)
+
+    for where, base, target in refs:
+        new_base = moved(base) if base else 0
+        struct.pack_into("<I", out, moved(where), (moved(target) - new_base) & 0xFFFFFFFF)
+    return bytes(out)
+
+
+def entry(span):
+    out = {"id": ident(span), "kind": span.kind}
+    if span.speaker:
+        out["speaker"] = span.speaker
+    out.update(jp=span.jp, en="")
+    return out
+
+
+def dump():
+    kept = 0
+    total = 0
+    for name, layout, stem, data in sources():
+        spans, _ = LAYOUT[layout](data)
+        if not spans:
+            continue
+        path = SCRIPT / f"{stem}.json"
+        entries = [entry(s) for s in spans]
+        if path.exists():
+            old = {(e["id"], e["jp"]): e for e in json.loads(path.read_text(encoding="utf-8"))["entries"]}
+            for e in entries:
+                if (e["id"], e["jp"]) in old:
+                    e.update(old.pop((e["id"], e["jp"])))
+            lost = [e for e in old.values() if e.get("en")]
+            assert not lost, f"{path}: dump would drop English of {[e['id'] for e in lost][:5]}"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        doc = {"file": name.replace("\\", "/"), "layout": layout, "entries": entries}
+        path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+        kept += 1
+        total += len(entries)
+    print(f"{total} strings in {kept} files under {SCRIPT.name}/")
+
+
+if __name__ == "__main__":
+    assert sys.argv[1:] == ["dump"], __doc__
+    dump()

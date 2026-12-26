@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/SKIP.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "0002d8",
+   "kind": "condition",
+   "jp": "テスト戦闘",
+   "en": ""
+  },
+  {
+   "id": "0002e3",
+   "kind": "condition",
+   "jp": "敵を殲滅せよ",
+   "en": ""
+  },
+  {
+   "id": "0002f1",
+   "kind": "condition",
+   "jp": "%1死亡",
+   "en": ""
+  }
+ ]
+}

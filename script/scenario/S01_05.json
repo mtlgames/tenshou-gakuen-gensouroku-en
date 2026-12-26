@@ -1,0 +1,20 @@
+{
+ "file": "RES/SCRIPT/S01_05.BIN",
+ "layout": "scenario",
+ "entries": [
+  {
+   "id": "0000cd",
+   "kind": "dlg",
+   "speaker": "榊原",
+   "jp": "あ、[p:20][c:ff340000]さん[n]え？　[p:20]校内を案内して下さるんですか？",
+   "en": ""
+  },
+  {
+   "id": "000117",
+   "kind": "dlg",
+   "speaker": "榊原",
+   "jp": "わあ、お願いします！",
+   "en": ""
+  }
+ ]
+}

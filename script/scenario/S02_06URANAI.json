@@ -1,0 +1,12 @@
+{
+ "file": "RES/SCRIPT/S02_06URANAI.BIN",
+ "layout": "scenario",
+ "entries": [
+  {
+   "id": "00002c",
+   "kind": "dlg",
+   "jp": "そこにはすでに行っている",
+   "en": ""
+  }
+ ]
+}

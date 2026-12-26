@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/22.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "0025ff",
+   "kind": "condition",
+   "jp": "阻止（東京・路地裏）",
+   "en": ""
+  },
+  {
+   "id": "002614",
+   "kind": "condition",
+   "jp": "都会の天魔を倒せ！",
+   "en": ""
+  },
+  {
+   "id": "002628",
+   "kind": "condition",
+   "jp": "%1の戦闘不能",
+   "en": ""
+  }
+ ]
+}

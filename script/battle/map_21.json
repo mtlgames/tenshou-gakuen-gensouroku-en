@@ -1,0 +1,51 @@
+{
+ "file": "RES/BATTLE/MAP/21.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "000f4f",
+   "kind": "dlg",
+   "speaker": "伽月",
+   "jp": "結！！　早くしろ！！",
+   "en": ""
+  },
+  {
+   "id": "000f7e",
+   "kind": "dlg",
+   "speaker": "九条",
+   "jp": "は……は、い……",
+   "en": ""
+  },
+  {
+   "id": "000fbf",
+   "kind": "dlg",
+   "speaker": "伽月",
+   "jp": "法眼！！[n]ゆくぞ！！！",
+   "en": ""
+  },
+  {
+   "id": "001002",
+   "kind": "condition",
+   "jp": "九条　綾人（島根・平坂洞）",
+   "en": ""
+  },
+  {
+   "id": "00101d",
+   "kind": "condition",
+   "jp": "時を稼げ！！",
+   "en": ""
+  },
+  {
+   "id": "00102b",
+   "kind": "condition",
+   "jp": "九条の戦闘不能",
+   "en": ""
+  },
+  {
+   "id": "00103a",
+   "kind": "condition",
+   "jp": "結界に到達される",
+   "en": ""
+  }
+ ]
+}

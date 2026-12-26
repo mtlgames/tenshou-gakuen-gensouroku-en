@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/13.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "003a79",
+   "kind": "condition",
+   "jp": "山間",
+   "en": ""
+  },
+  {
+   "id": "003a7e",
+   "kind": "condition",
+   "jp": "敵軍を殲滅せよ",
+   "en": ""
+  },
+  {
+   "id": "003a8e",
+   "kind": "condition",
+   "jp": "%1戦闘不能",
+   "en": ""
+  }
+ ]
+}

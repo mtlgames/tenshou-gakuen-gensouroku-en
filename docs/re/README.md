@@ -14,6 +14,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | `debug.md` | scene warps, string viewer, save editor, mode/money addresses | verified by `tools/debug/regen.py` |
 | `archive.md` | disc, `IMAGE.BIN` (ARC), sub-containers, executable, free space | verified / containers partly guessed |
-| `text.md` | encoding, script bytecode, jumps, text ranges | verified for scenario script; battle/table formats partly guessed |
+| `text.md` | encoding, script bytecode, jumps, `script/` extraction, text limits | verified by `tests/test_extract.py`; limits are guesses until phase 5 |
 | `font.md` | the two `.GF` fonts | layout verified by rendering; draw path not traced |
 | `graphics.md` | every Japanese element drawn as graphics or burned into video | static sweep done; no emulator tour yet |

@@ -1,62 +1,56 @@
 # Text
 
-## Encoding (verified: decodes to coherent Japanese everywhere below)
+## Encoding (verified: `tests/test_extract.py` round trip)
 
-Plain Shift-JIS (cp932). No custom table, no compression. Strings in data tables end with NUL.
+Plain Shift-JIS (cp932). No custom table, no compression. The reader takes any non-lead byte as a one-byte
+character (developer lines in the scripts use ASCII), so half-width text is possible.
 
-## Scenario script: `RES/SCRIPT/*.BIN` (verified: disassembly of the interpreter)
+## Extraction (verified: `tests/test_extract.py`)
 
-A byte stream, no header. Interpreter at 0x1407E0; script pointer at `gp-0x6008`; readers: u8 0x14EFF8,
-u16 0x14F010, u32 0x14F030 (little-endian, unaligned).
+`tools/extract.py dump` writes `script/`; `extract.rebuild(layout, data, {id: text})` puts text back and fixes
+pointers; `tools/textfmt.py` has the token syntax (`[n] [w] [p:N] [r:..] [c:hex]`). `id` is the file offset.
 
-| Byte | Meaning |
+| `script/` | Source | Stored as |
+|---|---|---|
+| `scenario/` | `RES/SCRIPT/*.BIN` | bytecode; choices and place names have a u8 length |
+| `battle/` | `RES/BATTLE/MAP/*.BIN` | battle bytecode; title/win/lose strings NUL-terminated |
+| `system.json` | `RES/SYSTEM.DAT` | records: character, item, skill names, descriptions |
+| `advlist_*.json` | `ADVMODE/ADVLIST.BIN`, `BG/ADVLIST.BIN` | u32 length + name |
+| `omake/` | `OMAKE/*.CSV` (first column), `OMAKE/TEXT/BU*.TXT` | CRLF text |
+| `exe.json` | `SLPM_655.98` | NUL strings, rewritten in place |
+
+57k strings, 1.2M characters; unique (speaker, jp) pairs are only ~13k / 270k, so translate each once (phase 6).
+
+Left out: developer leftovers `SCRIPT/SCR1_*`, `SCR2_*` (old command layouts; only test maps name them),
+`S02_OP_` (old draft), `BATTLE/MAP/YTEST_001`; voice-file paths; the name-entry keyboard grid at ELF
+0xC2700-0xC5120 (needs engine work, phase 5); graphics text (`graphics.md`).
+
+## Scenario script (verified: every command parsed, every jump lands on a command; `tools/scr.py`)
+
+A byte stream, no header. Interpreter at 0x1407E0, jump table 0x1C52FC, script pointer `gp-0x6008`; main reader
+0x1405D8: `00` end/return, `0A` line end, `FF op args` command, else one character. `tools/scr.py` holds every
+argument layout. `ff 23` reads 2 bytes, but one `S03_02ROUKA` use stores 1 (training mode never returns there).
+
+| Command | What |
 |---|---|
-| `00` | end |
-| `0A` | newline / end of line |
-| `FF op args` | command; `op < 0x83`, jump table at 0x1C52FC (most unused ops fall to 0x140894) |
-| other | 2-byte SJIS character |
+| `ff 00/01` u32 | goto / call (relative, from the byte after the operand); `02` returns |
+| `ff 0a/0b`, `0c`, `14`, `1e`, `4a` | conditional jumps, same relative u32 |
+| `ff 16/17/18` | choice list: u8 length + text, u32 target; chained while the next byte is 16-18 |
+| `ff 49` u16 / `ff 4c` | pause / wait for input, inside sentences |
+| `ff 4b 03` | ruby reading (u8 length), written before its kanji; dropped in English |
+| `ff 50` / `ff 56` | open a message window (byte 2 of `50` = speaker id) / narration window |
+| `ff 59` | place name (u8 length) |
+| `ff 7a` | voice file, `speaker/file` |
 
-Commands seen in text: `FF 4B` ruby (length byte, then base/ruby bytes, e.g. `ff 4b 01 08`, `ff 4b 03 04`),
-`FF 49 nn 00` wait (guess), `FF 4C` (guess: wait for input), `FF 7A` voice line: length, speaker name, `/file.ads`
-(guess on the exact layout). Argument lengths for all commands are phase 4's job: take them from each handler.
+## Battle script (verified: all 27 scripted maps parse, jumps on commands; `tools/batl.py`)
 
-### Jumps (verified in the handlers)
+Interpreter 0x128DA8, jump table 0x1C03B0. `ff op u16 length ...` except `00/01` (u32 jump), `0a/0b` (5 bytes +
+u32), `0c/0d` (u16 + u32), `14` (choices), `02`, `72` (newline). `ff 84 08 00 02 00 <speaker> 00 00` opens a
+line that ends `0A`. Header: [7] script, [9]-[14] strings, [23] end of the string block (16-aligned).
 
-All targets are **relative, u32, measured from the byte after the operand**, so changing text length means
-recomputing every jump that spans it.
+## Limits seen so far (guess; phase 5 measures)
 
-| Op | Args | Effect |
-|---|---|---|
-| `00`, `01` | u32 offset | call (return address pushed) |
-| `02` | | return |
-| `03` | u8, then u32 offset when the u8 is 0 | sets a jump target used later (0x1408FC) |
-| `0A`, `0B` | var u16, compare u8, value (u32 for `0A`, var u16 for `0B`), u32 offset | conditional jump |
-| `0C` | mode u8, var u16, bit u8; mode 3 adds u32 offset | flag set/clear/test-jump |
-
-Other commands may jump too (choices, loops): check every handler that writes `gp-0x6008`.
-
-## Battle script: inside `BATTLE/MAP/*.BIN` (verified on samples)
-
-A different VM: `FF op u16 total_length ...`, e.g. `ff 84 08 00 02 00 06 00` precedes a line of text ending `0A`,
-`ff 84 08 00 02 00 ff ff` ends it. About 18k characters.
-
-## Text ranges
-
-| Where | What | Size (kana/kanji chars, approx.) |
-|---|---|---|
-| `RES/SCRIPT/*.BIN` (567 files) | story, events, name pop-ups | ~1.1M (includes repeated branches) |
-| `BATTLE/MAP/*.BIN` (51) | battle dialogue, conditions | ~18k |
-| `SYSTEM.DAT` | fixed-size records: character, item, skill names; NUL-terminated descriptions (from 0x1E00) | ~2.3k+ |
-| `OMAKE/TEXT/*.TXT`, `OMAKE/*.CSV` | bios, sound/voice test titles (CRLF text) | ~5k |
-| `ADVMODE/ADVLIST.BIN`, `BG/ADVLIST.BIN` | length-prefixed names | small |
-| ELF 0xA8A80 | save title | |
-| ELF 0xAD004-0xAD18C | character full names | |
-| ELF 0xBF5C8-0xC28D0 | save/load, battle and menu messages | ~2k |
-| ELF 0xC2CE0-0xC5120 | kanji table of the name-entry screen (not text) | 3k |
-| ELF 0xC5EC0-0xC6240 | name-entry errors | |
-| ELF 0xC6AF8-0xC9718 | fortunes, shop lines | ~2.6k |
-| ELF 0xC9BA8-0xD4280 | voice file paths (`name/挨拶/1`): **do not translate** | |
-| ELF 0xD9758-0xDB690 | name table | |
-
-Found by scanning every file except `ADS`/`PSS`/`TM2`; phase 4 proves coverage with a roundtrip and must re-scan the
-sub-containers (`CHAR`, `SKILL`, `MAPMODE`, `TRAMODE` hits looked like binary noise, unproven).
+- The line buffer holds 36 bytes per line (0x1405D8: cell < 0x24).
+- Choice text: under 40 bytes (handler's "選択肢の文字が長すぎます" assert).
+- `system.json` / `exe.json` strings may not grow past their original bytes until field widths or pointers are
+  mapped (`extract.stored`).

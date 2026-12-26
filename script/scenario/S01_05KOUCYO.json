@@ -1,0 +1,12 @@
+{
+ "file": "RES/SCRIPT/S01_05KOUCYO.BIN",
+ "layout": "scenario",
+ "entries": [
+  {
+   "id": "000027",
+   "kind": "dlg",
+   "jp": "校長室は、今朝、挨拶に[w]行ったのでわかります",
+   "en": ""
+  }
+ ]
+}

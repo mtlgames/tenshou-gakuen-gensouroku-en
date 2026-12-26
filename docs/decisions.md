@@ -15,4 +15,5 @@ D1-D8 are the owner's standing answers, given in the harness prompt on 2026-12-2
 | D5 | 2026-12-26 | Graphics text left in Japanese | none (default), list | Translate all (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version |
 | D6 | 2026-12-26 | Specs and plans | need approval, pre-approved | Pre-approved, every checkpoint; commit and push to main at each phase end. Never `gh release create`, never change repo visibility: the run ends at a built, verified release zip |
 | D7 | 2026-12-26 | Existing saves or savestates | - | None: build the debug tool |
-| D8 | 2026-12-26 | Review agent | agent[:model[:effort]] | `antigravity:gemini-4-neon-high`, run with the skill's `review_agent.py` / `vqa.py` |
+| D8 | 2026-12-26 | Review agent | agent[:model[:effort]] | `antigravity:gemini-4-neon-high`, run with the skill's `review_agent.py` / `vqa.py` (replaced by D9) |
+| D9 | 2026-12-26 | Review agent | - | `codex`, run with the skill's `review_agent.py` / `vqa.py`: the harness prompt's setting wins over D8 |

@@ -1,0 +1,38 @@
+{
+ "file": "RES/SCRIPT/S04_03MOVE0FILE.BIN",
+ "layout": "scenario",
+ "entries": [
+  {
+   "id": "00005a",
+   "kind": "place",
+   "jp": "小道",
+   "en": ""
+  },
+  {
+   "id": "000081",
+   "kind": "dlg",
+   "jp": "ねえねえ……[w]いろいろ考えてたら疲れちゃったよ",
+   "en": ""
+  },
+  {
+   "id": "0000bb",
+   "kind": "dlg",
+   "speaker": "伽月",
+   "jp": "紫陽花で休憩しない？",
+   "en": ""
+  },
+  {
+   "id": "0000e9",
+   "kind": "dlg",
+   "jp": "ええ、そうしましょう",
+   "en": ""
+  },
+  {
+   "id": "00010e",
+   "kind": "dlg",
+   "speaker": "榊原",
+   "jp": "ね、[c:ff340000]さん",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "file": "RES/BATTLE/MAP/09.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "00245d",
+   "kind": "dlg",
+   "speaker": "那須野",
+   "jp": "ああっ、こんなところに……[n]……鎮めるしかなさそうですね！",
+   "en": ""
+  },
+  {
+   "id": "0024c6",
+   "kind": "condition",
+   "jp": "覚醒（東京・上野美術館　第四展示室）",
+   "en": ""
+  },
+  {
+   "id": "0024eb",
+   "kind": "condition",
+   "jp": "全天魔を鎮めろ！",
+   "en": ""
+  },
+  {
+   "id": "0024fd",
+   "kind": "condition",
+   "jp": "%1の戦闘不能",
+   "en": ""
+  }
+ ]
+}

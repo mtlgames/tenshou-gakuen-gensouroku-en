@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/34.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "001868",
+   "kind": "condition",
+   "jp": "久遠の魂（天照郷・富士洞穴内部）",
+   "en": ""
+  },
+  {
+   "id": "001889",
+   "kind": "condition",
+   "jp": "風間を倒せ！！",
+   "en": ""
+  },
+  {
+   "id": "001899",
+   "kind": "condition",
+   "jp": "%1の戦闘不能",
+   "en": ""
+  }
+ ]
+}

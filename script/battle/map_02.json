@@ -1,0 +1,31 @@
+{
+ "file": "RES/BATTLE/MAP/02.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "000893",
+   "kind": "dlg",
+   "speaker": "伽月",
+   "jp": "己の魂神を信じ、身を委ねるのだ[n]それは、もう一人の自分なのだから……",
+   "en": ""
+  },
+  {
+   "id": "00090a",
+   "kind": "condition",
+   "jp": "胆力行（天照郷・昇竜の滝）",
+   "en": ""
+  },
+  {
+   "id": "000925",
+   "kind": "condition",
+   "jp": "九条　綾人を倒せ！",
+   "en": ""
+  },
+  {
+   "id": "000939",
+   "kind": "condition",
+   "jp": "味方全員の戦闘不能",
+   "en": ""
+  }
+ ]
+}

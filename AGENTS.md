@@ -4,6 +4,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> build/gensouroku_en.iso (`build(..., replace={})` takes changed IMAGE.BIN entries)
+- Extract:  `python -X utf8 tools/extract.py dump`  -> `script/` (keeps English; formats in `docs/re/text.md`)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/gensouroku_en.iso`  (no argument: the original disc)
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot, ~1 h; `--resume` skips proven ones; scene forms in `docs/re/debug.md`)
@@ -18,7 +19,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.
-- Subagents: use the plugin's types (`translate-retro-game:translator`, `reviewer`, `visual-qa`, `playtester`, `graphics`), never general-purpose. Independent reviews: the review agent in `docs/decisions.md` D8.
+- Subagents: use the plugin's types (`translate-retro-game:translator`, `reviewer`, `visual-qa`, `playtester`, `graphics`), never general-purpose. Independent reviews: the review agent in `docs/decisions.md` D9.
 - The user's decisions, with reasons: `docs/decisions.md`. Read it before asking anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Reproduce in the emulator, fix, commit with `Fixes #N`, update `docs/status.md`.
 - `emu.py` runs queue for machine-wide slots shared with other repos: run long ones in the background, don't raise `EMU_SLOTS`, never pipe `emu.py` (the guard blocks it; redirect to a file).

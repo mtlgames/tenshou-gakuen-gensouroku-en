@@ -1,0 +1,18 @@
+{
+ "file": "RES/BATTLE/MAP/000.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "000396",
+   "kind": "condition",
+   "jp": "敵軍を殲滅せよ",
+   "en": ""
+  },
+  {
+   "id": "0003a6",
+   "kind": "condition",
+   "jp": "%1戦闘不能",
+   "en": ""
+  }
+ ]
+}

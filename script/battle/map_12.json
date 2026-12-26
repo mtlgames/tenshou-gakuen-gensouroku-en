@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/12.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "002659",
+   "kind": "condition",
+   "jp": "破られた印（九条家御封地・海岸）",
+   "en": ""
+  },
+  {
+   "id": "00267a",
+   "kind": "condition",
+   "jp": "絢河岸を鎮めろ！",
+   "en": ""
+  },
+  {
+   "id": "00268c",
+   "kind": "condition",
+   "jp": "%1の戦闘不能",
+   "en": ""
+  }
+ ]
+}

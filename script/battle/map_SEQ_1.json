@@ -1,0 +1,24 @@
+{
+ "file": "RES/BATTLE/MAP/SEQ_1.BIN",
+ "layout": "battle",
+ "entries": [
+  {
+   "id": "000894",
+   "kind": "condition",
+   "jp": "テスト戦闘",
+   "en": ""
+  },
+  {
+   "id": "00089f",
+   "kind": "condition",
+   "jp": "敵を殲滅せよ",
+   "en": ""
+  },
+  {
+   "id": "0008ad",
+   "kind": "condition",
+   "jp": "%1死亡",
+   "en": ""
+  }
+ ]
+}
