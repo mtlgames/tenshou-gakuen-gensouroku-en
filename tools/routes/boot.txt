@@ -1,0 +1,2 @@
+# Cold boot -> title screen ("push START button"), seen by frame 600 with no input and still there at 5400.
+720 -
