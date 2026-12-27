@@ -8,7 +8,9 @@ map_start	map@4400	100 start 120 down 60 down 60 down 60 up 60 circle 200 circle
 shop_buy	shop@3700	300 circle 150 right*12/40 circle 100 up*3/40 circle 200 up 60 circle 200 circle 200 circle 200 circle 200
 shop_sell	shop@3700	300 down 40 circle 200 down*3/40 circle 100 up 40 circle 200 up 60 circle 200 circle 200
 shop_trade	shop@3700	300 down down circle 200 right*3/40 circle 150 up 60 circle 200 circle 150 cross 150 cross 200
-fortune	fortune@3700	300 circle 200 up 60 circle 300 circle*12/200
+shop_tamagami	shop@3700 POKE={{2500,0x14F890,0},{3600,0x1DB160,99999},{3600,0x1DB164,999}}	300 down 40 down 40 down 40 circle 200 right*3/40 circle 150 right*2/40 circle 150 up 60 circle 200 circle 200 circle 200
+fortune	fortune@3700	300 circle 200 up 60 circle 300 circle 200 up 60 circle 300 circle*10/200
+fortune_soul	fortune@3700 SOUL=3500 POKE={{3600,0x1DB160,99999},{3600,0x1DB164,999}}	300 circle 200 up 60 circle 300 right*3/80 circle 200 up 60 circle 300 circle*10/200
 fortune_draw	fortune@3700	300 down 60 circle 200 up 60 circle 300 circle*12/200
 training_0	ops:2300@3700	200 circle 200 circle*20/8 1500 circle 200 circle 200 circle 200 circle 200 circle 200
 training_1	ops:2301@3700	200 circle 200 circle*20/8 1500 circle 200 circle 200 circle 200 circle 200 circle 200
@@ -25,7 +27,7 @@ form_skills	formation@3700	200 circle 60 down down down circle 100 down*9/60 cir
 form_affinity	formation@3700	200 circle 60 down down down down circle 100 down*3/60 right 60
 form_save	formation@3700	200 circle 60 down down down down down circle 200 circle 200 circle 300
 form_start	formation@3700	200 start 100 down 60 circle 100 start 100 up circle 600 circle*10/100
-battle	battle_command@8600	down*6/40 cross 100 triangle 100 down*6/40 circle 150 cross 100
+battle	map_02@3700	200 start 80 up circle 600 circle*7/200 300 down 40 circle 150 cross 100 down 40 circle 150 cross 100 down 40 circle 150 cross 100 down 40 circle 200 circle 200 down*4/100
 gameover	sc_GAMEOVER@3300	300 circle*20/100
 load_wide	sav:stress_wide	900 start 150 start 150 circle 500 down 60 circle 300 circle 150 up 40 circle 900 circle*30/60
 extras	mode:1ac2a8@2700	100 down*5/60
@@ -60,7 +62,7 @@ extras_char_32	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*2/40 circle*
 extras_char_33	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*3/40 circle*22/170
 extras_char_34	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*4/40 circle*22/170
 extras_music	mode:1ac2a8@2700	100 down 60 down 60 circle 200 circle 60 right*34/60
-extras_sound	mode:1ac2a8@2700	100 down 60 down 60 circle 200 down 60 circle 60 right*85/60
+extras_sound	mode:1ac2a8@2700	100 down 60 down 60 circle 200 down 60 circle 60 right*86/60
 extras_voice	mode:1ac2a8@2700	100 down 60 down 60 circle 200 down 60 down 60 circle 60 right*96/60
 shop_sell_all	shop@3700 POKE={{3300,0x1DBA48,0x01010101},{3300,0x1DBA4C,0x01010101},{3300,0x1DBA50,0x01010101},{3300,0x1DBA54,0x01010101},{3300,0x1DBA58,0x01010101},{3300,0x1DBA5C,0x01010101},{3300,0x1DBA60,0x01010101},{3300,0x1DBA64,0x01010101},{3300,0x1DBA68,0x01010101},{3300,0x1DBA6C,0x01010101},{3300,0x1DBA70,0x01010101},{3300,0x1DBA74,0x01010101},{3300,0x1DBA78,0x01010101},{3300,0x1DBA7C,0x01010101},{3300,0x1DBA80,0x01010101},{3300,0x1DBA84,0x01010101},{3300,0x1DBA88,0x01010101},{3300,0x1DBA8C,0x01010101},{3300,0x1DBA90,0x01010101},{3300,0x1DBA94,0x01010101},{3300,0x1DBA98,0x01010101},{3300,0x1DBA9C,0x01010101},{3300,0x1DBAA0,0x01010101},{3300,0x1DBAA4,0x01010101}}	300 down 40 circle 200 right*11/40 down 40 left*11/40 circle 100 up 60 circle 200
 shop_trade_all	shop@3700 POKE={{3300,0x1DBA48,0x01010101},{3300,0x1DBA4C,0x01010101},{3300,0x1DBA50,0x01010101},{3300,0x1DBA54,0x01010101},{3300,0x1DBA58,0x01010101},{3300,0x1DBA5C,0x01010101},{3300,0x1DBA60,0x01010101},{3300,0x1DBA64,0x01010101},{3300,0x1DBA68,0x01010101},{3300,0x1DBA6C,0x01010101},{3300,0x1DBA70,0x01010101},{3300,0x1DBA74,0x01010101},{3300,0x1DBA78,0x01010101},{3300,0x1DBA7C,0x01010101},{3300,0x1DBA80,0x01010101},{3300,0x1DBA84,0x01010101},{3300,0x1DBA88,0x01010101},{3300,0x1DBA8C,0x01010101},{3300,0x1DBA90,0x01010101},{3300,0x1DBA94,0x01010101},{3300,0x1DBA98,0x01010101},{3300,0x1DBA9C,0x01010101},{3300,0x1DBAA0,0x01010101},{3300,0x1DBAA4,0x01010101}}	300 down down circle 200 right*11/40 down 40 left*11/40
@@ -110,17 +112,17 @@ conditions_56	map_56@3700	200 start 80 up circle 600 circle*10/200
 conditions_57	map_57@3700	200 start 80 up circle 600 circle*10/200
 conditions_58	map_58@3700	200 start 80 up circle 600 circle*10/200
 conditions_59	map_59@3700	200 start 80 up circle 600 circle*10/200
-map_quit	map@4400	100 start 120 up 60 circle 200 circle 200 circle 300
-battle_start	battle_command@8600	100 start 150 circle 150 cross 100 down 60 circle 150 cross 100 down 60 circle 150 cross 100 down 60 circle 150
+map_quit	map@4400	100 start 120 down 60 down 60 circle 200 circle 200
+battle_start	map_02@3700	200 start 80 up circle 600 circle*7/200 300 start 150 circle 200 cross 100 down 60 circle 200 cross 100 down 60 circle 200
 battle_result	battle_command@8600 VIEWER=8500	100 circle 300 circle*20/150
 form_unknown	formation@3700 POKE={{3000,0x1237EC,0}}	200 circle 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100
 extras_dojo_0	mode:1ac2a8@2700	100 down*3/60 circle 300 circle 500 circle 60 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 2600 circle 200 circle 200
 extras_dojo_1	mode:1ac2a8@2700	100 down*3/60 circle 300 down 60 circle 500 circle 1200 circle 200 circle 200
 extras_dojo_2	mode:1ac2a8@2700	100 down*3/60 circle 300 down*2/60 circle 500 circle 2400 circle 200 circle 200
 extras_locked	mode:1ac2a8@2700 POKE={{2690,0x1011C4,0x24020000},{2690,0x1012E4,0x24020000}}	100 circle 200 cross 100 down 60 circle 200 down*5/40 cross 100 down 60 circle 200 down*3/40
-# the widest typed names, the most money and orbs, 999 in every stat of the hero
-stress_form	formation@3700 POKE={{3600,0x1DB160,9999999},{3600,0x1DB164,999},{3600,0x1DB168,0x57575757},{3600,0x1DB16C,0x5757},{3600,0x1DB170,0x57575757},{3600,0x1DB174,0x5757},{3600,0x1DB224,999},{3600,0x1DB228,999},{3600,0x1DB22C,999},{3600,0x1DB230,999},{3600,0x1DB234,999},{3600,0x1DB238,999},{3600,0x1DB23C,999}}	200 circle 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100
-stress_shop	shop@3700 POKE={{3600,0x1DB160,9999999},{3600,0x1DB164,999}}	300 circle 150 right*3/40 circle 100 up*9/20 circle 200 up 60 circle 200 circle 200 circle 200
+# the widest typed names, the most money and orbs (the game's own caps, 0x14F320),999 in every stat of the hero
+stress_form	formation@3700 POKE={{3600,0x1DB160,99999},{3600,0x1DB164,999},{3600,0x1DB168,0x57575757},{3600,0x1DB16C,0x5757},{3600,0x1DB170,0x57575757},{3600,0x1DB174,0x5757},{3600,0x1DB224,999},{3600,0x1DB228,999},{3600,0x1DB22C,999},{3600,0x1DB230,999},{3600,0x1DB234,999},{3600,0x1DB238,999},{3600,0x1DB23C,999}}	200 circle 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100
+stress_shop	shop@3700 POKE={{3600,0x1DB160,99999},{3600,0x1DB164,999}}	300 circle 150 right*3/40 circle 100 up*9/20 circle 200 up 60 circle 200 circle 200 circle 200
 stress_battle	battle_command@8600 POKE={{3600,0x1DB168,0x57575757},{3600,0x1DB16C,0x5757},{3600,0x1DB170,0x57575757},{3600,0x1DB174,0x5757},{3600,0x1DB224,999},{3600,0x1DB228,999},{3600,0x1DB22C,999},{3600,0x1DB230,999},{3600,0x1DB234,999},{3600,0x1DB238,999},{3600,0x1DB23C,999}}	100 triangle 100 cross 100 down*2/40 circle 150 cross 100 circle 150 cross 100
 # name plates and forms of address no other row shows; a new line before one in its script moves its offset
 plate_graduate	str:OMAKE_02:7b@3700	200 circle*3/120
@@ -133,6 +135,6 @@ plate_announcer	str:OMAKE_60:252@3700	200 circle*3/120
 plate_teacher	str:S01_05SYOKUIN:126@3700	200 circle*3/120
 plate_priest	str:S02_04URANAI:ee@3700	200 circle*3/120
 plate_schoolboy	str:S04_03DOJYO:4c32@3700	200 circle*3/120
-plate_ascetic	str:S11_17DANSHI:21f@3700	200 circle*3/120
+plate_ascetic	str:S11_18:98@3700	200 circle*3/120
 plate_darling	str:OMAKE_51:8a@3700 AFFINITY=90	200 circle*3/120
 plate_chan	str:OMAKE_22:bd@3700 AFFINITY=10	200 circle*3/120

@@ -30,6 +30,7 @@ NAME_GIVEN_PX  equ 100
 NAME_NICK_PX   equ 148
 NAME_RANK_PX   equ 240
 NAME_LIST_PX   equ 320
+LABEL_PX       equ 86          ; inside the frame of a 102-pixel box
 BACKLOG_SIZE   equ 22
 
 ; ---- the general text routine 0x109A18(x, y, z, size, string, colour) ----------------------------------------------
@@ -489,6 +490,20 @@ BACKLOG_SIZE   equ 22
     addiu   a0, zero, 12
 .org 0x13068C
     addiu   a1, zero, 0xE4
+
+; ---- labels in a box 102 pixels wide: (102 - width) >> 1 was unsigned, so a wider text went off the screen ----------
+.org 0x151564                       ; the shop's options
+    jal     shop_label
+.org 0x15190C                       ; the title of its pages: buying, selling and trading; characters; tamagami
+    jal     shop_label
+.org 0x152718
+    jal     shop_label
+.org 0x152E18
+    jal     shop_label
+.org 0x152C9C                       ; the character's name: tamagami page
+    jal     name_label
+.org 0x156560                       ; affinity reading (a tail call)
+    j       name_label
 
 ; ---- new code --------------------------------------------------------------------------------------------------
 .org CAVE
@@ -1095,6 +1110,29 @@ name_draw:
     sra     v0, v0, 1
     addu    a1, t7, v0
     move    a0, t6
+    j       0x139520
+    move    ra, t2
+
+; The arguments of 0x139520 except x; t0 may be a long text. Drawn in the middle of its box, smaller if it is wider.
+shop_label:
+    b       box_label
+    addiu   t6, zero, 0x20 + 0x33
+name_label:
+    addiu   t6, zero, 0x10D + 0x33
+box_label:
+    move    t2, ra
+    move    t7, a1
+    jal     long_text
+    move    a1, t0
+    move    t0, a1
+    move    v0, a3
+    jal     name_fit
+    addiu   t9, zero, LABEL_PX
+    sra     t3, t3, 1
+    subu    a0, t6, t3
+    subu    v0, v0, a3
+    sra     v0, v0, 1
+    addu    a1, t7, v0
     j       0x139520
     move    ra, t2
 .endarea

@@ -66,7 +66,8 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   dusts of the skill list), and so is the cut text of "None"; "For %1" is filled in on the real page ("For Inami").
   `message` tiles stand in the fortune teller's window (with its Yes/No) whoever says them; "Trailokyavijaya" and 99 are samples.
   `banner`, `training`: the line at the top of a battle or training; `saved`, `episode`: the first save's place and episode;
-  `effect`, `condition`: a bonus of a soul god, one text in both rows. The same screen behind every tile is the viewer's doing.
+  `effect`: a bonus of a soul god in the first row, the rows below stay; `condition`: its condition, one text in both rows.
+  "Time" half under a `training` line is the training's own panel. The same screen behind every tile is the viewer's doing.
 - Not "detail view not toured", because the detail is on another sheet: the album's pictures play the scenes of
   `scenario/` (OMAKE scripts); skill, item and character texts are on the `record/` sheets; a character's biography
   goes on over the numbered `extras_char_*` sheets. "7: Chrysanthemum Festival" drops "Episode" for want of room.

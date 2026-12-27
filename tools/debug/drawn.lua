@@ -1,5 +1,5 @@
 -- Logs every different string the game's text routines draw, as "DRAWN <hex bytes>" (docs/re/font.md lists the routines).
--- tools/coverage.py reads the logs.
+-- One drawn beside the screen, because it is wider than its box, is logged as OFFSCREEN too. tools/coverage.py reads the logs.
 local MOST = 256
 local seen = {}
 
@@ -24,6 +24,11 @@ for pc, register in pairs({ [0x109A18] = "t0", [0x139520] = "t0", [0x1392E8] = "
     if bytes ~= "" and not seen[bytes] then
       seen[bytes] = true
       L.log("DRAWN " .. bytes:gsub(".", function(c) return string.format("%02x", c:byte()) end))
+    end
+    local x = pcsx2.get_reg("a0") & 0xffffffff  -- a negative x halved without its sign: the text is nowhere
+    if x > 0x7fff0000 and x < 0x80010000 and not seen["x" .. bytes] then
+      seen["x" .. bytes] = true
+      L.log("OFFSCREEN " .. bytes:gsub(".", function(c) return string.format("%02x", c:byte()) end))
     end
   end)
 end

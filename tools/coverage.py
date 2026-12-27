@@ -40,13 +40,15 @@ def whole(text, data):
     return LONG.sub(long, text)
 
 
-def drawn(data):
-    """Every string the menus drew."""
+def drawn(data, mark="DRAWN "):
+    """Every string the menus drew (mark "OFFSCREEN ": those beside the screen, never seen)."""
     found = set()
     for log in (tour.ROOT / "work/qa/menus").glob("*/log.txt"):
         for line in log.read_text(encoding="utf-8", errors="replace").splitlines():
-            if line.startswith("DRAWN "):
-                found.add(whole(bytes.fromhex(line[6:]), data))
+            if line.startswith(mark):
+                found.add(whole(bytes.fromhex(line[len(mark):]), data))
+    if mark != "DRAWN ":
+        return found
     for run in (tour.ROOT / "work/qa/menus").glob("record_*/list.txt"):  # a dialogue window's text is drawn letter by letter
         for line in run.read_text(encoding="ascii").splitlines():
             name, _, text = line.partition("\t")
@@ -73,7 +75,8 @@ def main():
             continue
         ids.append(i)
         _, e = u["places"][0]
-        script = str(u["stem"]).startswith(("scenario", "battle")) and e["kind"] != "condition"  # a battle's title and aims
+        stem = str(u["stem"])  # a battle's title, aims and choices are drawn like a menu
+        script = stem.startswith("scenario") or stem.startswith("battle") and e["kind"] not in ("condition", "choice")
         where = ground["script" if script else "menu"]
         pieces = [p.strip() for p in CUT.split(e["en"]) if p.strip()]
         if all(textfmt.encode(p, "exe") in where for p in pieces):
@@ -82,8 +85,11 @@ def main():
     (OUT / "strings.tsv").write_text("".join(f"{i}\t{n:06x}\n" for n, i in enumerate(ids, 1)), encoding="utf-8")
     (OUT / "log.txt").write_text("".join(f"TEXT {n:06x}\n" for n in seen), encoding="utf-8")
     print(f"{len(seen)} of {len(ids)} lines shown", flush=True)
+    beside = sorted(drawn(data, "OFFSCREEN "))
+    for text in beside:
+        print("OFFSCREEN ", text)
     return subprocess.run([sys.executable, "-X", "utf8", "tools/run_skill.py", "textcover.py", str(OUT), str(OUT / "strings.tsv"),
-                           "--waive", str(WAIVED)], cwd=tour.ROOT).returncode
+                           "--waive", str(WAIVED)], cwd=tour.ROOT).returncode or bool(beside)
 
 
 if __name__ == "__main__":
