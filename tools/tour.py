@@ -276,7 +276,7 @@ def play(kind, out, playlist, start):
 
 
 # kind of shot -> (what to cut out of it, columns, rows) on a sheet
-DIALOGUE, CHOICES, PLACES, PICTURE = ((0, 284, 640, 480), 2, 7), ((0, 180, 640, 480), 2, 5), ((0, 20, 640, 80), 2, 12), ((0, 0, 640, 480), 3, 3)
+DIALOGUE, CHOICES, PLACES, PICTURE = ((0, 284, 640, 480), 2, 7), ((0, 100, 640, 480), 2, 4), ((0, 20, 640, 80), 2, 12), ((0, 0, 640, 480), 3, 3)
 
 
 def sheet(target, shots, look):
@@ -295,7 +295,7 @@ def changing(shots):
     """Of a picture's shots, those that differ from the one before and are not black; nine at most."""
     small = [Image.open(s).convert("L").resize((64, 48)) for s in shots]
     kept = [0] + [n for n in range(1, len(shots)) if ImageStat.Stat(ImageChops.difference(small[n - 1], small[n])).mean[0] > 0.5]
-    lit = [shots[n] for n in kept if small[n].getextrema()[1] > 40]
+    lit = [shots[n] for n in kept if small[n].getextrema()[1] > 12]
     if not lit:
         raise SystemExit(f"{shots[0].stem}: nothing was drawn")
     return lit[:9]

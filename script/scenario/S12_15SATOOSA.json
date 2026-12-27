@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ん？　[c:ff340000]か[n]どうじゃ、主も庭いじりをしてみんか？[w]なかなかどうして……[n]奥深いものじゃぞ？[w][c:ff69160103]まぁ手塩にかけて造りあげる奥深さは[n]あと３０年は解らぬかもしれんのう[w][c:ff69160203][c:ff6a160100]……",
-   "en": "Hm? Ah, [c:ff340000]. How about it, won't you try[n]your hand at gardening, too?[w]You'd be surprised how much there is[n]to it, you know.[w][c:ff69160103]Mind you, it[w]may be another 30 years before you understand the[n]depth of a thing raised with your own two hands...[w][c:ff69160203][c:ff6a160100]..."
+   "en": "Hm? Ah, [c:ff340000]. How about it, won't you try[n]your hand at gardening, too?[w]You'd be surprised how much there is[n]to it, you know.[w][c:ff69160103]Mind you, you may need another 30 years to know[n]the depth of a thing raised with your own hands...[w][c:ff69160203][c:ff6a160100]..."
   },
   {
    "id": "00016d",
@@ -2458,7 +2458,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "やっと出張から解放されたわ……[n]嘉瀬さんとね、お伊勢参りよ[w][c:ff69180103]朱砂と呪を使って、構造線まわりの[n]丹生中和をしてきたんだけどね……",
-   "en": "I'm finally free from that business trip... Kaze-san[n]and I went on a pilgrimage to Ise, you know.[w][c:ff69180103]We used cinnabar and spells[w]to go around neutralizing the cinnabar veins along[n]the tectonic line..."
+   "en": "I'm finally free from that business trip... Kaze-san[n]and I went on a pilgrimage to Ise, you know.[w][c:ff69180103]We used cinnabar and spells to go around[n]neutralizing the cinnabar veins[w]along the Median Tectonic Line..."
   },
   {
    "id": "008bd7",

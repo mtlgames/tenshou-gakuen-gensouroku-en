@@ -1314,7 +1314,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "学院の陰謀に手を貸して[p:45][n][r:　お]神[r:なわ]祇[r:ちょ]条[r:う]例[r:だ]違[r:い　]反じゃ、笑えないわ",
-   "en": "If you lend a hand in the[w]Academy's plot[p:45] and get hauled off in cuffs under[n]the Divine Affairs Ordinance, I won't be laughing."
+   "en": "Help with the Academy's plot[p:45] and you've broken the[n]Divine Affairs Ordinance. I won't be laughing then."
   },
   {
    "id": "004046",

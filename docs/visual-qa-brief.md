@@ -56,6 +56,10 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - `menu/` and `picture/` sheets: several moments of one route, left to right, top to bottom; a half-faded or moving
   picture is caught in its animation.
 - A picture's viewer leaves out windows shown on an earlier sheet, so a sentence may go on where you cannot see it.
+- A tile with a blank first row: in the game the line above it is still on the screen (the text joins it).
+- Several speakers under one name plate, as in the Japanese (one message quotes the others).
+- An item receipt at the left edge ("Received a Groopy Plush.") where the Japanese has it there; "Tsukiyomi, the moon of
+  Yomi" is a play on Tsukuyomi. The small "?" of a name plate has its dot apart.
 - The game's own look, as in the Japanese: the red arrow of the party screen lies over a JOIN stamp; opened menus cover
   the rank, the TRN label and the edge of "Party Setup"; item slots with "?" are items never owned (their descriptions
   are on the `shop_*` sheets); the leftmost place of the tournament bracket is empty; name cards sit off-centre.

@@ -64,3 +64,49 @@ extras_sound	mode:1ac2a8@2700	100 down 60 down 60 circle 200 down 60 circle 60 r
 extras_voice	mode:1ac2a8@2700	100 down 60 down 60 circle 200 down 60 down 60 circle 60 right*96/60
 shop_sell_all	shop@3700 POKE={{3300,0x1DBA48,0x01010101},{3300,0x1DBA4C,0x01010101},{3300,0x1DBA50,0x01010101},{3300,0x1DBA54,0x01010101},{3300,0x1DBA58,0x01010101},{3300,0x1DBA5C,0x01010101},{3300,0x1DBA60,0x01010101},{3300,0x1DBA64,0x01010101},{3300,0x1DBA68,0x01010101},{3300,0x1DBA6C,0x01010101},{3300,0x1DBA70,0x01010101},{3300,0x1DBA74,0x01010101},{3300,0x1DBA78,0x01010101},{3300,0x1DBA7C,0x01010101},{3300,0x1DBA80,0x01010101},{3300,0x1DBA84,0x01010101},{3300,0x1DBA88,0x01010101},{3300,0x1DBA8C,0x01010101},{3300,0x1DBA90,0x01010101},{3300,0x1DBA94,0x01010101},{3300,0x1DBA98,0x01010101},{3300,0x1DBA9C,0x01010101},{3300,0x1DBAA0,0x01010101},{3300,0x1DBAA4,0x01010101}}	300 down 40 circle 200 right*11/40 down 40 left*11/40 circle 100 up 60 circle 200
 shop_trade_all	shop@3700 POKE={{3300,0x1DBA48,0x01010101},{3300,0x1DBA4C,0x01010101},{3300,0x1DBA50,0x01010101},{3300,0x1DBA54,0x01010101},{3300,0x1DBA58,0x01010101},{3300,0x1DBA5C,0x01010101},{3300,0x1DBA60,0x01010101},{3300,0x1DBA64,0x01010101},{3300,0x1DBA68,0x01010101},{3300,0x1DBA6C,0x01010101},{3300,0x1DBA70,0x01010101},{3300,0x1DBA74,0x01010101},{3300,0x1DBA78,0x01010101},{3300,0x1DBA7C,0x01010101},{3300,0x1DBA80,0x01010101},{3300,0x1DBA84,0x01010101},{3300,0x1DBA88,0x01010101},{3300,0x1DBA8C,0x01010101},{3300,0x1DBA90,0x01010101},{3300,0x1DBA94,0x01010101},{3300,0x1DBA98,0x01010101},{3300,0x1DBA9C,0x01010101},{3300,0x1DBAA0,0x01010101},{3300,0x1DBAA4,0x01010101}}	300 down down circle 200 right*11/40 down 40 left*11/40
+backlog	sc_S01_06TEIEN@3700	circle*24/100 triangle 80 up*8/40
+backlog_dojyo	sc_S03_03DOJYO@3700	circle*24/100 triangle 80 up*8/40
+conditions_01	map_01@3700	200 start 80 up circle 600 circle*10/200
+conditions_02	map_02@3700	200 start 80 up circle 600 circle*10/200
+conditions_03	map_03@3700	200 start 80 up circle 600 circle*10/200
+conditions_04	map_04@3700	200 start 80 up circle 600 circle*10/200
+conditions_05	map_05@3700	200 start 80 up circle 600 circle*10/200
+conditions_06	map_06@3700	200 start 80 up circle 600 circle*10/200
+conditions_07	map_07@3700	200 start 80 up circle 600 circle*10/200
+conditions_08	map_08@3700	200 start 80 up circle 600 circle*10/200
+conditions_09	map_09@3700	200 start 80 up circle 600 circle*10/200
+conditions_10	map_10@3700	200 start 80 up circle 600 circle*10/200
+conditions_11	map_11@3700	200 start 80 up circle 600 circle*10/200
+conditions_12	map_12@3700	200 start 80 up circle 600 circle*10/200
+conditions_13	map_13@3700	200 start 80 up circle 600 circle*10/200
+conditions_14	map_14@3700	200 start 80 up circle 600 circle*10/200
+conditions_15	map_15@3700	200 start 80 up circle 600 circle*10/200
+conditions_16	map_16@3700	200 start 80 up circle 600 circle*10/200
+conditions_17	map_17@3700	200 start 80 up circle 600 circle*10/200
+conditions_18	map_18@3700	200 start 80 up circle 600 circle*10/200
+conditions_19	map_19@3700	200 start 80 up circle 600 circle*10/200
+conditions_20	map_20@3700	200 start 80 up circle 600 circle*10/200
+conditions_21	map_21@3700	200 start 80 up circle 600 circle*10/200
+conditions_22	map_22@3700	200 start 80 up circle 600 circle*10/200
+conditions_23	map_23@3700	200 start 80 up circle 600 circle*10/200
+conditions_24	map_24@3700	200 start 80 up circle 600 circle*10/200
+conditions_25	map_25@3700	200 start 80 up circle 600 circle*10/200
+conditions_26	map_26@3700	200 start 80 up circle 600 circle*10/200
+conditions_27	map_27@3700	200 start 80 up circle 600 circle*10/200
+conditions_28	map_28@3700	200 start 80 up circle 600 circle*10/200
+conditions_29	map_29@3700	200 start 80 up circle 600 circle*10/200
+conditions_30	map_30@3700	200 start 80 up circle 600 circle*10/200
+conditions_32	map_32@3700	200 start 80 up circle 600 circle*10/200
+conditions_33	map_33@3700	200 start 80 up circle 600 circle*10/200
+conditions_34	map_34@3700	200 start 80 up circle 600 circle*10/200
+conditions_35	map_35@3700	200 start 80 up circle 600 circle*10/200
+conditions_50	map_50@3700	200 start 80 up circle 600 circle*10/200
+conditions_51	map_51@3700	200 start 80 up circle 600 circle*10/200
+conditions_52	map_52@3700	200 start 80 up circle 600 circle*10/200
+conditions_53	map_53@3700	200 start 80 up circle 600 circle*10/200
+conditions_54	map_54@3700	200 start 80 up circle 600 circle*10/200
+conditions_55	map_55@3700	200 start 80 up circle 600 circle*10/200
+conditions_56	map_56@3700	200 start 80 up circle 600 circle*10/200
+conditions_57	map_57@3700	200 start 80 up circle 600 circle*10/200
+conditions_58	map_58@3700	200 start 80 up circle 600 circle*10/200
+conditions_59	map_59@3700	200 start 80 up circle 600 circle*10/200

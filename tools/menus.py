@@ -20,6 +20,7 @@ sys.path.append(str(tour.ROOT / "tools/debug"))
 import explore  # noqa: E402
 
 LIST, WARP = tour.ROOT / "tools/debug/menus.tsv", tour.ROOT / "tools/debug/warp.lua"
+DRAWN = tour.ROOT / "tools/debug/drawn.lua"  # logs what is drawn, for tools/coverage.py
 
 
 def rows(only=""):
@@ -90,7 +91,7 @@ def walk(iso, out, row, state):
         for old in folder.glob("*.png"):
             old.unlink()
         steps, _ = explore.route(buttons + " 60")
-        ok = tour.emu(folder, "--sav" if state.suffix == ".ps2" else "--state-in", str(state),"--route-str", steps, "--shots", ",".join(map(str, moments(steps))), iso=iso)
+        ok = tour.emu(folder, "--sav" if state.suffix == ".ps2" else "--state-in", str(state), "--script", str(DRAWN), "--route-str", steps, "--shots", ",".join(map(str, moments(steps))), iso=iso)
         if not ok:
             return f"{name}: FAILED"
         (folder / "done.txt").write_text(key, encoding="utf-8")

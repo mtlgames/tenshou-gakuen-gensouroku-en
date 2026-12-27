@@ -217,8 +217,10 @@ def layout(en, stem, e):
     if centred(jp):
         space = font.measure(" ", font.CELL)
         # the game drops the first space of a page's first row: one less on the others keeps them in line
-        out = [[" " * ((box.units - units(line)[0]) // 2 // space - (k > 0)) + line for k, line in enumerate(page)]
-               for page in out]
+        def pad(line):  # centred with the default name, room kept for the widest one
+            usual = units(line.replace("{FAMILY}", "Inami").replace("{GIVEN}", "Asuka"))[0]
+            return min((box.units - usual) // 2, box.units - units(line)[0]) // space
+        out = [[" " * (pad(line) - (k > 0)) + line for k, line in enumerate(page)] for page in out]
         out = [[line[-box.chars:] if len(line) > box.chars and line.startswith(" ") else line for line in page] for page in out]
     text = join + "[w]".join("[n]".join(page) for page in out)
     space = " " * en.endswith(" ")  # another string goes on in the row (width_gate.missing_spaces)
