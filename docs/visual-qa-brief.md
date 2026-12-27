@@ -56,6 +56,15 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - `menu/` and `picture/` sheets: several moments of one route, left to right, top to bottom; a half-faded or moving
   picture is caught in its animation.
 - A picture's viewer leaves out windows shown on an earlier sheet, so a sentence may go on where you cannot see it.
+- `movie/` sheets: frames of the redrawn movies, in order; fades and motion blur are the movie's. Where Japanese letters flew
+  over a moving picture they are rubbed out for a few frames and leave soft smudges: fine, unless a letter can still be read.
+  Kanji that fly about as a combination skill's own effect stay, with an English caption (D16). Staff and cast names are
+  romanised from `docs/credits.md`.
+- `record/` sheets: one skill, item or character name per tile, put into one page of the menu; the icons, numbers, rank and
+  element beside it belong to the page's own entry. Versions of one skill share a description.
+  An empty description is empty in the Japanese (keys, Skill 1.., Fuutenmaru, Challenge, Healing, Cheering, the potions and
+  dusts of the skill list), and so is the cut text of "None"; "For %1" is filled in on the real page ("For Inami").
+  `message` tiles stand in the fortune teller's window whoever says them; "Trailokyavijaya" and 99 are samples.
 - A tile with a blank first row: in the game the line above it is still on the screen (the text joins it).
 - Several speakers under one name plate, as in the Japanese (one message quotes the others).
 - An item receipt at the left edge ("Received a Groopy Plush.") where the Japanese has it there; "Tsukiyomi, the moon of

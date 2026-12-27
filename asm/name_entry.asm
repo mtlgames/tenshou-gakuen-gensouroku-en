@@ -14,6 +14,12 @@
     b       0x13E044
     nop
 
+; ---- a new game's given name: copied as four bytes and one, "Asuka" needs its end mark too -----------------------
+.org 0x13D298                   ; else the sixth letter of the last game's name stays ("Asukay")
+    lhu     t4, 4(t6)
+.org 0x13D2A8
+    sh      t4, 0xC(t2)
+
 ; ---- the OK button: on to the next name -------------------------------------------------------------------------
 .org 0x13D528
     slti    t7, t6, 6

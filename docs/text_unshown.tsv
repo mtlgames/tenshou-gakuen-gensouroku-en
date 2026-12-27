@@ -1,0 +1,25 @@
+advlist_advmode:000314	name of a speaker no line of the game has (女生徒)
+battle/map_25:002802	file name in a header field (26.bin), read by no drawing code
+battle/map_SEQ_0:000894	developers' test map: no script starts it
+battle/map_SEQ_0:0008b5	developers' test map: no script starts it
+battle/map_SKILL:001738	developers' test map: no script starts it
+battle/map_SKILL:001741	developers' test map: no script starts it
+battle/map_SKILL:001768	developers' test map: no script starts it
+exe:0c12e8	stop message of the battle script reader (0x128B78), for a broken script; every script of the disc parses (tools/batl.py)
+exe:0c1310	stop message of the battle script reader (0x128B78), for a broken script; every script of the disc parses (tools/batl.py)
+exe:0c1388	stop message of the battle script reader (0x128B78), for a broken script; every script of the disc parses (tools/batl.py)
+exe:0c6090	log message (printf 0x100388) before the game stops on a broken file; never drawn
+exe:0c60f8	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c6118	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c6130	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c6148	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c6168	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c6188	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c61b0	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c61d0	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c6218	log message (printf 0x100388) before the game stops on a broken file; never drawn
+exe:0c6240	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c8a00	log message (printf 0x100388) before the game stops on a broken script; never drawn
+exe:0c8a18	log message (printf 0x100388) before the game stops on a broken script; never drawn
+system:021dcb	the start code (0x100640-0x1006A4) points these descriptions of Fuutenmaru to an empty text
+system:0264e3	the start code (0x100640-0x1006A4) points these descriptions of Shishitobi to an empty text

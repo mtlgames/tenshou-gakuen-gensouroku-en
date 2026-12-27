@@ -30,35 +30,35 @@ gameover	sc_GAMEOVER@3300	300 circle*20/100
 load_wide	sav:stress_wide	900 start 150 start 150 circle 500 down 60 circle 300 circle 150 up 40 circle 900 circle*30/60
 extras	mode:1ac2a8@2700	100 down*5/60
 extras_album	mode:1ac2a8@2700	100 circle 200 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100
-extras_char_00	mode:1ac2a8@2700	100 down 60 circle 200 circle*8/170
-extras_char_01	mode:1ac2a8@2700	100 down 60 circle 200 down*1/40 circle*8/170
-extras_char_02	mode:1ac2a8@2700	100 down 60 circle 200 down*2/40 circle*8/170
-extras_char_03	mode:1ac2a8@2700	100 down 60 circle 200 down*3/40 circle*8/170
-extras_char_04	mode:1ac2a8@2700	100 down 60 circle 200 down*4/40 circle*8/170
-extras_char_05	mode:1ac2a8@2700	100 down 60 circle 200 down*5/40 circle*8/170
-extras_char_06	mode:1ac2a8@2700	100 down 60 circle 200 down*6/40 circle*8/170
-extras_char_07	mode:1ac2a8@2700	100 down 60 circle 200 down*7/40 circle*8/170
-extras_char_10	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 circle*8/170
-extras_char_11	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*1/40 circle*8/170
-extras_char_12	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*2/40 circle*8/170
-extras_char_13	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*3/40 circle*8/170
-extras_char_14	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*4/40 circle*8/170
-extras_char_15	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*5/40 circle*8/170
-extras_char_16	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*6/40 circle*8/170
-extras_char_17	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*7/40 circle*8/170
-extras_char_20	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 circle*8/170
-extras_char_21	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*1/40 circle*8/170
-extras_char_22	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*2/40 circle*8/170
-extras_char_23	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*3/40 circle*8/170
-extras_char_24	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*4/40 circle*8/170
-extras_char_25	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*5/40 circle*8/170
-extras_char_26	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*6/40 circle*8/170
-extras_char_27	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*7/40 circle*8/170
-extras_char_30	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 circle*8/170
-extras_char_31	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*1/40 circle*8/170
-extras_char_32	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*2/40 circle*8/170
-extras_char_33	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*3/40 circle*8/170
-extras_char_34	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*4/40 circle*8/170
+extras_char_00	mode:1ac2a8@2700	100 down 60 circle 200 circle*22/170
+extras_char_01	mode:1ac2a8@2700	100 down 60 circle 200 down*1/40 circle*22/170
+extras_char_02	mode:1ac2a8@2700	100 down 60 circle 200 down*2/40 circle*22/170
+extras_char_03	mode:1ac2a8@2700	100 down 60 circle 200 down*3/40 circle*22/170
+extras_char_04	mode:1ac2a8@2700	100 down 60 circle 200 down*4/40 circle*22/170
+extras_char_05	mode:1ac2a8@2700	100 down 60 circle 200 down*5/40 circle*22/170
+extras_char_06	mode:1ac2a8@2700	100 down 60 circle 200 down*6/40 circle*22/170
+extras_char_07	mode:1ac2a8@2700	100 down 60 circle 200 down*7/40 circle*22/170
+extras_char_10	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 circle*22/170
+extras_char_11	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*1/40 circle*22/170
+extras_char_12	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*2/40 circle*22/170
+extras_char_13	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*3/40 circle*22/170
+extras_char_14	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*4/40 circle*22/170
+extras_char_15	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*5/40 circle*22/170
+extras_char_16	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*6/40 circle*22/170
+extras_char_17	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*7/40 circle*22/170
+extras_char_20	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 circle*22/170
+extras_char_21	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*1/40 circle*22/170
+extras_char_22	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*2/40 circle*22/170
+extras_char_23	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*3/40 circle*22/170
+extras_char_24	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*4/40 circle*22/170
+extras_char_25	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*5/40 circle*22/170
+extras_char_26	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*6/40 circle*22/170
+extras_char_27	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*7/40 circle*22/170
+extras_char_30	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 circle*22/170
+extras_char_31	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*1/40 circle*22/170
+extras_char_32	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*2/40 circle*22/170
+extras_char_33	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*3/40 circle*22/170
+extras_char_34	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*4/40 circle*22/170
 extras_music	mode:1ac2a8@2700	100 down 60 down 60 circle 200 circle 60 right*34/60
 extras_sound	mode:1ac2a8@2700	100 down 60 down 60 circle 200 down 60 circle 60 right*85/60
 extras_voice	mode:1ac2a8@2700	100 down 60 down 60 circle 200 down 60 down 60 circle 60 right*96/60
@@ -66,21 +66,21 @@ shop_sell_all	shop@3700 POKE={{3300,0x1DBA48,0x01010101},{3300,0x1DBA4C,0x010101
 shop_trade_all	shop@3700 POKE={{3300,0x1DBA48,0x01010101},{3300,0x1DBA4C,0x01010101},{3300,0x1DBA50,0x01010101},{3300,0x1DBA54,0x01010101},{3300,0x1DBA58,0x01010101},{3300,0x1DBA5C,0x01010101},{3300,0x1DBA60,0x01010101},{3300,0x1DBA64,0x01010101},{3300,0x1DBA68,0x01010101},{3300,0x1DBA6C,0x01010101},{3300,0x1DBA70,0x01010101},{3300,0x1DBA74,0x01010101},{3300,0x1DBA78,0x01010101},{3300,0x1DBA7C,0x01010101},{3300,0x1DBA80,0x01010101},{3300,0x1DBA84,0x01010101},{3300,0x1DBA88,0x01010101},{3300,0x1DBA8C,0x01010101},{3300,0x1DBA90,0x01010101},{3300,0x1DBA94,0x01010101},{3300,0x1DBA98,0x01010101},{3300,0x1DBA9C,0x01010101},{3300,0x1DBAA0,0x01010101},{3300,0x1DBAA4,0x01010101}}	300 down down circle 200 right*11/40 down 40 left*11/40
 backlog	sc_S01_06TEIEN@3700	circle*24/100 triangle 80 up*8/40
 backlog_dojyo	sc_S03_03DOJYO@3700	circle*24/100 triangle 80 up*8/40
-conditions_01	map_01@3700	200 start 80 up circle 600 circle*10/200
+conditions_01	map_01@3700	200 start 80 up circle 600 circle*60/150
 conditions_02	map_02@3700	200 start 80 up circle 600 circle*10/200
 conditions_03	map_03@3700	200 start 80 up circle 600 circle*10/200
-conditions_04	map_04@3700	200 start 80 up circle 600 circle*10/200
-conditions_05	map_05@3700	200 start 80 up circle 600 circle*10/200
+conditions_04	map_04@3700	200 start 80 up circle 600 circle*40/200
+conditions_05	map_05@3700	200 start 80 up circle 600 circle*40/200
 conditions_06	map_06@3700	200 start 80 up circle 600 circle*10/200
-conditions_07	map_07@3700	200 start 80 up circle 600 circle*10/200
+conditions_07	map_07@3700	200 start 80 up circle 600 circle*40/200
 conditions_08	map_08@3700	200 start 80 up circle 600 circle*10/200
 conditions_09	map_09@3700	200 start 80 up circle 600 circle*10/200
-conditions_10	map_10@3700	200 start 80 up circle 600 circle*10/200
-conditions_11	map_11@3700	200 start 80 up circle 600 circle*10/200
+conditions_10	map_10@3700	200 start 80 up circle 600 circle*40/200
+conditions_11	map_11@3700	200 start 80 up circle 600 circle*40/200
 conditions_12	map_12@3700	200 start 80 up circle 600 circle*10/200
 conditions_13	map_13@3700	200 start 80 up circle 600 circle*10/200
 conditions_14	map_14@3700	200 start 80 up circle 600 circle*10/200
-conditions_15	map_15@3700	200 start 80 up circle 600 circle*10/200
+conditions_15	map_15@3700	200 start 80 up circle 600 circle*40/200
 conditions_16	map_16@3700	200 start 80 up circle 600 circle*10/200
 conditions_17	map_17@3700	200 start 80 up circle 600 circle*10/200
 conditions_18	map_18@3700	200 start 80 up circle 600 circle*10/200
@@ -88,11 +88,11 @@ conditions_19	map_19@3700	200 start 80 up circle 600 circle*10/200
 conditions_20	map_20@3700	200 start 80 up circle 600 circle*10/200
 conditions_21	map_21@3700	200 start 80 up circle 600 circle*10/200
 conditions_22	map_22@3700	200 start 80 up circle 600 circle*10/200
-conditions_23	map_23@3700	200 start 80 up circle 600 circle*10/200
+conditions_23	map_23@3700	200 start 80 up circle 600 circle*40/200
 conditions_24	map_24@3700	200 start 80 up circle 600 circle*10/200
 conditions_25	map_25@3700	200 start 80 up circle 600 circle*10/200
 conditions_26	map_26@3700	200 start 80 up circle 600 circle*10/200
-conditions_27	map_27@3700	200 start 80 up circle 600 circle*10/200
+conditions_27	map_27@3700	200 start 80 up circle 600 circle*40/200
 conditions_28	map_28@3700	200 start 80 up circle 600 circle*10/200
 conditions_29	map_29@3700	200 start 80 up circle 600 circle*10/200
 conditions_30	map_30@3700	200 start 80 up circle 600 circle*10/200
@@ -110,3 +110,25 @@ conditions_56	map_56@3700	200 start 80 up circle 600 circle*10/200
 conditions_57	map_57@3700	200 start 80 up circle 600 circle*10/200
 conditions_58	map_58@3700	200 start 80 up circle 600 circle*10/200
 conditions_59	map_59@3700	200 start 80 up circle 600 circle*10/200
+map_quit	map@4400	100 start 120 up 60 circle 200 circle 200 circle 300
+battle_start	battle_command@8600	100 start 150 circle 150 cross 100 down 60 circle 150 cross 100 down 60 circle 150 cross 100 down 60 circle 150
+battle_result	battle_command@8600 VIEWER=8500	100 circle 300 circle*20/150
+form_unknown	formation@3700 POKE={{3000,0x1237EC,0}}	200 circle 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100
+extras_dojo_0	mode:1ac2a8@2700	100 down*3/60 circle 300 circle 500 circle 60 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 circle*1/4 cross*1/4 2600 circle 200 circle 200
+extras_dojo_1	mode:1ac2a8@2700	100 down*3/60 circle 300 down 60 circle 500 circle 1200 circle 200 circle 200
+extras_dojo_2	mode:1ac2a8@2700	100 down*3/60 circle 300 down*2/60 circle 500 circle 2400 circle 200 circle 200
+extras_locked	mode:1ac2a8@2700 POKE={{2690,0x1011C4,0x24020000},{2690,0x1012E4,0x24020000}}	100 circle 200 cross 100 down 60 circle 200 down*5/40 cross 100 down 60 circle 200 down*3/40
+# name plates and forms of address no other row shows; a new line before one in its script moves its offset
+plate_graduate	str:OMAKE_02:7b@3700	200 circle*3/120
+plate_elder	str:OMAKE_09:9f@3700	200 circle*3/120
+plate_youngman	str:OMAKE_09:1b7@3700	200 circle*3/120
+plate_referee	str:OMAKE_32:22f@3700	200 circle*3/120
+plate_actress	str:OMAKE_48:95@3700	200 circle*3/120
+plate_actor	str:OMAKE_48:e2@3700	200 circle*3/120
+plate_announcer	str:OMAKE_60:252@3700	200 circle*3/120
+plate_teacher	str:S01_05SYOKUIN:126@3700	200 circle*3/120
+plate_priest	str:S02_04URANAI:ee@3700	200 circle*3/120
+plate_schoolboy	str:S04_03DOJYO:4c32@3700	200 circle*3/120
+plate_ascetic	str:S11_17DANSHI:21f@3700	200 circle*3/120
+plate_darling	str:OMAKE_51:8a@3700 AFFINITY=90	200 circle*3/120
+plate_chan	str:OMAKE_22:bd@3700 AFFINITY=10	200 circle*3/120

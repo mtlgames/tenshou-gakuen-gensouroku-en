@@ -4,7 +4,7 @@
                                           docs/text_unshown.tsv; exits 1 if a line was never shown and has no reason there
 
 A script line was shown when every piece of its text is in a page of tools/tour.py that has its shot; any other line when
-every piece is in a string the menus of tools/menus.py drew (tools/debug/drawn.lua). The game has no string ids, so the
+every piece is in a string the screens of tools/menus.py and tools/records.py drew (tools/debug/drawn.lua). The game has no string ids, so the
 addresses textcover.py wants are the numbers of the lines."""
 import re
 import subprocess
@@ -47,6 +47,11 @@ def drawn(data):
         for line in log.read_text(encoding="utf-8", errors="replace").splitlines():
             if line.startswith("DRAWN "):
                 found.add(whole(bytes.fromhex(line[6:]), data))
+    for run in (tour.ROOT / "work/qa/menus").glob("record_*/list.txt"):  # a dialogue window's text is drawn letter by letter
+        for line in run.read_text(encoding="ascii").splitlines():
+            name, _, text = line.partition("\t")
+            if text and (run.parent / f"{name}.png").exists():
+                found.add(whole(bytes.fromhex(text), data))
     return found
 
 
@@ -68,7 +73,8 @@ def main():
             continue
         ids.append(i)
         _, e = u["places"][0]
-        where = ground["script" if str(u["stem"]).startswith(("scenario", "battle")) else "menu"]
+        script = str(u["stem"]).startswith(("scenario", "battle")) and e["kind"] != "condition"  # a battle's title and aims
+        where = ground["script" if script else "menu"]
         pieces = [p.strip() for p in CUT.split(e["en"]) if p.strip()]
         if all(textfmt.encode(p, "exe") in where for p in pieces):
             seen.append(len(ids))

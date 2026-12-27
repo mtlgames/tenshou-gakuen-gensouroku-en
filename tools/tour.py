@@ -11,6 +11,7 @@ import csv
 import hashlib
 import os
 import re
+import shutil
 import subprocess
 import sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
@@ -344,6 +345,10 @@ def main(what, only=""):
                 start, lists = hashlib.sha1((OUT / f"{kind}.p2s").read_bytes()).digest(), list(runs(jobs))
                 print(f"{kind}: {len(shown)} pages in {len(jobs)} windows, {len(lists)} runs", flush=True)
                 work += [pool.submit(play, kind, OUT / f"{kind}{n:03d}", text, start) for n, text in enumerate(lists)]
+                if not only:  # runs of a longer list from before would get sheets too
+                    for old in OUT.glob(f"{kind}[0-9]*"):
+                        if int(old.name[len(kind):]) >= len(lists):
+                            shutil.rmtree(old)
         else:
             raise SystemExit(__doc__)
         lines = [print(w.result(), flush=True) or w.result() for w in work]

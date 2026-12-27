@@ -44,6 +44,14 @@ def follow(raw, system):
 
 
 @needs_disc
+def test_a_string_copied_by_length_keeps_its_end(originals):
+    data = originals["exe"]
+    start, room = 0xC90C0, fields.COPIED[0xC90C0]
+    out = fields.executable(data, extract.executable(data)[0], {f"{start:06x}": "Training Over"}, fields.LongTexts())
+    assert b"\0" in out[start:start + room + 1]
+
+
+@needs_disc
 def test_fields_grow(originals):
     data = originals["system"]
     spans = extract.system(data)[0]

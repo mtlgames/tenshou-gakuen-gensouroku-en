@@ -108,6 +108,10 @@ def main(argv):
     iso = arc.ISO if "--jp" in argv else tour.ISO
     out = tour.ROOT / ("work/qa/menus_jp" if "--jp" in argv else "work/qa/menus")
     wanted = rows(*[a for a in argv if a != "--jp"])
+    sheets, named = tour.SHEETS if iso == tour.ISO else tour.ROOT / "work/qa/tour_jp", {r[0] for r in rows()}
+    for old in (sheets / "menu").glob("*.png"):  # of rows that are gone
+        if old.stem.rpartition("_")[0] not in named:
+            old.unlink()
     with ThreadPoolExecutor(8) as pool:
         states = {scene: pool.submit(make_state, Path(iso), out, scene) for scene in dict.fromkeys(r[1] for r in wanted)}
         states = {scene: s.result() for scene, s in states.items()}

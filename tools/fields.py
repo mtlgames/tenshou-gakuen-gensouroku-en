@@ -16,6 +16,8 @@ import textfmt
 POOL = 0x20449        # SYSTEM.DAT: first description; the descriptions are the last thing in the file
 LONG_BASE = 0x2044C   # the list of long texts, over the old descriptions
 LONG_LIMIT = 0x10000  # 14 bits of offset / 4
+# strings the code copies with a fixed number of bytes, the Japanese's: characters that arrive with the end mark
+COPIED = {0xC9040: 24, 0xC90C0: 8, 0xC90E8: 26, 0xC91E0: 22}
 POINTERS = ((0x7D00, 0x40, 300, 0x3C), (0xC800, 0x3C, 1000, 0x38))  # item and skill tables: start, step, count, field
 
 
@@ -45,6 +47,8 @@ def exe_room(data, start, length):
     """Strings of the executable are 8-aligned; the ranking's names are char[24]."""
     if 0xAD000 <= start < 0xAD200:
         return 23
+    if start in COPIED:
+        return COPIED[start]
     for align in (8, 4):  # 4: numbers follow
         room = (length + align) // align * align - 1
         if start % align == 0 and not any(data[start + length:start + room + 1]):
