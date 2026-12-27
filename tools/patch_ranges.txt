@@ -16,5 +16,5 @@
 14CA10:4 14CA48:8 14CB88:58 14CD10:70 14CE6C:28 14CFC8:38 14D134:4 14D158:8 151530:4 15165C:4 151664:4 15166C:4
 1518C8:4 151A90:4 151A9C:4 151AB4:4 1526D4:4 152C4C:4 152DD4:4 1537E4:4 1537EC:4 15382C:4 153838:4 1564E0:4 157EF8:4
 1598C8:4 1598F0:4 159938:4 15DC70:4 15DEEC:4 15E080:4 160C3C:4 16123C:4 1925F8:8
-# data: the name-entry rows; the cave in the old kanji page of name entry; the two full-name formats
-1AB6F0:28 1C1CE0:A98 1D9828:8 1D9FC0:8
+# data: the name-entry rows; the cave in the old kanji page of name entry; the sound menu's format; the two full-name formats
+1AB6F0:28 1C1CE0:A98 1C84F0:D 1D9828:8 1D9FC0:8

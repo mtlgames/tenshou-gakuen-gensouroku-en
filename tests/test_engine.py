@@ -88,6 +88,7 @@ def test_long_place_names_become_long_texts():
     long = extract.Span(0, 0, "", "choice", form="exe", wrap="len8")
     with pytest.raises(ValueError):
         extract.stored(long, "x" * 40)
+    assert extract.stored(long._replace(jp="聞く\0"), "Listen") == b"\x07Listen\0"  # else old text shows after it
 
 
 @pytest.mark.parametrize("stem, kind, jp, joined, en, wrong", (

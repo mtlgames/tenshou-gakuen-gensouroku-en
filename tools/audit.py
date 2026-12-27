@@ -203,7 +203,7 @@ def audit_rebuilt(layout, original, new, texts, system, used, name):
                 size = int.from_bytes(new[at:at + head], "little")
                 held = new[at + head:at + head + size]
                 length = head + size
-                want = textfmt.encode(texts[ident], s.form)
+                want = textfmt.encode(texts[ident], s.form) + b"\0" * s.jp.endswith("\0")
                 fail(errors, follow(held, system, used) == want, f"{name} {ident}: holds {held!r}")
             else:
                 want = extract.stored(s, texts[ident])

@@ -68,6 +68,9 @@ BACKLOG_SIZE   equ 22
     addiu   a2, s2, 8           ; was +0x10
 .org 0x1D9828
     .asciiz "%s %s%s"
+.org 0x1C84F0                   ; extras, sound: "%s      %.2d" with the six half cells as three whole ones, whose width is
+    .byte   0x25, 0x73, 0x81, 0x40, 0x81, 0x40, 0x81, 0x40  ; the same beside English: the number is between its arrows
+    .asciiz "%.2d"
 .org 0x144108                   ; a form of address (sir, Miss..) for a message, copied to the stack
     jal     copy_long_text
 .org 0x1291D4                   ; the same in battle messages

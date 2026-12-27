@@ -311,6 +311,8 @@ def stored(span, text):
     """The bytes that replace data[span.start:span.end] for this text."""
     raw = textfmt.encode(text, span.form)
     if span.wrap == "len8":
+        if span.jp.endswith("\0") and not raw.endswith(b"\0"):  # a battle's choices bring their end mark: the game copies the bytes as they are
+            raw += b"\0"
         most = LEN8_ROOM[span.kind]
         if len(raw) > most:
             raise ValueError(f"{ident(span)}: {len(raw)} bytes, a {span.kind} holds {most}")

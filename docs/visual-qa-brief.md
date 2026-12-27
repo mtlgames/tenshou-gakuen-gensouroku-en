@@ -71,6 +71,10 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   `scenario/` (OMAKE scripts); skill, item and character texts are on the `record/` sheets; a character's biography
   goes on over the numbered `extras_char_*` sheets. "7: Chrysanthemum Festival" drops "Episode" for want of room.
   Long biography pages scroll by one line, so a line shows twice; a portrait may cover the end of "Characters".
+- `menu/battle_result`: the small Japanese list on the first tile is the developers' own menu, opened by our tool to end
+  the battle; no player sees it. `record/message`: "-san, is it?" follows a name put in by the game, "Obtained ???." is so
+  in the Japanese. "Tsukuyomi's Quelling" (a stage title) uses Tenshoukan's word on purpose, as the Japanese does.
+- "BATTLE START" and "BATTLE OVER" read downwards, turned 90 degrees; their pieces fly in one by one.
 - `menu/plate_*`: a few lines of one speaker, started in the middle of a scene, to show the name plate.
 - A tile with a blank first row: in the game the line above it is still on the screen (the text joins it).
 - Several speakers under one name plate, as in the Japanese (one message quotes the others).
