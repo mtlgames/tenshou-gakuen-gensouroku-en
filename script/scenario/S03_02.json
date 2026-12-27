@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うぐぐぐぐぅ……[n]神聖なる学舎に、け、獣とは……",
-   "en": "Grrrrgh... A b-beast, in these sacred halls of[n]learning..."
+   "en": "Grrrrgh... A b-beast, in these sacred[n]halls of learning..."
   },
   {
    "id": "0003a6",
@@ -126,7 +126,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "おまえ、アルいじめた～、[n]アルいじめたな～！[w]うらんでやるぅ～、[n]うらんでやるぞぉ～！",
-   "en": "You were mean to Aaal! You were mean to Al, you[n]were![w]Koto's gonna curse you! Koto's gonna curse youuu!"
+   "en": "You were mean to Aaal! You were[n]mean to Al, you were![w]Koto's gonna curse you! Koto's gonna curse youuu!"
   },
   {
    "id": "0005fb",

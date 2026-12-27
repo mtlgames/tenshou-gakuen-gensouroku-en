@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "くそっ、考えてる暇はない[n]行くぞ、[c:ff32030002000000][c:ff340300]！！",
-   "en": "Damn, there's no time to think. Let's go,[n][c:ff32030002000000][c:ff340300]!!"
+   "en": "Damn, there's no time to think. Let's[n]go, [c:ff32030002000000][c:ff340300]!!"
   },
   {
    "id": "0002a3",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それでは、いくらお前らがタフでも[n]もたんだろう[w]お前らの任務は、[n]もはや討魔とは呼べんぞ",
-   "en": "Then however tough you people are, you won't last.[w]What you're doing can't even be called quelling[n]anymore."
+   "en": "Then however tough you people are, you won't last.[w]What you're doing can't even be called[n]quelling anymore."
   },
   {
    "id": "000482",
@@ -91,7 +91,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あーん、また[r:しし]匂[r:ゅう]いがついちゃった……",
-   "en": "[w]Awww, that stink of death's, like, all over me[n]again..."
+   "en": "[w]Awww, that stink of death's, like, all[n]over me again..."
   },
   {
    "id": "000681",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "説明してもムダだ[p:80][n][r:コイ]天[r:ツら]照の討魔に、血は出ない……",
-   "en": "No use explaining.[p:80] Tenshou's quellings are[n]bloodless..."
+   "en": "No use explaining.[p:80] Tenshou's[n]quellings are bloodless..."
   },
   {
    "id": "0009e6",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "この際だから、ちょっとだけ[n]レクチャーしてあげちゃおっかな……",
-   "en": "Well, since we're here, maybe I'll give you a little[n]lecture..."
+   "en": "Well, since we're here, maybe I'll give[n]you a little lecture..."
   },
   {
    "id": "000a6a",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": "That[p:70] is how we fight. Tsukuyomi, the yin to your[n]yang..."
+   "en": "That[p:70] is how we fight. Tsukuyomi, the[n]yin to your yang..."
   },
   {
    "id": "000d33",
@@ -313,7 +313,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": "That[p:70] is how we fight. Tsukuyomi, the yin to your[n]yang..."
+   "en": "That[p:70] is how we fight. Tsukuyomi, the[n]yin to your yang..."
   },
   {
    "id": "00123d",
@@ -348,14 +348,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お気持ちは、お察しします[w]ですが、宗家の立場も考えて欲しい……[n]九条の名をこれ以上汚すワケには…",
-   "en": "I do understand how you feel.[w]But I ask you to think of the position of the main[n]house as well...[w]We cannot let the name of Kujou be tarnished any[n]further..."
+   "en": "I do understand how you feel.[w]But I ask you to think of the position of the main[n]house as well...[w]We cannot let the name of Kujou be[n]tarnished any further..."
   },
   {
    "id": "001514",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははっ、やっぱそうだよね[n]そりゃ、あたしらとは…",
-   "en": "Haha, yeah, figures. I mean, you guys and us are[n]just..."
+   "en": "Haha, yeah, figures. I mean, you guys[n]and us are just..."
   },
   {
    "id": "0018a6",

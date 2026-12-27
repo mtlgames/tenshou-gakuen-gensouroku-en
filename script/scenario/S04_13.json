@@ -70,7 +70,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですか、本番になるのが[n]待ち遠しいですね",
-   "en": "I see. You can hardly wait for the day to come,[n]then."
+   "en": "I see. You can hardly wait for the[n]day to come, then."
   },
   {
    "id": "0003a6",
@@ -105,7 +105,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私ですか？　",
-   "en": "Me?"
+   "en": "Me? "
   },
   {
    "id": "00051d",

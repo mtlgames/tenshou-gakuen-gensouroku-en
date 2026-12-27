@@ -223,6 +223,30 @@ def walk_rows(ins, spans, english, measure, most):
     return wide, third
 
 
+def missing_spaces(ins, spans, english):
+    """{offset of a string: message}: it ends a sentence or word, and another string goes on in its row without a space."""
+    todo, seen, found = [(at, "", None) for at in ins], set(), {}
+    while todo:
+        at, row, last = todo.pop()  # last: the string that ended in this row
+        if at not in ins or (at, last) in seen:
+            continue
+        seen.add((at, last))
+        i = ins[at]
+        if span := spans.get(at):
+            text = english.get(extract.ident(span)) or span.jp
+            before, after = shown(row), shown(BREAK.split(text)[0])
+            if last is not None and re.search(r"[A-Za-z!?]", before) and re.match(r"[A-Za-z.\"]", after) \
+                    and not before.endswith((" ", "--")):
+                found[last] = f"no space at its end, the row goes on: {before[-20:]}{after[:20]}"
+            parts = BREAK.split(text)
+            todo.append((span.end, parts[-1] if len(parts) > 1 else row + text, at))
+            continue
+        if i.kind == "nl" or (i.kind == "cmd" and i.op in ROW_ENDS | {0x57}):  # 57 closes the window
+            row, last = "", None
+        todo += [(target, row, last) for target in successors(i)]
+    return found
+
+
 def row_problems(data, english):
     """Rows that several translated strings share and are too long, and translated strings that draw a third row
     where the Japanese draws two (the first scrolls away unread). Yields (offset of the string, message)."""
@@ -235,6 +259,7 @@ def row_problems(data, english):
         found += [(at, f"{width} {unit}, a row holds {most}: {row}") for at, (width, row) in wide.items()]
     japanese = walk_rows(ins, spans, {}, len, 10 ** 6)[1]
     found += [(at, f"a third row, the window holds 2: {row}") for at, row in third.items() if at not in japanese]
+    found += missing_spaces(ins, spans, english).items()
     yield from sorted((at, m) for at, m in found if extract.ident(spans[at]) in english)
 
 

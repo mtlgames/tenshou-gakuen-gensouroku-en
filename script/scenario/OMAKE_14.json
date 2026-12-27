@@ -42,7 +42,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あなた天照館の……[p:60]九条さんでしょ？",
-   "en": "And you're Tenshoukan's...[p:60] You're Kujou-san,[n]right?"
+   "en": "And you're Tenshoukan's...[p:60] You're[n]Kujou-san, right?"
   },
   {
    "id": "00037c",
@@ -170,7 +170,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "天魔討つにもコソコソとさぁ……[p:60][n]そんなんで、青春エンジョイしてんの？",
-   "en": "Sneaking around just to take down some tenma...[p:60][w]You guys even know how to live it up while you're[n]young?"
+   "en": "Sneaking around just to take down some tenma...[p:60][w]You guys even know how to live it up[n]while you're young?"
   },
   {
    "id": "000853",
@@ -191,7 +191,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "やまとなでしこを[n]絵に描いたような淑女",
-   "en": "A real lady, the very picture of traditional Japanese[n]grace..."
+   "en": "A real lady, the very picture of traditional[n]Japanese grace..."
   },
   {
    "id": "00093a",
@@ -299,7 +299,7 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "ずいぶん、こちらのことも[n]調べているようだが……[w]……",
-   "en": "It seems you've been looking into us rather[n]thoroughly...[w]..."
+   "en": "It seems you've been looking into us[n]rather thoroughly...[w]..."
   },
   {
    "id": "000d74",

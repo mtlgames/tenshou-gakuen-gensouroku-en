@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "これが武道館ですか[n]とても立派な建物だなぁ……[w]さすが、[p:20]武道に秀でた方達が[n]通っている学校ですね",
-   "en": "So this is the Martial Arts Hall. What a magnificent[n]building...[w]I can tell[p:20] this school is full of gifted martial artists."
+   "en": "So this is the Martial Arts Hall. What a[n]magnificent building...[w]I can tell[p:20] this school is full of gifted martial artists."
   },
   {
    "id": "000182",
@@ -87,7 +87,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そっか、天照郷は[n]郷全体が古くさいからねー",
-   "en": "Yeah? Well, everything in Tenshou Village is[n]ancient."
+   "en": "Yeah? Well, everything in Tenshou[n]Village is ancient."
   },
   {
    "id": "0005e6",
@@ -179,7 +179,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]何、それ？[n]説得してるつもり？　",
-   "en": "...[p:20][c:ff6a030200]What's that?[n]You trying to talk me out of it?"
+   "en": "...[p:20][c:ff6a030200]What's that?[n]You trying to talk me out of it? "
   },
   {
    "id": "00095d",

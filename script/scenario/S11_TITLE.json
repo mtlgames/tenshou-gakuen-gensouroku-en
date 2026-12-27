@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "いつまで？[n]何をおっしゃいますか？[w]これから始まるのですよ！[w][c:ff691b0103]我々、[r:つくよみ]陰と呼ばれた者達が創る[n]素晴らしい未来……[w]法や秩序すら超越した新しい[r:き]規[r:はん]範……",
-   "en": "How long? My dear doctor, what are you saying?[w]This is only the beginning![w][c:ff691b0103]A magnificent future, created by us, the ones they[n]called the shadow, Tsukuyomi...[w]A new standard that transcends even law and[n]order..."
+   "en": "How long? My dear doctor, what are you saying?[w]This is only the beginning![w][c:ff691b0103]A magnificent future, created by us, the ones they[n]called the shadow, Tsukuyomi...[w]A new standard that transcends even[n]law and order..."
   },
   {
    "id": "0004d5",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "うふふ、皮肉なものね……[n]知ってますよ[w]天照で生まれたデク人形のコピーに[n]邪悪な魂を押し込んで……[w]それが、月が創る新しい未来とはね",
-   "en": "Hehe, how ironic... I know all about it, you see.[w]You took a copy of a puppet born in Tenshou and[n]stuffed a wicked soul into it...[w]And that's the new future the moon is going to[n]create?"
+   "en": "Hehe, how ironic... I know all about it, you see.[w]You took a copy of a puppet born in Tenshou and[n]stuffed a wicked soul into it...[w]And that's the new future the moon is[n]going to create?"
   },
   {
    "id": "00064c",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "鶴と亀がすべった……[n]天のツルが墜ち、地のカメが君臨する[w][c:ff6a1b0100]……[p:20][c:ff691b0200][c:ff6a1b0200]天と月が入れ替わるの意ですよ",
-   "en": "You know the line, \"the crane and the turtle[n]slipped.\"[w]The crane of heaven falls, and the turtle of earth[n]reigns.[w][c:ff6a1b0100]...[p:20][c:ff691b0200][c:ff6a1b0200]It means that heaven and the moon shall trade[n]places."
+   "en": "You know the line, \"the crane and[n]the turtle slipped.\"[w]The crane of heaven falls, and the[n]turtle of earth reigns.[w][c:ff6a1b0100]...[p:20][c:ff691b0200][c:ff6a1b0200]It means that heaven and the moon[n]shall trade places."
   },
   {
    "id": "000767",
@@ -90,7 +90,7 @@
    "speaker": "鳳翔",
    "joined": "after",
    "jp": "[c:ff3203000d000000][c:ff340300]か[n]そういえば、この前",
-   "en": "[c:ff3203000d000000][c:ff340300], is it? Come to think of it, the[n]other day..."
+   "en": "[c:ff3203000d000000][c:ff340300], is it? Come to think of it, the[n]other day... "
   },
   {
    "id": "000916",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "どうやら執行部は、[c:ff3203000d000000][c:ff340300]抜きで[n]お役目とやらを始めたみたいだな……[w][c:ff3203000d000000][c:ff340300]のあの力、[n]手におえないと判断したのだろう[w]しばらくしたら私たちも、[n]私たちだけで動くことになる[w][c:ff690d0103]もし、よければ……[w]いや……[p:20][c:ff690d0203]何も言うまい[n]自分で決めるがいい……",
-   "en": "It would appear the Committee has begun this duty[n]of theirs without you, [c:ff3203000d000000][c:ff340300]...[w]I expect they judged that power of yours,[w][c:ff3203000d000000][c:ff340300], to be more than they can[n]handle.[w]Before long, we too will be moving out on our own.[w][c:ff690d0103]If you would care to...[w]No...[p:20] [c:ff690d0203]I shall say nothing. You would do well to[n]decide for yourself..."
+   "en": "It would appear the Committee has begun this duty[n]of theirs without you, [c:ff3203000d000000][c:ff340300]...[w]I expect they judged that power of yours,[w][c:ff3203000d000000][c:ff340300], to be more than[n]they can handle.[w]Before long, we too will be moving out on our own.[w][c:ff690d0103]If you would care to...[w]No...[p:20] [c:ff690d0203]I shall say nothing. You would do well to[n]decide for yourself..."
   }
  ]
 }

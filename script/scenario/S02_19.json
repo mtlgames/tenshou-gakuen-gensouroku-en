@@ -85,14 +85,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "先輩が眠りこけてる間に[n]時代は動いたんです",
-   "en": "Times have changed while you were snoozing,[n]Senpai."
+   "en": "Times have changed while you were[n]snoozing, Senpai."
   },
   {
    "id": "0004d8",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それにしても、ご無事で何よりでしたわ",
-   "en": "All the same, it is a great relief to find you[n]unharmed."
+   "en": "All the same, it is a great relief to[n]find you unharmed."
   },
   {
    "id": "000508",
@@ -114,7 +114,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "封じたはずの天魔に逆襲を喰らってのう[w]とっさに金剛陣で自ら仮死状態となり[n]毒がまわるのを抑えていたというワケだ[w][c:ff69070103]この鼎……不覚をとったわい",
-   "en": "The tenma I thought I'd sealed struck back at me,[n]y'see.[w]Quick as I could,[w]I put myself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
+   "en": "The tenma I thought I'd sealed struck[n]back at me, y'see.[w]Quick as I could,[w]I put myself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
   },
   {
    "id": "000643",
@@ -253,7 +253,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まさか、綾人と同級になるとは[n]思わんかったがな……",
-   "en": "Never thought I'd end up in the same year as ye,[n]Ayahito..."
+   "en": "Never thought I'd end up in the same[n]year as ye, Ayahito..."
   },
   {
    "id": "000d27",

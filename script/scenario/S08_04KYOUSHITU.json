@@ -56,7 +56,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あたしの立場じゃ、何も……[w][c:ff69030203]でもさ、あの子、「ありがとう」って[n]笑うんだよ[w]みんなのこと心配して、[n]気にかけてくれてるんだよ[w][c:ff69030103]だから……[p:20]せめてあたし達だけでも[n]元気出さなきゃ……",
-   "en": "Somebody in my position can't do a thing...[w][c:ff69030203]But, you know, she just says \"thank you,\" and she[n]smiles.[w]She's worrying about everybody, looking out for all[n]of us.[w][c:ff69030103]So...[p:20] so you and me, at least, we gotta cheer up..."
+   "en": "Somebody in my position can't do a thing...[w][c:ff69030203]But, you know, she just says \"thank[n]you,\" and she smiles.[w]She's worrying about everybody, looking out for all[n]of us.[w][c:ff69030103]So...[p:20] so you and me, at least, we gotta cheer up..."
   },
   {
    "id": "0003cd",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "やはり風間の様子が、おかしい……[n]法眼なる[r:ばけ]怪[r:もの]人とも繋がりがありそうだ",
-   "en": "There's something wrong with Kazama, all right...[w]And it looks like he's got ties to that monster[n]Hougen."
+   "en": "There's something wrong with Kazama, all right...[w]And it looks like he's got ties to that[n]monster Hougen."
   },
   {
    "id": "000a9d",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "九条　綾人は、天が遣わし神子では[n]なかったのかもしれない……[w][c:ff69170103]風間の元へ、あの子を送っては[n]いけなかったのかもなぁ",
-   "en": "Ayahito Kujou may not have been the Divine Child[n]sent by heaven...[w][c:ff69170103]Maybe we should never have sent that boy to[n]Kazama."
+   "en": "Ayahito Kujou may not have been the Divine Child[n]sent by heaven...[w][c:ff69170103]Maybe we should never have sent that[n]boy to Kazama."
   },
   {
    "id": "000b90",

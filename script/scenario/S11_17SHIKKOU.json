@@ -185,7 +185,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "よっしゃあぁ！　ラストぉおおお！[n]ついてこいよ、[c:ff32030007000000][c:ff340300]！",
-   "en": "By thunder! Last ooone! Keep up with me,[n][c:ff32030007000000][c:ff340300]!"
+   "en": "By thunder! Last ooone! Keep up with[n]me, [c:ff32030007000000][c:ff340300]!"
   },
   {
    "id": "000a81",
@@ -220,7 +220,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うむ、己自身、何かを悟ったようだな……",
-   "en": "Hm, looks like ye've come to see something for[n]yerself..."
+   "en": "Hm, looks like ye've come to see[n]something for yerself..."
   },
   {
    "id": "000c1d",
@@ -325,7 +325,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "[c:ff32030007000000][c:ff340300]よ、ワシは、いつまでも[n]この変わりばえのしない郷が好きだ[w][c:ff69070103]月詠の奴らに言わせれば、単なる[n]ド田舎である、この天照郷が大好きだ[w]ワシはこの郷を守りたい[n]皆が愛するこの郷をだ[w][c:ff69070203]そして、それが……[n]この世を救うことになるかもしれんのだ",
-   "en": "[c:ff32030007000000][c:ff340300], lad, I love this village that[n]never changes, and I always will.[w][c:ff69070103]The Tsukuyomi lot would call it naught but the[n]back of beyond,[w]but I dearly love this Tenshou Village.[w]I want to protect it, this village that everyone loves.[w][c:ff69070203]And doing that... may just turn out to save this[n]world."
+   "en": "[c:ff32030007000000][c:ff340300], lad, I love this village that[n]never changes, and I always will.[w][c:ff69070103]The Tsukuyomi lot would call it naught but the[n]back of beyond,[w]but I dearly love this Tenshou Village.[w]I want to protect it, this village that everyone loves.[w][c:ff69070203]And doing that... may just turn out to[n]save this world."
   },
   {
    "id": "0011e1",
@@ -339,7 +339,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "最後、最後で、必ずやお主の……[p:20][n][c:ff69070103][c:ff32030007000000][c:ff340300]の力が必要になる[w]ワシからの、最後となるであろう頼みだ[n]聞いてくれ[w][c:ff69070203]戦おうぞ、共に……",
-   "en": "At the end, the very end, we're sure to need yer...[p:20][n][c:ff69070103]yer strength, [c:ff32030007000000][c:ff340300].[w]It's likely the last thing I'll ever ask of ye. Hear me[n]out.[w][c:ff69070203]Let us fight side by side, lad..."
+   "en": "At the end, the very end, we're sure to need yer...[p:20][n][c:ff69070103]yer strength, [c:ff32030007000000][c:ff340300].[w]It's likely the last thing I'll ever ask of[n]ye. Hear me out.[w][c:ff69070203]Let us fight side by side, lad..."
   },
   {
    "id": "001327",
@@ -365,7 +365,7 @@
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "……[p:20]ばしゅだ・さらばたらま・すわ……[n]ばざろ・どはんばや・そわか……",
-   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro dohanbaya[n]sowaka..."
+   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro[n]dohanbaya sowaka..."
   },
   {
    "id": "001574",
@@ -511,7 +511,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは……[p:20][n]この地に生まれ、この地に育った[w]これから起こるすべてのことは[n]定められていたのかもしれない[w]ただ、[p:20]どんな時でも笑顔を忘れず、[n]心のままに生きていこう[w]あの人がそうしていたように……",
-   "en": "We...[p:20] were born in this land, and we grew up in this[n]land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
+   "en": "We...[p:20] were born in this land, and we[n]grew up in this land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
   },
   {
    "id": "001f25",

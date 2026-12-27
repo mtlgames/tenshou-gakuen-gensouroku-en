@@ -84,7 +84,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ならば、[p:30]私ひとりで出向こう[p:55][n]お前は好かぬ",
-   "en": "In that case,[p:30] I shall go alone.[p:55] You are not to my[n]liking."
+   "en": "In that case,[p:30] I shall go alone.[p:55] You are[n]not to my liking."
   },
   {
    "id": "00075a",
@@ -98,7 +98,7 @@
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "あなたを[p:5]数百年[r:から]絡めていた[p:5]大地の力……[p:100][n]彼の地は天の力を借りております故",
-   "en": "The power of the earth[p:5] held you in its coils[p:5] for[n]centuries...[p:100][w]and that land has borrowed the power of heaven[n]besides."
+   "en": "The power of the earth[p:5] held you in its[n]coils[p:5] for centuries...[p:100][w]and that land has borrowed the power[n]of heaven besides."
   },
   {
    "id": "000820",
@@ -154,7 +154,7 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "（人形風情が、一丁前に、[n]おべっかまで使うとはね……）[w]（はん、コードネーム「オリジナル」[n]だかなんだか知らないけど……）",
-   "en": "(Fancy that. A mere doll, and it has even learned to[n]flatter...)[w](Hmph. Code name \"Original,\" or whatever it may[n]be...)"
+   "en": "(Fancy that. A mere doll, and it has even[n]learned to flatter...)[w](Hmph. Code name \"Original,\" or[n]whatever it may be...)"
   },
   {
    "id": "000acb",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "数百年前の名残なんでしょうけどね[w]ただ、郷の周りには[n]結界を張り巡らせてあるので[w]ここからしか出入りできず不便なんです",
-   "en": "I suppose it's a relic from a few centuries back.[w]But there are barriers set up all around the village,[w]so this is the only way in or out. It's quite[n]inconvenient."
+   "en": "I suppose it's a relic from a few centuries back.[w]But there are barriers set up all around the village,[w]so this is the only way in or out. It's[n]quite inconvenient."
   },
   {
    "id": "000cc2",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この郷は、戒厳令下の街というわけでは[n]ないんですよ[w]別に観光客が足を踏み入れても[n]咎められるワケじゃなし……",
-   "en": "This village isn't some town under martial law, you[n]know.[w]It's not as though a tourist who set foot in here[n]would be taken to task..."
+   "en": "This village isn't some town under[n]martial law, you know.[w]It's not as though a tourist who set foot in here[n]would be taken to task..."
   },
   {
    "id": "000e66",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "しかし、内部は霊的にもピュアなので[n]気をつけて下さい[w]無闇な験力の発露は危険ですから",
-   "en": "But it's spiritually pure in here, too, so please be[n]careful.[w]Letting your gen power loose without good reason[n]is dangerous."
+   "en": "But it's spiritually pure in here, too, so[n]please be careful.[w]Letting your gen power loose without good reason[n]is dangerous."
   },
   {
    "id": "000fb8",

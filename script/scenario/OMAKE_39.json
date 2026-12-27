@@ -42,7 +42,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……宗家が、[p:10]討魔の前に[p:30][n]そのようなことをおっしゃるとは……",
-   "en": "...For my lord[p:10] to say such a thing[p:30] before a[n]quelling..."
+   "en": "...For my lord[p:10] to say such a thing[p:30][n]before a quelling..."
   },
   {
    "id": "000228",
@@ -63,7 +63,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いかがなされました？[p:80][n]邪念は凶の[r:け]卦を呼びます……",
-   "en": "Whatever is the matter?[p:80] Dark thoughts call forth ill[n]omens..."
+   "en": "Whatever is the matter?[p:80] Dark thoughts[n]call forth ill omens..."
   },
   {
    "id": "0002c7",

@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おお！　さすが宝蔵院先輩！[w]そのたくましい腕は[n]着ぐるみじゃないんですね!!",
-   "en": "Whoa! Way to go, Houzouin-senpai![w]So those bulging arms aren't just a rubber monster[n]suit!!"
+   "en": "Whoa! Way to go, Houzouin-senpai![w]So those bulging arms aren't just a[n]rubber monster suit!!"
   },
   {
    "id": "000283",
@@ -178,7 +178,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　[c:ff32030007000000][c:ff340300]！[n]何をしておる！！",
-   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're[n]doing!?"
+   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're doing!?"
   },
   {
    "id": "000afb",

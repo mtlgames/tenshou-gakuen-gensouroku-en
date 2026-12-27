@@ -33,7 +33,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ほら、[p:10]一年前、[p:30]この丘で言ったこと、[p:10][n]覚えてる？",
-   "en": "Hey,[p:10] a year ago,[p:30] what I said up on this hill...[p:10] You[n]remember?"
+   "en": "Hey,[p:10] a year ago,[p:30] what I said up on this[n]hill...[p:10] You remember?"
   },
   {
    "id": "0001d1",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ……[p:30]よーし！[p:40][n]しょうがないから教えてやるよ！",
-   "en": "Phew...[p:30] Okaaay![p:40] Guess I got no choice, so I'll tell[n]you!"
+   "en": "Phew...[p:30] Okaaay![p:40] Guess I got no[n]choice, so I'll tell you!"
   },
   {
    "id": "000450",

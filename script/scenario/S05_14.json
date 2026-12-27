@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うーむ……[p:20]何とか御封地は鎮静させたし[n]結果には納得せざるをえないだろうな[w][c:ff69020103]元どおりになるまでは、しばらく時間が[n]掛かるが……",
-   "en": "Hmm...[p:20] We did manage to calm the Sealed Ground,[n]so I suppose we have to be satisfied with that.[w][c:ff69020103]It'll be some time before it's back to the way it was,[n]though..."
+   "en": "Hmm...[p:20] We did manage to calm the Sealed Ground,[n]so I suppose we have to be satisfied with that.[w][c:ff69020103]It'll be some time before it's back to the[n]way it was, though..."
   },
   {
    "id": "000286",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん、カヅはん……[n]それに、みんなにも……[w][c:ff690a0103][c:ff3203000a000000][c:ff340300]が、おらなんだらと思うと[n]ぞっとするわ",
-   "en": "President-han, Kazu-han... And all the rest of ya,[n]too...[w][c:ff690a0103]When I think what would've happened if[n][c:ff3203000a000000][c:ff340300] hadn't been there,[w]it gives me the shivers."
+   "en": "President-han, Kazu-han... And all[n]the rest of ya, too...[w][c:ff690a0103]When I think what would've happened if[n][c:ff3203000a000000][c:ff340300] hadn't been there,[w]it gives me the shivers."
   },
   {
    "id": "0002f8",

@@ -35,7 +35,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "この奥に[r:ご]御[r:ほう]封[r:がん]岩があるのだけれど[n]どうやら、利益が滅しているのね[c:ff6a050103][w][c:ff6a050203]祓えば、再び魔を封じることが[n]出来るはずですわ",
-   "en": "Deeper in there is a Seal Rock, but it would appear[n]that its blessing has died away.[c:ff6a050103][w][c:ff6a050203]Cleanse it, and it should be able to seal evil once[n]more."
+   "en": "Deeper in there is a Seal Rock, but it would appear[n]that its blessing has died away.[c:ff6a050103][w][c:ff6a050203]Cleanse it, and it should be able to[n]seal evil once more."
   },
   {
    "id": "000239",
@@ -113,7 +113,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それだけのことを言うからには[n]それなりの働きをしてみせなさい",
-   "en": "Since you make such bold claims, I expect deeds to[n]match."
+   "en": "Since you make such bold claims, I[n]expect deeds to match."
   },
   {
    "id": "000664",
@@ -240,14 +240,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "先輩が眠りこけてる間に[n]時代は動いたんです",
-   "en": "Times have changed while you were snoozing,[n]Senpai."
+   "en": "Times have changed while you were[n]snoozing, Senpai."
   },
   {
    "id": "000cd7",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それにしても、ご無事で何よりでしたわ",
-   "en": "All the same, it is a great relief to find you[n]unharmed."
+   "en": "All the same, it is a great relief to[n]find you unharmed."
   },
   {
    "id": "000d07",
@@ -269,7 +269,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "封じたはずの天魔に逆襲を喰らってのう[w]とっさに金剛陣で自ら仮死状態となり[n]毒がまわるのを抑えていたというワケだ[w][c:ff69070103]この鼎……不覚をとったわい",
-   "en": "The tenma I thought I'd sealed struck back at me,[n]y'see.[w]Quick as I could,[w]I put myself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
+   "en": "The tenma I thought I'd sealed struck[n]back at me, y'see.[w]Quick as I could,[w]I put myself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
   },
   {
    "id": "000e42",
@@ -408,7 +408,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まさか、綾人と同級になるとは[n]思わんかったがな……",
-   "en": "Never thought I'd end up in the same year as ye,[n]Ayahito..."
+   "en": "Never thought I'd end up in the same[n]year as ye, Ayahito..."
   },
   {
    "id": "001526",

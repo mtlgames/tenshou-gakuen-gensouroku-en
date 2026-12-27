@@ -239,14 +239,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "夏っちゃんの話は、解りにくかったけど",
-   "en": "Nacchan's explanation was kinda hard to follow,[n]but..."
+   "en": "Nacchan's explanation was kinda[n]hard to follow, but..."
   },
   {
    "id": "0009db",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "つまり、あたしらが鎮守人候補として[n]選ばれたってこと？",
-   "en": "So basically, we got picked as candidates to be[n]shizumori?"
+   "en": "So basically, we got picked as candidates[n]to be shizumori?"
   },
   {
    "id": "000a2b",
@@ -379,7 +379,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "せんせーはココの顧問で、[n]山吹夏子です",
-   "en": "Teacher is the faculty adviser here, Natsuko[n]Yamabuki!"
+   "en": "Teacher is the faculty adviser here,[n]Natsuko Yamabuki!"
   },
   {
    "id": "00113e",
@@ -497,7 +497,7 @@
    "id": "00183d",
    "kind": "dlg",
    "jp": "あら、【・・紫上】！[w]このような場所でどうされたのですか？[w]一之瀬さんの班なら、[w]行は昇竜の滝で、行われるはずですから[w]急いだ方がよろしいかと…[w]私も巡回をしておりますので[w]お連れしましょう[w]こちらですよ[w]私は先を急ぎますので、失礼します[w]……胆力の行、頑張って下さいね[w]それでは……",
-   "en": "Oh, it is you![w]What brings you to a place like this?[w]If you are on Ichinose-san's team,[w]your trial should be taking place at Rising Dragon[n]Falls,[w]so I think it would be best to hurry...[w]I am on patrol myself,[w]so allow me, Shinokami, to take you there.[w]This is the place.[w]I must hurry on, so I shall take my leave of you.[w]...Please do your best in the Trial of Courage.[w]Well then..."
+   "en": "Oh, it is you![w]What brings you to a place like this?[w]If you are on Ichinose-san's team,[w]your trial should be taking place at[n]Rising Dragon Falls,[w]so I think it would be best to hurry...[w]I am on patrol myself,[w]so allow me, Shinokami, to take you there.[w]This is the place.[w]I must hurry on, so I shall take my leave of you.[w]...Please do your best in the Trial of Courage.[w]Well then..."
   },
   {
    "id": "001967",
@@ -623,7 +623,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうだっけ……",
-   "en": "Did I...?"
+   "en": "Did I...? "
   },
   {
    "id": "001e12",
@@ -839,7 +839,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何のこと……[w]内なる眷属ってそんなの知らないよ[w]だいたい、いつも天魔と戦うのに[w]あたしの中のバケモンなんか使わな……",
-   "en": "What're you talking about...?[w]A familiar inside me? I don't know anything about[n]that.[w]Besides, I fight tenma all the time,[w]and I never use the freak inside me to--"
+   "en": "What're you talking about...?[w]A familiar inside me? I don't know[n]anything about that.[w]Besides, I fight tenma all the time,[w]and I never use the freak inside me to--"
   },
   {
    "id": "002865",

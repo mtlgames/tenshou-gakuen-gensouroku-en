@@ -42,14 +42,14 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "神子が命賭けて動き出したってのに[p:50][n]黙ってられないでしょ",
-   "en": "The Divine Child is on the move and risking his[n]life![p:50][w]We can't just sit around twiddling our thumbs, now[n]can we?"
+   "en": "The Divine Child is on the move and[n]risking his life![p:50][w]We can't just sit around twiddling our thumbs, now[n]can we?"
   },
   {
    "id": "0002c7",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "仮にもあたしらは、[p:70][n]鎮守人だったりするんだよね",
-   "en": "Believe it or not,[p:70] we're shizumori ourselves, ya[n]know."
+   "en": "Believe it or not,[p:70] we're shizumori[n]ourselves, ya know."
   },
   {
    "id": "000311",
@@ -63,7 +63,7 @@
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "その道の世界じゃ、[p:45][n]ちょっとした有名人だよ",
-   "en": "But in our line of work,[p:45] we got ourselves a bit of a[n]name."
+   "en": "But in our line of work,[p:45] we got[n]ourselves a bit of a name."
   },
   {
    "id": "0003d6",
@@ -105,7 +105,7 @@
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "あいつさ、[p:85]どうも郷ハズレの壊れた社で[p:80][n]邪心に憑かれたらしいんだよ",
-   "en": "Seems the man[p:85] got himself possessed by somethin'[n]evil,[p:80][w]in some broken-down shrine on the edge of the[n]village."
+   "en": "Seems the man[p:85] got himself possessed[n]by somethin' evil,[p:80][w]in some broken-down shrine on the[n]edge of the village."
   },
   {
    "id": "0005e7",

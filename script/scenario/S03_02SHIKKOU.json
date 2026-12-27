@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "よう、[c:ff32030002000000][c:ff340300][n]どうした？",
-   "en": "Hey there, [c:ff32030002000000][c:ff340300]. What brings you[n]here?"
+   "en": "Hey there, [c:ff32030002000000][c:ff340300]. What brings you here?"
   },
   {
    "id": "0000cc",
@@ -39,14 +39,14 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "しかし、その手の噂が[n]伝わるのは、実に早いものだな",
-   "en": "Then again, that sort of rumor always does travel[n]fast."
+   "en": "Then again, that sort of rumor always[n]does travel fast."
   },
   {
    "id": "000175",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "月詠学院との交歓学生の話が[n]進んでいるのは本当のことだ[w][c:ff69020103]今も上と掛け合っているんだが……[w]なにせ、風間師範の提案事項だ[n]どこまで俺の力が通用するかわからん[w][c:ff69020203]しかし、まだ時間はある[n]執行部の誰も月詠に行かせる気はない",
-   "en": "It's true that talks about exchange students with[n]Tsukuyomi Academy are moving ahead.[w][c:ff69020103]I'm taking it up with the people at the top even[n]now...[w]But this is Master Kazama's own proposal, after all.[n]I can't tell how far my influence will carry.[w][c:ff69020203]Still, there's time yet. I have no intention of letting[n]anyone from the Committee go to Tsukuyomi."
+   "en": "It's true that talks about exchange students with[n]Tsukuyomi Academy are moving ahead.[w][c:ff69020103]I'm taking it up with the people at[n]the top even now...[w]But this is Master Kazama's own proposal, after all.[n]I can't tell how far my influence will carry.[w][c:ff69020203]Still, there's time yet. I have no intention of letting[n]anyone from the Committee go to Tsukuyomi."
   },
   {
    "id": "00025e",
@@ -149,7 +149,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　[c:ff32030007000000][c:ff340300]！[n]何をしておる！！",
-   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're[n]doing!?"
+   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're doing!?"
   },
   {
    "id": "000808",

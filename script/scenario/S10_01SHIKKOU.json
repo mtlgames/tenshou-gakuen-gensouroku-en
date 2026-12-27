@@ -81,7 +81,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "ふん！！　",
-   "en": "Hngh!!"
+   "en": "Hngh!! "
   },
   {
    "id": "000443",
@@ -679,7 +679,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "少しは[p:50]宝蔵院さんを[n]見習ってくださいよ",
-   "en": "You could stand to learn[p:50] a little from[n]Houzouin-san."
+   "en": "You could stand to learn[p:50] a little[n]from Houzouin-san."
   },
   {
    "id": "002157",
@@ -880,7 +880,7 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "どうですか？　呉先生、ご機嫌は……",
-   "en": "How are we today, Kure-sensei? In good spirits, I[n]trust...?"
+   "en": "How are we today, Kure-sensei? In good[n]spirits, I trust...?"
   },
   {
    "id": "002bd7",
@@ -915,14 +915,14 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "で、学院長は何を企んでらっしゃるの？[n]そろそろ真実を教えてくださらない？[w]真世紀がどうの、とかいう戯れ言は[n]聞き飽きましたわ",
-   "en": "So, Headmaster, what is it you're scheming?[n]Isn't it time you told me the truth?[w]I've heard quite enough of this True Century[n]nonsense."
+   "en": "So, Headmaster, what is it you're scheming?[n]Isn't it time you told me the truth?[w]I've heard quite enough of this True[n]Century nonsense."
   },
   {
    "id": "002d9f",
    "kind": "dlg",
    "speaker": "森",
    "jp": "また、先生……それが真実ですよ[n]天啓をバカにしてはいけません[w]この私に、神が下さった[n]啓示なのですから",
-   "en": "Come now, Sensei... That IS the truth.[n]One must not make light of divine inspiration.[w]It is a revelation that God has granted to me, after[n]all."
+   "en": "Come now, Sensei... That IS the truth.[n]One must not make light of divine inspiration.[w]It is a revelation that God has granted[n]to me, after all."
   },
   {
    "id": "002e1e",
@@ -930,7 +930,7 @@
    "speaker": "呉",
    "joined": "after",
    "jp": "天照郷の脈を弱め、[n]法眼というバケモノを使い、[w]さらには丹生の層を揺さぶり……[w]そんな大がかりに[n]何をしようとおっしゃいますか？[w]世界征服ですか？",
-   "en": "You weaken the veins of Tenshou Village, you[n]make use of that monster Hougen,[w]and on top of that you shake up the cinnabar[n]veins...[w]What do you mean to do on such a grand scale, I[n]wonder?[w]Conquer the world?"
+   "en": "You weaken the veins of Tenshou Village, you[n]make use of that monster Hougen,[w]and on top of that you shake up the[n]cinnabar veins...[w]What do you mean to do on such a[n]grand scale, I wonder?[w]Conquer the world?"
   },
   {
    "id": "002ebf",
@@ -973,7 +973,7 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "何とでも言って下さって結構、[n]私に跪くのは、あなただろうからね……[w]私は心が広い、その時まで待ちますよ",
-   "en": "Call me whatever you please. You are the one who[n]will be kneeling before me, after all...[w]I am a generous man. I shall wait until that time[n]comes."
+   "en": "Call me whatever you please. You are the one who[n]will be kneeling before me, after all...[w]I am a generous man. I shall wait until[n]that time comes."
   },
   {
    "id": "0030c4",
@@ -1041,7 +1041,7 @@
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "暦と昨今の１３連座の瓦解によって[n]天照郷の守護はやや落ち始めております",
-   "en": "By the turning of the calendar and the late collapse[n]of the Thirteen Linked Seals,[w]the protection over Tenshou Village hath begun to[n]wane."
+   "en": "By the turning of the calendar and the late collapse[n]of the Thirteen Linked Seals,[w]the protection over Tenshou Village[n]hath begun to wane."
   },
   {
    "id": "00360a",
@@ -1076,7 +1076,7 @@
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "それは、[c:ff340000]様に[n]対して向かっています[w]様々な局面で強い力を見せてきた[n][c:ff340000]様に対しての、[w]憎悪、[r:い]畏[r:けい]敬、果ては[r:きょう]興[r:　しゅ]趣まで[n]感じられ……[w]包み隠さない、むき出しの感情が[n]近づいてきていると……[w][c:ff69140103]天は申しております",
-   "en": "It is making its way toward [c:ff340000]-sama.[w]Toward [c:ff340000]-sama, who hath shown great[n]power at many a turn, I sense[w]hatred, awe, and even fascination...[w]Feelings naked and unconcealed are drawing[n]near...[w][c:ff69140103]So the heavens declare."
+   "en": "It is making its way toward [c:ff340000]-sama.[w]Toward [c:ff340000]-sama, who hath shown great[n]power at many a turn, I sense[w]hatred, awe, and even fascination...[w]Feelings naked and unconcealed are[n]drawing near...[w][c:ff69140103]So the heavens declare."
   },
   {
    "id": "00386f",
@@ -1124,7 +1124,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それでは、皆さん[p:20][n]今年最初のＨＲを終了します[w]休み明けで、なかなか授業に[n]身が入らないでしょうが[w]皆さんも今年の４月には、最上級生です[p:20][n]明日からは、気を張っていきましょう[w]では、今日はこれまで",
-   "en": "Well then, everyone,[p:20] that concludes the first[n]homeroom of the year.[w]The break has only just ended, so I imagine it's[n]hard to put your hearts into your lessons,[w]but come April, you will all be in your final year.[p:20][w]Starting tomorrow, let's all make an effort to stay[n]focused.[w]That will be all for today."
+   "en": "Well then, everyone,[p:20] that concludes the first[n]homeroom of the year.[w]The break has only just ended, so I imagine it's[n]hard to put your hearts into your lessons,[w]but come April, you will all be in your final year.[p:20][w]Starting tomorrow, let's all make an[n]effort to stay focused.[w]That will be all for today."
   },
   {
    "id": "003c24",
@@ -1145,14 +1145,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "今日は、二人とも……[p:20][n]居眠りばっかりでしたもんね",
-   "en": "You two did nothing but... um,[p:20] doze off all day[n]today."
+   "en": "You two did nothing but... um,[p:20] doze[n]off all day today."
   },
   {
    "id": "003cfe",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "最近、執行部のお役目もないし……[w][c:ff69030103]何て言うかさ……[p:20][n]生活にハリが出ないんだよね",
-   "en": "We haven't had any Committee duties lately,[n]either...[w][c:ff69030103]How do I put it...?[p:20][n]Life's got no zing to it, y'know?"
+   "en": "We haven't had any Committee[n]duties lately, either...[w][c:ff69030103]How do I put it...?[p:20][n]Life's got no zing to it, y'know?"
   },
   {
    "id": "003d6e",
@@ -1235,7 +1235,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いや～、バタバタしたまま[n]年越しだねっ！[w]まあ、困り事はあったけど、[n]色んな意味で充実した一年だったな！[w][c:ff6a030100][c:ff78ffff780080]……",
-   "en": "Man, we're rushing around right up to New Year's,[n]huh![w]Well, we had our troubles, but it was a full year in[n]all kinds of ways![w][c:ff6a030100][c:ff78ffff780080]..."
+   "en": "Man, we're rushing around right up to[n]New Year's, huh![w]Well, we had our troubles, but it was a full year in[n]all kinds of ways![w][c:ff6a030100][c:ff78ffff780080]..."
   },
   {
    "id": "004171",
@@ -1305,7 +1305,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "バカモノ！　大掃除をしたか？[n]という意味ではないわ[w]心のススは払えたのかと尋ねているのだ",
-   "en": "Ye dolt! I wasn't asking if ye'd done the year-end[n]cleaning![w]I'm asking if ye managed to sweep the soot from yer[n]HEART."
+   "en": "Ye dolt! I wasn't asking if ye'd done the[n]year-end cleaning![w]I'm asking if ye managed to sweep the[n]soot from yer HEART."
   },
   {
    "id": "0046ec",
@@ -1396,7 +1396,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "序盤は鞍馬でおねんねしてたし……",
-   "en": "I mean, you spent the first stretch napping at[n]Kurama..."
+   "en": "I mean, you spent the first stretch[n]napping at Kurama..."
   },
   {
    "id": "004b38",
@@ -1410,7 +1410,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "らくだいせ～が、あったとさ～[n]てんしょうかんに、あったとさ～[w]にねんたったら、どうきゅうせ～[n]ひゃくねんたったら、かきゅうせ～[w]でっかいでっかい、らくだいせ～[n]う～ん、だぶってま～～～す！",
-   "en": "Once there was a flunker boooy, at Tenshoukan was[n]heee![w]Two more years and he will beee in the same class[n]as meee![w]A hundred years and he will beee in a lower grade[n]than meee![w]Great big, great big flunker boooy...[n]Mmm, he's a re-pea-ter, yessireee!"
+   "en": "Once there was a flunker boooy, at[n]Tenshoukan was heee![w]Two more years and he will beee in the same class[n]as meee![w]A hundred years and he will beee in a lower grade[n]than meee![w]Great big, great big flunker boooy...[n]Mmm, he's a re-pea-ter, yessireee!"
   },
   {
    "id": "004c1f",
@@ -1439,14 +1439,14 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "だよね～！　やっぱし、かなえちゃんは[n]らくだいせ～なのであった～！",
-   "en": "Riiight!? See, see, Kanae-chan was a flunker boy all[n]alooong!"
+   "en": "Riiight!? See, see, Kanae-chan was a[n]flunker boy all alooong!"
   },
   {
    "id": "004d59",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "だよね～！　やっぱし、かなえちゃんは[n]らくだいせ～なのであった～！",
-   "en": "Riiight!? See, see, Kanae-chan was a flunker boy all[n]alooong!"
+   "en": "Riiight!? See, see, Kanae-chan was a[n]flunker boy all alooong!"
   },
   {
    "id": "004dcb",
@@ -1579,7 +1579,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "質実剛健を誓い、[n]正義の験力に開眼し、はや数年……[w][c:ff69070203]この宝蔵院　鼎、よもや小娘に[n]いたぶられ、年が暮れゆくとは……",
-   "en": "[w]'Tis years now since I swore to live plain and[n]sturdy,[w]and opened my eyes to the gen power of justice...[w][c:ff69070203]And now I, Kanae Houzouin, must see the year out[n]tormented by a wee slip of a girl..."
+   "en": "[w]'Tis years now since I swore to live[n]plain and sturdy,[w]and opened my eyes to the gen power of justice...[w][c:ff69070203]And now I, Kanae Houzouin, must see the year out[n]tormented by a wee slip of a girl..."
   },
   {
    "id": "00546b",
@@ -1649,7 +1649,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なに、急に……変な声出すな～",
-   "en": "Where'd that come from...? Don't make weird[n]noises!"
+   "en": "Where'd that come from...? Don't[n]make weird noises!"
   },
   {
    "id": "005840",

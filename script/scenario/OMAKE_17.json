@@ -14,14 +14,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あ、それから御神君、[w]宝蔵院さんは、２０才ですが、[n]ウチの在校生です[w]年齢的な話題は、禁句ですから、[n]気をつけてくださいね[w]それじゃあ、僕はこれで……",
-   "en": "Oh, and Mikami-kun, um...[w]Houzouin-san is twenty, but he's still a student[n]here.[w]Anything to do with his age is taboo, so please be[n]careful.[w]Well then, I'll be off now..."
+   "en": "Oh, and Mikami-kun, um...[w]Houzouin-san is twenty, but he's still[n]a student here.[w]Anything to do with his age is taboo, so[n]please be careful.[w]Well then, I'll be off now..."
   },
   {
    "id": "0001d6",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイ、傷つけるようなこと[n]言ってしもうたようやね……[c:ff78ffff780080][w][c:ff690a0103]人には、それぞれ知られたくない[n]過去があるんやもんなぁ……",
-   "en": "Looks like I went and said somethin' that hurt the[n]guy...[c:ff78ffff780080][w][c:ff690a0103]Everybody's got a past they'd sooner keep quiet,[n]don't they..."
+   "en": "Looks like I went and said somethin'[n]that hurt the guy...[c:ff78ffff780080][w][c:ff690a0103]Everybody's got a past they'd sooner keep quiet,[n]don't they..."
   },
   {
    "id": "000262",
@@ -37,7 +37,7 @@
    "speaker": "御神",
    "joined": "before",
    "jp": "あやまらなアカン……",
-   "en": "I gotta tell him I'm sorry..."
+   "en": "I gotta tell him I'm sorry... "
   },
   {
    "id": "0002b5",
@@ -52,7 +52,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "ふん！！　",
-   "en": "Hngh!!"
+   "en": "Hngh!! "
   },
   {
    "id": "000392",

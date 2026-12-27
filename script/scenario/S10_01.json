@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いい子ちゃんたちは、言うことが違うね[w]あたしら劣等生には、[n]競争意識ってモンが必要なんだって！！",
-   "en": "Listen to the goody-goodies talk.[w]Us dunces need a little thing called competitive[n]spirit!!"
+   "en": "Listen to the goody-goodies talk.[w]Us dunces need a little thing called[n]competitive spirit!!"
   },
   {
    "id": "0007d0",
@@ -221,14 +221,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいよ、どうせ、勝負になんないし……",
-   "en": "Fine by me. It'd be no contest with you two[n]anyway..."
+   "en": "Fine by me. It'd be no contest with[n]you two anyway..."
   },
   {
    "id": "000972",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんじゃ、[c:ff32030003000000][c:ff340300]、[n]コーちゃん、いくよ～！！",
-   "en": "All right, [c:ff32030003000000][c:ff340300], Kou-chan, here we[n]go!!"
+   "en": "All right, [c:ff32030003000000][c:ff340300],[n]Kou-chan, here we go!!"
   },
   {
    "id": "0009ab",
@@ -249,7 +249,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]……[n][c:ff6a0a0200]揃いも揃って１５８位か……[w]ワイの下、二人はオノレらやと[n]思っとったんやが……",
-   "en": "...[p:20] ...[n][c:ff6a0a0200]All three of us, 158th place...?[w]And here I figured the two below me had to be you[n]guys..."
+   "en": "...[p:20] ...[n][c:ff6a0a0200]All three of us, 158th place...?[w]And here I figured the two below me[n]had to be you guys..."
   },
   {
    "id": "000a82",
@@ -361,7 +361,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "大きな部屋というわけじゃないから[n]女子だけでやろうって……[w]前回の会議で提案したの……[n]伽月さんですよ？",
-   "en": "\"It's not that big a room. Us girls can handle it[n]ourselves...\"[w]The one who proposed that at the last meeting...[n]was you, Kazuki-san."
+   "en": "\"It's not that big a room. Us girls can[n]handle it ourselves...\"[w]The one who proposed that at the last meeting...[n]was you, Kazuki-san."
   },
   {
    "id": "000eb3",
@@ -382,7 +382,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "「男子は作業も雑やし、[n]　いるだけジャマ～」[w]とか言っとったやろが！",
-   "en": "\"Boys do a sloppy job, and they're just in the[n]waaay.\"[w]That's what ya told us, ain't it!?"
+   "en": "\"Boys do a sloppy job, and they're[n]just in the waaay.\"[w]That's what ya told us, ain't it!?"
   },
   {
    "id": "000f75",

@@ -47,7 +47,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まったく、お前らは[n]意識を戦う方へ集中させおって！",
-   "en": "Honestly, all you lot could think about was the[n]fighting!"
+   "en": "Honestly, all you lot could think about[n]was the fighting!"
   },
   {
    "id": "0002cd",
@@ -294,7 +294,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "次は美沙紀ちゃんと組んでもらうからね",
-   "en": "[w]Next time, you'll be teaming up with Misaki-chan,[n]okay?"
+   "en": "[w]Next time, you'll be teaming up with[n]Misaki-chan, okay?"
   },
   {
    "id": "000b7e",
@@ -357,7 +357,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20][c:ff6a020200]血統子息ということか？[w][c:ff69020103]天魔と戦うのに[n]そんな理屈は関係ないだろう",
-   "en": "...[p:20][c:ff6a020200]You mean because she's from one of the old[n]bloodlines?[w][c:ff69020103]What does that have to do with fighting tenma?"
+   "en": "...[p:20][c:ff6a020200]You mean because she's from one of[n]the old bloodlines?[w][c:ff69020103]What does that have to do with fighting tenma?"
   },
   {
    "id": "000f06",

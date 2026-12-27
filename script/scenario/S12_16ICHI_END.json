@@ -82,7 +82,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "だからさ、[p:30]今度は、[p:10]あたしが守るんだ",
-   "en": "[w]So[p:30] this time,[p:10] I'm gonna be the one who does the[n]protecting."
+   "en": "[w]So[p:30] this time,[p:10] I'm gonna be the one who[n]does the protecting."
   },
   {
    "id": "00030e",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ほら、[p:10]一年前、[p:30]この丘で言ったこと、[p:10][n]覚えてる？",
-   "en": "Hey,[p:10] a year ago,[p:30] what I said up on this hill...[p:10] You[n]remember?"
+   "en": "Hey,[p:10] a year ago,[p:30] what I said up on this[n]hill...[p:10] You remember?"
   },
   {
    "id": "000461",
@@ -182,7 +182,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ふぅ……[p:30]よーし！[p:40][n]しょうがないから教えてやるよ！",
-   "en": "Phew...[p:30] Okaaay![p:40] Guess I got no choice, so I'll tell[n]you!"
+   "en": "Phew...[p:30] Okaaay![p:40] Guess I got no[n]choice, so I'll tell you!"
   },
   {
    "id": "000718",

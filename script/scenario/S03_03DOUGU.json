@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "[c:ff32030004000000][c:ff340300]、こんにちは[n]お買い物ですか？",
-   "en": "Oh, [c:ff32030004000000][c:ff340300], hello. Are you here to[n]shop?"
+   "en": "Oh, [c:ff32030004000000][c:ff340300], hello. Are you here to shop?"
   },
   {
    "id": "0000e7",
@@ -157,7 +157,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "よかった……[n][c:ff32030004000000][c:ff340300]も花が好きなんですね",
-   "en": "I'm so glad... [c:ff32030004000000][c:ff340300], you like flowers,[n]too."
+   "en": "I'm so glad... [c:ff32030004000000][c:ff340300], you[n]like flowers, too."
   },
   {
    "id": "0008b5",
@@ -199,7 +199,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "よかった……[n][c:ff32030004000000][c:ff340300]も花が好きなんですね",
-   "en": "I'm so glad... [c:ff32030004000000][c:ff340300], you like flowers,[n]too."
+   "en": "I'm so glad... [c:ff32030004000000][c:ff340300], you[n]like flowers, too."
   },
   {
    "id": "0009c9",
@@ -254,7 +254,7 @@
    "speaker": "若林",
    "joined": "before",
    "jp": "本当にごめんなさい[n]花のことになるとつい……[w][c:ff69040203]今日は那須乃さんのお世話がないし、[n]自由だなぁって思っ……",
-   "en": "[w]I'm really sorry. When it comes to flowers, I just[n]can't...[w][c:ff69040203]I don't have to look after Nasuno-san today, so I[n]was just thinking how nice it is to be free--"
+   "en": "[w]I'm really sorry. When it comes to[n]flowers, I just can't...[w][c:ff69040203]I don't have to look after Nasuno-san today, so I[n]was just thinking how nice it is to be free--"
   },
   {
    "id": "000b29",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "あ～、[p:20]今日の稽古はぁ～[n]その～[p:20]、なんだ～……",
-   "en": "Errr,[p:20] today's training, it's, uhhh...[p:20] how do I say[n]this..."
+   "en": "Errr,[p:20] today's training, it's, uhhh...[p:20][n]how do I say this..."
   },
   {
    "id": "00108e",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "今日の稽古は頭を使うんだ！[n]頭脳だ、頭脳！",
-   "en": "Today we train with our heads! Brains, I tell ye,[n]brains!"
+   "en": "Today we train with our heads! Brains,[n]I tell ye, brains!"
   },
   {
    "id": "00110d",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、用事思い出した！[n]すいませんが失礼しま～す！",
-   "en": "Oh, I just remembered I got a thing! Sorry, gotta[n]ruuun!"
+   "en": "Oh, I just remembered I got a thing![n]Sorry, gotta ruuun!"
   },
   {
    "id": "001174",

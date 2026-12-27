@@ -40,7 +40,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でもまあ、[p:60]郷に迷惑かかるのも[p:40][n]解ってるしぃ",
-   "en": "But, well,[p:60] I totally know[p:40] I'd be a pain for the[n]village..."
+   "en": "But, well,[p:60] I totally know[p:40] I'd be a pain[n]for the village..."
   },
   {
    "id": "000232",
@@ -103,7 +103,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……今はもう……[p:30]本気なんだから！[p:50][n]……自分でもわからないの！",
-   "en": "...Now[p:30] I'm serious, okay!?[p:50] ...I don't even get it[n]myself!"
+   "en": "...Now[p:30] I'm serious, okay!?[p:50] ...I don't[n]even get it myself!"
   },
   {
    "id": "00049a",

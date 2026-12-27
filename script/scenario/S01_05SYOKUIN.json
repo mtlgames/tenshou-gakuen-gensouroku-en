@@ -168,7 +168,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そっか、天照郷は[n]郷全体が古くさいからねー",
-   "en": "Yeah? Well, everything in Tenshou Village is[n]ancient."
+   "en": "Yeah? Well, everything in Tenshou[n]Village is ancient."
   },
   {
    "id": "000904",
@@ -260,7 +260,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]何、それ？[n]説得してるつもり？　",
-   "en": "...[p:20][c:ff6a030200]What's that?[n]You trying to talk me out of it?"
+   "en": "...[p:20][c:ff6a030200]What's that?[n]You trying to talk me out of it? "
   },
   {
    "id": "000c7b",

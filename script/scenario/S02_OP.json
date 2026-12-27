@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あら、[p:20]クールなんだ、[p:20]拓実様は……[p:20][n]総代のお気にだしさ[w][c:ff69030103]いいよ、[p:20]どーせ、あたしなんか！[p:20][n][c:ff69030203]味方はアンタだけよっ！　",
-   "en": "Oh my,[p:20] aren't we cool,[p:20] Takumi-sama...[p:20] Then again,[n]you ARE the President's pet.[w][c:ff69030103]Fine![p:20] Who cares about little old me, anyway![p:20][n][c:ff69030203]You're the only one on my side!"
+   "en": "Oh my,[p:20] aren't we cool,[p:20] Takumi-sama...[p:20] Then again,[n]you ARE the President's pet.[w][c:ff69030103]Fine![p:20] Who cares about little old me, anyway![p:20][n][c:ff69030203]You're the only one on my side! "
   },
   {
    "id": "000558",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]ん……",
-   "en": "...[p:20]Mm..."
+   "en": "...[p:20]Mm... "
   },
   {
    "id": "000fef",
@@ -432,7 +432,7 @@
    "kind": "dlg",
    "speaker": "少女(琴音)",
    "jp": "ピョン、[p:20]ピョン…[p:40][n]うっさぎが～…",
-   "en": "Hop,[p:20] hop...[p:40][n]Little bunnyyy..."
+   "en": "Hop,[p:20] hop...[p:40][n]Little bunnyyy... "
   },
   {
    "id": "001521",
@@ -650,7 +650,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははっ、[p:20][c:ff340100]は[n]寂しがりやだかんね[w]あたしがいないとダメなのよ！　",
-   "en": "Haha,[p:20] well, [c:ff340100] here gets lonely real easy.[w]He's hopeless without me!"
+   "en": "Haha,[p:20] well, [c:ff340100] here gets lonely real easy.[w]He's hopeless without me! "
   },
   {
    "id": "001d9d",
@@ -727,7 +727,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……",
-   "en": "Um..."
+   "en": "Um... "
   },
   {
    "id": "002009",

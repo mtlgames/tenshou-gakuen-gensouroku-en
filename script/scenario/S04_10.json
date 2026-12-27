@@ -231,7 +231,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "それにしてもタフやねんな[n]あんたらは……",
-   "en": "Gotta hand it to ya, though, you two are tough as[n]nails..."
+   "en": "Gotta hand it to ya, though, you two[n]are tough as nails..."
   },
   {
    "id": "000aec",
@@ -413,7 +413,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "いえ、私がルートを遠く取りすぎて[n]しまったようで……[w][c:ff69050103]ご心配お掛けしました",
-   "en": "No, it was I who led us along too roundabout a[n]route...[w][c:ff69050103]I apologize for causing you concern."
+   "en": "No, it was I who led us along too[n]roundabout a route...[w][c:ff69050103]I apologize for causing you concern."
   },
   {
    "id": "0015a7",
@@ -427,7 +427,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "でも、みんなゴールしてくれて[n]良かったわ～",
-   "en": "But you all made it to the goal, and that's what[n]counts!"
+   "en": "But you all made it to the goal, and[n]that's what counts!"
   },
   {
    "id": "00160d",
@@ -448,7 +448,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それより先生、[n]私たちの予選の結果は……",
-   "en": "More to the point, Sensei, our result in the[n]preliminaries..."
+   "en": "More to the point, Sensei, our result in[n]the preliminaries..."
   },
   {
    "id": "0016ad",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほ……",
-   "en": "Oh..."
+   "en": "Oh... "
   },
   {
    "id": "0017e2",
@@ -608,7 +608,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですか、本番になるのが[n]待ち遠しいですね",
-   "en": "I see. You can hardly wait for the day to come,[n]then."
+   "en": "I see. You can hardly wait for the[n]day to come, then."
   },
   {
    "id": "001e22",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私ですか？　",
-   "en": "Me?"
+   "en": "Me? "
   },
   {
    "id": "001f99",
@@ -818,7 +818,7 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "なぁ、",
-   "en": "Heeey,"
+   "en": "Heeey, "
   },
   {
    "id": "002807",
@@ -1024,7 +1024,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人の本気は[n]誰も見たコトないからね……",
-   "en": "Thing is, nobody's ever seen the President go all[n]out..."
+   "en": "Thing is, nobody's ever seen the[n]President go all out..."
   },
   {
    "id": "00314c",
@@ -1053,7 +1053,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんだかんだで、[n]あんさんは、ポジティヴやなぁ",
-   "en": "Say what ya like, you're one positive gal, ya know[n]that?"
+   "en": "Say what ya like, you're one positive[n]gal, ya know that?"
   },
   {
    "id": "00324f",

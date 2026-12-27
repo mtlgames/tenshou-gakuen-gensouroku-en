@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私、嘉瀬さんから聞きました、[n]月詠のこと……[w]その際、[p:20]くわしいことは、[n][c:ff32030001000000][c:ff340300]から聞くようにと…[w][c:ff69010103]それで、今日中にどうしても話が[n]しておきたくて……",
-   "en": "I heard from Kaze-san about what is happening at[n]Tsukuyomi...[w]She said[p:20] that I should ask you for the details,[n][c:ff32030001000000][c:ff340300]...[w][c:ff69010103]And so I very much wanted to speak with you[n]before the day is over..."
+   "en": "I heard from Kaze-san about what is[n]happening at Tsukuyomi...[w]She said[p:20] that I should ask you for the[n]details, [c:ff32030001000000][c:ff340300]...[w][c:ff69010103]And so I very much wanted to speak with you[n]before the day is over..."
   },
   {
    "id": "0001bc",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すでに伽月さんと御神君には[n]声をかけてあります[w]紫陽花まで、来ていただけますか？",
-   "en": "I have already sent word to Kazuki-san and[n]Mikami-kun.[w]Would you come to Ajisai?"
+   "en": "I have already sent word to Kazuki-san[n]and Mikami-kun.[w]Would you come to Ajisai?"
   },
   {
    "id": "000284",
@@ -89,7 +89,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイらとアンタら、[p:20][n]ホンマ色々あったけど…[w]今は、一つ屋根の下、[p:20][n]ワイらを迎え入れてくれた…[w]今、[p:20]ワイらは、[n]ペンタファングであるとともに[w]天照館執行部員の一員や",
-   "en": "You folks and us,[p:20] we've really been through a whole[n]lot...[w]But now ya took us in,[p:20] and we're all livin' under[n]one roof...[w]Right now,[p:20] we're the Penta Fang,[w]but we're members of Tenshoukan's Executive[n]Committee, too."
+   "en": "You folks and us,[p:20] we've really been[n]through a whole lot...[w]But now ya took us in,[p:20] and we're all livin' under[n]one roof...[w]Right now,[p:20] we're the Penta Fang,[w]but we're members of Tenshoukan's Executive[n]Committee, too."
   },
   {
    "id": "00059a",
@@ -180,7 +180,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふ、[c:ff32030001000000][c:ff340300]もそんなこと、[n]心配してたんですか？",
-   "en": "Hehe, were you worried about such a thing, too,[n][c:ff32030001000000][c:ff340300]?"
+   "en": "Hehe, were you worried about such a thing,[n]too, [c:ff32030001000000][c:ff340300]?"
   },
   {
    "id": "000a6c",
@@ -327,7 +327,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんたら、ホンマにエエ！！[p:20][n]カッコエエ女や！！",
-   "en": "You two are the BEST!![p:20] The coolest ladies there[n]are!!"
+   "en": "You two are the BEST!![p:20] The coolest[n]ladies there are!!"
   }
  ]
 }

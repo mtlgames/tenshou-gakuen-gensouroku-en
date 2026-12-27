@@ -133,7 +133,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "えー、お早うございます[n]本日は特に連絡事項はありません[w]えー、まあ昇段演武が近いとはいえ[n]稽古のやりすぎで体調を崩さないように[w]それから、もうひとつだけ……[w]以前から募集しておりました[n]東京の月詠学院との交歓学生の件ですが[w]希望者がいなかったので[n]学校側で指名することになりました",
-   "en": "Ahem, good morning, everyone. There are no[n]particular announcements today.[w]Ahem, well, I do know the promotion bouts are[n]coming up,[w]but please don't ruin your health by overdoing your[n]training.[w]Oh, and just one more thing...[w]It concerns the exchange student we are to send to[n]Tsukuyomi Academy in Tokyo,[w]for which we have been seeking volunteers.[w]As nobody came forward, it has been decided that[n]the school will name someone."
+   "en": "Ahem, good morning, everyone. There are no[n]particular announcements today.[w]Ahem, well, I do know the promotion bouts are[n]coming up,[w]but please don't ruin your health by[n]overdoing your training.[w]Oh, and just one more thing...[w]It concerns the exchange student we are to send to[n]Tsukuyomi Academy in Tokyo,[w]for which we have been seeking volunteers.[w]As nobody came forward, it has been decided that[n]the school will name someone."
   },
   {
    "id": "000a3b",
@@ -147,21 +147,21 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "もちろん、各教科の成績についても[n]考査されますが[w]本人の資質が大きな評価になります",
-   "en": "Your grades in each subject will be considered, of[n]course,[w]but the greatest weight will be given to your[n]individual qualities."
+   "en": "Your grades in each subject will be[n]considered, of course,[w]but the greatest weight will be given to your[n]individual qualities."
   },
   {
    "id": "000b20",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "（どうせ、執行部の誰かが飛ばされる[n]　デキレースなんでしょうが……）[w][c:ff6a030200][c:ff69030103]評価というと、優秀な生徒か、または[n]いらない生徒が行くって事ですか？[w]片道切符ですよね……[p:20]確か今回は",
-   "en": "(Bet the whole thing's rigged, and somebody from[n]the Committee's getting shipped off...)[w][c:ff6a030200][c:ff69030103]So how's that gonna work? Do you send your best[n]student, or somebody you can do without?[w]It's a one-way ticket, right...?[p:20] This time around, I[n]mean."
+   "en": "(Bet the whole thing's rigged, and somebody from[n]the Committee's getting shipped off...)[w][c:ff6a030200][c:ff69030103]So how's that gonna work? Do you send your best[n]student, or somebody you can do without?[w]It's a one-way ticket, right...?[p:20] This time[n]around, I mean."
   },
   {
    "id": "000bf0",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "一之瀬さん……[p:20][c:ff69170103]解ってください[n]私だってつらいんです……[w]この郷で生活する皆さんであれば、[n]お解りでしょうが……[w][c:ff69170203]決定事項は、絶対です……[w]この件に関しましては、後ほど、改めて[n]みなさんにご報告することになります[w][c:ff6a170100]……",
-   "en": "Ichinose-san...[p:20] [c:ff69170103]Please understand.[n]This is painful for me, too...[w]I'm sure all of you who live in this village are well[n]aware...[w][c:ff69170203]that what has been decided is absolute...[w]I shall be reporting to you all on this matter again[n]at a later time.[w][c:ff6a170100]..."
+   "en": "Ichinose-san...[p:20] [c:ff69170103]Please understand.[n]This is painful for me, too...[w]I'm sure all of you who live in this[n]village are well aware...[w][c:ff69170203]that what has been decided is absolute...[w]I shall be reporting to you all on this matter again[n]at a later time.[w][c:ff6a170100]..."
   },
   {
    "id": "000ceb",
@@ -175,7 +175,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "石見教官のあの態度、[n]なんだか雲行きがあやしいぞ……[w][c:ff69030103]執行部のいらないメンツといえば……[n]あたしか……[p:20][c:ff69030203]アンタだよ、[c:ff32030003000000][c:ff340300]",
-   "en": "The way Teach was acting...[n]I smell trouble.[w][c:ff69030103]If we're talking Committee members nobody[n]needs...[w]that's gotta be me...[p:20] [c:ff69030203]or you, [c:ff32030003000000][c:ff340300]."
+   "en": "The way Teach was acting...[n]I smell trouble.[w][c:ff69030103]If we're talking Committee members[n]nobody needs...[w]that's gotta be me...[p:20] [c:ff69030203]or you, [c:ff32030003000000][c:ff340300]."
   },
   {
    "id": "000e2b",

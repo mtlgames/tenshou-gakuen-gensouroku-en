@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]……[n]総代は……[p:20]綾人様は……？[w]法眼に深手を負わされてから[n]どうなったのですか？[w]戻ってらっしゃらないんですか？",
-   "en": "[c:ff32030001000000][c:ff340300]... Where is the President...?[p:20][n]Where is Ayahito-sama...?[w]After Hougen wounded him so badly, what[n]happened?[w]Is he not coming back?"
+   "en": "[c:ff32030001000000][c:ff340300]... Where is the President...?[p:20][n]Where is Ayahito-sama...?[w]After Hougen wounded him so badly,[n]what happened?[w]Is he not coming back?"
   },
   {
    "id": "00037f",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001092",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "00116f",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001245",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "00131d",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001402",
@@ -580,7 +580,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "0014e7",
@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "0015a7",
@@ -615,14 +615,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですか、自らをさらしてまで……[w]……",
-   "en": "I see. He went so far as to put himself in harm's[n]way...[w]..."
+   "en": "I see. He went so far as to put himself[n]in harm's way...[w]..."
   },
   {
    "id": "00164e",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001671",
@@ -650,7 +650,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001756",
@@ -678,7 +678,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "00183b",
@@ -706,7 +706,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001914",
@@ -734,7 +734,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "0019ed",
@@ -748,14 +748,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "法眼ほどの男も葬ってしまった[n][c:ff32030001000000][c:ff340300]の力は……[w][c:ff6a010100]いえ……",
-   "en": "To have laid low even a man like Hougen...[n][c:ff32030001000000][c:ff340300], your power is...[w][c:ff6a010100]No, never mind..."
+   "en": "To have laid low even a man like Hougen...[n][c:ff32030001000000][c:ff340300], your power is...[w][c:ff6a010100]No, never mind... "
   },
   {
    "id": "001aa0",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001abe",
@@ -769,14 +769,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "法眼ほどの男も葬ってしまった[n][c:ff32030001000000][c:ff340300]の力は……[w][c:ff6a010100]いえ……",
-   "en": "To have laid low even a man like Hougen...[n][c:ff32030001000000][c:ff340300], your power is...[w][c:ff6a010100]No, never mind..."
+   "en": "To have laid low even a man like Hougen...[n][c:ff32030001000000][c:ff340300], your power is...[w][c:ff6a010100]No, never mind... "
   },
   {
    "id": "001b71",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001b8f",
@@ -804,7 +804,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001c6a",
@@ -832,7 +832,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001d45",
@@ -853,7 +853,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お疲れ様でした……",
-   "en": "Thank you for all you have done..."
+   "en": "Thank you for all you've done..."
   },
   {
    "id": "001e41",
@@ -881,7 +881,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "先生、すぐに捕捉を始めましょう[n]まだ総代の残留験力を探れます[w]それから、月詠の皆さんも彼の地へ[n]赴いていると聞いています[w]大至急、収容の手配を！[w]今、東京に返すのは[n]得策ではないようです",
-   "en": "Sensei, let us begin the search at once. We can still[n]trace what remains of the President's gen power.[w]I have also heard that the Tsukuyomi students went[n]to that place.[w]Please arrange to take them in, as quickly as[n]possible![w]It does not seem wise to send them back to Tokyo[n]now."
+   "en": "Sensei, let us begin the search at once. We can still[n]trace what remains of the President's gen power.[w]I have also heard that the Tsukuyomi students went[n]to that place.[w]Please arrange to take them in, as[n]quickly as possible![w]It does not seem wise to send them[n]back to Tokyo now."
   },
   {
    "id": "002028",
@@ -916,7 +916,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "……[p:20][c:ff6a180200]そうですね、手配しましょう……[n]何％かの邪の波動が防げたのです[w][c:ff69180103]大きな代償と、[c:ff340000]クンの大英断[p:20][n][c:ff6a180100]……[p:20][c:ff6a180200]それは、今の執行部にとって……",
-   "en": "...[p:20][c:ff6a180200]You're right. I'll make the arrangements... We did[n]manage to hold back some part of that wave of evil.[w][c:ff69180103]At a great price, and by [c:ff340000]-kun's brave[n]decision.[p:20][w][c:ff6a180100]...[p:20][c:ff6a180200]And for the Committee as it is now, that's..."
+   "en": "...[p:20][c:ff6a180200]You're right. I'll make the arrangements... We did[n]manage to hold back some part of that wave of evil.[w][c:ff69180103]At a great price, and by[n][c:ff340000]-kun's brave decision.[p:20][w][c:ff6a180100]...[p:20][c:ff6a180200]And for the Committee as it is now, that's..."
   },
   {
    "id": "0021c7",
@@ -930,7 +930,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "この言い方でいいのね、紫上参事？",
-   "en": "Is that the right way to put it, Councilor[n]Shinokami?"
+   "en": "Is that the right way to put it,[n]Councilor Shinokami?"
   },
   {
    "id": "002257",

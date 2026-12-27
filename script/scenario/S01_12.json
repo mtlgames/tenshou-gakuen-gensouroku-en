@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "え？　",
-   "en": "Huh?"
+   "en": "Huh? "
   },
   {
    "id": "0001f0",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははは、いや～……",
-   "en": "Hahaha, yeah, well..."
+   "en": "Hahaha, yeah, well... "
   },
   {
    "id": "00033b",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "えー、おはようございます[w]いよいよ胆力の行が開始されますが[n]皆さんコンディションはいかがですか？[w][c:ff69170103]毎年、恒例の精神修養なので[n]特に説明は必要ないでしょうが……",
-   "en": "Ahem, good morning, everyone.[w]The Trial of Courage is about to begin at last. Are[n]we all in good condition?[w][c:ff69170103]It is our customary yearly exercise in mental[n]discipline,[w]so I daresay it needs no particular explanation..."
+   "en": "Ahem, good morning, everyone.[w]The Trial of Courage is about to begin at last. Are[n]we all in good condition?[w][c:ff69170103]It is our customary yearly exercise in[n]mental discipline,[w]so I daresay it needs no particular explanation..."
   },
   {
    "id": "000440",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ご老人の話は[n]しっかり聞いておかなきゃ",
-   "en": "You really should listen when your elders are[n]speaking."
+   "en": "You really should listen when your[n]elders are speaking."
   },
   {
    "id": "0007bd",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも、あの方……[p:20]郷司様は[n]この郷の一番偉い方なんですよね[w]その上、ここの名誉理事長だって……",
-   "en": "But that gentleman...[p:20] Chief-sama is the most[n]important person in the village, isn't he?[w]And honorary chairman of the school on top of[n]that..."
+   "en": "But that gentleman...[p:20] Chief-sama is the most[n]important person in the village, isn't he?[w]And honorary chairman of the school[n]on top of that..."
   },
   {
    "id": "0008be",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいね～、さすがっ、頼りにしてるよっ",
-   "en": "Niiice, that's what I like to hear! I'm counting on[n]ya!"
+   "en": "Niiice, that's what I like to hear! I'm[n]counting on ya!"
   },
   {
    "id": "000adb",

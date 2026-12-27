@@ -243,7 +243,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "どうです？[n]そこの草むらは……[c:ff6a080103][p:20]……",
-   "en": "Any luck?[n]What about that patch of grass...[c:ff6a080103][p:20]..."
+   "en": "Any luck?[n]What about that patch of grass...[c:ff6a080103][p:20]... "
   },
   {
    "id": "000a27",
@@ -423,7 +423,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "さぁ、私もそろそろ戻りますから[n]君達も……",
-   "en": "Well, I'd best be getting back myself, so all of you,[n]too..."
+   "en": "Well, I'd best be getting back myself,[n]so all of you, too..."
   },
   {
    "id": "001118",
@@ -478,7 +478,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "一之瀬さん、そこはもう案内して[n]もらいましたけど……",
-   "en": "Um, Ichinose-san? You've already shown us that[n]one..."
+   "en": "Um, Ichinose-san? You've already[n]shown us that one..."
   },
   {
    "id": "0013ee",
@@ -578,7 +578,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ずいぶんと変わった技もってるね！",
-   "en": "[w]That's some seriously weird technique you've got[n]there!"
+   "en": "[w]That's some seriously weird technique[n]you've got there!"
   },
   {
    "id": "00199b",
@@ -592,14 +592,14 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "初めて、この能力に気がついたのは[n]３年ほど前ですが……",
-   "en": "I only noticed I could do it about three years ago,[n]though..."
+   "en": "I only noticed I could do it about three[n]years ago, though..."
   },
   {
    "id": "001a25",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "はぁ～ん、[p:20]しかし、[n]一芸どころの騒ぎじゃないね",
-   "en": "Huuuh.[p:20] Man, that's way more than some party[n]trick."
+   "en": "Huuuh.[p:20] Man, that's way more than[n]some party trick."
   },
   {
    "id": "001a63",
@@ -662,14 +662,14 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "特別な環境で、自分を鍛えてみるのも[n]良いかと考えて……[w]思い切ってお世話になろうと[n]決心したわけです",
-   "en": "I thought it might do me good to train myself[n]somewhere special, too...[w]So I made up my mind to take the plunge and[n]accept."
+   "en": "I thought it might do me good to train myself[n]somewhere special, too...[w]So I made up my mind to take the[n]plunge and accept."
   },
   {
    "id": "001dd0",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "郷に、こんな秘密があったとは[n]想像もつきませんでしたが",
-   "en": "I never imagined the village had a secret like this,[n]though."
+   "en": "I never imagined the village had a secret[n]like this, though."
   },
   {
    "id": "001e20",
@@ -774,7 +774,7 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "やはり伽月か……[p:20]しょうがない奴だな",
-   "en": "Kazuki. I might have known...[p:20] What am I to do with[n]you?"
+   "en": "Kazuki. I might have known...[p:20] What am[n]I to do with you?"
   },
   {
    "id": "002894",
@@ -901,7 +901,7 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "私は、もう少し様子を見てから[n]帰還するよ",
-   "en": "I will keep watch here a little longer before I[n]return."
+   "en": "I will keep watch here a little longer[n]before I return."
   },
   {
    "id": "002e09",
@@ -991,7 +991,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "え？　",
-   "en": "Huh?"
+   "en": "Huh? "
   },
   {
    "id": "0033ed",
@@ -1040,7 +1040,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははは、いや～……",
-   "en": "Hahaha, yeah, well..."
+   "en": "Hahaha, yeah, well... "
   },
   {
    "id": "003538",
@@ -1061,7 +1061,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "えー、おはようございます[w]いよいよ胆力の行が開始されますが[n]皆さんコンディションはいかがですか？[w][c:ff69170103]毎年、恒例の精神修養なので[n]特に説明は必要ないでしょうが……",
-   "en": "Ahem, good morning, everyone.[w]The Trial of Courage is about to begin at last. Are[n]we all in good condition?[w][c:ff69170103]It is our customary yearly exercise in mental[n]discipline,[w]so I daresay it needs no particular explanation..."
+   "en": "Ahem, good morning, everyone.[w]The Trial of Courage is about to begin at last. Are[n]we all in good condition?[w][c:ff69170103]It is our customary yearly exercise in[n]mental discipline,[w]so I daresay it needs no particular explanation..."
   },
   {
    "id": "00363d",
@@ -1117,7 +1117,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ご老人の話は[n]しっかり聞いておかなきゃ",
-   "en": "You really should listen when your elders are[n]speaking."
+   "en": "You really should listen when your[n]elders are speaking."
   },
   {
    "id": "0039ba",
@@ -1131,7 +1131,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも、あの方……[p:20]郷司様は[n]この郷の一番偉い方なんですよね[w]その上、ここの名誉理事長だって……",
-   "en": "But that gentleman...[p:20] Chief-sama is the most[n]important person in the village, isn't he?[w]And honorary chairman of the school on top of[n]that..."
+   "en": "But that gentleman...[p:20] Chief-sama is the most[n]important person in the village, isn't he?[w]And honorary chairman of the school[n]on top of that..."
   },
   {
    "id": "003abb",
@@ -1180,7 +1180,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいね～、さすがっ、頼りにしてるよっ",
-   "en": "Niiice, that's what I like to hear! I'm counting on[n]ya!"
+   "en": "Niiice, that's what I like to hear! I'm[n]counting on ya!"
   },
   {
    "id": "003cd8",
@@ -1726,7 +1726,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "言うねえ、[p:20]さすが総代の肝煎りィ！",
-   "en": "Big talk![p:20] No wonder the President handpicked[n]youuu!"
+   "en": "Big talk![p:20] No wonder the President[n]handpicked youuu!"
   },
   {
    "id": "005474",

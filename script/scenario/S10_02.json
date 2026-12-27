@@ -257,7 +257,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "少しは[p:50]宝蔵院さんを[n]見習ってくださいよ",
-   "en": "You could stand to learn[p:50] a little from[n]Houzouin-san."
+   "en": "You could stand to learn[p:50] a little[n]from Houzouin-san."
   },
   {
    "id": "000d0c",
@@ -458,7 +458,7 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "どうですか？　呉先生、ご機嫌は……",
-   "en": "How are we today, Kure-sensei? In good spirits, I[n]trust...?"
+   "en": "How are we today, Kure-sensei? In good[n]spirits, I trust...?"
   },
   {
    "id": "00178c",
@@ -493,14 +493,14 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "で、学院長は何を企んでらっしゃるの？[n]そろそろ真実を教えてくださらない？[w]真世紀がどうの、とかいう戯れ言は[n]聞き飽きましたわ",
-   "en": "So, Headmaster, what is it you're scheming?[n]Isn't it time you told me the truth?[w]I've heard quite enough of this True Century[n]nonsense."
+   "en": "So, Headmaster, what is it you're scheming?[n]Isn't it time you told me the truth?[w]I've heard quite enough of this True[n]Century nonsense."
   },
   {
    "id": "001954",
    "kind": "dlg",
    "speaker": "森",
    "jp": "また、先生……それが真実ですよ[n]天啓をバカにしてはいけません[w]この私に、神が下さった[n]啓示なのですから",
-   "en": "Come now, Sensei... That IS the truth.[n]One must not make light of divine inspiration.[w]It is a revelation that God has granted to me, after[n]all."
+   "en": "Come now, Sensei... That IS the truth.[n]One must not make light of divine inspiration.[w]It is a revelation that God has granted[n]to me, after all."
   },
   {
    "id": "0019d3",
@@ -508,7 +508,7 @@
    "speaker": "呉",
    "joined": "after",
    "jp": "天照郷の脈を弱め、[n]法眼というバケモノを使い、[w]さらには丹生の層を揺さぶり……[w]そんな大がかりに[n]何をしようとおっしゃいますか？[w]世界征服ですか？",
-   "en": "You weaken the veins of Tenshou Village, you[n]make use of that monster Hougen,[w]and on top of that you shake up the cinnabar[n]veins...[w]What do you mean to do on such a grand scale, I[n]wonder?[w]Conquer the world?"
+   "en": "You weaken the veins of Tenshou Village, you[n]make use of that monster Hougen,[w]and on top of that you shake up the[n]cinnabar veins...[w]What do you mean to do on such a[n]grand scale, I wonder?[w]Conquer the world?"
   },
   {
    "id": "001a74",
@@ -551,7 +551,7 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "何とでも言って下さって結構、[n]私に跪くのは、あなただろうからね……[w]私は心が広い、その時まで待ちますよ",
-   "en": "Call me whatever you please. You are the one who[n]will be kneeling before me, after all...[w]I am a generous man. I shall wait until that time[n]comes."
+   "en": "Call me whatever you please. You are the one who[n]will be kneeling before me, after all...[w]I am a generous man. I shall wait until[n]that time comes."
   },
   {
    "id": "001c79",
@@ -619,7 +619,7 @@
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "暦と昨今の１３連座の瓦解によって[n]天照郷の守護はやや落ち始めております",
-   "en": "By the turning of the calendar and the late collapse[n]of the Thirteen Linked Seals,[w]the protection over Tenshou Village hath begun to[n]wane."
+   "en": "By the turning of the calendar and the late collapse[n]of the Thirteen Linked Seals,[w]the protection over Tenshou Village[n]hath begun to wane."
   },
   {
    "id": "0021bf",
@@ -654,7 +654,7 @@
    "kind": "dlg",
    "speaker": "玉依",
    "jp": "それは、[c:ff340000]様に[n]対して向かっています[w]様々な局面で強い力を見せてきた[n][c:ff340000]様に対しての、[w]憎悪、[r:い]畏[r:けい]敬、果ては[r:きょう]興[r:　しゅ]趣まで[n]感じられ……[w]包み隠さない、むき出しの感情が[n]近づいてきていると……[w][c:ff69140103]天は申しております",
-   "en": "It is making its way toward [c:ff340000]-sama.[w]Toward [c:ff340000]-sama, who hath shown great[n]power at many a turn, I sense[w]hatred, awe, and even fascination...[w]Feelings naked and unconcealed are drawing[n]near...[w][c:ff69140103]So the heavens declare."
+   "en": "It is making its way toward [c:ff340000]-sama.[w]Toward [c:ff340000]-sama, who hath shown great[n]power at many a turn, I sense[w]hatred, awe, and even fascination...[w]Feelings naked and unconcealed are[n]drawing near...[w][c:ff69140103]So the heavens declare."
   },
   {
    "id": "002424",
@@ -702,7 +702,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それでは、皆さん[p:20][n]今年最初のＨＲを終了します[w]休み明けで、なかなか授業に[n]身が入らないでしょうが[w]皆さんも今年の４月には、最上級生です[p:20][n]明日からは、気を張っていきましょう[w]では、今日はこれまで",
-   "en": "Well then, everyone,[p:20] that concludes the first[n]homeroom of the year.[w]The break has only just ended, so I imagine it's[n]hard to put your hearts into your lessons,[w]but come April, you will all be in your final year.[p:20][w]Starting tomorrow, let's all make an effort to stay[n]focused.[w]That will be all for today."
+   "en": "Well then, everyone,[p:20] that concludes the first[n]homeroom of the year.[w]The break has only just ended, so I imagine it's[n]hard to put your hearts into your lessons,[w]but come April, you will all be in your final year.[p:20][w]Starting tomorrow, let's all make an[n]effort to stay focused.[w]That will be all for today."
   },
   {
    "id": "0027d9",
@@ -723,14 +723,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "今日は、二人とも……[p:20][n]居眠りばっかりでしたもんね",
-   "en": "You two did nothing but... um,[p:20] doze off all day[n]today."
+   "en": "You two did nothing but... um,[p:20] doze[n]off all day today."
   },
   {
    "id": "0028b3",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "最近、執行部のお役目もないし……[w][c:ff69030103]何て言うかさ……[p:20][n]生活にハリが出ないんだよね",
-   "en": "We haven't had any Committee duties lately,[n]either...[w][c:ff69030103]How do I put it...?[p:20][n]Life's got no zing to it, y'know?"
+   "en": "We haven't had any Committee[n]duties lately, either...[w][c:ff69030103]How do I put it...?[p:20][n]Life's got no zing to it, y'know?"
   },
   {
    "id": "002923",

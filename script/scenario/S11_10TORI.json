@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おお！　エエところに！[n][c:ff3203000a000000][c:ff340300]や、あーりませんか？",
-   "en": "Ooh! Perfect timin'! If it ain't my pal[n][c:ff3203000a000000][c:ff340300]!"
+   "en": "Ooh! Perfect timin'! If it ain't my[n]pal [c:ff3203000a000000][c:ff340300]!"
   },
   {
    "id": "000116",
@@ -73,7 +73,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何もないところやけど、[n]養生するにはエエとこや",
-   "en": "There ain't much here, but it's a good place to rest[n]up."
+   "en": "There ain't much here, but it's a good[n]place to rest up."
   },
   {
    "id": "000384",
@@ -129,7 +129,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、すまんな、[n]ちょっとええか？",
-   "en": "Sorry, [c:ff3203000a000000][c:ff340300]. Would ya give us a[n]minute?"
+   "en": "Sorry, [c:ff3203000a000000][c:ff340300]. Would ya[n]give us a minute?"
   },
   {
    "id": "000547",
@@ -634,7 +634,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]！！　笑とったんか？[n]ワイのことを……[w]浮かれとるワイを見て……[n]笑とったんか！？",
-   "en": "[c:ff3203000a000000][c:ff340300]!! Were ya laughin'? At me...[w]Ya saw me floatin' on air... and ya were laughin' at[n]me!?"
+   "en": "[c:ff3203000a000000][c:ff340300]!! Were ya laughin'? At me...[w]Ya saw me floatin' on air... and ya were[n]laughin' at me!?"
   },
   {
    "id": "0019fd",
@@ -860,7 +860,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "おい、コウちゃん[n]オレっちの話、聞いてる？[w][c:ff6a0c0100]……[p:20][c:ff690c0103][c:ff6a0c0203]ま、いっか……",
-   "en": "Hey, Kou-chan, are you listening to what I'm[n]saying?[w][c:ff6a0c0100]...[p:20][c:ff690c0103][c:ff6a0c0203]Ah, whatever..."
+   "en": "Hey, Kou-chan, are you listening to[n]what I'm saying?[w][c:ff6a0c0100]...[p:20][c:ff690c0103][c:ff6a0c0203]Ah, whatever..."
   },
   {
    "id": "00227f",
@@ -887,7 +887,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "[c:ff3203000a000000][c:ff340300]、すまんかったな[n]ワイはオノレのこと、誤解しとった",
-   "en": "[c:ff3203000a000000][c:ff340300], I'm sorry, pal. I got ya all[n]wrong."
+   "en": "[c:ff3203000a000000][c:ff340300], I'm sorry, pal. I[n]got ya all wrong."
   },
   {
    "id": "002405",
@@ -944,14 +944,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "すまんかった……[n]ホンマに辛いのはお前やもんな",
-   "en": "I'm sorry... You're the one who's really hurtin', ain't[n]ya?"
+   "en": "I'm sorry... You're the one who's really[n]hurtin', ain't ya?"
   },
   {
    "id": "0027a1",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "すまんかった……[n]ホンマに辛いのはお前やもんな",
-   "en": "I'm sorry... You're the one who's really hurtin', ain't[n]ya?"
+   "en": "I'm sorry... You're the one who's really[n]hurtin', ain't ya?"
   },
   {
    "id": "002817",
@@ -972,14 +972,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]ワイの悪い癖や[w]お前の気持ちも考えんと[n]口に出してもうて……",
-   "en": "...[p:20][c:ff6a0a0200]It's a bad habit of mine.[w]I go and blurt stuff out without thinkin' how ya[n]feel..."
+   "en": "...[p:20][c:ff6a0a0200]It's a bad habit of mine.[w]I go and blurt stuff out without[n]thinkin' how ya feel..."
   },
   {
    "id": "002956",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]ワイの悪い癖や[w]お前の気持ちも考えんと[n]口に出してもうて……",
-   "en": "...[p:20][c:ff6a0a0200]It's a bad habit of mine.[w]I go and blurt stuff out without thinkin' how ya[n]feel..."
+   "en": "...[p:20][c:ff6a0a0200]It's a bad habit of mine.[w]I go and blurt stuff out without[n]thinkin' how ya feel..."
   },
   {
    "id": "0029e0",
@@ -1000,28 +1000,28 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "すまんかった……[n]ホンマに辛いのはお前やもんな",
-   "en": "I'm sorry... You're the one who's really hurtin', ain't[n]ya?"
+   "en": "I'm sorry... You're the one who's really[n]hurtin', ain't ya?"
   },
   {
    "id": "002aff",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "すまんかった……[n]ホンマに辛いのはお前やもんな",
-   "en": "I'm sorry... You're the one who's really hurtin', ain't[n]ya?"
+   "en": "I'm sorry... You're the one who's really[n]hurtin', ain't ya?"
   },
   {
    "id": "002b4f",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]ワイの悪い癖や[w]お前の気持ちも考えんと[n]口に出してもうて……",
-   "en": "...[p:20][c:ff6a0a0200]It's a bad habit of mine.[w]I go and blurt stuff out without thinkin' how ya[n]feel..."
+   "en": "...[p:20][c:ff6a0a0200]It's a bad habit of mine.[w]I go and blurt stuff out without[n]thinkin' how ya feel..."
   },
   {
    "id": "002bbe",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]ワイの悪い癖や[w]お前の気持ちも考えんと[n]口に出してもうて……",
-   "en": "...[p:20][c:ff6a0a0200]It's a bad habit of mine.[w]I go and blurt stuff out without thinkin' how ya[n]feel..."
+   "en": "...[p:20][c:ff6a0a0200]It's a bad habit of mine.[w]I go and blurt stuff out without[n]thinkin' how ya feel..."
   },
   {
    "id": "002c2e",
@@ -1076,7 +1076,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お？　なんやなんや！！[w]やっぱ、ワイと[n]橘に会いに行く気になったんか？",
-   "en": "Oh? What's this, what's this!?[w]So ya feel like goin' to see Tachibana with me after[n]all?"
+   "en": "Oh? What's this, what's this!?[w]So ya feel like goin' to see Tachibana[n]with me after all?"
   },
   {
    "id": "0030b3",
@@ -1157,7 +1157,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "衛星画像に、特殊なフィルターを[n]かけた画像がこれ",
-   "en": "And this is the satellite image with a special filter[n]applied."
+   "en": "And this is the satellite image with a[n]special filter applied."
   },
   {
    "id": "003487",
@@ -1171,7 +1171,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "十ヶ月ほど前の気脈の流れだ[n]色の濃いところは力の大きい場所……[w]これだけ明確なパワーが[n]出入りしているのは、恐るべきことだな[w]これが、天照郷の防御を示した[n]特殊性ということだろう",
-   "en": "The flow of ley energy about ten months ago. The[n]darker the color, the greater the power...[w]That much power flowing in and out, so clearly[n]visible... Formidable.[w]It shows how unusual Tenshou Village's defenses[n]are."
+   "en": "The flow of ley energy about ten months ago. The[n]darker the color, the greater the power...[w]That much power flowing in and out, so clearly[n]visible... Formidable.[w]It shows how unusual Tenshou[n]Village's defenses are."
   },
   {
    "id": "00359e",
@@ -1185,7 +1185,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "出雲からのパワーの供給……[n]動脈的な力と考えていいだろう[w]これが郷の力の源だ[w]これらが、ボク達が動き出した[n]４月以降に変化していく……",
-   "en": "The supply of power from Izumo... Think of it as an[n]artery.[w]It's the source of the village's strength.[w]From April on, when we began to move, all this[n]starts to change..."
+   "en": "The supply of power from Izumo... Think[n]of it as an artery.[w]It's the source of the village's strength.[w]From April on, when we began to move, all this[n]starts to change..."
   },
   {
    "id": "0036b2",
@@ -1239,7 +1239,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "これが、中央構造帯と呼ばれる[r:エリ]地[r:ア]域[w]東西を分割するフォッサマグナに対して[n]列島を南北に分けるラインね",
-   "en": "And this is the area called the Median Tectonic[n]Line.[w]The Fossa Magna divides the islands of Japan into[n]east and west.[w]This line divides them into north and south."
+   "en": "And this is the area called the[n]Median Tectonic Line.[w]The Fossa Magna divides the islands of Japan into[n]east and west.[w]This line divides them into north and south."
   },
   {
    "id": "003b31",
@@ -1289,7 +1289,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "まあ、特殊な石に[n]パワーがあることを強調すると、[w]妙な指輪を買ったり[n]しちゃうだろうけど[w]確かに、これらの[n]エネルギースポットでは、[w]微弱だけれども、放射線が[n]高く検出されるようね[w]ところが、朱砂というのは、一般的には[n]特に水銀を指すことが多いんだけど[w]朱砂の鉱床では、修験者が鉱山掘りを[n]やっていた時代から[w]有毒ガスに侵されるケースが[n]よくあるようなの",
-   "en": "Well, if I go on too much about special stones[n]having power,[w]you'll probably end up buying some odd ring.[w]But it's true that at these energy spots,[w]radiation is detected at elevated levels, faint[n]though it is.[w]Now, cinnabar generally refers to mercury in[n]particular.[w]And around cinnabar deposits, ever since the days[n]when mountain ascetics did the mining,[w]it seems there have been many cases of people[n]overcome by toxic gas."
+   "en": "Well, if I go on too much about special stones[n]having power,[w]you'll probably end up buying some odd ring.[w]But it's true that at these energy spots,[w]radiation is detected at elevated levels, faint[n]though it is.[w]Now, cinnabar generally refers to[n]mercury in particular.[w]And around cinnabar deposits, ever since the days[n]when mountain ascetics did the mining,[w]it seems there have been many cases of people[n]overcome by toxic gas."
   },
   {
    "id": "004067",
@@ -1350,7 +1350,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照郷の脈は絶たれ……[n]ついに……",
-   "en": "Tenshou Village's ley lines were severed... and[n]finally..."
+   "en": "Tenshou Village's ley lines were[n]severed... and finally..."
   },
   {
    "id": "0042bc",
@@ -1413,7 +1413,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "エネルギー体は[n]天照郷の地下に眠っているのだ[w]それも、ここ数ヶ月、エネルギーが[n]集約され始めている[w]そして、東京も似たような状況に[n]置かれている……[w]相手が、次に狙うポイントは、[n]９０％以上の確率で、この……",
-   "en": "The energy entity is asleep beneath Tenshou[n]Village.[w]And in the past few months, energy has begun to[n]concentrate there.[w]Tokyo is now in a similar situation...[w]There is at least a 90% chance that the enemy's[n]next target is this..."
+   "en": "The energy entity is asleep beneath[n]Tenshou Village.[w]And in the past few months, energy has begun to[n]concentrate there.[w]Tokyo is now in a similar situation...[w]There is at least a 90% chance that the enemy's[n]next target is this..."
   },
   {
    "id": "004773",
@@ -1446,7 +1446,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんなの……[p:20]これ……[n]何かの冗談でしょ！？[w]街全体が……[p:20][n]不快な思念に包み込まれてる……",
-   "en": "What...[p:20] is this...? This has gotta be some kinda[n]joke!?[w]The whole city's...[p:20] swimming in these horrible[n]thoughts..."
+   "en": "What...[p:20] is this...? This has gotta be[n]some kinda joke!?[w]The whole city's...[p:20] swimming in these[n]horrible thoughts..."
   },
   {
    "id": "004c60",
@@ -1460,7 +1460,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "東京は江戸開府より４００年[w]風水や陰陽術……様々な工夫をして、[n]霊的バランスを保ってきたのですが……[w]おそらく、今回の騒動でその均衡が[n]崩れ始めてしまったのでしょう[w]どうやら呉先生の分析どおり、[n][r:さん]山[r:のう]王[r:ひ]日[r:え]枝[r:じん]神[r:じゃ]社と[r:ぞう　]増[r:じょう]上[r:じ]寺のあいだの[w]裏鬼門の防衛ラインを切って、邪の気を[n]呼び寄せているようですね",
-   "en": "In the 400 years since the shogunate was founded[n]in Edo,[w]Tokyo has kept its spiritual balance by many[n]means, such as feng shui and onmyoudou...[w]I fear this disturbance has begun to upset that[n]balance.[w]It appears to be just as Kure-sensei's analysis said.[n]The defensive line at the rear demon gate,[w]between Sannou Hie Shrine and Zoujou-ji Temple,[w]seems to have been cut in order to draw in an evil[n]aura."
+   "en": "In the 400 years since the shogunate was founded[n]in Edo,[w]Tokyo has kept its spiritual balance by many[n]means, such as feng shui and onmyoudou...[w]I fear this disturbance has begun to[n]upset that balance.[w]It appears to be just as Kure-sensei's analysis said.[n]The defensive line at the rear demon gate,[w]between Sannou Hie Shrine and Zoujou-ji Temple,[w]seems to have been cut in order to[n]draw in an evil aura."
   },
   {
    "id": "004e24",
@@ -1474,7 +1474,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "こう後手に回ってちゃあ[n]どうにかするにも骨がおれるぞい[w]まあ、風水配置の真実など……[w]言ってしまえば、天海師のみぞ知るって[n]トコロなんだろうが……[w][c:ff69070103]長年、封印されていた法眼にとって、[w]破魔の陣形は、[n]少しでも崩したいところであろうな",
-   "en": "always being a step behind like this makes it[n]back-breaking work to set things right, I tell ye![w]Well, as for the truth behind the feng shui layout...[w]if ye ask me, only Master Tenkai himself ever knew[n]it...[w][c:ff69070103]But Hougen was sealed away for many a long year.[w]He'll be wanting to break up any demon-warding[n]formation he can, even a wee bit."
+   "en": "always being a step behind like this makes it[n]back-breaking work to set things right, I tell ye![w]Well, as for the truth behind the feng shui layout...[w]if ye ask me, only Master Tenkai[n]himself ever knew it...[w][c:ff69070103]But Hougen was sealed away for many a long year.[w]He'll be wanting to break up any demon-warding[n]formation he can, even a wee bit."
   },
   {
    "id": "004f63",
@@ -1642,14 +1642,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うわっ！？　[p:20]うわさをすれば……[n]おい！　いいかげんにしろよな！！[w]……[p:20]……[p:20][c:ff6a030200]あちゃあ、ありゃ、[n]もう正気を失ってるよ",
-   "en": "Whoa!?[p:20] Speak of the devil... Hey, you! Cut it out[n]already!![w]...[p:20]...[p:20][c:ff6a030200]Oh, man, that guy's totally lost his mind[n]already."
+   "en": "Whoa!?[p:20] Speak of the devil... Hey, you![n]Cut it out already!![w]...[p:20]...[p:20][c:ff6a030200]Oh, man, that guy's totally lost[n]his mind already."
   },
   {
    "id": "0057dc",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "神子？　[p:20]そうか、あの時の……[w]それは都合のよいことだ[n]すべて、まとめて堕としてくれよう[w]あの九条　綾人のようにな",
-   "en": "The Divine Child?[p:20] Ah, I remember you now...[w]How very convenient. I shall cast you all down[n]together.[w]Just like that Ayahito Kujou."
+   "en": "The Divine Child?[p:20] Ah, I remember you now...[w]How very convenient. I shall cast you[n]all down together.[w]Just like that Ayahito Kujou."
   },
   {
    "id": "005857",
@@ -1684,7 +1684,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "では、法眼！[n]祓ってしんぜよう！　お覚悟！",
-   "en": "Then, Hougen! I shall cleanse you! Prepare[n]yourself!"
+   "en": "Then, Hougen! I shall cleanse you![n]Prepare yourself!"
   },
   {
    "id": "0059e5",
@@ -1757,7 +1757,7 @@
    "speaker": "法眼",
    "joined": "after",
    "jp": "ぐばぁ……",
-   "en": "Gbwah..."
+   "en": "Gbwah... "
   },
   {
    "id": "005e6b",
@@ -1794,7 +1794,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あのコワいおっちゃん、[n]あないなドッキリフェイスやのに[w]まだ正気が残ってたんやな……",
-   "en": "That scary old guy, with a shocker of a face like[n]that...[w]and he still had some of his marbles left, huh..."
+   "en": "That scary old guy, with a shocker of[n]a face like that...[w]and he still had some of his marbles left, huh..."
   },
   {
    "id": "00612b",
@@ -1808,7 +1808,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "浄化……[p:20]という意味では、この騒ぎ……[n]予定調和だったのかもしれない",
-   "en": "As a purification...[p:20] this disturbance may have been[n]preordained."
+   "en": "As a purification...[p:20] this disturbance may have[n]been preordained."
   },
   {
    "id": "0062f3",

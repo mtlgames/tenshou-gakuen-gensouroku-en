@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ここの本ってさ[n]難しい内容のものばかりなんだよねぇ",
-   "en": "The books in here, y'know, they're all such heavy[n]stuff."
+   "en": "The books in here, y'know, they're all[n]such heavy stuff."
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もっとこう……コミックとかさぁ～……",
-   "en": "Couldn't they get some more... I dunno, comics or[n]something...?"
+   "en": "Couldn't they get some more... I dunno,[n]comics or something...?"
   },
   {
    "id": "000154",
@@ -383,7 +383,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "小学校のフォークダンスじゃ[n]ありませんのよ[w][c:ff69050103]好き嫌いで言っているのではありません[w][c:ff69050203]討魔ともなれば[n]この私も命を懸けています[w][c:ff69050103]どこのどなたか存じ上げない人間と[n]斬った張ったは御免ですわ",
-   "en": "This is not some folk dance at an elementary[n]school![w][c:ff69050103]I do not say this out of likes or dislikes.[w][c:ff69050203]When it comes to a quelling, I, too, stake my very[n]life.[w][c:ff69050103]I refuse to risk it alongside persons of heaven[n]knows what origins!"
+   "en": "This is not some folk dance at an[n]elementary school![w][c:ff69050103]I do not say this out of likes or dislikes.[w][c:ff69050203]When it comes to a quelling, I, too,[n]stake my very life.[w][c:ff69050103]I refuse to risk it alongside persons of heaven[n]knows what origins!"
   },
   {
    "id": "0014f2",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それはそうと、先生から[n]京都に関する報告を聞いたんだが……[w]お前が睨んだとおり[n]鞍馬には間違いなく何かあるな……[w]あの人の足取りも、あのあたりで[n]消えているらしいぞ",
-   "en": "Be that as it may, I've heard the report on Kyoto[n]from Yamabuki-sensei...[w]Just as you suspected, there's no doubt that[n]something is going on at Kurama...[w]It seems that person's trail goes cold around there,[n]too."
+   "en": "Be that as it may, I've heard the report on Kyoto[n]from Yamabuki-sensei...[w]Just as you suspected, there's no doubt that[n]something is going on at Kurama...[w]It seems that person's trail goes cold[n]around there, too."
   },
   {
    "id": "001767",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "彼の地で消息を絶っているのは[n]あの人だけじゃない[w]我らの先輩にあたる鎮守人達まで、[n]複数人、行方不明という報告もある[w]それに、これを見ろ……",
-   "en": "He isn't the only one to have vanished in that[n]place.[w]There are reports that several shizumori, our own[n]seniors, have gone missing, too.[w]Besides, look at this..."
+   "en": "He isn't the only one to have[n]vanished in that place.[w]There are reports that several shizumori, our own[n]seniors, have gone missing, too.[w]Besides, look at this..."
   },
   {
    "id": "00192f",
@@ -557,7 +557,7 @@
    "id": "001fa5",
    "kind": "dlg",
    "jp": "あ～……[p:20]テステス……[n]んんっ！！[w]二年伍組、大ボケ三人組の皆さ～ん[w]至急、執行部室へ[n]よろしくど～ぞ",
-   "en": "Aaah...[p:20] Testing, testing...[n]Ahem!![w]Would the three biggest goofballs of Class 2-5[w]pretty please come to the Committee Room right[n]awaaay!"
+   "en": "Aaah...[p:20] Testing, testing...[n]Ahem!![w]Would the three biggest goofballs of Class 2-5[w]pretty please come to the Committee[n]Room right awaaay!"
   },
   {
    "id": "002059",
@@ -745,7 +745,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "だけど、ホント無理しないでね！[w]あなた方の先輩が[n]目的地で消えたかもしれないの[w][c:ff69180103]連絡が途絶えて、早三ヶ月……",
-   "en": "But really, don't push yourselves too hard![w]One of your seniors may have disappeared right[n]where you're headed.[w][c:ff69180103]It's already been three months since we lost[n]contact..."
+   "en": "But really, don't push yourselves too hard![w]One of your seniors may have disappeared right[n]where you're headed.[w][c:ff69180103]It's already been three months since[n]we lost contact..."
   },
   {
    "id": "0029b2",
@@ -787,7 +787,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "毘沙門天様が祀られているのが[n]本堂なんだけど、奥の院とかもあって、[w]この地域の守りが、二段構え、[n]三段構えの造りになってるってワケね[w]まぁ、とにかく[n]昔から黒い噂が絶えない場所なのよん",
-   "en": "The main hall is where Bishamonten-sama is[n]enshrined,[w]but there's an inner sanctuary and all that, too.[w]So this area's defenses are built up in two layers,[n]three layers, see?[w]Weeell, anyway,[n]it's a place that's never been short of dark rumors!"
+   "en": "The main hall is where[n]Bishamonten-sama is enshrined,[w]but there's an inner sanctuary and all that, too.[w]So this area's defenses are built up in two layers,[n]three layers, see?[w]Weeell, anyway,[n]it's a place that's never been short of dark rumors!"
   },
   {
    "id": "002c15",
@@ -822,7 +822,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うじうじ話しててもラチ開かないよ[c:ff7812001e0080][w]つまり、行ってみるっきゃない！[n]……ってことなんでしょ？",
-   "en": "We're not getting anywhere moping around and[n]talking.[c:ff7812001e0080][w]So basically, we just gotta go and see![n]...That's what you're saying, right?"
+   "en": "We're not getting anywhere moping[n]around and talking.[c:ff7812001e0080][w]So basically, we just gotta go and see![n]...That's what you're saying, right?"
   },
   {
    "id": "002e59",

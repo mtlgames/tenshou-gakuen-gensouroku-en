@@ -164,7 +164,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "先生、そろそろ演武場に[n]移動する時間ですわ[w][c:ff69050103]その前に、菊宮堂にも[n]寄りたいですし……",
-   "en": "Sensei, it is nearly time for us to proceed to the[n]arena.[w][c:ff69050103]And I should like to call at Kikumiya-dou before[n]that..."
+   "en": "Sensei, it is nearly time for us to[n]proceed to the arena.[w][c:ff69050103]And I should like to call at[n]Kikumiya-dou before that..."
   },
   {
    "id": "00092e",
@@ -221,7 +221,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "先生、御神くんは[n]転入したてですし[w][c:ff32030001000000][c:ff340300]と那須乃の連係も……[w]彼に妙な[n]プレッシャーを与えてしまうのでは…",
-   "en": "Sensei, Mikami-kun has only just transferred here,[w]and the teamwork between [c:ff32030001000000][c:ff340300] and[n]Nasuno...[w]Will it not put undue pressure on him...?"
+   "en": "Sensei, Mikami-kun has only just transferred here,[w]and the teamwork between[n][c:ff32030001000000][c:ff340300] and Nasuno...[w]Will it not put undue pressure on him...?"
   },
   {
    "id": "000c5d",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なるほど……[c:ff32030003000000][c:ff340300]と[n]チョロチョロしてたのか……",
-   "en": "I get it... So you were scurrying around with[n][c:ff32030003000000][c:ff340300]..."
+   "en": "I get it... So you were scurrying around[n]with [c:ff32030003000000][c:ff340300]..."
   },
   {
    "id": "0011dc",

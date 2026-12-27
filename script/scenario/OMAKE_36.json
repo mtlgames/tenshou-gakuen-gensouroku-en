@@ -63,7 +63,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "説明してもムダだ[p:80][n][r:コイ]天[r:ツら]照の討魔に、血は出ない……",
-   "en": "No use explaining.[p:80] Tenshou's quellings are[n]bloodless..."
+   "en": "No use explaining.[p:80] Tenshou's[n]quellings are bloodless..."
   },
   {
    "id": "0002dd",
@@ -77,7 +77,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "この際だから、ちょっとだけ[n]レクチャーしてあげちゃおっかな……",
-   "en": "Well, since we're here, maybe I'll give you a little[n]lecture..."
+   "en": "Well, since we're here, maybe I'll give[n]you a little lecture..."
   },
   {
    "id": "000361",
@@ -140,7 +140,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": "That[p:70] is how we fight. Tsukuyomi, the yin to your[n]yang..."
+   "en": "That[p:70] is how we fight. Tsukuyomi, the[n]yin to your yang..."
   },
   {
    "id": "00062a",

@@ -91,7 +91,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "[c:ff32030008000000][c:ff340300]、[n]とにかく、２人を守りましょう",
-   "en": "[c:ff32030008000000][c:ff340300], above all, let's protect those[n]two."
+   "en": "[c:ff32030008000000][c:ff340300], above all, let's protect those two."
   },
   {
    "id": "0009e7",
@@ -161,7 +161,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ああ、何でこんな弱い奴らと[n]戦わなくちゃいけないの！！",
-   "en": "Ugh, why do I gotta fight alongside weaklings like[n]these!!"
+   "en": "Ugh, why do I gotta fight alongside[n]weaklings like these!!"
   },
   {
    "id": "001002",
@@ -231,7 +231,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "我々は前に出ることしか知らん[n]お前たちがサポート役だ……",
-   "en": "We know only how to advance. You will provide[n]support..."
+   "en": "We know only how to advance. You will[n]provide support..."
   },
   {
    "id": "00169e",
@@ -287,7 +287,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "じ、時間をかせいでください[n]わずかでもかまいません……",
-   "en": "P-please buy me some time... Even a moment will[n]do..."
+   "en": "P-please buy me some time... Even a[n]moment will do..."
   },
   {
    "id": "001acc",
@@ -301,7 +301,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "回復のための道具、[n]ぎょうさん持っていくか……",
-   "en": "Maybe we oughta haul along a whole pile of healin'[n]items..."
+   "en": "Maybe we oughta haul along a whole pile[n]of healin' items..."
   },
   {
    "id": "001b4a",
@@ -413,7 +413,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なんとしても[n]天魔の排出を止めるのだ",
-   "en": "Whatever it takes, stop the tenma from pouring[n]out!"
+   "en": "Whatever it takes, stop the tenma[n]from pouring out!"
   },
   {
    "id": "00241b",
@@ -427,7 +427,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "敵を全滅させる[n]それしか生き残る道はない",
-   "en": "Annihilate the enemy. There is no other way to[n]survive."
+   "en": "Annihilate the enemy. There is no[n]other way to survive."
   },
   {
    "id": "002595",
@@ -455,7 +455,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "こんなところで[n]立ち止まる訳には……",
-   "en": "We cannot afford to be stopped in a place like[n]this..."
+   "en": "We cannot afford to be stopped in a[n]place like this..."
   },
   {
    "id": "0027b1",
@@ -532,21 +532,21 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私の弓を使いなさい！[n]天魔ども蹴散らしてくれます！！",
-   "en": "Make use of my bow! I shall scatter these tenma for[n]you!!"
+   "en": "Make use of my bow! I shall scatter[n]these tenma for you!!"
   },
   {
    "id": "002d93",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "敵の攻撃は中央に集中しています[n]左右の「龍脈泉」で回復できるはず……",
-   "en": "The enemy is concentrating its attacks on the[n]center.[w]We should be able to heal at the \"dragon vein[n]springs\" on either side..."
+   "en": "The enemy is concentrating its[n]attacks on the center.[w]We should be able to heal at the \"dragon vein[n]springs\" on either side..."
   },
   {
    "id": "002df1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ただ突っこむだけ……[n]じゃダメみたいだね……",
-   "en": "Looks like just charging in... isn't gonna cut it[n]here..."
+   "en": "Looks like just charging in... isn't[n]gonna cut it here..."
   },
   {
    "id": "002e37",

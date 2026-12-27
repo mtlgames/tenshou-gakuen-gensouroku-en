@@ -1,0 +1,64 @@
+# The menu tour (tools/menus.py): name	scene@frames VARS	buttons
+titlemenu	titlemenu@2300	down*4/40
+config	config@2900	down*5/50 up right 60 triangle 100
+name	name@2700	circle*3/60 r1 100 circle 60 r1 100 r1 100 start 120 circle 200 start 100 circle 200 start 100 circle 200
+map	map@4400	100 right*4/80 l2 100 down*7/40 cross 100 start 100 down*3/60 cross 100 triangle 150
+map_menu	map_menu@4600	circle 150 circle 100 down*3/60 cross 100 cross 100 down circle 150 circle 100 cross 100 cross 100 down circle 150 circle 100 cross 100 cross 100 down circle 150 circle 100
+map_start	map@4400	100 start 120 down 60 down 60 down 60 up 60 circle 200 circle 200 circle 200
+shop_buy	shop@3700	300 circle 150 right*12/40 circle 100 up*3/40 circle 200 up 60 circle 200 circle 200 circle 200 circle 200
+shop_sell	shop@3700	300 down 40 circle 200 down*3/40 circle 100 up 40 circle 200 up 60 circle 200 circle 200
+shop_trade	shop@3700	300 down down circle 200 right*3/40 circle 150 up 60 circle 200 circle 150 cross 150 cross 200
+fortune	fortune@3700	300 circle 200 up 60 circle 300 circle*12/200
+fortune_draw	fortune@3700	300 down 60 circle 200 up 60 circle 300 circle*12/200
+training_0	ops:2300@3700	200 circle 200 circle*20/8 1500 circle 200 circle 200 circle 200 circle 200 circle 200
+training_1	ops:2301@3700	200 circle 200 circle*20/8 1500 circle 200 circle 200 circle 200 circle 200 circle 200
+training_2	ops:2302@3700	200 circle 200 circle*20/8 1500 circle 200 circle 200 circle 200 circle 200 circle 200
+training_3	ops:2303@3700	200 circle 200 circle*20/8 1500 circle 200 circle 200 circle 200 circle 200 circle 200
+training_4	ops:2304@3700	200 circle 200 circle*20/8 1500 circle 200 circle 200 circle 200 circle 200 circle 200
+training_5	ops:2305@3700	200 circle 200 circle*20/8 1500 circle 200 circle 200 circle 200 circle 200 circle 200
+chapter_end	chapter_end@3700	300 down*2/60 up*2/60 circle 250 circle 300 up 60 circle 400 circle 300
+chapter_next	chapter_end@3700	300 down 60 circle 300 up 60 circle 600
+form_menu	formation@3700	200 right*3/60 circle 100 down*7/40 cross 60 select 60 triangle 60 square 100
+form_equip	formation@3700	200 circle 60 down circle 100 circle 100 down*3/60 circle 100 cross 60 down 60 circle 100 down*3/60 cross 60
+form_items	formation@3700	200 circle 60 down down circle 100 down*5/60 circle 100 circle 100 circle 100
+form_skills	formation@3700	200 circle 60 down down down circle 100 down*9/60 circle 100 cross 60
+form_affinity	formation@3700	200 circle 60 down down down down circle 100 down*3/60 right 60
+form_save	formation@3700	200 circle 60 down down down down down circle 200 circle 200 circle 300
+form_start	formation@3700	200 start 100 down 60 circle 100 start 100 up circle 600 circle*10/100
+battle	battle_command@8600	down*6/40 cross 100 triangle 100 down*6/40 circle 150 cross 100
+gameover	sc_GAMEOVER@3300	300 circle*20/100
+load_wide	sav:stress_wide	900 start 150 start 150 circle 500 down 60 circle 300 circle 150 up 40 circle 900 circle*30/60
+extras	mode:1ac2a8@2700	100 down*5/60
+extras_album	mode:1ac2a8@2700	100 circle 200 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100 right*3/50 down 50 left*3/50 down 50 right*3/50 up 50 up 50 left*3/50 r1 100
+extras_char_00	mode:1ac2a8@2700	100 down 60 circle 200 circle*8/170
+extras_char_01	mode:1ac2a8@2700	100 down 60 circle 200 down*1/40 circle*8/170
+extras_char_02	mode:1ac2a8@2700	100 down 60 circle 200 down*2/40 circle*8/170
+extras_char_03	mode:1ac2a8@2700	100 down 60 circle 200 down*3/40 circle*8/170
+extras_char_04	mode:1ac2a8@2700	100 down 60 circle 200 down*4/40 circle*8/170
+extras_char_05	mode:1ac2a8@2700	100 down 60 circle 200 down*5/40 circle*8/170
+extras_char_06	mode:1ac2a8@2700	100 down 60 circle 200 down*6/40 circle*8/170
+extras_char_07	mode:1ac2a8@2700	100 down 60 circle 200 down*7/40 circle*8/170
+extras_char_10	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 circle*8/170
+extras_char_11	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*1/40 circle*8/170
+extras_char_12	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*2/40 circle*8/170
+extras_char_13	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*3/40 circle*8/170
+extras_char_14	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*4/40 circle*8/170
+extras_char_15	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*5/40 circle*8/170
+extras_char_16	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*6/40 circle*8/170
+extras_char_17	mode:1ac2a8@2700	100 down 60 circle 200 r1*1/80 down*7/40 circle*8/170
+extras_char_20	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 circle*8/170
+extras_char_21	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*1/40 circle*8/170
+extras_char_22	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*2/40 circle*8/170
+extras_char_23	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*3/40 circle*8/170
+extras_char_24	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*4/40 circle*8/170
+extras_char_25	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*5/40 circle*8/170
+extras_char_26	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*6/40 circle*8/170
+extras_char_27	mode:1ac2a8@2700	100 down 60 circle 200 r1*2/80 down*7/40 circle*8/170
+extras_char_30	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 circle*8/170
+extras_char_31	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*1/40 circle*8/170
+extras_char_32	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*2/40 circle*8/170
+extras_char_33	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*3/40 circle*8/170
+extras_char_34	mode:1ac2a8@2700	100 down 60 circle 200 r1*3/80 down*4/40 circle*8/170
+extras_music	mode:1ac2a8@2700	100 down 60 down 60 circle 200 circle 60 right*34/60
+extras_sound	mode:1ac2a8@2700	100 down 60 down 60 circle 200 down 60 circle 60 right*85/60
+extras_voice	mode:1ac2a8@2700	100 down 60 down 60 circle 200 down 60 down 60 circle 60 right*96/60

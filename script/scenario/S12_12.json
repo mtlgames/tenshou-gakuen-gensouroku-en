@@ -91,7 +91,7 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "験力を突き詰めた究極の法威……[p:80][n]体が、[p:70]熱い……[p:70]焼けるようだっ！！",
-   "en": "Gen, pursued to its very end, the ultimate divine[n]power...[p:80][w]My body...[p:70] so hot...[p:70] It is as though I am burning[n]alive!!"
+   "en": "Gen, pursued to its very end, the[n]ultimate divine power...[p:80][w]My body...[p:70] so hot...[p:70] It is as though I[n]am burning alive!!"
   },
   {
    "id": "000502",
@@ -133,7 +133,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "全ては[c:ff32030001000000][c:ff340300]と共に……[w]行きましょう、[n]私達の真世紀のために……",
-   "en": "Whatever comes, we face it together with[n][c:ff32030001000000][c:ff340300]...[w]Let us go. For the sake of our own True Century..."
+   "en": "Whatever comes, we face it together[n]with [c:ff32030001000000][c:ff340300]...[w]Let us go. For the sake of our own True Century..."
   },
   {
    "id": "0008a1",
@@ -253,7 +253,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "せやろか？……[w]そうやったら、解りやすうに[n]言えばええのに……[w][c:ff690a0103]素直やないのぉ",
-   "en": "Ya think so...?[w]If that's it, he oughta just come out and say it[n]plain...[w][c:ff690a0103]The guy's just gotta be difficult."
+   "en": "Ya think so...?[w]If that's it, he oughta just come out[n]and say it plain...[w][c:ff690a0103]The guy's just gotta be difficult."
   },
   {
    "id": "000ff4",
@@ -267,7 +267,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それに…終わったらお腹空いたよ！[w]生きてる実感ってヤツかな？[c:ff781c001e0080][w]やり遂げたんだね、あたしら！[n]なっ、[c:ff32030003000000][c:ff340300]！",
-   "en": "And anyway... now that it's over, I'm starving![w]I guess this is what being alive feels like?[c:ff781c001e0080][w]We did it, you guys! We really did it! Right,[n][c:ff32030003000000][c:ff340300]!?"
+   "en": "And anyway... now that it's over, I'm starving![w]I guess this is what being alive feels like?[c:ff781c001e0080][w]We did it, you guys! We really did it![n]Right, [c:ff32030003000000][c:ff340300]!?"
   },
   {
    "id": "00112f",
@@ -317,7 +317,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "[c:ff32030006000000][c:ff340300]、",
-   "en": "[c:ff32030006000000][c:ff340300],"
+   "en": "[c:ff32030006000000][c:ff340300], "
   },
   {
    "id": "0014cb",
@@ -390,7 +390,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふ、[p:20]それにしても、[p:55][n]気持ちよさそうな寝顔ですね",
-   "en": "Hehe,[p:20] just look at her.[p:55] She looks so peaceful in her[n]sleep."
+   "en": "Hehe,[p:20] just look at her.[p:55] She looks so[n]peaceful in her sleep."
   },
   {
    "id": "0016d2",
@@ -404,7 +404,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あれから三日間……[p:20][n]私たちは魂が抜けたかのように眠り[w]そして、またいつもと変らぬ日々を[n]過ごしていた[w]でも少しだけ……[w]「[r:こう]庚[r:しん]辰[r:てん]天[r:ま]魔の[r:へん]変」と呼称されることに[n]なった今回の騒動がもたらした、[w]達成感と充実感は、めいめいに、ほんの[n]少しだけ、成長の証を感じさせていた[w]それがオトナへの階段かもしれない",
-   "en": "For three days after that...[p:20] we slept as though our[n]souls had slipped away.[w]And then we went back to spending our days just as[n]we always had.[w]Except that, just a little...[w]this turmoil, which had come to be called the[n]\"Koushin Tenma Incident,\"[w]had left us with a sense of accomplishment and[n]fulfillment.[w]In it, each of us could feel, if only faintly, a sign[n]that we had grown.[w]Perhaps those are the stairs one climbs to become[n]an adult."
+   "en": "For three days after that...[p:20] we slept as though our[n]souls had slipped away.[w]And then we went back to spending our days just as[n]we always had.[w]Except that, just a little...[w]this turmoil, which had come to be called the[n]\"Koushin Tenma Incident,\"[w]had left us with a sense of[n]accomplishment and fulfillment.[w]In it, each of us could feel, if only faintly, a sign[n]that we had grown.[w]Perhaps those are the stairs one climbs to become[n]an adult."
   },
   {
    "id": "001a10",

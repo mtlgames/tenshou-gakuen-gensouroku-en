@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なるほどのー……[n]ワシの居ぬ間にそんなことが……[w][c:ff69070203]いや、[p:20]この宝蔵院　鼎、[n]一生の不覚だわい",
-   "en": "I see, I see... So all that went on while I was away...[w][c:ff69070203]Nay,[p:20] 'tis the blunder of a lifetime for Kanae[n]Houzouin!"
+   "en": "I see, I see... So all that went on while I was away...[w][c:ff69070203]Nay,[p:20] 'tis the blunder of a lifetime for[n]Kanae Houzouin!"
   },
   {
    "id": "000174",
@@ -48,14 +48,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "しかし…[p:20]これから験力をいかに使えば[n]よいものか……",
-   "en": "But...[p:20] from now on, um, how should I use my gen[n]power...?"
+   "en": "But...[p:20] from now on, um, how should I use[n]my gen power...?"
   },
   {
    "id": "0002b2",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "答えは早急に出さずとも……[w]転生の力が、守るべきモノを[n]教えてくれる日が来るはずだ[w]それまで己の心技を磨いておけ……",
-   "en": "There's no need to rush to an answer...[w]The day will come when the power of reincarnation[n]shows you what you must protect.[w]Until then, keep honing your mind and your[n]skills..."
+   "en": "There's no need to rush to an answer...[w]The day will come when the power of reincarnation[n]shows you what you must protect.[w]Until then, keep honing your mind[n]and your skills..."
   },
   {
    "id": "00032d",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "でもさ、総代[n]お手討ちは冗談としてもだよ[w]美沙紀が怒るのも無理ないんじゃない？[w][r:あい]月[r:つら]詠、ワケ解らず去ってったけど[n]ウチにケンカ売ってきたってことだろ？",
-   "en": "But hey, President, joking about cutting 'em down[n]aside...[w]you can't really blame Misaki for being mad, right?[w]Those Tsukuyomi guys took off without making any[n]sense,[w]but basically, they were picking a fight with us,[n]yeah?"
+   "en": "But hey, President, joking about cutting[n]'em down aside...[w]you can't really blame Misaki for being mad, right?[w]Those Tsukuyomi guys took off without[n]making any sense,[w]but basically, they were picking a[n]fight with us, yeah?"
   },
   {
    "id": "000525",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "バシっとシメた方が[n]良かったんじゃないの？[w]天照館の総代としてはさ",
-   "en": "Wouldn't it have been better to give 'em a good[n]smackdown?[w]Y'know, as Tenshoukan's President?"
+   "en": "Wouldn't it have been better to give 'em a[n]good smackdown?[w]Y'know, as Tenshoukan's President?"
   },
   {
    "id": "0005a0",
@@ -140,7 +140,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだな、万事うまくいくとは[n]限らないからな",
-   "en": "True, there's no guarantee that everything will go[n]well."
+   "en": "True, there's no guarantee that[n]everything will go well."
   },
   {
    "id": "0007db",

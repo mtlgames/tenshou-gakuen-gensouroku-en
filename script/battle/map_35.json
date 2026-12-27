@@ -14,7 +14,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "これが今、我の生きる世界[n]混沌とした幽界の狭間……",
-   "en": "Behold the world where I now live,[w]a rift in the chaos of the spirit[n]world..."
+   "en": "Behold the world where I now live,[w]a rift in the chaos of the[n]spirit world..."
   },
   {
    "id": "002c60",
@@ -74,7 +74,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あきらめてください……鬼王どの……",
-   "en": "Please, accept your fate... Demon[n]King-dono..."
+   "en": "Please, accept your fate...[n]Demon King-dono..."
   },
   {
    "id": "118db9",

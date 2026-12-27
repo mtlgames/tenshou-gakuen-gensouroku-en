@@ -88,7 +88,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……でもな、[p:60]あいつらと帰ることに[n]したんや！",
-   "en": "...But[p:60] I made up my mind to go home with those[n]guys!"
+   "en": "...But[p:60] I made up my mind to go home[n]with those guys!"
   },
   {
    "id": "000400",
@@ -166,7 +166,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……生涯に[p:60]１人、おるかどうかのな",
-   "en": "...The kind ya meet[p:60] once in a lifetime, if you're[n]lucky."
+   "en": "...The kind ya meet[p:60] once in a[n]lifetime, if you're lucky."
   },
   {
    "id": "000823",

@@ -21,7 +21,7 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "知らないね……[p:20]知っていても……[n]あの方の……[p:20]ことは……[w][c:ff69110103]しゃべるワケ……[p:20]ないでしょ……[w]わたし……の魂は、[n]解き放たれたがっている[w]……[p:20]大地の縛……から",
-   "en": "I don't know...[p:20] And even if I did...[p:20] about him, of all[n]men...[w][c:ff69110103]do you really think...[p:20] I'd breathe a word...?[w]My... soul is longing to be set free...[w][p:20]from the bonds... of the earth..."
+   "en": "I don't know...[p:20] And even if I did...[p:20] about[n]him, of all men...[w][c:ff69110103]do you really think...[p:20] I'd breathe a word...?[w]My... soul is longing to be set free...[w][p:20]from the bonds... of the earth..."
   },
   {
    "id": "000239",
@@ -56,7 +56,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]魂が見える……[w]でも、この世界の……[p:20]者では、ない…？[w][c:ff69010103]深い眠りから…[p:20][n]起こされた……[p:20][c:ff69010203]そうなんですね！？",
-   "en": "...[p:20][c:ff6a010200]I can see her soul...[w]But she is not...[p:20] a person of this world...?[w][c:ff69010103]You were roused...[p:20] from a deep sleep...[p:20] [c:ff69010203]Is that not[n]so!?"
+   "en": "...[p:20][c:ff6a010200]I can see her soul...[w]But she is not...[p:20] a person of this world...?[w][c:ff69010103]You were roused...[p:20] from a deep[n]sleep...[p:20] [c:ff69010203]Is that not so!?"
   },
   {
    "id": "000480",
@@ -79,7 +79,7 @@
    "speaker": "イズナ",
    "joined": "after",
    "jp": "ずいぶんと真っ直ぐな子だねぇ……[w]そうさ…[p:20]あんたの言うとおり、わたし…[p:20][n][r:わらわ]妾は黄泉路を迷う者……[w]遠い記憶に縛られる転生……[n]天照郷の柱として、この世を去った……[w]八鬼王が一人の魂を封ずるために……",
-   "en": "[w]What an awfully straightforward girl you are, my[n]dear...[w]That's right...[p:20] It's just as you say. I...[p:20] Mine is a soul[n]astray upon the road to Yomi...[w]Reborn, yet bound by memories of long ago...[w]As a human pillar for Tenshou Village, I departed[n]this life...[w]That the soul[w]of one of the Eight Demon Kings might be sealed..."
+   "en": "[w]What an awfully straightforward girl[n]you are, my dear...[w]That's right...[p:20] It's just as you say. I...[p:20] Mine is a soul[n]astray upon the road to Yomi...[w]Reborn, yet bound by memories of long ago...[w]As a human pillar for Tenshou Village, I departed[n]this life...[w]That the soul[w]of one of the Eight Demon Kings might be sealed..."
   },
   {
    "id": "0005e4",
@@ -100,7 +100,7 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "くっくっく…奴め……[n]つまらん駄話を！[w]…くっ[p:20]……[p:20]さぁて、そろそろ[n]あっちの世界に帰る時間だね…[w]なかなか楽しかったよ…[w]これから始まる祭りを[n]見られないのが口惜しいけどねぇ",
-   "en": "Heh heh heh... That wretch... How she does prattle[n]on![w]...Ngh[p:20]...[p:20] Well now, my dear, it's about time I went[n]home to the other side...[w]It was quite a bit of fun...[w]Though it does gall me that I won't get to see the[n]festival that's about to begin."
+   "en": "Heh heh heh... That wretch... How she[n]does prattle on![w]...Ngh[p:20]...[p:20] Well now, my dear, it's about time I went[n]home to the other side...[w]It was quite a bit of fun...[w]Though it does gall me that I won't get to see the[n]festival that's about to begin."
   },
   {
    "id": "00072a",
@@ -128,7 +128,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]……[p:20][c:ff6a010203]魂の記憶？[n]あの人は誰だったの……",
-   "en": "...[p:20] ...[p:20] [c:ff6a010203]The memory of a soul? Who was that[n]woman...?"
+   "en": "...[p:20] ...[p:20] [c:ff6a010203]The memory of a soul? Who was[n]that woman...?"
   },
   {
    "id": "000851",
@@ -163,7 +163,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しかしまぁ……飛河だけでも[n]無事でよかったわ",
-   "en": "But hey... at least you made it out okay, Hikawa. I'm[n]glad."
+   "en": "But hey... at least you made it out okay,[n]Hikawa. I'm glad."
   },
   {
    "id": "000a8c",
@@ -233,7 +233,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "無理か……[n]やはり、これまでのコトが……",
-   "en": "Impossible, then... Because of everything up to[n]now..."
+   "en": "Impossible, then... Because of[n]everything up to now..."
   },
   {
    "id": "000d26",
@@ -284,7 +284,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情はいらない[n]ボクは戦術的に……",
-   "en": "I don't need sympathy. Tactically, I..."
+   "en": "I don't need sympathy. Tactically, I... "
   },
   {
    "id": "000e53",
@@ -298,7 +298,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情はいらない[n]ボクは戦術的に……",
-   "en": "I don't need sympathy. Tactically, I..."
+   "en": "I don't need sympathy. Tactically, I... "
   },
   {
    "id": "000eb1",
@@ -382,7 +382,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情など……[n]ボクは……",
-   "en": "Sympathy... I don't..."
+   "en": "Sympathy... I don't... "
   },
   {
    "id": "0010d1",

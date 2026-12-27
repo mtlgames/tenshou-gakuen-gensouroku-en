@@ -44,7 +44,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "いや、先に行ったようだ……",
-   "en": "Nope, looks like they went on[n]ahead..."
+   "en": "Nope, looks like they went[n]on ahead..."
   },
   {
    "id": "0025e7",
@@ -58,7 +58,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……邪魔が入ったかぁ！！",
-   "en": "...And here come the party[n]crashers!!"
+   "en": "...And here come the[n]party crashers!!"
   },
   {
    "id": "002786",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やったね！！[n]飛河君、先に行って！！",
-   "en": "We did it!! Hikawa-kun, you go on[n]ahead!!"
+   "en": "We did it!! Hikawa-kun, you[n]go on ahead!!"
   },
   {
    "id": "134444",
@@ -686,7 +686,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "タカ……お願い……[n]アイツを助けてやって……",
-   "en": "Taka... please... Go save him for[n]me..."
+   "en": "Taka... please... Go save[n]him for me..."
   },
   {
    "id": "13572c",

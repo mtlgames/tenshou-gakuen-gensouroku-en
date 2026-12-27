@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おっ、せやせや！[n]押し掛け女房みたいやけどな、[w]ワイの連れも、[n]こっちの世話になることになったで！",
-   "en": "Oh yeah, that's right![n]Kinda like a bride movin' in uninvited, I know,[w]but these pals of mine are gonna be stayin' here,[n]too!"
+   "en": "Oh yeah, that's right![n]Kinda like a bride movin' in uninvited, I know,[w]but these pals of mine are gonna be[n]stayin' here, too!"
   },
   {
    "id": "00013b",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "サンクス！　そう言ってくれると、[n]気が楽だぜ！！",
-   "en": "Thanks! Hearing you say that takes a load off,[n]baby!!"
+   "en": "Thanks! Hearing you say that takes a[n]load off, baby!!"
   },
   {
    "id": "000303",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]そら、総代はんのおかげや[w][c:ff690a0103]あん人が、いろいろと手ぇ回して[n]くれとったから……[w][c:ff690a0203]こんな事態になっても、[n]それが効いてるんや",
-   "en": "...[p:20][c:ff6a0a0200]Well, that's all thanks to President-han.[w][c:ff690a0103]He'd been pullin' strings for us, here, there and[n]everywhere...[w][c:ff690a0203]Even with things turnin' out like this, it's still[n]payin' off."
+   "en": "...[p:20][c:ff6a0a0200]Well, that's all thanks to President-han.[w][c:ff690a0103]He'd been pullin' strings for us, here, there[n]and everywhere...[w][c:ff690a0203]Even with things turnin' out like this, it's still[n]payin' off."
   },
   {
    "id": "000829",
@@ -371,7 +371,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "法眼という謎の人物の追跡に失敗し、[n]天照執行部の張った転位陣で、[w]まさに這々の体で“逃げ帰ってきた”[n]我らＢＩＴ室退魔班メンバーは、[w]状況を考慮され、天照館高校に[n]留め置かれている[w]命を張り、私たちを脱出させた[n]九条　綾人[r:ロ]失[r:スト]踪の現実は、[w]日を追うごとに、この郷に[n]我々でさえ、かつて感じたことのない[w]重苦しい空気を充満させていく……",
-   "en": "We of the BIT Room's exorcism squad failed in our[n]pursuit of the mysterious man called Hougen.[w]Through the transfer circle that the Tenshou[n]Committee had set up,[w]we \"turned tail and ran,\" with barely our lives.[w]In view of the situation, we are being kept at[n]Tenshoukan High School.[w]Ayahito Kujou staked his life to let us escape. The[n]reality of his disappearance[w]weighs more upon this village with each passing[n]day,[w]filling it with a heavy air such as even we have[n]never felt before..."
+   "en": "We of the BIT Room's exorcism squad failed in our[n]pursuit of the mysterious man called Hougen.[w]Through the transfer circle that the Tenshou[n]Committee had set up,[w]we \"turned tail and ran,\" with barely our lives.[w]In view of the situation, we are being kept at[n]Tenshoukan High School.[w]Ayahito Kujou staked his life to let us escape. The[n]reality of his disappearance[w]weighs more upon this village with[n]each passing day,[w]filling it with a heavy air such as even we have[n]never felt before..."
   }
  ]
 }

@@ -290,7 +290,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "笑えませんわね[w]雪崩式に和睦されたとはいえ、[n]この那須乃　美沙紀、[w]あの時、あの場所で受けた屈辱、[n]忘れはしません！",
-   "en": "That is not amusing.[w]We may have stumbled into a truce, but I, Misaki[n]Nasuno,[w]shall never forget the humiliation I suffered then[n]and there!"
+   "en": "That is not amusing.[w]We may have stumbled into a truce, but[n]I, Misaki Nasuno,[w]shall never forget the humiliation I suffered then[n]and there!"
   },
   {
    "id": "000d0a",
@@ -361,14 +361,14 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "なっなっ何というコトを！[n]ええい！　覚えてらっしゃい！！[w][c:ff6a050100]……[p:20][c:ff6a050200]この勝負、次に預けますわ！！",
-   "en": "Wh-wh-what a thing to say! Oooh! You shall regret[n]this!![w][c:ff6a050100]...[p:20][c:ff6a050200]I shall leave this match for another day!!"
+   "en": "Wh-wh-what a thing to say! Oooh! You[n]shall regret this!![w][c:ff6a050100]...[p:20][c:ff6a050200]I shall leave this match for another day!!"
   },
   {
    "id": "000fa1",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "結構！　時と場所をわきまえ、[n]礼節に倣ったものであれば、[w]いつでも受けて立とう",
-   "en": "Fine! Choose a proper time and place, observe the[n]courtesies,[w]and I will take you on whenever you like."
+   "en": "Fine! Choose a proper time and place,[n]observe the courtesies,[w]and I will take you on whenever you like."
   },
   {
    "id": "000ff7",
@@ -481,14 +481,14 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "[c:ff3203000d000000][c:ff340300]もか……[n]少々、失望した……",
-   "en": "You too, [c:ff3203000d000000][c:ff340300]...? I am a little[n]disappointed..."
+   "en": "You too, [c:ff3203000d000000][c:ff340300]...? I am a[n]little disappointed..."
   },
   {
    "id": "00152e",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "まあ、そう言うな[n]悪い意味で言ってるんじゃないんだ",
-   "en": "Come, do not say that. I do not mean it in a bad[n]way."
+   "en": "Come, do not say that. I do not mean[n]it in a bad way."
   },
   {
    "id": "001583",
@@ -502,14 +502,14 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "余り考え込まないでくれ[n]批判しているのでは、ないのだ",
-   "en": "Please do not brood over it. I am not criticizing[n]them."
+   "en": "Please do not brood over it. I am not[n]criticizing them."
   },
   {
    "id": "00162b",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "余り考え込まないでくれ[n]批判しているのでは、ないのだ",
-   "en": "Please do not brood over it. I am not criticizing[n]them."
+   "en": "Please do not brood over it. I am not[n]criticizing them."
   },
   {
    "id": "001682",
@@ -760,7 +760,7 @@
    "speaker": "榊原",
    "joined": "after",
    "jp": "鬼王の意思に憑かれるなんて、[n]誉れ高い霊力者の風間さんにしては[w]とんだ失態ですね、",
-   "en": "Letting a Demon King's will possess you... For a[n]man so renowned for his spirit power, Kazama-san,[w]that was quite a blunder, wasn't it?"
+   "en": "Letting a Demon King's will possess you... For a[n]man so renowned for his spirit power, Kazama-san,[w]that was quite a blunder, wasn't it? "
   },
   {
    "id": "0024c5",
@@ -796,7 +796,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いやだなあ、冷静に行こうよ[w]アセって進めたって、楽しみが少ないし[n]天津の神子にも会っていないんだろ？[w]何のためにボクが彼を目覚めさせたのか[n]解んなくなっちゃうじゃない",
-   "en": "Oh, don't be like that. Let's stay calm.[w]Where's the fun in rushing things?[w]You haven't even faced him as the Divine Child of[n]the heavenly gods yet, have you?[w]What would be the point of my waking him up,[n]then?"
+   "en": "Oh, don't be like that. Let's stay calm.[w]Where's the fun in rushing things?[w]You haven't even faced him as the Divine Child of[n]the heavenly gods yet, have you?[w]What would be the point of my[n]waking him up, then?"
   },
   {
    "id": "0027db",
@@ -838,14 +838,14 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "いずれ、お前も知らねばならぬこと……[w]せっかくここまで来たんだ[n]駄賃として聞かせてやろう……",
-   "en": "It is something you, too, must learn sooner or[n]later...[w]You have come all this way. I shall tell you, as a[n]reward for your trouble..."
+   "en": "It is something you, too, must learn[n]sooner or later...[w]You have come all this way. I shall tell you, as a[n]reward for your trouble..."
   },
   {
    "id": "002afa",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "法眼の足取りは、未だつかめていない[n]森というパトロンと離れたまま……[w]あの怪物は[n]何を仕掛けて来ようというのだ？[w]だが、今はこの緩やかな時の中に[n]この身を、たゆたわせるのもいい[w]私たちが、戦場に立つその瞬間まで……",
-   "en": "We still have no trace of where Hougen has gone.[n]He remains parted from Mori, his patron...[w]What does that monster intend to unleash upon[n]us?[w]And yet, for now, it is good to let myself drift upon[n]this gentle flow of time...[w]until the moment when we stand on the[n]battlefield..."
+   "en": "We still have no trace of where Hougen has gone.[n]He remains parted from Mori, his patron...[w]What does that monster intend to[n]unleash upon us?[w]And yet, for now, it is good to let myself drift upon[n]this gentle flow of time...[w]until the moment when we stand on[n]the battlefield..."
   }
  ]
 }

@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんなの……[p:20]これ……[n]何かの冗談でしょ！？[w]街全体が……[p:20][n]不快な思念に包み込まれてる……",
-   "en": "What...[p:20] is this...? This has gotta be some kinda[n]joke!?[w]The whole city's...[p:20] swimming in these horrible[n]thoughts..."
+   "en": "What...[p:20] is this...? This has gotta be[n]some kinda joke!?[w]The whole city's...[p:20] swimming in these[n]horrible thoughts..."
   },
   {
    "id": "0001ad",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "東京は江戸開府より４００年[w]風水や陰陽術……様々な工夫をして、[n]霊的バランスを保ってきたのですが……[w]おそらく、今回の騒動でその均衡が[n]崩れ始めてしまったのでしょう[w]どうやら呉先生の分析どおり、[n][r:さん]山[r:のう]王[r:ひ]日[r:え]枝[r:じん]神[r:じゃ]社と[r:ぞう　]増[r:じょう]上[r:じ]寺のあいだの[w]裏鬼門の防衛ラインを切って、邪の気を[n]呼び寄せているようですね",
-   "en": "In the 400 years since the shogunate was founded[n]in Edo,[w]Tokyo has kept its spiritual balance by many[n]means, such as feng shui and onmyoudou...[w]I fear this disturbance has begun to upset that[n]balance.[w]It appears to be just as Kure-sensei's analysis said.[n]The defensive line at the rear demon gate,[w]between Sannou Hie Shrine and Zoujou-ji Temple,[w]seems to have been cut in order to draw in an evil[n]aura."
+   "en": "In the 400 years since the shogunate was founded[n]in Edo,[w]Tokyo has kept its spiritual balance by many[n]means, such as feng shui and onmyoudou...[w]I fear this disturbance has begun to[n]upset that balance.[w]It appears to be just as Kure-sensei's analysis said.[n]The defensive line at the rear demon gate,[w]between Sannou Hie Shrine and Zoujou-ji Temple,[w]seems to have been cut in order to[n]draw in an evil aura."
   },
   {
    "id": "000371",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "こう後手に回ってちゃあ[n]どうにかするにも骨がおれるぞい[w]まあ、風水配置の真実など……[w]言ってしまえば、天海師のみぞ知るって[n]トコロなんだろうが……[w][c:ff69070103]長年、封印されていた法眼にとって、[w]破魔の陣形は、[n]少しでも崩したいところであろうな",
-   "en": "always being a step behind like this makes it[n]back-breaking work to set things right, I tell ye![w]Well, as for the truth behind the feng shui layout...[w]if ye ask me, only Master Tenkai himself ever knew[n]it...[w][c:ff69070103]But Hougen was sealed away for many a long year.[w]He'll be wanting to break up any demon-warding[n]formation he can, even a wee bit."
+   "en": "always being a step behind like this makes it[n]back-breaking work to set things right, I tell ye![w]Well, as for the truth behind the feng shui layout...[w]if ye ask me, only Master Tenkai[n]himself ever knew it...[w][c:ff69070103]But Hougen was sealed away for many a long year.[w]He'll be wanting to break up any demon-warding[n]formation he can, even a wee bit."
   },
   {
    "id": "0004b0",
@@ -209,14 +209,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うわっ！？　[p:20]うわさをすれば……[n]おい！　いいかげんにしろよな！！[w]……[p:20]……[p:20][c:ff6a030200]あちゃあ、ありゃ、[n]もう正気を失ってるよ",
-   "en": "Whoa!?[p:20] Speak of the devil... Hey, you! Cut it out[n]already!![w]...[p:20]...[p:20][c:ff6a030200]Oh, man, that guy's totally lost his mind[n]already."
+   "en": "Whoa!?[p:20] Speak of the devil... Hey, you![n]Cut it out already!![w]...[p:20]...[p:20][c:ff6a030200]Oh, man, that guy's totally lost[n]his mind already."
   },
   {
    "id": "000d29",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "神子？　[p:20]そうか、あの時の……[w]それは都合のよいことだ[n]すべて、まとめて堕としてくれよう[w]あの九条　綾人のようにな",
-   "en": "The Divine Child?[p:20] Ah, I remember you now...[w]How very convenient. I shall cast you all down[n]together.[w]Just like that Ayahito Kujou."
+   "en": "The Divine Child?[p:20] Ah, I remember you now...[w]How very convenient. I shall cast you[n]all down together.[w]Just like that Ayahito Kujou."
   },
   {
    "id": "000da4",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "では、法眼！[n]祓ってしんぜよう！　お覚悟！",
-   "en": "Then, Hougen! I shall cleanse you! Prepare[n]yourself!"
+   "en": "Then, Hougen! I shall cleanse you![n]Prepare yourself!"
   },
   {
    "id": "000f32",
@@ -324,7 +324,7 @@
    "speaker": "法眼",
    "joined": "after",
    "jp": "ぐばぁ……",
-   "en": "Gbwah..."
+   "en": "Gbwah... "
   },
   {
    "id": "0013b8",
@@ -361,7 +361,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あのコワいおっちゃん、[n]あないなドッキリフェイスやのに[w]まだ正気が残ってたんやな……",
-   "en": "That scary old guy, with a shocker of a face like[n]that...[w]and he still had some of his marbles left, huh..."
+   "en": "That scary old guy, with a shocker of[n]a face like that...[w]and he still had some of his marbles left, huh..."
   },
   {
    "id": "001678",
@@ -375,7 +375,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "浄化……[p:20]という意味では、この騒ぎ……[n]予定調和だったのかもしれない",
-   "en": "As a purification...[p:20] this disturbance may have been[n]preordained."
+   "en": "As a purification...[p:20] this disturbance may have[n]been preordained."
   },
   {
    "id": "001840",

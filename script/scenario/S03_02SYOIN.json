@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あら？　[c:ff32030001000000][c:ff340300][n]何か調べものですか？",
-   "en": "Oh? [c:ff32030001000000][c:ff340300], are you looking something[n]up?"
+   "en": "Oh? [c:ff32030001000000][c:ff340300], are you[n]looking something up?"
   },
   {
    "id": "0000d2",
@@ -66,7 +66,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あっ、私の考えてることなんて[n]関係ないですよね",
-   "en": "Oh, but what I think has nothing to do with it, does[n]it?"
+   "en": "Oh, but what I think has nothing to[n]do with it, does it?"
   },
   {
    "id": "0003ad",
@@ -203,7 +203,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　[c:ff32030007000000][c:ff340300]！[n]何をしておる！！",
-   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're[n]doing!?"
+   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're doing!?"
   },
   {
    "id": "000a3d",

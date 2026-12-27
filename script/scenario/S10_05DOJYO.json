@@ -174,14 +174,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……実は、冬休みの間に……[w]私と……[c:ff32030001000000][c:ff340300]が[n]玉依どのに呼ばれて……",
-   "en": "Um... To tell the truth, during winter break...[w]Tamayori-dono summoned me... and[n][c:ff32030001000000][c:ff340300]..."
+   "en": "Um... To tell the truth, during winter break...[w]Tamayori-dono summoned me...[n]and [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "000d23",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それ以来……胸騒ぎが止まらなくて……",
-   "en": "Ever since then... I cannot shake this feeling of[n]dread..."
+   "en": "Ever since then... I cannot shake this[n]feeling of dread..."
   },
   {
    "id": "000d73",

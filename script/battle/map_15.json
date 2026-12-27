@@ -79,14 +79,14 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "ホホホおんなに、きょだいグマめ！[n]琴のじゃますると、けがするぞ！",
-   "en": "Miss Ohoho and Mister Giant Bear![w]Get in Koto's way and you'll get[n]hurt!"
+   "en": "Miss Ohoho and Mister Giant Bear![w]Get in Koto's way and[n]you'll get hurt!"
   },
   {
    "id": "001e91",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いたいのイヤなら、ひっこんどけ！[n]おしりぺんぺん！　あっかんべー！",
-   "en": "If you don't like owies, stay outta[n]this![w]Lookit Koto's butt! Nyah-nyaaah!"
+   "en": "If you don't like owies,[n]stay outta this![w]Lookit Koto's butt! Nyah-nyaaah!"
   },
   {
    "id": "001f32",
@@ -100,7 +100,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "愚かしいことです[n]師範、頂きましょう！",
-   "en": "How very foolish. Master, let us[n]make..."
+   "en": "How very foolish. Master,[n]let us make..."
   },
   {
    "id": "001fe6",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うぬぬぬぬぬ[n]まさか……敗北するとは……",
-   "en": "Grrrrrr... Beaten... Us, of all[n]people..."
+   "en": "Grrrrrr... Beaten... Us, of[n]all people..."
   },
   {
    "id": "160dc7",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "やっぱり、[n]那須乃さんにはかなわないのか……",
-   "en": "So I really am no match for[n]Nasuno-san..."
+   "en": "So I really am no match[n]for Nasuno-san..."
   },
   {
    "id": "160fa4",

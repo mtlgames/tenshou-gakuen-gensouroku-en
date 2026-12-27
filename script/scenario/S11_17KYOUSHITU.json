@@ -101,7 +101,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いやぁ、[p:40]ごっつキワドイなぁ！",
-   "en": "Wowza,[p:40] that outfit sure don't leave much to the[n]imagination!"
+   "en": "Wowza,[p:40] that outfit sure don't leave much[n]to the imagination!"
   },
   {
    "id": "000544",
@@ -136,7 +136,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あのう、[c:ff3203000b000000][c:ff340300]、[n]どうですか、あたしの演技は？",
-   "en": "Um, sooo, [c:ff3203000b000000][c:ff340300], how was it? My[n]performance?"
+   "en": "Um, sooo, [c:ff3203000b000000][c:ff340300], how was it?[n]My performance?"
   },
   {
    "id": "000756",
@@ -199,14 +199,14 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたしの演技、[n]どこがダメなんでしょうか？　コーチ！",
-   "en": "What was wrong with my performance? Tell me,[n]Coach!"
+   "en": "What was wrong with my[n]performance? Tell me, Coach!"
   },
   {
    "id": "000a91",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたしの演技、[n]どこがダメなんでしょうか？　コーチ！",
-   "en": "What was wrong with my performance? Tell me,[n]Coach!"
+   "en": "What was wrong with my[n]performance? Tell me, Coach!"
   },
   {
    "id": "000b0d",
@@ -262,7 +262,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "いやぁ～、エエもん見させてもろた",
-   "en": "Maaan, thanks for the show! That was really[n]something."
+   "en": "Maaan, thanks for the show! That was[n]really something."
   },
   {
    "id": "000d84",
@@ -276,7 +276,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "……[p:20]ユイ、ちょっと、[c:ff3203000b000000][c:ff340300][n]借りるわよ",
-   "en": "...[p:20]Yui, I'm, like, borrowing [c:ff3203000b000000][c:ff340300] for a[n]sec."
+   "en": "...[p:20]Yui, I'm, like, borrowing[n][c:ff3203000b000000][c:ff340300] for a sec."
   },
   {
    "id": "000df5",
@@ -408,7 +408,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そうだよね……[n]誰にも解らない話よね……",
-   "en": "Yeah, you're right... It's, like, something nobody[n]knows..."
+   "en": "Yeah, you're right... It's, like, something[n]nobody knows..."
   },
   {
    "id": "0014be",
@@ -436,7 +436,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "そうだよね……流れに任せましょう",
-   "en": "Yeah, you're right... Let's just, like, go with the[n]flow..."
+   "en": "Yeah, you're right... Let's just, like,[n]go with the flow..."
   },
   {
    "id": "0015dd",
@@ -471,7 +471,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "でもでもぉ、キミが一緒に[n]戦ってくれるから……[w][c:ff690b0103]私の演技、今度は生で魅せたいから……",
-   "en": "But, but, you'll be fighting right there with me...[w][c:ff690b0103]And next time, I wanna dazzle you with a live[n]performance..."
+   "en": "But, but, you'll be fighting right there with me...[w][c:ff690b0103]And next time, I wanna dazzle you with a[n]live performance..."
   },
   {
    "id": "00175a",
@@ -499,7 +499,7 @@
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "……[p:20]ばしゅだ・さらばたらま・すわ……[n]ばざろ・どはんばや・そわか……",
-   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro dohanbaya[n]sowaka..."
+   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro[n]dohanbaya sowaka..."
   },
   {
    "id": "001a1a",
@@ -645,7 +645,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは……[p:20][n]この地に生まれ、この地に育った[w]これから起こるすべてのことは[n]定められていたのかもしれない[w]ただ、[p:20]どんな時でも笑顔を忘れず、[n]心のままに生きていこう[w]あの人がそうしていたように……",
-   "en": "We...[p:20] were born in this land, and we grew up in this[n]land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
+   "en": "We...[p:20] were born in this land, and we[n]grew up in this land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
   },
   {
    "id": "0023cb",

@@ -63,7 +63,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……[p:60]怒りで呪縛を[n]解き放つ者がいたか……",
-   "en": "...[p:60]So there is one who can break the binding by rage[n]alone..."
+   "en": "...[p:60]So there is one who can break the[n]binding by rage alone..."
   },
   {
    "id": "000470",
@@ -154,7 +154,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……あとで……[p:50]あとで必ず戻ります！！",
-   "en": "...I will come back...[p:50] I swear I will come back for[n]you!!"
+   "en": "...I will come back...[p:50] I swear I will[n]come back for you!!"
   },
   {
    "id": "000891",
@@ -182,14 +182,14 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……ほう、[p:80][r:い]位[r:そう]相[r:けっ]結[r:かい]界から[n]飛び出してくるとはな……",
-   "en": "...Oh?[p:80] So you come leaping back out of the phase[n]barrier..."
+   "en": "...Oh?[p:80] So you come leaping back out of[n]the phase barrier..."
   },
   {
    "id": "000aab",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どうやら、イズナが断った[r:い]緯[r:みゃく]脈が[n]暴れ出しているな",
-   "en": "Looks like the cross vein Izuna cut has begun to run[n]wild."
+   "en": "Looks like the cross vein Izuna cut has[n]begun to run wild."
   },
   {
    "id": "000afe",
@@ -203,7 +203,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ここで大社からの脈に触れて[p:40][n]一緒に[r:しず]鎮められてみるか？",
-   "en": "Shall we touch the vein from the Grand Shrine,[w]right here,[p:40] and see if it'll quell the two of us[n]together?"
+   "en": "Shall we touch the vein from the Grand Shrine,[w]right here,[p:40] and see if it'll quell the[n]two of us together?"
   },
   {
    "id": "000b98",

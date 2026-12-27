@@ -175,7 +175,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なるほど……[c:ff32030003000000][c:ff340300]と[n]チョロチョロしてたのか……",
-   "en": "I get it... So you were scurrying around with[n][c:ff32030003000000][c:ff340300]..."
+   "en": "I get it... So you were scurrying around[n]with [c:ff32030003000000][c:ff340300]..."
   },
   {
    "id": "0006f3",
@@ -238,7 +238,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、それに関しては、[n]ワイの話せる範囲で追々……[w]ってことでカンニンしてーな",
-   "en": "Well, on that subject, I'll tell ya what I can, bit by[n]bit...[w]So cut me some slack here, huh?"
+   "en": "Well, on that subject, I'll tell ya what I[n]can, bit by bit...[w]So cut me some slack here, huh?"
   },
   {
    "id": "000a11",
@@ -287,7 +287,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "結、ついでに昇段演武のこと、[n]晃に話してやってくれ",
-   "en": "Yui, while we're at it, tell Kou about the promotion[n]bouts."
+   "en": "Yui, while we're at it, tell Kou about the[n]promotion bouts."
   },
   {
    "id": "000bb3",

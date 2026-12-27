@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何ぃ？　コーちゃん[n]古巣のことが気になるっての？",
-   "en": "Whaaat? Kou-chan, you're worried about your old[n]crew?"
+   "en": "Whaaat? Kou-chan, you're worried[n]about your old crew?"
   },
   {
    "id": "00015b",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そうやったんか……[n]ちょっと、正攻法過ぎたな……",
-   "en": "So that's how it went... Ya went at 'em a little too[n]head-on..."
+   "en": "So that's how it went... Ya went at 'em a[n]little too head-on..."
   },
   {
    "id": "00067f",
@@ -160,14 +160,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まあ、おおかた予想はつくさかい[n]ええけど……[w][c:ff690a0103]ワイがおらんようになってから[n]どうもおかしいんや、あの学校……",
-   "en": "Well, I can pretty much guess, so don't sweat it...[w][c:ff690a0103]Something's been off about that school ever since I[n]left..."
+   "en": "Well, I can pretty much guess, so don't sweat it...[w][c:ff690a0103]Something's been off about that school[n]ever since I left..."
   },
   {
    "id": "0008c5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんなに気になるんだったら[n]行けばいいんじゃない？",
-   "en": "If it's bugging you that much, why don't you just[n]go?"
+   "en": "If it's bugging you that much, why[n]don't you just go?"
   },
   {
    "id": "000917",
@@ -228,7 +228,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "厳しい情勢にも関わらず[n]よく集まってくれた",
-   "en": "Thank you all for gathering here, grim as things[n]are."
+   "en": "Thank you all for gathering here,[n]grim as things are."
   },
   {
    "id": "000c3c",
@@ -403,21 +403,21 @@
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "オマエが、[p:40]九条　綾人だな……[p:60][n]問いに答えろ……",
-   "en": "You[p:40] would be Ayahito Kujou...[p:60] Answer my[n]question..."
+   "en": "You[p:40] would be Ayahito Kujou...[p:60][n]Answer my question..."
   },
   {
    "id": "00167e",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "今、[p:10]神と言われている者どもが[p:50][n]なぜ天にある存在なのか……？",
-   "en": "Why is it[p:10] that those now called gods[p:50] dwell in the[n]heavens...?"
+   "en": "Why is it[p:10] that those now called gods[p:50] dwell[n]in the heavens...?"
   },
   {
    "id": "0016db",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……秩序のため……[p:60][n]この大地が、安らかであるように……",
-   "en": "...For the sake of order...[p:60] So that this land may be at[n]peace..."
+   "en": "...For the sake of order...[p:60] So that this land[n]may be at peace..."
   },
   {
    "id": "001730",
@@ -452,7 +452,7 @@
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "なるほど、[p:40]模範的な回答だ……[p:60][n]なかなか教育が行き届いているな……",
-   "en": "I see.[p:40] A model answer...[p:60] You have been very well[n]schooled..."
+   "en": "I see.[p:40] A model answer...[p:60] You have been[n]very well schooled..."
   },
   {
    "id": "00185f",
@@ -473,7 +473,7 @@
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "その心意気をオマエに[n]伝えた者がいただろう……",
-   "en": "Someone instilled that noble spirit in you, did they[n]not..."
+   "en": "Someone instilled that noble spirit in[n]you, did they not..."
   },
   {
    "id": "0018f8",
@@ -494,14 +494,14 @@
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "天照郷は支配者か？[p:70][n]それとも[r:い]為[r:せい]政[r:しゃ]者なのか？",
-   "en": "Is Tenshou Village an overlord?[p:70] Or a steward of the[n]state?"
+   "en": "Is Tenshou Village an overlord?[p:70] Or a[n]steward of the state?"
   },
   {
    "id": "0019e3",
    "kind": "dlg",
    "speaker": "？(法眼)",
    "jp": "かつての朝廷や幕府を[p:10][n]超越する存在だったのか？",
-   "en": "Did it stand[p:10] above the courts and shogunates of[n]old?"
+   "en": "Did it stand[p:10] above the courts and[n]shogunates of old?"
   },
   {
    "id": "001a28",
@@ -529,7 +529,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……何者か知らんが、[p:40][n]貴様は、危険すぎる……",
-   "en": "...I don't know what you are,[p:40] but you're far too[n]dangerous..."
+   "en": "...I don't know what you are,[p:40] but you're[n]far too dangerous..."
   },
   {
    "id": "001b20",
@@ -683,7 +683,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……[p:60]怒りで呪縛を[n]解き放つ者がいたか……",
-   "en": "...[p:60]So there is one who can break the binding by rage[n]alone..."
+   "en": "...[p:60]So there is one who can break the[n]binding by rage alone..."
   },
   {
    "id": "002410",
@@ -774,7 +774,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……あとで……[p:50]あとで必ず戻ります！！",
-   "en": "...I will come back...[p:50] I swear I will come back for[n]you!!"
+   "en": "...I will come back...[p:50] I swear I will[n]come back for you!!"
   },
   {
    "id": "002831",
@@ -802,14 +802,14 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "……ほう、[p:80][r:い]位[r:そう]相[r:けっ]結[r:かい]界から[n]飛び出してくるとはな……",
-   "en": "...Oh?[p:80] So you come leaping back out of the phase[n]barrier..."
+   "en": "...Oh?[p:80] So you come leaping back out of[n]the phase barrier..."
   },
   {
    "id": "002a4b",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どうやら、イズナが断った[r:い]緯[r:みゃく]脈が[n]暴れ出しているな",
-   "en": "Looks like the cross vein Izuna cut has begun to run[n]wild."
+   "en": "Looks like the cross vein Izuna cut has[n]begun to run wild."
   },
   {
    "id": "002a9e",
@@ -823,7 +823,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ここで大社からの脈に触れて[p:40][n]一緒に[r:しず]鎮められてみるか？",
-   "en": "Shall we touch the vein from the Grand Shrine,[w]right here,[p:40] and see if it'll quell the two of us[n]together?"
+   "en": "Shall we touch the vein from the Grand Shrine,[w]right here,[p:40] and see if it'll quell the[n]two of us together?"
   },
   {
    "id": "002b38",
@@ -1116,7 +1116,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……宗家が、[p:10]討魔の前に[p:30][n]そのようなことをおっしゃるとは……",
-   "en": "...For my lord[p:10] to say such a thing[p:30] before a[n]quelling..."
+   "en": "...For my lord[p:10] to say such a thing[p:30][n]before a quelling..."
   },
   {
    "id": "003996",
@@ -1137,7 +1137,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "いかがなされました？[p:80][n]邪念は凶の[r:け]卦を呼びます……",
-   "en": "Whatever is the matter?[p:80] Dark thoughts call forth ill[n]omens..."
+   "en": "Whatever is the matter?[p:80] Dark thoughts[n]call forth ill omens..."
   },
   {
    "id": "003a35",
@@ -1192,7 +1192,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふふっ……[n]お前の力、全て俺に預けてくれるか",
-   "en": "Haha... So you'll place all your strength in my[n]hands?"
+   "en": "Haha... So you'll place all your[n]strength in my hands?"
   },
   {
    "id": "003dcd",
@@ -1206,7 +1206,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20][c:ff6a020200]激しい闘いになる……[n]後戻り出来なくなるかもしれんぞ",
-   "en": "...[p:20][c:ff6a020200]It will be a fierce fight... There may be no turning[n]back."
+   "en": "...[p:20][c:ff6a020200]It will be a fierce fight... There may be[n]no turning back."
   },
   {
    "id": "003e88",
@@ -1356,7 +1356,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふふふ……[p:20][n][c:ff69020103]それくらい純情であったなら[w]この九条、かような決断など[n]するまでもなかったでしょうに",
-   "en": "Heheh...[p:20] [c:ff69020103]If only I were as pure of heart as that,[w]I, Kujou, would never have had to come to such a[n]decision."
+   "en": "Heheh...[p:20] [c:ff69020103]If only I were as pure of heart as that,[w]I, Kujou, would never have had to come[n]to such a decision."
   },
   {
    "id": "004469",
@@ -1377,7 +1377,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "生きる術……[p:20]生き残る術を[n]身につけてきたからこそ、[w][c:ff691d0203]２１世紀を迎えようとするニッポンで[n]未だ、こんな秘境の郷が[w]存在できてるんだからね",
-   "en": "They've learned how to live...[p:20] how to survive.[w][c:ff691d0203]That's the only reason a lost world like this[w]can still exist in Japan on the eve of the 21st[n]century."
+   "en": "They've learned how to live...[p:20] how to survive.[w][c:ff691d0203]That's the only reason a lost world like this[w]can still exist in Japan on the eve of[n]the 21st century."
   },
   {
    "id": "0045d3",
@@ -1465,7 +1465,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "どうかな？　自分の目で確かめることね",
-   "en": "Who knows? You'll have to see that with your own[n]eyes."
+   "en": "Who knows? You'll have to see that[n]with your own eyes."
   },
   {
    "id": "004905",

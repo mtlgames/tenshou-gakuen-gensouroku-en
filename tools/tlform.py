@@ -127,9 +127,26 @@ def fill(ws, box):
     return lines
 
 
+def balanced(ws, box):
+    """fill(), but no lone word on the last line: words move down until it is two fifths as wide as the one above."""
+    lines = fill(ws, box)
+    if len(lines) < 2 or " " in lines[-1] or " " not in lines[-2] or MARK.sub("", lines[-2])[-1:] in (*".!?~", ""):
+        return lines  # a sentence of one word may stand alone
+    above, below = lines[-2].split(" "), [lines[-1]]
+    while len(above) > 1:
+        moved = " ".join([above[-1], *below])
+        wide, count = units(moved)
+        if wide > box.units or count > box.chars:
+            break
+        below.insert(0, above.pop())
+        if wide >= 0.4 * units(" ".join(above))[0]:
+            break
+    return [*lines[:-2], " ".join(above), " ".join(below)]
+
+
 def rows(segment, box):
     """Lines of a page's text: [n] breaks where the translator wants, the box breaks the rest."""
-    return [line for part in segment.split("[n]") for line in (fill(words(part), box) or [""])]
+    return [line for part in segment.split("[n]") for line in (balanced(words(part), box) or [""])]
 
 
 def cut(ws, box, first, last, middle):
@@ -188,15 +205,16 @@ def layout(en, stem, e):
         if len(lines) <= min(first, last):
             out.append(lines)
         elif "[n]" in segment:  # too long as the translator broke it: only the box breaks lines then
-            out += [fill(p, box) for p in cut(words(segment.replace("[n]", " ")), box, first, last, box.lines)]
+            out += [balanced(p, box) for p in cut(words(segment.replace("[n]", " ")), box, first, last, box.lines)]
         else:
-            out += [fill(p, box) for p in cut(words(segment), box, first, last, box.lines)]
+            out += [balanced(p, box) for p in cut(words(segment), box, first, last, box.lines)]
     if centred(jp):
         space = font.measure(" ", font.CELL)
         out = [[" " * ((box.units - units(line)[0]) // 2 // space) + line for line in page] for page in out]
         out = [[line[-box.chars:] if len(line) > box.chars and line.startswith(" ") else line for line in page] for page in out]
     text = join + "[w]".join("[n]".join(page) for page in out)
-    return expand(text, jp) + ("[n]" if jp.endswith("[n]") else "")
+    space = " " * en.endswith(" ")  # another string goes on in the row (width_gate.missing_spaces)
+    return expand(text, jp) + ("[n]" if jp.endswith("[n]") else space)
 
 
 FULL = str.maketrans({"…": "...", "！": "!", "？": "?", "、": ",", "。": ".", "　": " ", "～": "~", "―": "--", "・": ".",
@@ -227,6 +245,9 @@ def _selftest():
     tied = {**e, "jp": "ある[n]", "joined": "after"}
     done = layout("A line that is much too long for the single row it shares with the choice below it, so there.", "scenario/X", tied)
     assert done.endswith("[n]") and not list(width_gate.problems("scenario/X", {**tied, "en": done})), done
+    done = layout("You see, I was invited to a tea gathering being held today...", "scenario/X", {**e, "jp": "ある"})
+    assert done == "You see, I was invited to a tea gathering[n]being held today...", done
+    assert layout("Huh? ", "scenario/X", {**e, "jp": "え？"}) == "Huh? "
     assert plain("……{p:20}！？") == "......{p:20}!?" and plain("はい") is None
     print("selftest ok")
 

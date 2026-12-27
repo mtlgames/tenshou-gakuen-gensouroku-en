@@ -385,7 +385,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ワイは５月からコッチ来とる！[n]天照館も月詠も関係あらへん！！[w]どっちも同じくらい大事な仲間や！！",
-   "en": "I been over here since May! Tenshoukan,[n]Tsukuyomi, that don't make no difference to me!![w]They're all my pals, and they all matter just the[n]same!!"
+   "en": "I been over here since May! Tenshoukan,[n]Tsukuyomi, that don't make no difference to me!![w]They're all my pals, and they all[n]matter just the same!!"
   },
   {
    "id": "00132b",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その我らは、[p:50]郷の安寧を図るだけでなく",
-   "en": "And we[p:50] must do more than keep the village at[n]peace."
+   "en": "And we[p:50] must do more than keep the[n]village at peace."
   },
   {
    "id": "001d02",
@@ -629,7 +629,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私はもう一度、彼に決意を尋ねた",
-   "en": "Once more, I asked the one beside me about his[n]resolve."
+   "en": "Once more, I asked the one beside me[n]about his resolve."
   },
   {
    "id": "0020e1",
@@ -925,7 +925,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……あまり、状況は良くありませんが[n]頑張りましょう",
-   "en": "...Things do not look very good, but let us do our[n]best."
+   "en": "...Things do not look very good, but[n]let us do our best."
   },
   {
    "id": "002f44",
@@ -1030,7 +1030,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "へイ、ブラザー！　オレっちも行くぜ！[w]九条　綾人の見た夢と[n]天照の正義ってヤツを[w]この眼に見せてもらえるんだろ？",
-   "en": "Hey, brother! Yours truly's coming, too![w]The dream Ayahito Kujou had, and that Tenshou[n]justice...[w]you're gonna show 'em to these eyes of mine, right?"
+   "en": "Hey, brother! Yours truly's coming, too![w]The dream Ayahito Kujou had, and that[n]Tenshou justice...[w]you're gonna show 'em to these eyes of mine, right?"
   },
   {
    "id": "003590",
@@ -1113,7 +1113,7 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "さすが、我が愛弟子・綾人、[p:20][n]神子と呼ばれた男ですなあ[w]まあ、心配はいりますまい[w]あやつめの魂、迷っております故、[p:20][n]容易に甦生はいたしますまい",
-   "en": "That is my beloved pupil Ayahito for you.[p:20][n]They did not call him a Divine Child for nothing.[w]Still, there is no cause for concern.[w]His soul has lost its way.[p:20] He will not easily return to[n]life."
+   "en": "That is my beloved pupil Ayahito for you.[p:20][n]They did not call him a Divine Child for nothing.[w]Still, there is no cause for concern.[w]His soul has lost its way.[p:20] He will not[n]easily return to life."
   },
   {
    "id": "003c26",
@@ -1134,7 +1134,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "そうであったか……[n]あやつの、あやかしの術なのか",
-   "en": "So that is how it was... Some uncanny art of his,[n]then?"
+   "en": "So that is how it was... Some uncanny[n]art of his, then?"
   },
   {
    "id": "003cd7",
@@ -1162,7 +1162,7 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "（榊原　拓実以外に、存在するのか）[w][c:ff690f0103]（卦の示すより、天も早く[n]　動いているのかもしれんな）",
-   "en": "(Could there be another, besides Takumi[n]Sakakibara?)[w][c:ff690f0103](Heaven, too, may be moving sooner than the[n]divination shows.)"
+   "en": "(Could there be another, besides[n]Takumi Sakakibara?)[w][c:ff690f0103](Heaven, too, may be moving sooner than the[n]divination shows.)"
   },
   {
    "id": "003fb3",
@@ -1175,7 +1175,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "敵ってーのは、誰が、いつなっても[n]おかしかない[w]じゃあ、その逆も真だよな？[w]明日になれば、全てが解る……[w]誰がどんな決断を下そうと[n]オレっちは驚かねぇよ[w]天照とやる奴、月詠の使命に[n]殉じようとする奴、やめちまう奴……[w]さて、オレっちは、どうすっかな……",
-   "en": "Anybody can turn into your enemy, baby, anytime.[w]So it works the other way around, too, right?[w]Come tomorrow, we'll know everything...[w]Whatever anybody decides, yours truly won't be[n]surprised.[w]Some'll team up with Tenshou, some'll give their[n]lives to Tsukuyomi's mission, some'll just quit...[w]So, what am I gonna do...?"
+   "en": "Anybody can turn into your enemy, baby, anytime.[w]So it works the other way around, too, right?[w]Come tomorrow, we'll know everything...[w]Whatever anybody decides, yours truly[n]won't be surprised.[w]Some'll team up with Tenshou, some'll give their[n]lives to Tsukuyomi's mission, some'll just quit...[w]So, what am I gonna do...?"
   }
  ]
 }

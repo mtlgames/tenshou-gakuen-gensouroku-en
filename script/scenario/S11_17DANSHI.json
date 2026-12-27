@@ -173,14 +173,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なるほど、そうやな～…って！[n]そっちのほうがマズイやろ！！[w]それに、そないなエエ話聞いたら[n]やらんわけには、いかんやろ",
-   "en": "I see, yeah, good ide-- Hey! That's an even worse[n]idea!![w]Besides, now that I heard something that juicy, I[n]gotta do it, right?"
+   "en": "I see, yeah, good ide-- Hey! That's an[n]even worse idea!![w]Besides, now that I heard something that juicy, I[n]gotta do it, right?"
   },
   {
    "id": "00066f",
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "この郷のことだから、[n]もしかしたら[r:ウ]Ｕ[r:ー]Ｍ[r:マ]Ａかもよ",
-   "en": "Knowing this village, it could be a real live cryptid,[n]baby."
+   "en": "Knowing this village, it could be a real[n]live cryptid, baby."
   },
   {
    "id": "0006da",
@@ -249,14 +249,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、あたし、帰るね……[w][c:ff69030203]こんなことしてたら、[n]あたしまで共犯者に……",
-   "en": "I-I'm gonna head home, okay...?[w][c:ff69030203]If I hang around for this, I'll be an accomplice,[n]too..."
+   "en": "I-I'm gonna head home, okay...?[w][c:ff69030203]If I hang around for this, I'll be an[n]accomplice, too..."
   },
   {
    "id": "00099a",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "何、言うてんねん[n]逃がさへんで、カヅはん",
-   "en": "What're ya talkin' about? Ya ain't gettin' away,[n]Kazu-han!"
+   "en": "What're ya talkin' about? Ya ain't gettin'[n]away, Kazu-han!"
   },
   {
    "id": "0009d6",
@@ -508,7 +508,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "やめてぇ～！　近寄るなぁ～！[n]この寒いのに、誰が！",
-   "en": "Stop iiit! Don't come any closerrr! It's freezing, no[n]way!"
+   "en": "Stop iiit! Don't come any closerrr! It's[n]freezing, no way!"
   },
   {
    "id": "001429",
@@ -599,7 +599,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "今日はもう、お開きだな……[n]竿はないし……",
-   "en": "Guess we'll call it a day... seeing as we've got no[n]rod..."
+   "en": "Guess we'll call it a day... seeing as[n]we've got no rod..."
   },
   {
    "id": "0019b1",
@@ -827,14 +827,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "お、やっぱり戻ってきたな？[n]そうくると思っとったで[w]どや、ワイらと釣りに行かへんか？",
-   "en": "Oh, so ya came back after all? I had a feelin' ya[n]would.[w]How about it, wanna come fishin' with us?"
+   "en": "Oh, so ya came back after all? I had a[n]feelin' ya would.[w]How about it, wanna come fishin' with us?"
   },
   {
    "id": "0024a9",
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "……[p:20]ばしゅだ・さらばたらま・すわ……[n]ばざろ・どはんばや・そわか……",
-   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro dohanbaya[n]sowaka..."
+   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro[n]dohanbaya sowaka..."
   },
   {
    "id": "002505",
@@ -980,7 +980,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは……[p:20][n]この地に生まれ、この地に育った[w]これから起こるすべてのことは[n]定められていたのかもしれない[w]ただ、[p:20]どんな時でも笑顔を忘れず、[n]心のままに生きていこう[w]あの人がそうしていたように……",
-   "en": "We...[p:20] were born in this land, and we grew up in this[n]land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
+   "en": "We...[p:20] were born in this land, and we[n]grew up in this land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
   },
   {
    "id": "002eb6",

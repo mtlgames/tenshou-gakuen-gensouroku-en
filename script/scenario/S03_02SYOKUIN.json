@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "おや？[n]もしかして職員室、好きなんですか？[w]いえいえ、生徒との交流は大歓迎です[w]山吹先生からも[n]あなた達のことは伺ってますよ[w]例のお仕事ごくろうさまです",
-   "en": "Oh? Could it be that you're fond of the staff room?[w]No, no, I'm always delighted to spend time with my[n]students.[w]Yamabuki-sensei has told me about you all, too.[w]Thank you for all your hard work on, ahem, that[n]little matter."
+   "en": "Oh? Could it be that you're fond of the staff room?[w]No, no, I'm always delighted to spend time[n]with my students.[w]Yamabuki-sensei has told me about you all, too.[w]Thank you for all your hard work on, ahem, that[n]little matter."
   },
   {
    "id": "00012f",
@@ -32,14 +32,14 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "ほう、月詠ですか[n]タイムリーなことを聞いてきますね",
-   "en": "Ah, Tsukuyomi, is it? What a timely thing to ask[n]about."
+   "en": "Ah, Tsukuyomi, is it? What a timely[n]thing to ask about."
   },
   {
    "id": "000199",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "実は、この前の出張で、[n]月詠学院へ行き、彼らと会ってきました[w][c:ff69170103]私も、過去の遺恨などにこだわる[n]ほうではないんですが……[w][c:ff69170203]ひとつだけ、どうしても[n]気になる点がありましてね[w][c:ff69170103]彼らの験力についてなんですが、[n]説明のつかない部分が多々ありまして…[w][c:ff69170203]ウチは験力に秀でた生徒を集めています[w]能力開花は個人の素質、[n]本人の努力と自然の理に任せています[w]正直、彼らからは、その独特な資質を[n]感じませんでした[w][c:ff69170103]彼らの能力からは、なんというか……[w][c:ff69170203]危うさみたいなものを感じるんです",
-   "en": "As a matter of fact, I visited Tsukuyomi Academy[n]on my recent business trip and met with them.[w][c:ff69170103]Now, I'm not really the sort to dwell on old grudges,[n]but...[w][c:ff69170203]there is just one point that keeps bothering me.[w][c:ff69170103]It's about their gen power. There is a good deal[n]about it that can't be explained...[w][c:ff69170203]We here gather students who excel in gen power.[w]We let their abilities blossom as nature intends,[n]according to each student's talent and effort.[w]To be honest, I sensed no such natural gift in them.[w][c:ff69170103]What I felt in their abilities was, how shall I put it...[w][c:ff69170203]something precarious."
+   "en": "As a matter of fact, I visited Tsukuyomi Academy[n]on my recent business trip and met with them.[w][c:ff69170103]Now, I'm not really the sort to dwell on[n]old grudges, but...[w][c:ff69170203]there is just one point that keeps bothering me.[w][c:ff69170103]It's about their gen power. There is a good deal[n]about it that can't be explained...[w][c:ff69170203]We here gather students who excel in gen power.[w]We let their abilities blossom as nature intends,[n]according to each student's talent and effort.[w]To be honest, I sensed no such natural gift in them.[w][c:ff69170103]What I felt in their abilities was, how shall I put it...[w][c:ff69170203]something precarious."
   },
   {
    "id": "000387",
@@ -53,14 +53,14 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "おっと、今の話は、[n]他言無用でお願いしますよ",
-   "en": "Oh dear, do keep what I just said to yourself, if you[n]would."
+   "en": "Oh dear, do keep what I just said to[n]yourself, if you would."
   },
   {
    "id": "0003fe",
    "kind": "dlg",
    "speaker": "石見",
    "jp": "では、私は出かけますので[n]また、明日……",
-   "en": "Now, I'm afraid I must be off. Until tomorrow,[n]then..."
+   "en": "Now, I'm afraid I must be off. Until[n]tomorrow, then..."
   },
   {
    "id": "00049f",
@@ -134,7 +134,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　[c:ff32030007000000][c:ff340300]！[n]何をしておる！！",
-   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're[n]doing!?"
+   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're doing!?"
   },
   {
    "id": "000939",

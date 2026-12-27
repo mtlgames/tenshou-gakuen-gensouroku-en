@@ -21,7 +21,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "なぜ、[p:5]この海が[p:5]御封地になっているか、[p:35][n]ご存じでしたか？",
-   "en": "Did you know[p:5] why this sea[p:5] has been made a Sealed[n]Ground?[p:35]"
+   "en": "Did you know[p:5] why this sea[p:5] has been made[n]a Sealed Ground?[p:35]"
   },
   {
    "id": "00017e",
@@ -86,7 +86,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その時の思いが、[p:50][n]この[r:うた]詩には、込められています",
-   "en": "The feelings of that moment[p:50] are held within this[n]poem."
+   "en": "The feelings of that moment[p:50] are held[n]within this poem."
   },
   {
    "id": "00048f",

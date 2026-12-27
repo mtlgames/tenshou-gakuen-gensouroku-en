@@ -68,7 +68,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "こら～！　[c:ff7811001e0080]ぼーぼーいんかなえ～！[n][c:ff32030006000000][c:ff340300]いじめるとはゆるさ～ん！",
-   "en": "Heeey! [c:ff7811001e0080]Kanae Bozo-iiin! Koto won't let you bully[n][c:ff32030006000000][c:ff340300]!"
+   "en": "Heeey! [c:ff7811001e0080]Kanae Bozo-iiin! Koto won't let you[n]bully [c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "000441",
@@ -82,7 +82,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "やあやあ、おぞましきは[n]ぼーぼーいんかなえ！[w]アルのかたき！　かくごしろ～っ！",
-   "en": "Ho there, ho there! Thou art the horribibble Kanae[n]Bozo-in![w]This is for Al! Prepare thyseeelf!"
+   "en": "Ho there, ho there! Thou art the[n]horribibble Kanae Bozo-in![w]This is for Al! Prepare thyseeelf!"
   },
   {
    "id": "0004eb",
@@ -103,7 +103,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴なめると、おしりペンペンだぞ～っ！",
-   "en": "If you think Koto's a pushover, you'll get a[n]spanky-spankyyy!"
+   "en": "If you think Koto's a pushover, you'll get[n]a spanky-spankyyy!"
   },
   {
    "id": "00059a",
@@ -269,7 +269,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はっはっは[n]もっと胸張っていいんだぞ！",
-   "en": "Hahaha! You've every right to hold your head[n]higher!"
+   "en": "Hahaha! You've every right to hold[n]your head higher!"
   },
   {
    "id": "000edf",
@@ -297,7 +297,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう怒るな、結[w]ちょっとした乱取りだと思えば[n]学校側も納得するさ……",
-   "en": "Don't be so angry, Yui.[w]If we call it a little sparring, the school will be[n]satisfied..."
+   "en": "Don't be so angry, Yui.[w]If we call it a little sparring, the school[n]will be satisfied..."
   },
   {
    "id": "00109c",
@@ -318,7 +318,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "こんな事で傷つく肩書きならいらん",
-   "en": "I have no use for a title that something like this can[n]blemish."
+   "en": "I have no use for a title that something[n]like this can blemish."
   },
   {
    "id": "001157",
@@ -402,7 +402,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "一緒にさぁ、遠足のおやつ、[n]買いに行こうよ！",
-   "en": "Hey, c'mon, let's go buy snacks for the picnic[n]together!"
+   "en": "Hey, c'mon, let's go buy snacks for the[n]picnic together!"
   },
   {
    "id": "001527",
@@ -465,7 +465,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "確かコイツさぁ、乗り物弱くて、[n]昔、バスの中で……",
-   "en": "Y'know, I'm pretty sure this guy used to get carsick,[n]too. This one time, on the bus, he..."
+   "en": "Y'know, I'm pretty sure this guy used to get carsick,[n]too. This one time, on the bus, he... "
   },
   {
    "id": "001754",
@@ -696,7 +696,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "そこでだ！[n]ちくっと顔をかしてくれんか？[w][c:ff69070103]この連日の修行の成果、[n]ワシの目でしかと確かめたい故……",
-   "en": "And so! Would ye come along with me a wee[n]moment?[w][c:ff69070103]I'd see with my own two eyes what all these days of[n]training have made of ye..."
+   "en": "And so! Would ye come along with me[n]a wee moment?[w][c:ff69070103]I'd see with my own two eyes what all these days of[n]training have made of ye..."
   },
   {
    "id": "002057",

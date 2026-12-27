@@ -70,7 +70,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ちょ、ちょっと、[c:ff32030001000000][c:ff340300][n]どうしたんですか？[w]急に走り出すなんて……[w]手……[p:20]手が痛いです[n]そんなに引っ張らないでください",
-   "en": "W-wait, please, [c:ff32030001000000][c:ff340300]! What is the[n]matter?[w]Running off all of a sudden like this...[w]My hand...[p:20] My hand hurts. Please do not pull so[n]hard."
+   "en": "W-wait, please, [c:ff32030001000000][c:ff340300]![n]What is the matter?[w]Running off all of a sudden like this...[w]My hand...[p:20] My hand hurts. Please do[n]not pull so hard."
   },
   {
    "id": "00033a",
@@ -84,7 +84,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "こんなに強引な[c:ff32030001000000][c:ff340300]、[n]初めてですね……",
-   "en": "I have never seen you this forceful before,[n][c:ff32030001000000][c:ff340300]..."
+   "en": "I have never seen you this forceful[n]before, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "00039e",
@@ -112,7 +112,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ちょ、ちょっと、また何か誤解を……",
-   "en": "W-wait, please, you have misunderstood something[n]again..."
+   "en": "W-wait, please, you have misunderstood[n]something again..."
   },
   {
    "id": "0004f3",
@@ -208,7 +208,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……伽月さん、絶対に[n]誤解してますよ、いいんですか？",
-   "en": "...Kazuki-san has surely misunderstood. Do you not[n]mind?"
+   "en": "...Kazuki-san has surely misunderstood.[n]Do you not mind?"
   },
   {
    "id": "000890",
@@ -274,7 +274,7 @@
    "speaker": "紫上",
    "joined": "before",
    "jp": "あの……",
-   "en": "Um..."
+   "en": "Um... "
   },
   {
    "id": "000a9d",
@@ -427,7 +427,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すいません……[n]執行部が折れたらダメですね……",
-   "en": "I am sorry... The Committee must not be the one to[n]break..."
+   "en": "I am sorry... The Committee must not be[n]the one to break..."
   },
   {
    "id": "00120e",
@@ -455,7 +455,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "１年前は、こんなことになるなんて[n]思いもしませんでした……",
-   "en": "A year ago, I never dreamed that it would come to[n]this..."
+   "en": "A year ago, I never dreamed that it[n]would come to this..."
   },
   {
    "id": "001348",
@@ -594,14 +594,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……そんなつもりじゃないんです[n]気にしないでください",
-   "en": "Um... I did not mean it that way. Please pay it no[n]mind."
+   "en": "Um... I did not mean it that way.[n]Please pay it no mind."
   },
   {
    "id": "001ada",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……そんなつもりじゃないんです[n]困らせてしまって……",
-   "en": "Um... I did not mean it that way. I have made you[n]uncomfortable..."
+   "en": "Um... I did not mean it that way. I have made[n]you uncomfortable..."
   },
   {
    "id": "001b3a",
@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "なんだか、変な空気作って[n]すみませんでした……",
-   "en": "I have made things awkward, somehow. I am so[n]sorry..."
+   "en": "I have made things awkward,[n]somehow. I am so sorry..."
   },
   {
    "id": "001c2c",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも、ここも私たちが守るべきものの[n]ひとつ……",
-   "en": "But this, too, is one of the things that we must[n]protect..."
+   "en": "But this, too, is one of the things that[n]we must protect..."
   },
   {
    "id": "001cfb",
@@ -686,7 +686,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20][c:ff6a010200]私、今日ここで決意します[w][c:ff69010103]私は失いたくない……[p:20][n]郷を……[p:20]学校を……",
-   "en": "...[p:20][c:ff6a010200]Here, today, I make my resolution.[w][c:ff69010103]I do not want to lose them...[p:20] The village...[p:20] The[n]school..."
+   "en": "...[p:20][c:ff6a010200]Here, today, I make my resolution.[w][c:ff69010103]I do not want to lose them...[p:20] The[n]village...[p:20] The school..."
   },
   {
    "id": "001efc",
@@ -707,14 +707,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]と[n]未来のためなら……",
-   "en": "If it is for you, [c:ff32030001000000][c:ff340300], and for the[n]future..."
+   "en": "If it is for you, [c:ff32030001000000][c:ff340300], and[n]for the future..."
   },
   {
    "id": "002021",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]と共に[n]生きていくために……",
-   "en": "So that I may go on living at your side,[n][c:ff32030001000000][c:ff340300]..."
+   "en": "So that I may go on living at your[n]side, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "002086",
@@ -791,7 +791,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あなたがどう思おうと[n]私は自分の心に正直に生きます",
-   "en": "Whatever you may think, I will live true to my own[n]heart."
+   "en": "Whatever you may think, I will live true[n]to my own heart."
   },
   {
    "id": "0024ef",
@@ -826,14 +826,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "これまでの戦い……[p:20]盲目的に私は戦いに[n]参加してきました[w][c:ff69010103]でも、九条　綾人は違った",
-   "en": "In all our battles until now...[p:20] I have taken part[n]blindly.[w][c:ff69010103]But Ayahito Kujou was different."
+   "en": "In all our battles until now...[p:20] I have[n]taken part blindly.[w][c:ff69010103]But Ayahito Kujou was different."
   },
   {
    "id": "0026fd",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私も、それでは続けることができないと[n]悟りました[w][c:ff69010103]今の私にはたくさん、たくさん[n]守りたいものがある",
-   "en": "I, too, have come to realize that I cannot go on that[n]way.[w][c:ff69010103]There are so many, many things that I want to[n]protect now."
+   "en": "I, too, have come to realize that I[n]cannot go on that way.[w][c:ff69010103]There are so many, many things that I want to[n]protect now."
   },
   {
    "id": "002774",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "修験者",
    "jp": "……[p:20]ばしゅだ・さらばたらま・すわ……[n]ばざろ・どはんばや・そわか……",
-   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro dohanbaya[n]sowaka..."
+   "en": "...[p:20]Bashuda sarabatarama suwa... Bazaro[n]dohanbaya sowaka..."
   },
   {
    "id": "002b5e",
@@ -1020,7 +1020,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私たちは……[p:20][n]この地に生まれ、この地に育った[w]これから起こるすべてのことは[n]定められていたのかもしれない[w]ただ、[p:20]どんな時でも笑顔を忘れず、[n]心のままに生きていこう[w]あの人がそうしていたように……",
-   "en": "We...[p:20] were born in this land, and we grew up in this[n]land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
+   "en": "We...[p:20] were born in this land, and we[n]grew up in this land.[w]Perhaps everything that is about to happen was[n]already decided.[w]Even so,[p:20] let us never forget to smile, whatever may[n]come, and let us live as our hearts tell us...[w]just as he always did..."
   },
   {
    "id": "00350f",

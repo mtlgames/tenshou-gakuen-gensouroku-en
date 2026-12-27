@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも、どうしたんですか[p:30][n]１人でこんなに？",
-   "en": "But how did you end up[p:30] with so many, all by[n]yourself?"
+   "en": "But how did you end up[p:30] with so[n]many, all by yourself?"
   },
   {
    "id": "0002df",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "はははは、",
-   "en": "Hahahaha..."
+   "en": "Hahahaha... "
   },
   {
    "id": "00035a",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "いえいえ、どういたしまして[n]でも、気をつけてくださいね[w]あ、半分、持ちましょうか？",
-   "en": "No, no, don't mention it. But please be careful, all[n]right?[w]Oh, shall I carry half of them for you?"
+   "en": "No, no, don't mention it. But please be[n]careful, all right?[w]Oh, shall I carry half of them for you?"
   },
   {
    "id": "0003ef",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "じゃ、【榊原・・】さん[n]鼎先輩の修行、がんばってくださいね",
-   "en": "See you later, then. Good luck with Kanae-senpai's[n]training."
+   "en": "See you later, then. Good luck with[n]Kanae-senpai's training."
   },
   {
    "id": "0004e4",
@@ -178,14 +178,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "アンタ、武道館にいなかったろ[n]先輩、鬼の形相で探してるぞ",
-   "en": "You weren't at the Martial Arts Hall, were ya?[w]Senpai's looking for you, and he looks like an angry[n]ogre."
+   "en": "You weren't at the Martial Arts Hall, were ya?[w]Senpai's looking for you, and he looks[n]like an angry ogre."
   },
   {
    "id": "000988",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　[c:ff32030007000000][c:ff340300]！[n]何をしておる！！",
-   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're[n]doing!?"
+   "en": "Hey! [c:ff32030007000000][c:ff340300]! What do ye think ye're doing!?"
   },
   {
    "id": "0009bc",

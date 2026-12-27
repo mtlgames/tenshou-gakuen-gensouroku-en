@@ -14,7 +14,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "くらえ！[p:30][n]一之瀬流正義キーック！[p:30]　弐ノ撃！！",
-   "en": "Take this![p:30] Ichinose-Style Justice KIIICK![p:30] Strike[n]Two!!"
+   "en": "Take this![p:30] Ichinose-Style Justice[n]KIIICK![p:30] Strike Two!!"
   },
   {
    "id": "000236",
@@ -84,7 +84,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい！　おい、[c:ff32030007000000][c:ff340300]！[n]しっかりせい！！",
-   "en": "Oi! Oi, [c:ff32030007000000][c:ff340300]! Pull yourself together,[n]lad!!"
+   "en": "Oi! Oi, [c:ff32030007000000][c:ff340300]! Pull yourself together, lad!!"
   },
   {
    "id": "0005b7",

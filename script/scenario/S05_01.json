@@ -106,7 +106,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まったあ、ご謙遜ご謙遜！[w]あの天照館に特例転入しちゃうんだから[n]タダモンじゃないくせによ～",
-   "en": "There you go again! So modest, so modest![w]You got special admission to Tenshoukan, of all[n]places.[w]You're no ordinary guy, and you know it, baby!"
+   "en": "There you go again! So modest, so modest![w]You got special admission to[n]Tenshoukan, of all places.[w]You're no ordinary guy, and you know it, baby!"
   },
   {
    "id": "00061e",
@@ -161,7 +161,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "しかし、広くて長い廊下だなぁ",
-   "en": "This hallway sure is wide... and it just goes on and[n]on."
+   "en": "This hallway sure is wide... and it just[n]goes on and on."
   },
   {
    "id": "00090e",
@@ -231,7 +231,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "その点、キミは力もオツムも[n]イイ線いってるよぉ～",
-   "en": "But youuu? You've totally got the power AND the[n]brains!"
+   "en": "But youuu? You've totally got the power[n]AND the brains!"
   },
   {
    "id": "000b3d",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "あなたの方から、[n]来てくれるとは嬉しいわ[w][c:ff6a1c0100]……[p:20][c:ff6a1c0200]それで、わが生体情報工学研究会に[n]入ってくれるのかな？",
-   "en": "How lovely that you've come to me of your own[n]accord.[w][c:ff6a1c0100]...[p:20][c:ff6a1c0200]So, does this mean you'll join my Bioinformatics[n]Engineering Research Society?"
+   "en": "How lovely that you've come to me of[n]your own accord.[w][c:ff6a1c0100]...[p:20][c:ff6a1c0200]So, does this mean you'll join my Bioinformatics[n]Engineering Research Society?"
   },
   {
    "id": "000f5a",
@@ -606,7 +606,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "海に行ってもらうわ……[p:20][n][r:いと]糸[r:い]魚[r:がわ]川のあたりね[w]ターゲットは、天照１３連座……[p:20][n]それを浄化してちょうだい[w][r:レ]指[r:シ]令[r:ピ]書はここに……",
-   "en": "I'm sending you to the seaside...[p:20][n]Somewhere around Itoigawa.[w]Your target is part of Tenshou's Thirteen Linked[n]Seals...[p:20] I'd like you to purify it.[w]Your orders are right here... My little recipe, if you[n]will."
+   "en": "I'm sending you to the seaside...[p:20][n]Somewhere around Itoigawa.[w]Your target is part of Tenshou's Thirteen Linked[n]Seals...[p:20] I'd like you to purify it.[w]Your orders are right here... My little[n]recipe, if you will."
   },
   {
    "id": "001a83",
@@ -634,7 +634,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "フン、あの連中か……[p:20][n]お題目はご立派だったがな[w][c:ff69090203]そうか……",
-   "en": "Hmph. That lot...[p:20][n]Fine words, at least.[w][c:ff69090203]I see..."
+   "en": "Hmph. That lot...[p:20][n]Fine words, at least.[w][c:ff69090203]I see... "
   },
   {
    "id": "001c1c",
@@ -732,14 +732,14 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "うふふふ、それって[n]褒めてもらってるのかしら？",
-   "en": "Hehehe. I wonder, should I take that as a[n]compliment?"
+   "en": "Hehehe. I wonder, should I take that[n]as a compliment?"
   },
   {
    "id": "001ff9",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そうよ、必要とあらば[n]悪魔でも降臨させたいわね…",
-   "en": "That's right. If need be, I'd gladly summon the devil[n]himself..."
+   "en": "That's right. If need be, I'd gladly summon[n]the devil himself..."
   },
   {
    "id": "002124",
@@ -780,7 +780,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まあ、聞いてのとおりだ[n]誠が正式に執行部に加入した！[w][c:ff69020103]最近……[p:20]月詠周辺も騒がしいしな[n][c:ff69020203]よい時期に強力な使い手が見つかった",
-   "en": "Well, it's just as you heard. Makoto has officially[n]joined the Executive Committee![w][c:ff69020103]There's been quite a stir[p:20] around Tsukuyomi lately,[n]too.[w][c:ff69020203]We've found a powerful fighter at just the right[n]time."
+   "en": "Well, it's just as you heard. Makoto has officially[n]joined the Executive Committee![w][c:ff69020103]There's been quite a stir[p:20] around[n]Tsukuyomi lately, too.[w][c:ff69020203]We've found a powerful fighter at[n]just the right time."
   },
   {
    "id": "0022f3",

@@ -1848,7 +1848,7 @@
    "id": "0c8060",
    "kind": "menu",
    "jp": "１００の金子を頂くことに[n]なりまするが、よろしいか？",
-   "en": "I must ask of thee a fee of 100 yen. Is this[n]agreeable?"
+   "en": "I must ask of thee a fee of 100 yen. Is[n]this agreeable?"
   },
   {
    "id": "0c8098",
@@ -1938,13 +1938,13 @@
    "id": "0c84e8",
    "kind": "menu",
    "jp": "やぁやぁ、[n]暦明の練を受けにくるとは感心ですね",
-   "en": "Well, well. Here to take on the Rekimei Trials? How[n]admirable."
+   "en": "Well, well. Here to take on the Rekimei[n]Trials? How admirable."
   },
   {
    "id": "0c8518",
    "kind": "menu",
    "jp": "%sくんは、今回が初めてですね",
-   "en": "This is your first time, isn't it,[n]%s-kun?"
+   "en": "This is your first time, isn't[n]it, %s-kun?"
   },
   {
    "id": "0c8538",

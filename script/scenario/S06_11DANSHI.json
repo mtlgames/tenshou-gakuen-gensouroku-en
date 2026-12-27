@@ -381,7 +381,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "天照学生の[r:ド]盛[r:レス]装、戦闘服とも言える[n]紫紺の学生服に身を包み、[w]今、真紅の麒麟軍、[c:ff32030004000000][c:ff340300]が……[w]闘いの鐘を待ち受ける[n]その心境はいかばかりかーー！[w]会場のボルテージは、[n]逆転男・[c:ff32030004000000][c:ff340300]への期待で[w]ＭＡＸに燃え上がり、今、[n]爆発寸前で……",
-   "en": "Clad in the full dress of a Tenshou student, the[n]purple-blue school uniform that is his battle garb,[w]now, [c:ff32030004000000][c:ff340300] of the mighty Crimson[n]Kirin...[w]awaits the bell of battle! What, oh WHAT must be[n]going through his miiind!?[w]The fever of this crowd, with every hope pinned on[n]the comeback king, [c:ff32030004000000][c:ff340300],[w]has blazed up to the MAX, and now it stands on the[n]very brink of explo--"
+   "en": "Clad in the full dress of a Tenshou student, the[n]purple-blue school uniform that is his battle garb,[w]now, [c:ff32030004000000][c:ff340300] of the mighty[n]Crimson Kirin...[w]awaits the bell of battle! What, oh WHAT must be[n]going through his miiind!?[w]The fever of this crowd, with every hope pinned on[n]the comeback king, [c:ff32030004000000][c:ff340300],[w]has blazed up to the MAX, and now it stands on the[n]very brink of explo--"
   },
   {
    "id": "00127f",
@@ -409,7 +409,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "！！　",
-   "en": "!!"
+   "en": "!! "
   },
   {
    "id": "001351",
@@ -437,7 +437,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "がっはっはっはっは！[n]チョチョッと凹まして、か！[w]ワシら相手に、大きく出たもんだわい！",
-   "en": "Gahahahaha![n]A quick little pounding, is it?[w]That's mighty big talk, with the likes of us for foes,[n]lad!"
+   "en": "Gahahahaha![n]A quick little pounding, is it?[w]That's mighty big talk, with the likes[n]of us for foes, lad!"
   },
   {
    "id": "0014b9",
@@ -514,7 +514,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "はは……",
-   "en": "Haha..."
+   "en": "Haha... "
   },
   {
    "id": "00186f",
@@ -528,7 +528,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "はは……",
-   "en": "Haha..."
+   "en": "Haha... "
   },
   {
    "id": "0018f7",
@@ -789,7 +789,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "さぁ、[p:40]気になる総合得点は……",
-   "en": "And now,[p:40] the total score you've all been waiting[n]for..."
+   "en": "And now,[p:40] the total score you've all[n]been waiting for..."
   },
   {
    "id": "002415",
@@ -1027,7 +1027,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "榊原くんか……[p:20]天照から来たコね？",
-   "en": "Sakakibara-kun...[p:20] The boy who came from Tenshou,[n]right?"
+   "en": "Sakakibara-kun...[p:20] The boy who came[n]from Tenshou, right?"
   },
   {
    "id": "002f98",
@@ -1083,7 +1083,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ウチ嗅ぎ回っても、あなたが[n]知ってることしか出ないと思うよ[w]それより最近、学院長のトコに[n]出入りしてる、[w]別の役人にあたった方が、何か[n]聞けるかもね！　",
-   "en": "You can sniff around us all you like, but I bet you[n]won't dig up anything you don't already know.[w]But, like, there's some other official who's been[n]going in and out of the Headmaster's place lately.[w]Try that one instead, and maybe you'll hear[n]something!"
+   "en": "You can sniff around us all you like, but I bet you[n]won't dig up anything you don't already know.[w]But, like, there's some other official who's been[n]going in and out of the Headmaster's place lately.[w]Try that one instead, and maybe you'll[n]hear something! "
   },
   {
    "id": "00321e",
@@ -1137,7 +1137,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ほー！[w]神祇庁のお役人さんと顔なじみとは、[n]ウチのリカちゃんも、やるもんだ",
-   "en": "Whoa![w]On first-name terms with a Divine Affairs Agency[n]official?[w]Our little Rika-chan's got some cool connections,[n]baby."
+   "en": "Whoa![w]On first-name terms with a Divine[n]Affairs Agency official?[w]Our little Rika-chan's got some cool[n]connections, baby."
   },
   {
    "id": "00351d",
@@ -1165,7 +1165,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "任務のことについては答えられない[w]私たちに聞いても[n]何も解らないと思うが？",
-   "en": "I cannot answer questions about our missions.[w]I think you will find that asking us tells you[n]nothing."
+   "en": "I cannot answer questions about our missions.[w]I think you will find that asking us[n]tells you nothing."
   },
   {
    "id": "003658",
@@ -1193,7 +1193,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "いい心がけだわ[w]でも、今は行政的な[n]執行権しか使ってないから、[w]雑談テイストでいいのよ、ラギーくん",
-   "en": "That's the attitude.[w]But right now I'm only using my administrative[n]authority,[w]so we can keep this nice and casual, Raggy-kun."
+   "en": "That's the attitude.[w]But right now I'm only using my[n]administrative authority,[w]so we can keep this nice and casual, Raggy-kun."
   },
   {
    "id": "00382d",
@@ -1235,7 +1235,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "若い子の話は信用することにしてるの、[n]あたし……[w]もっとも、仮に梨華の指令で[n]キミたちが任務をこなしているとしても[w]あの娘はそんなミエミエなコト、[n]させないだろうしね",
-   "en": "I make a point of trusting what young people tell[n]me, you know...[w]Then again, even supposing you were carrying out[n]missions on Li Hua's orders,[w]that girl would never have you do anything so[n]obvious."
+   "en": "I make a point of trusting what young people tell[n]me, you know...[w]Then again, even supposing you were carrying out[n]missions on Li Hua's orders,[w]that girl would never have you do[n]anything so obvious."
   },
   {
    "id": "003afd",
@@ -1277,7 +1277,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "考えとくわ、これでも忙しいのよ[n]株式会社ニッポンの社員はね[w][r:ざん]お[r:ぎょ]礼[r:うだ]ご[r:い　]奉[r:ゼロ]公だしね……",
-   "en": "I'll think about it. Believe it or not, we employees of[n]Japan, Inc. keep pretty busy.[w]I've got a debt to work off, too, with zero overtime[n]pay..."
+   "en": "I'll think about it. Believe it or not, we employees of[n]Japan, Inc. keep pretty busy.[w]I've got a debt to work off, too, with[n]zero overtime pay..."
   },
   {
    "id": "003d03",
@@ -1443,7 +1443,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "またあ、[p:50]ずいぶん[r:たの]愉しんだんじゃない？",
-   "en": "Oh, come now.[p:50] You enjoyed yourself plenty, didn't[n]you?"
+   "en": "Oh, come now.[p:50] You enjoyed yourself[n]plenty, didn't you?"
   },
   {
    "id": "0045e4",

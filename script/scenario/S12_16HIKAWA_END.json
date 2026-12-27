@@ -60,7 +60,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "これから始まる、いつもと同じ毎日に、[p:60][n]少しだけ変化をもたらすだろう……",
-   "en": "will change our usual days from here on,[p:60] if only a[n]little..."
+   "en": "will change our usual days from here[n]on,[p:60] if only a little..."
   },
   {
    "id": "000276",
@@ -130,7 +130,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それは、[p:60]キミと僕は……[p:90][n]紛れもなく戦友だったという事実",
-   "en": "The fact that[p:60] you and I...[p:90] were truly[n]comrades-in-arms."
+   "en": "The fact that[p:60] you and I...[p:90] were[n]truly comrades-in-arms."
   },
   {
    "id": "0005e5",

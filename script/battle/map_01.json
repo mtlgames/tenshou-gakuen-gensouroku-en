@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "こんな低級天魔は[n]鎮めてやらないと後で祟るからね",
-   "en": "You gotta quell these low-level[n]tenma,[w]or they come back to haunt you."
+   "en": "You gotta quell these[n]low-level tenma,[w]or they come back to haunt you."
   },
   {
    "id": "0016b5",
@@ -35,7 +35,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "こっちのヤツは、[n]なんとかなると思います",
-   "en": "I think I can manage the ones over[n]here."
+   "en": "I think I can manage the[n]ones over here."
   },
   {
    "id": "0017e9",
@@ -247,7 +247,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "赤色[c:ff750800020080808080]の[c:ff750800020080404080]攻撃範囲[c:ff750800020080808080]内に[n]敵が入るようカーソルを動かして……",
-   "en": "Red[c:ff750800020080808080] shows your [c:ff750800020080404080]attack range[c:ff750800020080808080].[w]Move the cursor so an enemy's inside[n]it..."
+   "en": "Red[c:ff750800020080808080] shows your [c:ff750800020080404080]attack range[c:ff750800020080808080].[w]Move the cursor so an[n]enemy's inside it..."
   },
   {
    "id": "1d29d6",

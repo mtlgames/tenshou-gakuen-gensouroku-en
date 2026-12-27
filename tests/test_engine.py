@@ -223,9 +223,19 @@ def test_a_row_shared_by_several_strings_fits(stem, at, broken, cut):
     data = next(d for _, _, s, d in extract.sources() if s == stem)
     english = {e["id"]: e["en"] for e in json.loads((ROOT / f"script/{stem}.json").read_text(encoding="utf-8"))["entries"]}
     assert not list(width_gate.row_problems(data, english))
-    english[broken] = english[broken].removeprefix(cut).removesuffix(cut)  # without the new page between them
+    # without the new page between them, nor the line break after that
+    english[broken] = english[broken].removeprefix(cut).removesuffix(cut).replace("[n]", " ", 1)
     found = {f"{offset:06x}" for offset, message in width_gate.row_problems(data, english) if "a row holds" in message}
     assert at in found
+
+
+@needs_disc
+def test_a_string_that_goes_on_in_a_row_needs_a_space():
+    data = next(d for _, _, s, d in extract.sources() if s == "scenario/S02_OP")
+    english = {e["id"]: e["en"] for e in json.loads((ROOT / "script/scenario/S02_OP.json").read_text(encoding="utf-8"))["entries"]}
+    at = next(k for k, v in english.items() if v.endswith("on my side![p:20] ") or v.endswith("on my side! "))
+    english[at] = english[at].rstrip(" ")
+    assert any(f"{offset:06x}" == at and "no space" in message for offset, message in width_gate.row_problems(data, english))
 
 
 def test_widest_typed_names_are_drawn_small_enough():

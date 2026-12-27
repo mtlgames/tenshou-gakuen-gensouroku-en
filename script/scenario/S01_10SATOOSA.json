@@ -96,7 +96,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20]絢女さん、今、寝てたんでしょ",
-   "en": "...[p:20]Ayame-san, you were asleep just now, weren't[n]you?"
+   "en": "...[p:20]Ayame-san, you were asleep just[n]now, weren't you?"
   },
   {
    "id": "000833",
@@ -145,7 +145,7 @@
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "ああ、そういや石見から聞いたよ[w][c:ff69190103]綾人が爺さん連中に[n]ねじ込んだってアレだろ？[w][c:ff69190203]そうかい、あんたなのかい[n]まぁ、しっかりやんな[w]ウチは、宗近家秘伝の仙丹や守護札[n]品物の売買から朱砂の交換まで……[w]幅広く商いをしている萬屋だよ",
-   "en": "Ah, right, Iwami told me.[w][c:ff69190103]You're the one Ayahito rammed past the old[n]geezers, yeah?[w][c:ff69190203]So you're him, huh?[n]Well, do yer best.[w]We got the Kikumiya family's secret elixirs and[n]charms,[w]we buy and sell goods, we even trade for cinnabar...[w]We're a general store with a finger in every pie."
+   "en": "Ah, right, Iwami told me.[w][c:ff69190103]You're the one Ayahito rammed past the old[n]geezers, yeah?[w][c:ff69190203]So you're him, huh?[n]Well, do yer best.[w]We got the Kikumiya family's secret[n]elixirs and charms,[w]we buy and sell goods, we even trade for cinnabar...[w]We're a general store with a finger in every pie."
   },
   {
    "id": "000a5b",
@@ -206,7 +206,7 @@
    "id": "000e14",
    "kind": "dlg",
    "jp": "注目！！[w]えー、お早うございます[w]いよいよ胆力の行が開始されますが[w]皆さんコンディションはいかがですか？[w]毎年恒例の精神修養なので、[w]特に説明は必要ないでしょうが…[w]なんだかな～[n]洞窟巡りに何の意味があるんだー",
-   "en": "Your attention, please!![w]Ahem, good morning, everyone.[w]The Trial of Courage is about to begin at last. Are[n]we all in good condition?[w]It is our customary yearly exercise in mental[n]discipline,[w]so I daresay it needs no particular explanation...[w](I dunno, man...[n]What's the point of a tour of some caves?)"
+   "en": "Your attention, please!![w]Ahem, good morning, everyone.[w]The Trial of Courage is about to begin at last. Are[n]we all in good condition?[w]It is our customary yearly exercise in[n]mental discipline,[w]so I daresay it needs no particular explanation...[w](I dunno, man...[n]What's the point of a tour of some caves?)"
   },
   {
    "id": "000ee7",
@@ -296,7 +296,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……注意点は以上です[w]場所は皆さんご存じですね[w]では、郷司さまから号令をいただきます[w]よろしくお願いします",
-   "en": "...And that is all you need to watch out for.[w]I trust you all know the locations.[w]Now then, Chief-sama will give us the word to[n]begin.[w]If you would, sir."
+   "en": "...And that is all you need to watch out for.[w]I trust you all know the locations.[w]Now then, Chief-sama will give us[n]the word to begin.[w]If you would, sir."
   },
   {
    "id": "001360",
@@ -317,7 +317,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ご老人の話はしっかり聞いておかなきゃ",
-   "en": "You really should listen when your elders are[n]speaking."
+   "en": "You really should listen when your[n]elders are speaking."
   },
   {
    "id": "001448",
@@ -331,7 +331,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも、あの郷司さまは[n]この郷の一番偉い方なんですよね[w]その上、ここの名誉理事長だって……",
-   "en": "But Chief-sama is the most important person in the[n]village, isn't he?[w]And honorary chairman of the school on top of[n]that..."
+   "en": "But Chief-sama is the most important person in the[n]village, isn't he?[w]And honorary chairman of the school[n]on top of that..."
   },
   {
    "id": "00153f",
@@ -556,7 +556,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "とにかく追いかけましょう[w]時間がないので…",
-   "en": "Anyway, let's go after her.[w]We don't have much time..."
+   "en": "Anyway, let's go after her.[w]We don't have much time... "
   },
   {
    "id": "001f10",

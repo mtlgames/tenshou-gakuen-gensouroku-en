@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボクらも急いで中へ行かないと[n]行の刻限が……",
-   "en": "We'd better hurry inside, too, or our time for the[n]trial will..."
+   "en": "We'd better hurry inside, too, or our time for the[n]trial will... "
   },
   {
    "id": "000185",
@@ -54,7 +54,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "やはり、俺の目に[n]狂いは無かっただろう？",
-   "en": "You see? My eye for people is as sharp as ever, isn't[n]it?"
+   "en": "You see? My eye for people is as sharp[n]as ever, isn't it?"
   },
   {
    "id": "000378",
@@ -159,7 +159,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんで今、そんな[n]おとぎ話のキャラ話になるわけ？",
-   "en": "Why are we suddenly talking about fairy-tale[n]characters?"
+   "en": "Why are we suddenly talking about[n]fairy-tale characters?"
   },
   {
    "id": "00071c",
@@ -215,7 +215,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "お前らなら信じられるだろうが……[w][c:ff69020103]このニッポンには、[n]退魔を専門とする機関がある[w]鎮守人も、その機関に所属し、[n]リアルに存在しているのだ",
-   "en": "After what you've seen, you should have no trouble[n]believing this...[w][c:ff69020103]Here in Japan, there is an agency that specializes in[n]exorcism.[w]The shizumori belong to that agency, too. They're[n]very real."
+   "en": "After what you've seen, you should have no trouble[n]believing this...[w][c:ff69020103]Here in Japan, there is an agency that[n]specializes in exorcism.[w]The shizumori belong to that agency, too. They're[n]very real."
   },
   {
    "id": "0009fb",
@@ -292,7 +292,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "夏っちゃんの話は、[n]解りにくかったけど……[w][c:ff69030103]つまり……[p:20]執行部に入部ってことは……",
-   "en": "Nacchan's explanation was kinda hard to follow,[n]but...[w][c:ff69030103]So basically...[p:20] joining the Committee means..."
+   "en": "Nacchan's explanation was kinda[n]hard to follow, but...[w][c:ff69030103]So basically...[p:20] joining the Committee means..."
   },
   {
    "id": "000d18",
@@ -320,7 +320,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それとも、[p:20]一度ヘマして臆したか？",
-   "en": "Or is it[p:20] that you botched things once and lost your[n]nerve?"
+   "en": "Or is it[p:20] that you botched things once[n]and lost your nerve?"
   },
   {
    "id": "000e71",
@@ -441,7 +441,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "公認でバケモン、はっ倒せるしね！",
-   "en": "[w]And we get to whup monsters with official[n]approval!"
+   "en": "[w]And we get to whup monsters with[n]official approval!"
   },
   {
    "id": "001326",
@@ -490,7 +490,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それでは、改めて……[w]せんせーはココの顧問で、[p:20][n]山吹　夏子です",
-   "en": "All right then, once more, properly...[w]Teacher is the faculty adviser here,[p:20] Natsuko[n]Yamabuki!"
+   "en": "All right then, once more, properly...[w]Teacher is the faculty adviser here,[p:20][n]Natsuko Yamabuki!"
   },
   {
    "id": "0014d9",
@@ -711,7 +711,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "それが、一之瀬さん……[p:20]伽月さんと[n]はぐれてしまいまして……[w]すいません、おやすみのところ[n]起こしてしまって……",
-   "en": "Well, you see, Ichinose-san...[p:20] we got separated from[n]Kazuki-san...[w]I'm sorry. We woke you while you were resting..."
+   "en": "Well, you see, Ichinose-san...[p:20] we got separated[n]from Kazuki-san...[w]I'm sorry. We woke you while you were resting..."
   },
   {
    "id": "00207b",
@@ -828,7 +828,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "こちらです[w]私は先を急ぎますので、[n]これで失礼しますが……",
-   "en": "This is the place.[w]I must hurry on, so I shall take my leave of you[n]here..."
+   "en": "This is the place.[w]I must hurry on, so I shall take my[n]leave of you here..."
   },
   {
    "id": "0025c1",
@@ -978,7 +978,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうだっけ……",
-   "en": "Did I...?"
+   "en": "Did I...? "
   },
   {
    "id": "002a44",
@@ -1118,7 +1118,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ずいぶん、ヘンピな場所を[n]引いちゃったなぁ[w][c:ff69030103]よりによって、滝の洞穴だもんね……[w][c:ff69030203]修行とはいえ[n]あんまり気分のいいもんじゃないよね",
-   "en": "Man, we sure drew one heck of a remote spot.[w][c:ff69030103]Of all the places, it had to be a cave behind a[n]waterfall...[w][c:ff69030203]I know it's training and all, but it's not exactly[n]pleasant, huh?"
+   "en": "Man, we sure drew one heck of a remote spot.[w][c:ff69030103]Of all the places, it had to be a cave[n]behind a waterfall...[w][c:ff69030203]I know it's training and all, but it's not exactly[n]pleasant, huh?"
   },
   {
    "id": "002fb1",
@@ -1215,7 +1215,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふっ、[p:20]ウソをつけないヤツだな、伽月[w][c:ff69030103][c:ff6a030103]やはりお前は、[n]知って遣っていたんだ……[w]波動の具現化が、己が式神のごとく[n]対象へのダメージを作り出す魂の力を！[w]どうやら一番、手合わせを[n]つきあってもらわんとならんな！",
-   "en": "Heh.[p:20] You're a terrible liar, Kazuki.[w][c:ff69030103][c:ff6a030103]So you did know. You've been using it all along...[w]Giving the waves of your soul solid form and[n]striking your target with them,[w]like a shikigami of your own![w]Well, then. It seems you owe me a round of[n]sparring!"
+   "en": "Heh.[p:20] You're a terrible liar, Kazuki.[w][c:ff69030103][c:ff6a030103]So you did know. You've been using it all along...[w]Giving the waves of your soul solid form and[n]striking your target with them,[w]like a shikigami of your own![w]Well, then. It seems you owe me a[n]round of sparring!"
   },
   {
    "id": "0035cb",

@@ -108,7 +108,7 @@
    "id": "000ad0",
    "kind": "dlg",
    "jp": "彼の方は、「溌」なる心持つ[n]天馬のようなお方……[w]其許とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Vigor,\" like unto a steed[n]of heaven...[w]With thee, that one's stars seem bound by deepest[n]fate..."
+   "en": "That one hath a heart of \"Vigor,\" like unto a steed[n]of heaven...[w]With thee, that one's stars seem bound[n]by deepest fate..."
   },
   {
    "id": "000b28",
@@ -126,25 +126,25 @@
    "id": "000ca6",
    "kind": "dlg",
    "jp": "彼の方は、「愁」なる心持つ[n]遊女のようなお方……[w]憤怒の心を見せねば、[n]吉とでましょう",
-   "en": "That one hath a heart of \"Sorrow,\" like unto a[n]courtesan...[w]Show not a heart of wrath, and good fortune shall[n]come forth."
+   "en": "That one hath a heart of \"Sorrow,\" like[n]unto a courtesan...[w]Show not a heart of wrath, and good fortune shall[n]come forth."
   },
   {
    "id": "000cfe",
    "kind": "dlg",
    "jp": "彼の方は、「愁」なる心持つ[n]遊女のようなお方……[w]那須乃殿とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Sorrow,\" like unto a[n]courtesan...[w]With Nasuno-dono, that one's stars seem bound by[n]deepest fate..."
+   "en": "That one hath a heart of \"Sorrow,\" like[n]unto a courtesan...[w]With Nasuno-dono, that one's stars seem bound by[n]deepest fate..."
   },
   {
    "id": "000d5a",
    "kind": "dlg",
    "jp": "彼の方は、「愁」なる心持つ[n]遊女のようなお方……[w]宝蔵院殿……そして其許とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Sorrow,\" like unto a[n]courtesan...[w]With Houzouin-dono... and with thee, that one's[n]stars seem bound by deepest fate..."
+   "en": "That one hath a heart of \"Sorrow,\" like[n]unto a courtesan...[w]With Houzouin-dono... and with thee, that one's[n]stars seem bound by deepest fate..."
   },
   {
    "id": "000dc4",
    "kind": "dlg",
    "jp": "彼の方は、「愁」なる心持つ[n]遊女のようなお方……[w]鳳翔殿とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Sorrow,\" like unto a[n]courtesan...[w]With Houshou-dono, that one's stars seem bound[n]by deepest fate..."
+   "en": "That one hath a heart of \"Sorrow,\" like[n]unto a courtesan...[w]With Houshou-dono, that one's stars seem bound[n]by deepest fate..."
   },
   {
    "id": "000eda",
@@ -174,25 +174,25 @@
    "id": "001126",
    "kind": "dlg",
    "jp": "彼の方は、「純」なる心持つ[n]童子のようなお方……[w]冷厳の心を見せねば、[n]吉とでましょう",
-   "en": "That one hath a heart of \"Purity,\" like unto a little[n]child...[w]Show not a heart cold and stern, and good fortune[n]shall come forth."
+   "en": "That one hath a heart of \"Purity,\" like[n]unto a little child...[w]Show not a heart cold and stern, and good fortune[n]shall come forth."
   },
   {
    "id": "00117e",
    "kind": "dlg",
    "jp": "彼の方は、「純」なる心持つ[n]童子のようなお方……[w]紫上殿、那須乃殿、一之瀬殿とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Purity,\" like unto a little[n]child...[w]With Shinokami-dono,[w]Nasuno-dono and Ichinose-dono, that one's stars[n]seem deeply bound..."
+   "en": "That one hath a heart of \"Purity,\" like[n]unto a little child...[w]With Shinokami-dono,[w]Nasuno-dono and Ichinose-dono, that one's stars[n]seem deeply bound..."
   },
   {
    "id": "0011ec",
    "kind": "dlg",
    "jp": "彼の方は、「純」なる心持つ[n]童子のようなお方……[w]宝蔵院殿とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Purity,\" like unto a little[n]child...[w]With Houzouin-dono, that one's stars seem bound[n]by deepest fate..."
+   "en": "That one hath a heart of \"Purity,\" like[n]unto a little child...[w]With Houzouin-dono, that one's stars seem bound[n]by deepest fate..."
   },
   {
    "id": "001248",
    "kind": "dlg",
    "jp": "彼の方は、「純」なる心持つ[n]童子のようなお方……[w]御神殿とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Purity,\" like unto a little[n]child...[w]With Mikami-dono, that one's stars seem bound by[n]deepest fate..."
+   "en": "That one hath a heart of \"Purity,\" like[n]unto a little child...[w]With Mikami-dono, that one's stars seem bound by[n]deepest fate..."
   },
   {
    "id": "001329",
@@ -216,19 +216,19 @@
    "id": "0014d8",
    "kind": "dlg",
    "jp": "彼の方は、「冷」なる心持つ[n]修羅のようなお方……[w]楽事の心を見せねば、[n]吉とでましょう",
-   "en": "That one hath a heart of \"Coldness,\" like unto an[n]asura...[w]Show not a heart of merriment, and good fortune[n]shall come forth."
+   "en": "That one hath a heart of \"Coldness,\"[n]like unto an asura...[w]Show not a heart of merriment, and good fortune[n]shall come forth."
   },
   {
    "id": "001530",
    "kind": "dlg",
    "jp": "彼の方は、「冷」なる心持つ[n]修羅のようなお方……[w]京羅樹殿とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Coldness,\" like unto an[n]asura...[w]With Kyouragi-dono, that one's stars seem bound[n]by deepest fate..."
+   "en": "That one hath a heart of \"Coldness,\"[n]like unto an asura...[w]With Kyouragi-dono, that one's stars seem bound[n]by deepest fate..."
   },
   {
    "id": "00158c",
    "kind": "dlg",
    "jp": "彼の方は、「冷」なる心持つ[n]修羅のようなお方……[w]月に集いし者たちとは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Coldness,\" like unto an[n]asura...[w]With those who gather beneath the moon, that[n]one's stars seem bound by deepest fate..."
+   "en": "That one hath a heart of \"Coldness,\"[n]like unto an asura...[w]With those who gather beneath the moon, that[n]one's stars seem bound by deepest fate..."
   },
   {
    "id": "0016e1",
@@ -246,7 +246,7 @@
    "id": "0017a9",
    "kind": "dlg",
    "jp": "彼の方は、「信」の徳高き[n]義士のようなお方……[w]其許とは、[n]縁深き宿星のようです……",
-   "en": "That one is high in the virtue of \"Faith,\" like unto a[n]man of honor...[w]With thee, that one's stars seem bound by deepest[n]fate..."
+   "en": "That one is high in the virtue of \"Faith,\" like unto a[n]man of honor...[w]With thee, that one's stars seem bound[n]by deepest fate..."
   },
   {
    "id": "0017ff",
@@ -264,25 +264,25 @@
    "id": "001975",
    "kind": "dlg",
    "jp": "彼の方は、「丈」なる心持つ[n]武人のようなお方……[w][r:おもね]阿の心を見せねば、[n]吉とでましょう",
-   "en": "That one hath a heart of \"Fortitude,\" like unto a[n]warrior...[w]Show not a heart that fawneth, and good fortune[n]shall come forth."
+   "en": "That one hath a heart of \"Fortitude,\"[n]like unto a warrior...[w]Show not a heart that fawneth, and good fortune[n]shall come forth."
   },
   {
    "id": "0019d5",
    "kind": "dlg",
    "jp": "彼の方は、「丈」なる心持つ[n]武人のようなお方……[w]一之瀬殿とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Fortitude,\" like unto a[n]warrior...[w]With Ichinose-dono, that one's stars seem bound by[n]deepest fate..."
+   "en": "That one hath a heart of \"Fortitude,\"[n]like unto a warrior...[w]With Ichinose-dono, that one's stars seem bound by[n]deepest fate..."
   },
   {
    "id": "001a31",
    "kind": "dlg",
    "jp": "彼の方は、「丈」なる心持つ[n]武人のようなお方……[w]那須乃殿、そして京羅樹殿とは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Fortitude,\" like unto a[n]warrior...[w]With Nasuno-dono and Kyouragi-dono, that one's[n]stars seem bound by deepest fate..."
+   "en": "That one hath a heart of \"Fortitude,\"[n]like unto a warrior...[w]With Nasuno-dono and Kyouragi-dono, that one's[n]stars seem bound by deepest fate..."
   },
   {
    "id": "001a9d",
    "kind": "dlg",
    "jp": "彼の方は、「丈」なる心持つ[n]武人のようなお方……[w]月に集いし者たちとは、[n]縁深き宿星のようです……",
-   "en": "That one hath a heart of \"Fortitude,\" like unto a[n]warrior...[w]With those who gather beneath the moon, that[n]one's stars seem bound by deepest fate..."
+   "en": "That one hath a heart of \"Fortitude,\"[n]like unto a warrior...[w]With those who gather beneath the moon, that[n]one's stars seem bound by deepest fate..."
   },
   {
    "id": "001bbd",

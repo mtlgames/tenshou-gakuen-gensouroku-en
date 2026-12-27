@@ -35,7 +35,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……",
-   "en": "Um..."
+   "en": "Um... "
   },
   {
    "id": "000251",
@@ -49,7 +49,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "せやったんか～[p:20][n]じゃあ、今年の二年は……[p:20]どらどら……[w]おー、久々に頭ン中、電気が走ったで！",
-   "en": "That so?[p:20] Then this year's second-years are...[p:20] Lemme[n]see, lemme see...[w]Ooh, that's the first jolt I've felt in my brain in[n]ages!"
+   "en": "That so?[p:20] Then this year's second-years are...[p:20] Lemme[n]see, lemme see...[w]Ooh, that's the first jolt I've felt in[n]my brain in ages!"
   },
   {
    "id": "000317",
@@ -63,7 +63,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ですから、皆さん、[n][c:ff32030001000000][c:ff340300]は……？",
-   "en": "As I was saying, everyone, where is[n][c:ff32030001000000][c:ff340300]...?"
+   "en": "As I was saying, everyone, where[n]is [c:ff32030001000000][c:ff340300]...?"
   },
   {
    "id": "00036f",

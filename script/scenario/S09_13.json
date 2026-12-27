@@ -28,7 +28,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "しかしまぁ……飛河だけでも[n]無事でよかったわ",
-   "en": "But hey... at least you made it out okay, Hikawa. I'm[n]glad."
+   "en": "But hey... at least you made it out okay,[n]Hikawa. I'm glad."
   },
   {
    "id": "000198",
@@ -98,7 +98,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "無理か……[n]やはり、これまでのコトが……",
-   "en": "Impossible, then... Because of everything up to[n]now..."
+   "en": "Impossible, then... Because of[n]everything up to now..."
   },
   {
    "id": "000432",
@@ -149,7 +149,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情はいらない[n]ボクは戦術的に……",
-   "en": "I don't need sympathy. Tactically, I..."
+   "en": "I don't need sympathy. Tactically, I... "
   },
   {
    "id": "00055f",
@@ -163,7 +163,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情はいらない[n]ボクは戦術的に……",
-   "en": "I don't need sympathy. Tactically, I..."
+   "en": "I don't need sympathy. Tactically, I... "
   },
   {
    "id": "0005bd",
@@ -247,7 +247,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "同情など……[n]ボクは……",
-   "en": "Sympathy... I don't..."
+   "en": "Sympathy... I don't... "
   },
   {
    "id": "0007dd",

@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "一緒にさぁ、遠足のおやつ、[n]買いに行こうよ！",
-   "en": "Hey, c'mon, let's go buy snacks for the picnic[n]together!"
+   "en": "Hey, c'mon, let's go buy snacks for the[n]picnic together!"
   },
   {
    "id": "00015f",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "確かコイツさぁ、乗り物弱くて、[n]昔、バスの中で……",
-   "en": "Y'know, I'm pretty sure this guy used to get carsick,[n]too. This one time, on the bus, he..."
+   "en": "Y'know, I'm pretty sure this guy used to get carsick,[n]too. This one time, on the bus, he... "
   },
   {
    "id": "00038c",

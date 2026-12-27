@@ -46,7 +46,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "鞍馬は信仰の山として知られるが……[w][c:ff69160203]京都の北部……[n]俗に洛北と称される地域にある霊山じゃ[w]人を含む、生きとし生けるモノ……[w]万物のエネルギーを念頭にする、[n]尊天信仰のお山でな[w]古くは平安京の遷都にまで[n]影響を与えたという、神聖なる場じゃ[w][c:ff69160103]中心になる三身は、千手観世菩薩、[p:20][n]毘沙門天王、[p:20]護法魔王尊とされておる[w]平安京は、四天王の一方として、[w]鞍馬の毘沙門天に、[n]北方の守護を託したとも言われる",
-   "en": "Now then, Kurama is known as a mountain of[n]faith...[w][c:ff69160203]It is a sacred peak in the north of Kyoto, in the[n]region popularly called Rakuhoku.[w]All living things, humankind among them...[w]It is a mountain of the Sonten faith, which holds[n]the energy of all creation foremost in mind.[w]So holy is the place that in ancient times,[w]they say, it even influenced the moving of the[n]capital to Heian-kyou.[w][c:ff69160103]The three figures at its center are held to be the[n]Thousand-Armed Kannon,[p:20][w]Bishamonten,[p:20] and Gohou Maou-son, the Dark Lord[n]who guards the Law.[w]As Bishamonten of Kurama is one of the Four[n]Heavenly Kings,[w]Heian-kyou is also said to have entrusted him with[n]the defense of the north."
+   "en": "Now then, Kurama is known as a[n]mountain of faith...[w][c:ff69160203]It is a sacred peak in the north of Kyoto, in the[n]region popularly called Rakuhoku.[w]All living things, humankind among them...[w]It is a mountain of the Sonten faith, which holds[n]the energy of all creation foremost in mind.[w]So holy is the place that in ancient times,[w]they say, it even influenced the moving of the[n]capital to Heian-kyou.[w][c:ff69160103]The three figures at its center are held to be the[n]Thousand-Armed Kannon,[p:20][w]Bishamonten,[p:20] and Gohou Maou-son, the Dark Lord[n]who guards the Law.[w]As Bishamonten of Kurama is one of the Four[n]Heavenly Kings,[w]Heian-kyou is also said to have entrusted him with[n]the defense of the north."
   },
   {
    "id": "00030b",
@@ -67,7 +67,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "天照郷にとっても、[n]重要な繋がりのある地じゃ[w]邪を祓うお役目、頼んだぞ！",
-   "en": "It is a land with important ties to Tenshou Village,[n]too.[w]Your duty is to exorcise the evil there. I'm counting[n]on you!"
+   "en": "It is a land with important ties to[n]Tenshou Village, too.[w]Your duty is to exorcise the evil there. I'm counting[n]on you!"
   },
   {
    "id": "0004df",
@@ -143,7 +143,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁ、始めから[n]アテにしてないからいいけどね",
-   "en": "Eh, wasn't counting on her in the first place, so who[n]cares."
+   "en": "Eh, wasn't counting on her in the first[n]place, so who cares."
   },
   {
    "id": "000840",
@@ -206,7 +206,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "確かに、天候はいいのですが[n]空気が重たく感じるというか……[w]この手の場所には、よくある現象[n]なんでしょうけど……",
-   "en": "It's true, the weather is fine, but the air feels heavy,[n]somehow...[w]I suppose that happens a lot in this sort of place,[n]but..."
+   "en": "It's true, the weather is fine, but the air feels[n]heavy, somehow...[w]I suppose that happens a lot in this[n]sort of place, but..."
   },
   {
    "id": "000bed",
@@ -247,7 +247,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "はてさて、何を言いだすやら……[w]京都へは、馴染みの武具屋さんへ[n]寄る用事がありましたの[w]あなた達だけじゃ可哀想なんで、[n]今日は特別に来て差し上げたのよ",
-   "en": "Goodness me, whatever are you babbling about...?[w]I had business in Kyoto, at the armorer's I[n]patronize.[w]I felt so sorry for you all on your own that I have[n]made a special exception and come along today."
+   "en": "Goodness me, whatever are you babbling about...?[w]I had business in Kyoto, at the[n]armorer's I patronize.[w]I felt so sorry for you all on your own that I have[n]made a special exception and come along today."
   },
   {
    "id": "000eb2",
@@ -276,7 +276,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁ、みんなハリキッて参りましょ～！",
-   "en": "Okay, everybody, let's get out there and give it our[n]all!"
+   "en": "Okay, everybody, let's get out there[n]and give it our all!"
   },
   {
    "id": "000f74",
@@ -324,7 +324,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]で、どこ行けば天魔に逢えるの？[n]魔王の奥の院過ぎて、ずいぶん歩いたよ",
-   "en": "...[p:20][c:ff6a030200]So, where do we gotta go to meet some tenma?[w]We've walked ages since that Dark Lord's inner[n]sanctuary."
+   "en": "...[p:20][c:ff6a030200]So, where do we gotta go to meet some tenma?[w]We've walked ages since that Dark Lord's[n]inner sanctuary."
   },
   {
    "id": "001192",
@@ -366,7 +366,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほんと、無邪気な山猿娘で[n]うらやましいですわ……",
-   "en": "Truly, I envy you, you artless little mountain[n]monkey..."
+   "en": "Truly, I envy you, you artless little[n]mountain monkey..."
   },
   {
    "id": "0014a1",
@@ -457,14 +457,14 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050203]解っていれば[n]それで結構ですわ",
-   "en": "...[p:20][c:ff6a050203]So long as you understand, that is quite[n]sufficient."
+   "en": "...[p:20][c:ff6a050203]So long as you understand, that is[n]quite sufficient."
   },
   {
    "id": "001b66",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050200]あなた、[n]ここまで来て何を弱気な！",
-   "en": "...[p:20][c:ff6a050200]You have come this far, and now you turn faint of[n]heart!"
+   "en": "...[p:20][c:ff6a050200]You have come this far, and now you[n]turn faint of heart!"
   },
   {
    "id": "001ba7",
@@ -548,7 +548,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "この奥に[r:ご]御[r:ほう]封[r:がん]岩があるのだけれど[n]どうやら、利益が滅しているのね[c:ff6a050103][w][c:ff6a050203]祓えば、再び魔を封じることが[n]出来るはずですわ",
-   "en": "Deeper in there is a Seal Rock, but it would appear[n]that its blessing has died away.[c:ff6a050103][w][c:ff6a050203]Cleanse it, and it should be able to seal evil once[n]more."
+   "en": "Deeper in there is a Seal Rock, but it would appear[n]that its blessing has died away.[c:ff6a050103][w][c:ff6a050203]Cleanse it, and it should be able to[n]seal evil once more."
   },
   {
    "id": "00204f",
@@ -626,7 +626,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それだけのことを言うからには[n]それなりの働きをしてみせなさい",
-   "en": "Since you make such bold claims, I expect deeds to[n]match."
+   "en": "Since you make such bold claims, I[n]expect deeds to match."
   },
   {
    "id": "00247a",
@@ -753,14 +753,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "先輩が眠りこけてる間に[n]時代は動いたんです",
-   "en": "Times have changed while you were snoozing,[n]Senpai."
+   "en": "Times have changed while you were[n]snoozing, Senpai."
   },
   {
    "id": "002aed",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それにしても、ご無事で何よりでしたわ",
-   "en": "All the same, it is a great relief to find you[n]unharmed."
+   "en": "All the same, it is a great relief to[n]find you unharmed."
   },
   {
    "id": "002b1d",
@@ -782,7 +782,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "封じたはずの天魔に逆襲を喰らってのう[w]とっさに金剛陣で自ら仮死状態となり[n]毒がまわるのを抑えていたというワケだ[w][c:ff69070103]この鼎……不覚をとったわい",
-   "en": "The tenma I thought I'd sealed struck back at me,[n]y'see.[w]Quick as I could,[w]I put myself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
+   "en": "The tenma I thought I'd sealed struck[n]back at me, y'see.[w]Quick as I could,[w]I put myself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
   },
   {
    "id": "002c58",
@@ -921,7 +921,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まさか、綾人と同級になるとは[n]思わんかったがな……",
-   "en": "Never thought I'd end up in the same year as ye,[n]Ayahito..."
+   "en": "Never thought I'd end up in the same[n]year as ye, Ayahito..."
   },
   {
    "id": "00333c",

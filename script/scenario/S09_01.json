@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20][c:ff6a170200][c:ff340000]くん、一之瀬さん[n]ちょっと……",
-   "en": "...[p:20][c:ff6a170200][c:ff340000]-kun, Ichinose-san, a moment, if you[n]would..."
+   "en": "...[p:20][c:ff6a170200][c:ff340000]-kun, Ichinose-san, a[n]moment, if you would..."
   },
   {
    "id": "0001c3",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "さあ、どうなんでしょう[n]私は、あくまで一介の教官ですからね",
-   "en": "My, I wonder. I am but a humble instructor, after[n]all."
+   "en": "My, I wonder. I am but a humble[n]instructor, after all."
   },
   {
    "id": "00035b",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何かありそうな、口ぶりだね、教官！",
-   "en": "Sounds like you've got something up your sleeve,[n]Teach!"
+   "en": "Sounds like you've got something up[n]your sleeve, Teach!"
   },
   {
    "id": "00049a",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "能力者が、精神修養や技術向上をする[n]修行の洞窟……ですよね？[w]あれは鎮守人の方のみ使用可では……",
-   "en": "The training cave where those with the gift[n]discipline their minds and hone their skills...[w]is it not?[w]I had understood that only the shizumori may use[n]it..."
+   "en": "The training cave where those with the gift[n]discipline their minds and hone their skills...[w]is it not?[w]I had understood that only the[n]shizumori may use it..."
   },
   {
    "id": "0005b4",
@@ -189,7 +189,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "コレが、山吹先生と私の意見です",
-   "en": "[w]That is the opinion of both Yamabuki-sensei and[n]myself."
+   "en": "[w]That is the opinion of both[n]Yamabuki-sensei and myself."
   },
   {
    "id": "000886",
@@ -203,7 +203,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "解っています[w]しかしキミらの力は[n]近い将来、必ず必要とされます[w][c:ff69170103]謹慎の身で不自由な思いをさせますが[n]一層の備えで、耐えていてください[w][c:ff69170203]悪いようにはしませんから……",
-   "en": "I know.[w]But in the near future, your strength will be needed[n]without fail.[w][c:ff69170103]I'm sorry to make you put up with this[n]confinement,[w]but please bear it, and prepare yourselves all the[n]more.[w][c:ff69170203]I promise it won't turn out badly for you..."
+   "en": "I know.[w]But in the near future, your strength will be needed[n]without fail.[w][c:ff69170103]I'm sorry to make you put up with[n]this confinement,[w]but please bear it, and prepare[n]yourselves all the more.[w][c:ff69170203]I promise it won't turn out badly for you..."
   },
   {
    "id": "000964",
@@ -367,7 +367,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まぁまぁ、とりあえずやってみようよ！[n]何か、楽しそうじゃん！",
-   "en": "C'mon, c'mon, let's just give it a try! It sounds kinda[n]fun!"
+   "en": "C'mon, c'mon, let's just give it a try! It[n]sounds kinda fun!"
   },
   {
    "id": "0010ae",
@@ -402,7 +402,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "じゃああたし、いったん帰って[n]オヤツ食べてくるね！[w][c:ff6a030100]……[p:20][c:ff6a030200]ってことで、２時間後に[n]暦明洞に集合！",
-   "en": "Okay, I'm gonna run home and have a snack first![w][c:ff6a030100]...[p:20][c:ff6a030200]So, everybody meet up at Rekimei Cave in two[n]hours!"
+   "en": "Okay, I'm gonna run home and have a snack first![w][c:ff6a030100]...[p:20][c:ff6a030200]So, everybody meet up at Rekimei[n]Cave in two hours!"
   },
   {
    "id": "001288",

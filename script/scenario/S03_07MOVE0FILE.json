@@ -13,14 +13,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっと、薬、薬っと……[n]菊宮堂は行っとかなくちゃ",
-   "en": "Whoops, medicine, medicine... We gotta hit[n]Kikumiya-dou!"
+   "en": "Whoops, medicine, medicine... We gotta[n]hit Kikumiya-dou!"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もしかしたら、向こうで[n]喧嘩とかするかもしれないし",
-   "en": "I mean, we might get into a fight over there or[n]something."
+   "en": "I mean, we might get into a fight over[n]there or something."
   },
   {
    "id": "000132",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "一之瀬さん、それを言うなら[n]「備えあれば憂いなし」ですよ",
-   "en": "Ichinose-san, I think the saying is \"Better safe than[n]sorry.\""
+   "en": "Ichinose-san, I think the saying is[n]\"Better safe than sorry.\""
   },
   {
    "id": "0001da",

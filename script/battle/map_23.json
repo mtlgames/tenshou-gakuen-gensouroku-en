@@ -88,7 +88,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "待って！！　聞きたいことが！！",
-   "en": "Wait!! There is something I must ask[n]her!!"
+   "en": "Wait!! There is something I[n]must ask her!!"
   },
   {
    "id": "177d32",
@@ -102,14 +102,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "！！　来てくれたんかぁ……",
-   "en": "!! Ya came all this way for us,[n]huh..."
+   "en": "!! Ya came all this way[n]for us, huh..."
   },
   {
    "id": "177eb8",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照の……[n]なにをしにこんなところへ……",
-   "en": "Tenshoukan... What are you doing[n]here...?"
+   "en": "Tenshoukan... What are you[n]doing here...?"
   },
   {
    "id": "177f35",
@@ -172,7 +172,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "天照の……[n]なにをしにこんなところへ……",
-   "en": "Tenshoukan... What are you doing[n]here...?"
+   "en": "Tenshoukan... What are you[n]doing here...?"
   },
   {
    "id": "178302",

@@ -39,14 +39,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ははは……[p:30]以前の僕なら、[p:35][n]そんな風に言ってたかもしれません",
-   "en": "Hahaha...[p:30] The old me[p:35] might've said something like[n]that."
+   "en": "Hahaha...[p:30] The old me[p:35] might've said[n]something like that."
   },
   {
    "id": "0001e7",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "これでも少しは成長してるんですよ[p:80][n]執行部……[p:40]いえ、[p:65]この郷は変わりません",
-   "en": "I've grown a little, you know, even if it doesn't[n]show.[p:80][w]The Committee...[p:40] no,[p:65] this village won't change."
+   "en": "I've grown a little, you know, even if[n]it doesn't show.[p:80][w]The Committee...[p:40] no,[p:65] this village won't change."
   },
   {
    "id": "000251",
@@ -151,7 +151,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "あなたが[p:60]安心して旅立てるように",
-   "en": "So that you[p:60] can set out on your journey without a[n]worry."
+   "en": "So that you[p:60] can set out on your journey[n]without a worry."
   }
  ]
 }

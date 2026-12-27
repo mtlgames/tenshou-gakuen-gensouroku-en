@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "武術関連に……[p:20]兵法、古武道、陰陽道…[p:20][n]インド医術に暦占…[p:20]へー、古式泳法まで[w]骨董的価値も、もちろんですけど[n]マニアックな書物も多いですねえ",
-   "en": "Martial arts...[p:20] strategy, old fighting styles,[n]onmyoudou...[p:20][w]Indian medicine, calendar divination...[p:20] Huh, even[n]old styles of swimming.[w]They must be worth a lot as antiques, of course, but[n]so many of these are awfully obscure."
+   "en": "Martial arts...[p:20] strategy, old fighting[n]styles, onmyoudou...[p:20][w]Indian medicine, calendar divination...[p:20] Huh, even[n]old styles of swimming.[w]They must be worth a lot as antiques, of course, but[n]so many of these are awfully obscure."
   },
   {
    "id": "000229",
@@ -81,7 +81,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そっか、天照郷は[n]郷全体が古くさいからねー",
-   "en": "Yeah? Well, everything in Tenshou Village is[n]ancient."
+   "en": "Yeah? Well, everything in Tenshou[n]Village is ancient."
   },
   {
    "id": "000536",
@@ -173,7 +173,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]何、それ？[n]説得してるつもり？　",
-   "en": "...[p:20][c:ff6a030200]What's that?[n]You trying to talk me out of it?"
+   "en": "...[p:20][c:ff6a030200]What's that?[n]You trying to talk me out of it? "
   },
   {
    "id": "0008ad",

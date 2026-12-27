@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "イズナとの決着はつきましたが……[w]依然として郷の波動は[n]異状を示しているようですね[w]しかし、執行部には、まだ討魔許可が[n]下りる様な状況ではないようです",
-   "en": "The matter of Izuna is settled, but...[w]the energies of the village still seem to be[n]disturbed.[w]Even so, it does not look as though the Committee[n]will be given permission for a quelling just yet."
+   "en": "The matter of Izuna is settled, but...[w]the energies of the village still seem[n]to be disturbed.[w]Even so, it does not look as though the Committee[n]will be given permission for a quelling just yet."
   },
   {
    "id": "00049f",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私も同感です[w]いつかは解ってもらえると[n]信じています",
-   "en": "I feel the same way.[w]I believe that someday they will come to[n]understand."
+   "en": "I feel the same way.[w]I believe that someday they will[n]come to understand."
   },
   {
    "id": "0007b3",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "これ以上事態の悪化を防がねば……",
-   "en": "We must keep the situation from getting any[n]worse..."
+   "en": "We must keep the situation from[n]getting any worse..."
   },
   {
    "id": "001395",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あり？　",
-   "en": "Huh?"
+   "en": "Huh? "
   },
   {
    "id": "001571",
@@ -558,7 +558,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まずは、御神のコーちゃんと[n]会議してみることにしよう、",
-   "en": "First things first: an emergency meeting with[n]Kou-chan Mikami!"
+   "en": "First things first: an emergency meeting with[n]Kou-chan Mikami! "
   },
   {
    "id": "001e9d",
@@ -572,7 +572,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あー、私は生徒自治会の大変な秘密を[n]見てしまった！　あー、どうしよう！！[w]まさか参事があんなコトをーーー！",
-   "en": "Ohhh, I have witnessed a terrible secret of the[n]student government! Ohhh, whatever shall I do!![w]Who'd have thought the Councilor would do[n]THAAAT!"
+   "en": "Ohhh, I have witnessed a terrible secret of the[n]student government! Ohhh, whatever shall I do!![w]Who'd have thought the Councilor[n]would do THAAAT!"
   },
   {
    "id": "001f65",
@@ -732,7 +732,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いい子ちゃんたちは、言うことが違うね[w]あたしら劣等生には、[n]競争意識ってモンが必要なんだって！！",
-   "en": "Listen to the goody-goodies talk.[w]Us dunces need a little thing called competitive[n]spirit!!"
+   "en": "Listen to the goody-goodies talk.[w]Us dunces need a little thing called[n]competitive spirit!!"
   },
   {
    "id": "002b03",
@@ -800,14 +800,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いいよ、どうせ、勝負になんないし……",
-   "en": "Fine by me. It'd be no contest with you two[n]anyway..."
+   "en": "Fine by me. It'd be no contest with[n]you two anyway..."
   },
   {
    "id": "002ca5",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そんじゃ、[c:ff32030003000000][c:ff340300]、[n]コーちゃん、いくよ～！！",
-   "en": "All right, [c:ff32030003000000][c:ff340300], Kou-chan, here we[n]go!!"
+   "en": "All right, [c:ff32030003000000][c:ff340300],[n]Kou-chan, here we go!!"
   },
   {
    "id": "002cde",
@@ -828,7 +828,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20]……[n][c:ff6a0a0200]揃いも揃って１５８位か……[w]ワイの下、二人はオノレらやと[n]思っとったんやが……",
-   "en": "...[p:20] ...[n][c:ff6a0a0200]All three of us, 158th place...?[w]And here I figured the two below me had to be you[n]guys..."
+   "en": "...[p:20] ...[n][c:ff6a0a0200]All three of us, 158th place...?[w]And here I figured the two below me[n]had to be you guys..."
   },
   {
    "id": "002db5",
@@ -940,7 +940,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "大きな部屋というわけじゃないから[n]女子だけでやろうって……[w]前回の会議で提案したの……[n]伽月さんですよ？",
-   "en": "\"It's not that big a room. Us girls can handle it[n]ourselves...\"[w]The one who proposed that at the last meeting...[n]was you, Kazuki-san."
+   "en": "\"It's not that big a room. Us girls can[n]handle it ourselves...\"[w]The one who proposed that at the last meeting...[n]was you, Kazuki-san."
   },
   {
    "id": "0031e6",
@@ -961,7 +961,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "「男子は作業も雑やし、[n]　いるだけジャマ～」[w]とか言っとったやろが！",
-   "en": "\"Boys do a sloppy job, and they're just in the[n]waaay.\"[w]That's what ya told us, ain't it!?"
+   "en": "\"Boys do a sloppy job, and they're[n]just in the waaay.\"[w]That's what ya told us, ain't it!?"
   },
   {
    "id": "0032a8",

@@ -40,7 +40,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "[c:ff32030002000000][c:ff340300]、付いて来い[n]東京へ行くぞ！",
-   "en": "[c:ff32030002000000][c:ff340300], come with me. We're going to[n]Tokyo!"
+   "en": "[c:ff32030002000000][c:ff340300], come with me. We're going to Tokyo!"
   },
   {
    "id": "000559",
@@ -116,7 +116,7 @@
    "kind": "dlg",
    "speaker": "？(姫宮)",
    "jp": "何、何ぃ～、タカ～、誰と話してんの？",
-   "en": "What, what, whaaat? Takaaa, who're you talking[n]to?"
+   "en": "What, what, whaaat? Takaaa, who're[n]you talking to?"
   },
   {
    "id": "0007ad",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "月詠の……[n]京羅樹　崇志、姫宮　伊織……[w]冗談ではない……[n][c:ff69020103]俺は以前から考えていた[w][c:ff69020203]余計な腹のさぐり合いはしたくない[p:20][n]今一度、問う",
-   "en": "Takashi Kyouragi and Iori Himemiya of[n]Tsukuyomi...[w]This is no joke. [c:ff69020103]I have been considering it for some[n]time.[w][c:ff69020203]I have no wish to waste time probing each other's[n]motives.[p:20] So I ask you once more."
+   "en": "Takashi Kyouragi and Iori Himemiya[n]of Tsukuyomi...[w]This is no joke. [c:ff69020103]I have been considering[n]it for some time.[w][c:ff69020203]I have no wish to waste time probing each other's[n]motives.[p:20] So I ask you once more."
   },
   {
    "id": "000aee",
@@ -235,7 +235,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ははは！　そうそう[n]エンジョイしなくちゃ！",
-   "en": "Hahaha! That's it! Life's all about enjoying yourself,[n]baby!"
+   "en": "Hahaha! That's it! Life's all about[n]enjoying yourself, baby!"
   },
   {
    "id": "000d3c",
@@ -249,7 +249,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "自分らで話振っといて[n]なんだってーのよ！",
-   "en": "You're the ones who brought it up! What gives,[n]man!"
+   "en": "You're the ones who brought it up![n]What gives, man!"
   },
   {
    "id": "000dd2",
@@ -277,7 +277,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まっ、[c:ff3203000c000000][c:ff340300]がどう思ってようが[n]九条ちゃんの考えは[w]変わらないみたいだけどね",
-   "en": "Well, whatever [c:ff3203000c000000][c:ff340300] thinks,[w]it doesn't look like Kujou-chan's gonna change his[n]mind."
+   "en": "Well, whatever [c:ff3203000c000000][c:ff340300] thinks,[w]it doesn't look like Kujou-chan's gonna[n]change his mind."
   },
   {
    "id": "000ed8",
@@ -298,7 +298,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あたしもタカと一緒ってことで！[n]じゃあねぇ、ばあ～い！",
-   "en": "And I'm, like, totally with Taka! So see yaaa,[n]bye-byeee!"
+   "en": "And I'm, like, totally with Taka! So see[n]yaaa, bye-byeee!"
   },
   {
    "id": "000fbc",
@@ -333,7 +333,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "さすがですぅ～[n]あたし、よろめいちゃおっかな～",
-   "en": "Ooh, you're sooo good. I might just, like, fall for[n]you..."
+   "en": "Ooh, you're sooo good. I might just,[n]like, fall for you..."
   },
   {
    "id": "001161",
@@ -390,7 +390,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "答えは……",
-   "en": "And the answer is..."
+   "en": "And the answer is... "
   },
   {
    "id": "00133f",
@@ -503,21 +503,21 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……[p:20][c:ff6a0d0200]男が多くを語るな……[n][c:ff690d0103]未練がましい……",
-   "en": "...[p:20][c:ff6a0d0200]A man should not talk so much... [c:ff690d0103]Such clinging is[n]unseemly..."
+   "en": "...[p:20][c:ff6a0d0200]A man should not talk so much... [c:ff690d0103]Such[n]clinging is unseemly..."
   },
   {
    "id": "00187c",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "正論を振りかざすのか……[n]もう、やめてくれ…",
-   "en": "Must you lecture me on what is right...? Enough,[n]please..."
+   "en": "Must you lecture me on what is right...?[n]Enough, please..."
   },
   {
    "id": "0018ca",
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……[p:20][c:ff6a0d0200]男が歯を見せるな……[p:20][n][c:ff690d0103]みっともない",
-   "en": "...[p:20][c:ff6a0d0200]A man should not bare his teeth in a grin...[p:20] [c:ff690d0103]It is[n]disgraceful."
+   "en": "...[p:20][c:ff6a0d0200]A man should not bare his teeth in a[n]grin...[p:20] [c:ff690d0103]It is disgraceful."
   },
   {
    "id": "001924",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "いかなる態度であろうと[n]私の考えは変わらん",
-   "en": "Whatever attitude you take, my mind will not[n]change."
+   "en": "Whatever attitude you take, my mind[n]will not change."
   },
   {
    "id": "001a6d",
@@ -573,14 +573,14 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "……[p:20][c:ff6a0d0200]そんなことは関係ないのだ[n]天照の総代よ",
-   "en": "...[p:20][c:ff6a0d0200]That has no bearing on this, President of[n]Tenshou."
+   "en": "...[p:20][c:ff6a0d0200]That has no bearing on this,[n]President of Tenshou."
   },
   {
    "id": "001b13",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "くそッ！　頭の固い奴め！[w]一体、何が違うというのだ？[n]俺たちと月詠と……",
-   "en": "Damn! Talk about hardheaded![w]What in the world makes us so different? Us and[n]Tsukuyomi..."
+   "en": "Damn! Talk about hardheaded![w]What in the world makes us so different?[n]Us and Tsukuyomi..."
   },
   {
    "id": "001bc1",
@@ -613,14 +613,14 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "ふふふ……[p:20]ほんとに何でも知ってるのね",
-   "en": "Hehehe...[p:20] You really do know everything, don't[n]you?"
+   "en": "Hehehe...[p:20] You really do know[n]everything, don't you?"
   },
   {
    "id": "001d7e",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "なぜ月詠に来たのかは想像がつく[n]断る……",
-   "en": "I can guess why you came to Tsukuyomi. We[n]refuse..."
+   "en": "I can guess why you came to[n]Tsukuyomi. We refuse..."
   },
   {
    "id": "001dc5",
@@ -656,7 +656,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "あら、めずらしい[n]飛河君が感情的になるなんて",
-   "en": "Oh my, how unusual. Hikawa-kun, getting[n]emotional."
+   "en": "Oh my, how unusual. Hikawa-kun,[n]getting emotional."
   },
   {
    "id": "001ea3",
@@ -788,14 +788,14 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "何だよ、追っかけて来たの？[n]ご苦労なこったねぇ",
-   "en": "What, you came chasing after us? That's some[n]dedication."
+   "en": "What, you came chasing after us? That's[n]some dedication."
   },
   {
    "id": "00233d",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "しつこい男は嫌われるわよ～",
-   "en": "Girls, like, totally hate a guy who won't quit,[n]y'knooow?"
+   "en": "Girls, like, totally hate a guy who[n]won't quit, y'knooow?"
   },
   {
    "id": "002371",
@@ -828,7 +828,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "やれやれ……[w][c:ff3203000c000000][c:ff340300]、ユーもホントに[n]そう思ってるのかい？",
-   "en": "Man, oh man...[w][c:ff3203000c000000][c:ff340300], do you really feel that way,[n]too?"
+   "en": "Man, oh man...[w][c:ff3203000c000000][c:ff340300], do you really[n]feel that way, too?"
   },
   {
    "id": "0024b8",
@@ -913,14 +913,14 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ねえねえ、[c:ff3203000b000000][c:ff340300]、どう思う？",
-   "en": "[w]Hey, hey, [c:ff3203000b000000][c:ff340300], like, what do you[n]think?"
+   "en": "[w]Hey, hey, [c:ff3203000b000000][c:ff340300], like,[n]what do you think?"
   },
   {
    "id": "002765",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あ～ん！　もっと積極的に誘って～",
-   "en": "Awww! You gotta, like, come on stronger than[n]thaaat!"
+   "en": "Awww! You gotta, like, come on[n]stronger than thaaat!"
   },
   {
    "id": "0027ad",
@@ -1287,7 +1287,7 @@
    "kind": "dlg",
    "speaker": "橘",
    "jp": "あっ、待ちなさいよ！！[w]……[p:20]せっかく、コウくんのこと[n]聞けると思ったのに……",
-   "en": "Hey! Wait right there!![w]...[p:20]And I thought I'd finally get to hear about[n]Kou-kun..."
+   "en": "Hey! Wait right there!![w]...[p:20]And I thought I'd finally get to hear[n]about Kou-kun..."
   },
   {
    "id": "00333f",
@@ -1321,7 +1321,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "我々は、想念のみで動くに非ず……[n]とはいえ、今、彼らと理解しあうには、[w][c:ff69020103]それこそ、互いの験を通わせる事が[n]一番だと思ったのだが……",
-   "en": "Good intentions alone won't get us very far... And[n]yet,[w][c:ff69020103]I thought that if we reached out to each other[n]through our gen,[w]we might finally understand one another..."
+   "en": "Good intentions alone won't get us[n]very far... And yet,[w][c:ff69020103]I thought that if we reached out to each other[n]through our gen,[w]we might finally understand one another..."
   },
   {
    "id": "0034e8",
@@ -1388,7 +1388,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "くそっ、考えてる暇はない[n]行くぞ、[c:ff32030002000000][c:ff340300]！！",
-   "en": "Damn, there's no time to think. Let's go,[n][c:ff32030002000000][c:ff340300]!!"
+   "en": "Damn, there's no time to think. Let's[n]go, [c:ff32030002000000][c:ff340300]!!"
   },
   {
    "id": "003985",
@@ -1416,7 +1416,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それでは、いくらお前らがタフでも[n]もたんだろう[w]お前らの任務は、[n]もはや討魔とは呼べんぞ",
-   "en": "Then however tough you people are, you won't last.[w]What you're doing can't even be called quelling[n]anymore."
+   "en": "Then however tough you people are, you won't last.[w]What you're doing can't even be called[n]quelling anymore."
   },
   {
    "id": "003b64",
@@ -1452,7 +1452,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あーん、また[r:しし]匂[r:ゅう]いがついちゃった……",
-   "en": "[w]Awww, that stink of death's, like, all over me[n]again..."
+   "en": "[w]Awww, that stink of death's, like, all[n]over me again..."
   },
   {
    "id": "003d63",
@@ -1528,7 +1528,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "説明してもムダだ[p:80][n][r:コイ]天[r:ツら]照の討魔に、血は出ない……",
-   "en": "No use explaining.[p:80] Tenshou's quellings are[n]bloodless..."
+   "en": "No use explaining.[p:80] Tenshou's[n]quellings are bloodless..."
   },
   {
    "id": "0040c8",
@@ -1542,7 +1542,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "この際だから、ちょっとだけ[n]レクチャーしてあげちゃおっかな……",
-   "en": "Well, since we're here, maybe I'll give you a little[n]lecture..."
+   "en": "Well, since we're here, maybe I'll give[n]you a little lecture..."
   },
   {
    "id": "00414c",
@@ -1605,7 +1605,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": "That[p:70] is how we fight. Tsukuyomi, the yin to your[n]yang..."
+   "en": "That[p:70] is how we fight. Tsukuyomi, the[n]yin to your yang..."
   },
   {
    "id": "004415",
@@ -1674,7 +1674,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "それが、[p:70]僕ら陰たる月詠の戦いだ……",
-   "en": "That[p:70] is how we fight. Tsukuyomi, the yin to your[n]yang..."
+   "en": "That[p:70] is how we fight. Tsukuyomi, the[n]yin to your yang..."
   },
   {
    "id": "00491f",
@@ -1709,14 +1709,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "お気持ちは、お察しします[w]ですが、宗家の立場も考えて欲しい……[n]九条の名をこれ以上汚すワケには…",
-   "en": "I do understand how you feel.[w]But I ask you to think of the position of the main[n]house as well...[w]We cannot let the name of Kujou be tarnished any[n]further..."
+   "en": "I do understand how you feel.[w]But I ask you to think of the position of the main[n]house as well...[w]We cannot let the name of Kujou be[n]tarnished any further..."
   },
   {
    "id": "004bf6",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははっ、やっぱそうだよね[n]そりゃ、あたしらとは…",
-   "en": "Haha, yeah, figures. I mean, you guys and us are[n]just..."
+   "en": "Haha, yeah, figures. I mean, you guys[n]and us are just..."
   },
   {
    "id": "004f88",

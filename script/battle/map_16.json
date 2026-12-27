@@ -28,7 +28,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "おい！[n]オノレら、それくらいでやめとき！",
-   "en": "Hey! You punks, knock it off[n]already!"
+   "en": "Hey! You punks, knock it[n]off already!"
   },
   {
    "id": "003ddc",
@@ -42,7 +42,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どうやら、交渉決裂のようだな…[n]しかたがない…やるぞ！！",
-   "en": "It seems negotiations have broken[n]down...[w]No helping it... Let's do this!!"
+   "en": "It seems negotiations have[n]broken down...[w]No helping it... Let's do this!!"
   },
   {
    "id": "003e52",

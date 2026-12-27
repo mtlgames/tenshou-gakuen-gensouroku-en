@@ -66,7 +66,7 @@
    "speaker": "法眼",
    "joined": "after",
    "jp": "ぐばぁ……",
-   "en": "Gbwah..."
+   "en": "Gbwah... "
   },
   {
    "id": "0003f1",
@@ -103,7 +103,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あのコワいおっちゃん、[n]あないなドッキリフェイスやのに[w]まだ正気が残ってたんやな……",
-   "en": "That scary old guy, with a shocker of a face like[n]that...[w]and he still had some of his marbles left, huh..."
+   "en": "That scary old guy, with a shocker of[n]a face like that...[w]and he still had some of his marbles left, huh..."
   },
   {
    "id": "0006b1",
@@ -117,7 +117,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "浄化……[p:20]という意味では、この騒ぎ……[n]予定調和だったのかもしれない",
-   "en": "As a purification...[p:20] this disturbance may have been[n]preordained."
+   "en": "As a purification...[p:20] this disturbance may have[n]been preordained."
   },
   {
    "id": "000879",

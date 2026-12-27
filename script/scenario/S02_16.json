@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "確かに、天候はいいのですが[n]空気が重たく感じるというか……[w]この手の場所には、よくある現象[n]なんでしょうけど……",
-   "en": "It's true, the weather is fine, but the air feels heavy,[n]somehow...[w]I suppose that happens a lot in this sort of place,[n]but..."
+   "en": "It's true, the weather is fine, but the air feels[n]heavy, somehow...[w]I suppose that happens a lot in this[n]sort of place, but..."
   },
   {
    "id": "0001ac",
@@ -61,7 +61,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "はてさて、何を言いだすやら……[w]京都へは、馴染みの武具屋さんへ[n]寄る用事がありましたの[w]あなた達だけじゃ可哀想なんで、[n]今日は特別に来て差し上げたのよ",
-   "en": "Goodness me, whatever are you babbling about...?[w]I had business in Kyoto, at the armorer's I[n]patronize.[w]I felt so sorry for you all on your own that I have[n]made a special exception and come along today."
+   "en": "Goodness me, whatever are you babbling about...?[w]I had business in Kyoto, at the[n]armorer's I patronize.[w]I felt so sorry for you all on your own that I have[n]made a special exception and come along today."
   },
   {
    "id": "000471",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁ、みんなハリキッて参りましょ～！",
-   "en": "Okay, everybody, let's get out there and give it our[n]all!"
+   "en": "Okay, everybody, let's get out there[n]and give it our all!"
   },
   {
    "id": "000533",
@@ -138,7 +138,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]で、どこ行けば天魔に逢えるの？[n]魔王の奥の院過ぎて、ずいぶん歩いたよ",
-   "en": "...[p:20][c:ff6a030200]So, where do we gotta go to meet some tenma?[w]We've walked ages since that Dark Lord's inner[n]sanctuary."
+   "en": "...[p:20][c:ff6a030200]So, where do we gotta go to meet some tenma?[w]We've walked ages since that Dark Lord's[n]inner sanctuary."
   },
   {
    "id": "000751",
@@ -180,7 +180,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほんと、無邪気な山猿娘で[n]うらやましいですわ……",
-   "en": "Truly, I envy you, you artless little mountain[n]monkey..."
+   "en": "Truly, I envy you, you artless little[n]mountain monkey..."
   },
   {
    "id": "000a60",
@@ -271,14 +271,14 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050203]解っていれば[n]それで結構ですわ",
-   "en": "...[p:20][c:ff6a050203]So long as you understand, that is quite[n]sufficient."
+   "en": "...[p:20][c:ff6a050203]So long as you understand, that is[n]quite sufficient."
   },
   {
    "id": "001125",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "……[p:20][c:ff6a050200]あなた、[n]ここまで来て何を弱気な！",
-   "en": "...[p:20][c:ff6a050200]You have come this far, and now you turn faint of[n]heart!"
+   "en": "...[p:20][c:ff6a050200]You have come this far, and now you[n]turn faint of heart!"
   },
   {
    "id": "001166",
@@ -362,7 +362,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "この奥に[r:ご]御[r:ほう]封[r:がん]岩があるのだけれど[n]どうやら、利益が滅しているのね[c:ff6a050103][w][c:ff6a050203]祓えば、再び魔を封じることが[n]出来るはずですわ",
-   "en": "Deeper in there is a Seal Rock, but it would appear[n]that its blessing has died away.[c:ff6a050103][w][c:ff6a050203]Cleanse it, and it should be able to seal evil once[n]more."
+   "en": "Deeper in there is a Seal Rock, but it would appear[n]that its blessing has died away.[c:ff6a050103][w][c:ff6a050203]Cleanse it, and it should be able to[n]seal evil once more."
   },
   {
    "id": "00160e",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それだけのことを言うからには[n]それなりの働きをしてみせなさい",
-   "en": "Since you make such bold claims, I expect deeds to[n]match."
+   "en": "Since you make such bold claims, I[n]expect deeds to match."
   },
   {
    "id": "001a39",
@@ -567,14 +567,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "先輩が眠りこけてる間に[n]時代は動いたんです",
-   "en": "Times have changed while you were snoozing,[n]Senpai."
+   "en": "Times have changed while you were[n]snoozing, Senpai."
   },
   {
    "id": "0020ac",
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それにしても、ご無事で何よりでしたわ",
-   "en": "All the same, it is a great relief to find you[n]unharmed."
+   "en": "All the same, it is a great relief to[n]find you unharmed."
   },
   {
    "id": "0020dc",
@@ -596,7 +596,7 @@
    "speaker": "宝蔵院",
    "joined": "after",
    "jp": "封じたはずの天魔に逆襲を喰らってのう[w]とっさに金剛陣で自ら仮死状態となり[n]毒がまわるのを抑えていたというワケだ[w][c:ff69070103]この鼎……不覚をとったわい",
-   "en": "The tenma I thought I'd sealed struck back at me,[n]y'see.[w]Quick as I could,[w]I put myself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
+   "en": "The tenma I thought I'd sealed struck[n]back at me, y'see.[w]Quick as I could,[w]I put myself in a deathlike sleep with the Adamant[n]Formation, to keep the poison from spreading.[w][c:ff69070103]To think I, Kanae, was caught off guard..."
   },
   {
    "id": "002217",
@@ -735,7 +735,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "まさか、綾人と同級になるとは[n]思わんかったがな……",
-   "en": "Never thought I'd end up in the same year as ye,[n]Ayahito..."
+   "en": "Never thought I'd end up in the same[n]year as ye, Ayahito..."
   },
   {
    "id": "0028fb",

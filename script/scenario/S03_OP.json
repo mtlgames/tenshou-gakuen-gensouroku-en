@@ -104,14 +104,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あっ！　[p:20]えっ！？　まぁ、[p:20]はは……[n]なんとか……[p:20]ね？　[c:ff32030003000000][c:ff340300]",
-   "en": "Ah![p:20] Huh!? Well,[p:20] ha ha... We're getting by...[p:20] right,[n][c:ff32030003000000][c:ff340300]?"
+   "en": "Ah![p:20] Huh!? Well,[p:20] ha ha... We're getting by...[p:20][n]right, [c:ff32030003000000][c:ff340300]?"
   },
   {
    "id": "000b8a",
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なにが",
-   "en": "What's all this"
+   "en": "What's all this "
   },
   {
    "id": "000ba4",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ほう、なかなかシゴキがいがあるのー！",
-   "en": "Oho, ye'll be well worth putting through the[n]wringer!"
+   "en": "Oho, ye'll be well worth putting[n]through the wringer!"
   },
   {
    "id": "000e04",
@@ -252,7 +252,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "東京の月詠学院との交歓学生の話じゃが[n]何やら二年生の有力な験力者……[w]つまり執行部の連中から選ばれるらしい",
-   "en": "It's about sending exchange students to and from[n]Tsukuyomi Academy in Tokyo.[w]They'll be picking some second-year who's strong in[n]gen...[w]In other words, somebody from the Executive[n]Committee, or so I'm told."
+   "en": "It's about sending exchange students to and from[n]Tsukuyomi Academy in Tokyo.[w]They'll be picking some second-year[n]who's strong in gen...[w]In other words, somebody from the Executive[n]Committee, or so I'm told."
   },
   {
    "id": "001196",
@@ -266,7 +266,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "大雑把に言えば、正解だの[p:20][n][c:ff69070103]ウチと月詠は、元来ひとつの機関……[w]時を経て、考えの違う者が袂を分かち、[n]分派したのが、現在の月詠学院じゃ[w]我ら天照館を陽とするならば、[n]ヤツらは陰を意味する……[w][c:ff69070103]討魔の方法論の違いから、[n]ここしばらく距離を置いていたが……[w][c:ff69070203]再び陰陽が相見え、より討魔活動を[n]強化していこうという動きの一環らしい",
-   "en": "Roughly speaking, ye've hit the mark.[p:20][n][c:ff69070103]We and Tsukuyomi were once a single body...[w]In time, those who thought differently parted ways[n]with us,[w]and the branch they founded is the Tsukuyomi[n]Academy of today.[w]If we of Tenshoukan are the yang, then that lot are[n]the yin...[w][c:ff69070103]We don't see eye to eye on how to go about[n]quelling,[w]so we've kept our distance for some while...[w][c:ff69070203]But now there's a move to bring yin and yang[n]together again and step up our quelling efforts.[w]This is part of that, it seems."
+   "en": "Roughly speaking, ye've hit the mark.[p:20][n][c:ff69070103]We and Tsukuyomi were once a single body...[w]In time, those who thought differently parted ways[n]with us,[w]and the branch they founded is the Tsukuyomi[n]Academy of today.[w]If we of Tenshoukan are the yang, then that lot are[n]the yin...[w][c:ff69070103]We don't see eye to eye on how to go[n]about quelling,[w]so we've kept our distance for some while...[w][c:ff69070203]But now there's a move to bring yin and yang[n]together again and step up our quelling efforts.[w]This is part of that, it seems."
   },
   {
    "id": "0013a8",
@@ -386,7 +386,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うぐぐぐぐぅ……[n]神聖なる学舎に、け、獣とは……",
-   "en": "Grrrrgh... A b-beast, in these sacred halls of[n]learning..."
+   "en": "Grrrrgh... A b-beast, in these sacred[n]halls of learning..."
   },
   {
    "id": "001cb1",
@@ -464,7 +464,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "おまえ、アルいじめた～、[n]アルいじめたな～！[w]うらんでやるぅ～、[n]うらんでやるぞぉ～！",
-   "en": "You were mean to Aaal! You were mean to Al, you[n]were![w]Koto's gonna curse you! Koto's gonna curse youuu!"
+   "en": "You were mean to Aaal! You were[n]mean to Al, you were![w]Koto's gonna curse you! Koto's gonna curse youuu!"
   },
   {
    "id": "001f06",

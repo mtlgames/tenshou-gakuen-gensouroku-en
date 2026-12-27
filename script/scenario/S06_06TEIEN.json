@@ -39,7 +39,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "私は、いやしくも那須乃家の人間……[n][c:ff69050203]懲罰など……[p:20]冗談ではありませんわ[w][c:ff69050103]だいたい、私たちは学生です[n]郷司様に盾突いてまで討魔だなどと……[w][c:ff69050203]本末転倒も、ここに極まれり！[w]かような重要な儀は[n]鎮守人の方々にお任せすべきが本道",
-   "en": "I am a daughter of the house of Nasuno...[n][c:ff69050203]Punishment...?[p:20] Surely you jest.[w][c:ff69050103]We are students, may I remind you. To go out[n]quelling, in open defiance of Chief-sama himself...[w][c:ff69050203]Why, it is putting the cart before the horse in the[n]extreme![w]The proper course is to leave a matter of such[n]gravity to the shizumori."
+   "en": "I am a daughter of the house of Nasuno...[n][c:ff69050203]Punishment...?[p:20] Surely you jest.[w][c:ff69050103]We are students, may I remind you. To go out[n]quelling, in open defiance of Chief-sama himself...[w][c:ff69050203]Why, it is putting the cart before the[n]horse in the extreme![w]The proper course is to leave a matter of such[n]gravity to the shizumori."
   },
   {
    "id": "000214",
@@ -60,7 +60,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "郷の難しい話ですわ！",
-   "en": "These are difficult village matters, I will have you[n]know!"
+   "en": "These are difficult village matters, I[n]will have you know!"
   },
   {
    "id": "00032b",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "朱の土……[n][r:に]丹[r:う]生と呼ばれる事が多いんだけど[w]かつて、水銀の原石なんかを[n]こう呼んでたの[w][r:レ]稀[r:ア・]少[r:メ]金[r:タル]属だったから[n]とても珍重されてたみたい[w][c:ff69180103]修験者達は、山から山を[n]渡り歩いていたらしいんだけど、[w][c:ff69180203]その足跡は、必ず丹生の発掘された地を[n]訪れてることが解るわ[w]超人と言われる空海も、[n]ホントのトコロは[w]鉱物資源の調査をしていたのでは……[n]とまで言われてるの[w][c:ff69180103]霊的に高い場所＝朱砂の埋蔵地[n]って考えられるから、[w]修験者達が鉱物調査をしてるワケね",
-   "en": "The red earth...[n]Mostly it's called \"niu,\" a cinnabar vein.[w]Once upon a time, that was the name for things[n]like mercury ore.[w]It counted as a rare metal, so apparently people[n]really treasured it.[w][c:ff69180103]Mountain ascetics used to wander from peak to[n]peak, you see,[w][c:ff69180203]and if you follow their tracks, they always, always[n]stopped at places where cinnabar had been dug up.[w]Even Kuukai, the one they call superhuman...[w]Some people go as far as to say he was really out[n]surveying mineral resources![w][c:ff69180103]A spot that's high in spiritual power equals a[n]cinnabar deposit. If you look at it that way,[w]it makes sense that the ascetics were doing mineral[n]surveys!"
+   "en": "The red earth...[n]Mostly it's called \"niu,\" a cinnabar vein.[w]Once upon a time, that was the name for things[n]like mercury ore.[w]It counted as a rare metal, so apparently people[n]really treasured it.[w][c:ff69180103]Mountain ascetics used to wander from peak to[n]peak, you see,[w][c:ff69180203]and if you follow their tracks, they always, always[n]stopped at places where cinnabar had been dug up.[w]Even Kuukai, the one they call superhuman...[w]Some people go as far as to say he was really out[n]surveying mineral resources![w][c:ff69180103]A spot that's high in spiritual power equals a[n]cinnabar deposit. If you look at it that way,[w]it makes sense that the ascetics were[n]doing mineral surveys!"
   },
   {
    "id": "000fa9",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この荒々しい破封の手口……[n]どうやら、月詠勢が進入しているようだ[w]ここ一帯のバランスを[n]崩されるわけにはいかんぞ",
-   "en": "Such a brutal way to break a seal... It appears[n]Tsukuyomi's people have made their way in.[w]We can't let them upset the balance of this whole[n]area."
+   "en": "Such a brutal way to break a seal... It appears[n]Tsukuyomi's people have made their way in.[w]We can't let them upset the balance of[n]this whole area."
   },
   {
    "id": "001532",
@@ -418,7 +418,7 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "！！　お前、その波動……[p:20]どこかで……",
-   "en": "!! You there, those waves of yours...[p:20] I've felt them[n]somewhere..."
+   "en": "!! You there, those waves of yours...[p:20] I've felt[n]them somewhere..."
   },
   {
    "id": "001926",
@@ -453,7 +453,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なれば……",
-   "en": "In that case..."
+   "en": "In that case... "
   },
   {
    "id": "001a08",
@@ -530,7 +530,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "月詠は験力の人工的な強化をしていると[n]聞いてはいたが……[w]まさか、式神のように扱うとはな",
-   "en": "I had heard that Tsukuyomi was strengthening gen[n]power by artificial means...[w]But to use people like shikigami, that I never[n]imagined."
+   "en": "I had heard that Tsukuyomi was strengthening gen[n]power by artificial means...[w]But to use people like shikigami, that I[n]never imagined."
   },
   {
    "id": "001e45",
@@ -727,7 +727,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]は……[p:20]月詠をどう思う？",
-   "en": "[c:ff32030003000000][c:ff340300]...[p:20] What do you think about[n]Tsukuyomi?"
+   "en": "[c:ff32030003000000][c:ff340300]...[p:20] What do you think[n]about Tsukuyomi?"
   },
   {
    "id": "0028e2",
@@ -868,7 +868,7 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "あっ、それから……[w]烈[r:　　た]士[r:　　い]曲[r:　　い]水四[r:く　　]龍[r:さ　　]聖[r:い　　]ノ宴は[n]サスペンデッドになってるわん[w]だって、そうでしょ？",
-   "en": "Oh, and one more thing...[w]The Banquet of the Four Dragon Saints is officially[n]\"suspended\"![w]Well, of course it is, right?"
+   "en": "Oh, and one more thing...[w]The Banquet of the Four Dragon Saints is[n]officially \"suspended\"![w]Well, of course it is, right?"
   },
   {
    "id": "003276",
@@ -1144,7 +1144,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやねん、せっかく気合い[n]入れとんのに……",
-   "en": "Aw, c'mon, here I am, gettin' all psyched up, and[n]you..."
+   "en": "Aw, c'mon, here I am, gettin' all[n]psyched up, and you..."
   },
   {
    "id": "003ce2",
@@ -1158,7 +1158,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやねん、せっかく気合い[n]入れとんのに……",
-   "en": "Aw, c'mon, here I am, gettin' all psyched up, and[n]you..."
+   "en": "Aw, c'mon, here I am, gettin' all[n]psyched up, and you..."
   },
   {
    "id": "003d98",
@@ -1172,7 +1172,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやねん、せっかく気合い[n]入れとんのに……",
-   "en": "Aw, c'mon, here I am, gettin' all psyched up, and[n]you..."
+   "en": "Aw, c'mon, here I am, gettin' all[n]psyched up, and you..."
   },
   {
    "id": "003e4e",

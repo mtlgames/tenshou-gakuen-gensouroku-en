@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はっはっは[n]もっと胸張っていいんだぞ！",
-   "en": "Hahaha! You've every right to hold your head[n]higher!"
+   "en": "Hahaha! You've every right to hold[n]your head higher!"
   },
   {
    "id": "000437",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう怒るな、結[w]ちょっとした乱取りだと思えば[n]学校側も納得するさ……",
-   "en": "Don't be so angry, Yui.[w]If we call it a little sparring, the school will be[n]satisfied..."
+   "en": "Don't be so angry, Yui.[w]If we call it a little sparring, the school[n]will be satisfied..."
   },
   {
    "id": "0005f4",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "こんな事で傷つく肩書きならいらん",
-   "en": "I have no use for a title that something like this can[n]blemish."
+   "en": "I have no use for a title that something[n]like this can blemish."
   },
   {
    "id": "0006af",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "一緒にさぁ、遠足のおやつ、[n]買いに行こうよ！",
-   "en": "Hey, c'mon, let's go buy snacks for the picnic[n]together!"
+   "en": "Hey, c'mon, let's go buy snacks for the[n]picnic together!"
   },
   {
    "id": "000a7f",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "確かコイツさぁ、乗り物弱くて、[n]昔、バスの中で……",
-   "en": "Y'know, I'm pretty sure this guy used to get carsick,[n]too. This one time, on the bus, he..."
+   "en": "Y'know, I'm pretty sure this guy used to get carsick,[n]too. This one time, on the bus, he... "
   },
   {
    "id": "000cac",

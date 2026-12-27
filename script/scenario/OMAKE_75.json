@@ -26,7 +26,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "うん？　[p:40]ワシかぁ？[c:ff7817001e0080][p:60][n]ワシもいいかげん、[p:20]卒業せんとな！",
-   "en": "Hm?[p:40] Myself, ye mean?[c:ff7817001e0080][p:60] It's high time[p:20] I graduated,[n]too!"
+   "en": "Hm?[p:40] Myself, ye mean?[c:ff7817001e0080][p:60] It's high time[p:20] I[n]graduated, too!"
   },
   {
    "id": "00018f",
@@ -138,7 +138,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "……っと、[p:40]まずは[p:40]卒業だのー……",
-   "en": "...Ah, but[p:40] first[p:40] there's that wee matter of[n]graduating..."
+   "en": "...Ah, but[p:40] first[p:40] there's that wee matter[n]of graduating..."
   }
  ]
 }

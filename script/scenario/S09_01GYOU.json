@@ -92,7 +92,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "そういうことで、執行部には全員、[n]私から伝えておきました、命令だと……[w]じきに皆も集まります[n]心して……",
-   "en": "I have therefore informed every member of the[n]Committee myself. I told them it was an order...[w]They shall all be here presently. Prepare[n]yourselves..."
+   "en": "I have therefore informed every member of the[n]Committee myself. I told them it was an order...[w]They shall all be here presently.[n]Prepare yourselves..."
   },
   {
    "id": "00042d",
@@ -161,7 +161,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "来よった、来よった[n]タイミングバッチリやで[w]なんや、これから深雪はんが、[n]面白い話してくれるらしいで！",
-   "en": "Here he comes, here he comes! Perfect timing, pal![w]Miyuki-han's just about to tell us somethin' real[n]interesting!"
+   "en": "Here he comes, here he comes! Perfect timing, pal![w]Miyuki-han's just about to tell us[n]somethin' real interesting!"
   },
   {
    "id": "000943",
@@ -175,7 +175,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "そうね、あなたにも知っておいて[n]もらってても、いいかもね",
-   "en": "Right. It might be good for you to know about this,[n]too."
+   "en": "Right. It might be good for you to[n]know about this, too."
   },
   {
    "id": "0009c4",
@@ -224,7 +224,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "調子に乗んな、アホ！[p:20][n][c:ff6a0b0100]……",
-   "en": "Don't get cocky, dumbass![p:20] [c:ff6a0b0100]..."
+   "en": "Don't get cocky, dumbass![p:20] [c:ff6a0b0100]... "
   },
   {
    "id": "000dff",
@@ -368,7 +368,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "あなたたちも…[n]いろいろと大変なのねぇ……",
-   "en": "You kids... sure have it rough in all sorts of ways,[n]too..."
+   "en": "You kids... sure have it rough in all[n]sorts of ways, too..."
   },
   {
    "id": "00147e",
@@ -388,7 +388,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ようやく、校内も落ち着いて[n]きましたが……[w]まだまだ緯脈の問題も[n]解決しておらず、[w]いつ何時、討魔の必要が[n]あるやもしれません",
-   "en": "The school has at last begun to settle down...[w]but the matter of the cross veins is still far from[n]resolved,[w]and a quelling may become necessary at any[n]moment."
+   "en": "The school has at last begun to settle down...[w]but the matter of the cross veins is still[n]far from resolved,[w]and a quelling may become necessary[n]at any moment."
   },
   {
    "id": "0016b2",
@@ -416,7 +416,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "やはり、[c:ff32030001000000][c:ff340300]も[n]同意見だったとは、うれしいです",
-   "en": "I am glad to know that you are of the same mind,[n][c:ff32030001000000][c:ff340300]."
+   "en": "I am glad to know that you are of the same[n]mind, [c:ff32030001000000][c:ff340300]."
   },
   {
    "id": "00186c",
@@ -437,7 +437,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "浮かれてはいられませんよ、[n][c:ff32030001000000][c:ff340300]……",
-   "en": "This is no time to be lighthearted,[n][c:ff32030001000000][c:ff340300]..."
+   "en": "This is no time to be[n]lighthearted, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "0019cb",
@@ -472,7 +472,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、我々の進む道は[n]決まったはずですよ",
-   "en": "But the path we are to take has already been[n]decided."
+   "en": "But the path we are to take has[n]already been decided."
   },
   {
    "id": "001bcd",
@@ -486,7 +486,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、我々の進む道は[n]決まったはずですよ",
-   "en": "But the path we are to take has already been[n]decided."
+   "en": "But the path we are to take has[n]already been decided."
   },
   {
    "id": "001c3a",
@@ -514,7 +514,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "前向きに現在の危機に備えましょう",
-   "en": "but let us look ahead and prepare for the present[n]crisis."
+   "en": "but let us look ahead and prepare for[n]the present crisis."
   },
   {
    "id": "001d51",

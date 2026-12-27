@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "この荒々しい破封の手口……[n]どうやら、月詠勢が進入しているようだ[w]ここ一帯のバランスを[n]崩されるわけにはいかんぞ",
-   "en": "Such a brutal way to break a seal... It appears[n]Tsukuyomi's people have made their way in.[w]We can't let them upset the balance of this whole[n]area."
+   "en": "Such a brutal way to break a seal... It appears[n]Tsukuyomi's people have made their way in.[w]We can't let them upset the balance of[n]this whole area."
   },
   {
    "id": "000175",
@@ -68,7 +68,7 @@
    "kind": "dlg",
    "speaker": "イズナ",
    "jp": "！！　お前、その波動……[p:20]どこかで……",
-   "en": "!! You there, those waves of yours...[p:20] I've felt them[n]somewhere..."
+   "en": "!! You there, those waves of yours...[p:20] I've felt[n]them somewhere..."
   },
   {
    "id": "000569",
@@ -103,7 +103,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "なれば……",
-   "en": "In that case..."
+   "en": "In that case... "
   },
   {
    "id": "00064b",
@@ -180,7 +180,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "月詠は験力の人工的な強化をしていると[n]聞いてはいたが……[w]まさか、式神のように扱うとはな",
-   "en": "I had heard that Tsukuyomi was strengthening gen[n]power by artificial means...[w]But to use people like shikigami, that I never[n]imagined."
+   "en": "I had heard that Tsukuyomi was strengthening gen[n]power by artificial means...[w]But to use people like shikigami, that I[n]never imagined."
   },
   {
    "id": "000a88",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "[c:ff32030003000000][c:ff340300]は……[p:20]月詠をどう思う？",
-   "en": "[c:ff32030003000000][c:ff340300]...[p:20] What do you think about[n]Tsukuyomi?"
+   "en": "[c:ff32030003000000][c:ff340300]...[p:20] What do you think[n]about Tsukuyomi?"
   },
   {
    "id": "001525",
@@ -518,7 +518,7 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "あっ、それから……[w]烈[r:　　た]士[r:　　い]曲[r:　　い]水四[r:く　　]龍[r:さ　　]聖[r:い　　]ノ宴は[n]サスペンデッドになってるわん[w]だって、そうでしょ？",
-   "en": "Oh, and one more thing...[w]The Banquet of the Four Dragon Saints is officially[n]\"suspended\"![w]Well, of course it is, right?"
+   "en": "Oh, and one more thing...[w]The Banquet of the Four Dragon Saints is[n]officially \"suspended\"![w]Well, of course it is, right?"
   },
   {
    "id": "001eb9",
@@ -794,7 +794,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやねん、せっかく気合い[n]入れとんのに……",
-   "en": "Aw, c'mon, here I am, gettin' all psyched up, and[n]you..."
+   "en": "Aw, c'mon, here I am, gettin' all[n]psyched up, and you..."
   },
   {
    "id": "002925",
@@ -808,7 +808,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやねん、せっかく気合い[n]入れとんのに……",
-   "en": "Aw, c'mon, here I am, gettin' all psyched up, and[n]you..."
+   "en": "Aw, c'mon, here I am, gettin' all[n]psyched up, and you..."
   },
   {
    "id": "0029db",
@@ -822,7 +822,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんやねん、せっかく気合い[n]入れとんのに……",
-   "en": "Aw, c'mon, here I am, gettin' all psyched up, and[n]you..."
+   "en": "Aw, c'mon, here I am, gettin' all[n]psyched up, and you..."
   },
   {
    "id": "002a91",

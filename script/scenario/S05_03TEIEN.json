@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "[c:ff32030004000000][c:ff340300]、暑いですね[w]今、[p:20]紫上さんと、[n][r:ここ]苑の手入れをしていたところなんです[w]あらかた終わったので、[n]後は水をまこうと思って……",
-   "en": "[c:ff32030004000000][c:ff340300], um, it's hot today, isn't it?[w]Shinokami-san and I[p:20] were just tending the garden[n]here.[w]We're mostly finished, so all that's left is to water[n]it..."
+   "en": "[c:ff32030004000000][c:ff340300], um, it's hot today, isn't it?[w]Shinokami-san and I[p:20] were just tending[n]the garden here.[w]We're mostly finished, so all that's[n]left is to water it..."
   },
   {
    "id": "00013f",
@@ -409,7 +409,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "何を考えているかは、[n]まあ想像できるが……[w][c:ff69020103]はっきり言おう……",
-   "en": "I can more or less imagine what you had in mind...[w][c:ff69020103]Now look, let me be perfectly clear..."
+   "en": "I can more or less imagine what you had in mind...[w][c:ff69020103]Now look, let me be perfectly clear... "
   },
   {
    "id": "001391",
@@ -556,14 +556,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "強い日差しに[n]やられてしまったようですね",
-   "en": "The strong sun seems to have gotten the better of[n]you."
+   "en": "The strong sun seems to have gotten[n]the better of you."
   },
   {
    "id": "001c55",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "少し[p:20]横になっていたほうが、[n]いいですよ",
-   "en": "It would be best to stay[p:20] lying down for a little[n]while."
+   "en": "It would be best to stay[p:20] lying down[n]for a little while."
   },
   {
    "id": "001c9a",
@@ -689,7 +689,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "まぁまぁ、[p:50]美沙紀ちゃんも[n]そんなにツンケンしないの！",
-   "en": "Now, now,[p:50] Misaki-chan, don't be such a[n]grumpy-pants!"
+   "en": "Now, now,[p:50] Misaki-chan, don't be such[n]a grumpy-pants!"
   },
   {
    "id": "002200",
@@ -918,7 +918,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "なんか、那須乃さんが[n]呼んでるような気がするんでぇ……",
-   "en": "I sort of get the feeling Nasuno-san is calling me,[n]so..."
+   "en": "I sort of get the feeling Nasuno-san is[n]calling me, so..."
   },
   {
    "id": "002e62",
@@ -967,7 +967,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "なぜ、[p:5]この海が[p:5]御封地になっているか、[p:35][n]ご存じでしたか？",
-   "en": "Did you know[p:5] why this sea[p:5] has been made a Sealed[n]Ground?[p:35]"
+   "en": "Did you know[p:5] why this sea[p:5] has been made[n]a Sealed Ground?[p:35]"
   },
   {
    "id": "0031ac",
@@ -1032,7 +1032,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "その時の思いが、[p:50][n]この[r:うた]詩には、込められています",
-   "en": "The feelings of that moment[p:50] are held within this[n]poem."
+   "en": "The feelings of that moment[p:50] are held[n]within this poem."
   },
   {
    "id": "0034bd",
@@ -1274,7 +1274,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ねー、[p:20]彼はアホなアンタと違って[n]優秀なんだからぁ",
-   "en": "See,[p:20] he's, like, totally brilliant, unlike a certain[n]dope!"
+   "en": "See,[p:20] he's, like, totally brilliant, unlike[n]a certain dope!"
   },
   {
    "id": "004006",
@@ -1324,7 +1324,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ところがオレらじゃ、ないんだよなー[p:20][n]ココの封印を切ったのはさ",
-   "en": "Thing is, baby,[p:20] we weren't the ones who broke this[n]seal."
+   "en": "Thing is, baby,[p:20] we weren't the ones[n]who broke this seal."
   },
   {
    "id": "004229",
@@ -1492,7 +1492,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "かごめかごめで、[c:ff340000]さんと[n]遊んでいるんですよ",
-   "en": "I'm playing Kagome Kagome with you,[n][c:ff340000]-san."
+   "en": "I'm playing Kagome Kagome with[n]you, [c:ff340000]-san."
   },
   {
    "id": "004a8d",
@@ -1617,7 +1617,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "そりゃ、シブられても[n]文句言えへんよな",
-   "en": "Well, if ya ain't too keen on it, I got no right to[n]complain."
+   "en": "Well, if ya ain't too keen on it, I got no[n]right to complain."
   },
   {
    "id": "0052b7",
@@ -1764,7 +1764,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "で、そのデータに[n]特殊なフィルターをかけますとな、[w]ある周期で天照郷を中心に、[p:20]脈ないしは[n]絡の流れがあるのが解ったらしい……[w]その理屈にたどりついたまでは[n]ワイも知っとったんやが…",
-   "en": "So, when ya run that data through a special filter,[w]there's apparently a flow along these veins,[w]or channels,[p:20] centered on Tenshou Village, that[n]follows a certain cycle...[w]I knew they'd worked out the theory up to that[n]point,"
+   "en": "So, when ya run that data through a special filter,[w]there's apparently a flow along these veins,[w]or channels,[p:20] centered on Tenshou Village, that[n]follows a certain cycle...[w]I knew they'd worked out the theory[n]up to that point,"
   },
   {
    "id": "005b60",
@@ -1785,7 +1785,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "古代より学問としてだけ築かれてきた[n]龍脈や地脈などという概念が……[w]霊的な論理に否定的だった、[n]分派である月詠学院によって[w]科学的に証明されるとは皮肉な結果だな",
-   "en": "Dragon veins, ley lines... Since ancient times, they'd[n]existed only as scholarly theory...[w]And now Tsukuyomi Academy, the breakaway[n]school that rejected spiritual explanations,[w]has gone and proven them scientifically. How[n]ironic."
+   "en": "Dragon veins, ley lines... Since ancient times, they'd[n]existed only as scholarly theory...[w]And now Tsukuyomi Academy, the breakaway[n]school that rejected spiritual explanations,[w]has gone and proven them[n]scientifically. How ironic."
   },
   {
    "id": "005d09",
@@ -1848,7 +1848,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まさか、いくらあいつらでも[n]人様に手をかけるようなマネは……",
-   "en": "No way... Even those guys, they'd never go hurtin'[n]anybody..."
+   "en": "No way... Even those guys, they'd never go[n]hurtin' anybody..."
   },
   {
    "id": "0060fb",
@@ -1868,7 +1868,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "天魔相手ならいいけど……[w][c:ff69030103]もし、[p:20]学院の連中と[n]やり合うことになったら……",
-   "en": "It's fine if we're up against tenma, but...[w][c:ff69030103]what if...[p:20] what if we end up fighting the academy[n]guys...?"
+   "en": "It's fine if we're up against tenma, but...[w][c:ff69030103]what if...[p:20] what if we end up fighting the[n]academy guys...?"
   },
   {
    "id": "006232",
@@ -1917,7 +1917,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そりゃあ、アイツらのやり方は[n]気にくわないけどさ……",
-   "en": "Sure, I don't like the way those guys do things,[n]but..."
+   "en": "Sure, I don't like the way those guys[n]do things, but..."
   },
   {
    "id": "0064c8",
@@ -1959,7 +1959,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そりゃあ、アイツらのやり方は[n]気にくわないけどさ……",
-   "en": "Sure, I don't like the way those guys do things,[n]but..."
+   "en": "Sure, I don't like the way those guys[n]do things, but..."
   },
   {
    "id": "0067c9",
@@ -2015,7 +2015,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "みんな、ホンマすまんの[p:20][n][c:ff690a0103][r:ペンタ　]連[r:ファン]中[r:グ　　]は連中なりに討魔してるだけなんや[w]確かに……[n]ここのやり方からすれば[w]封印と称した破壊活動に見えるかも[n]しれへんけど……[w][c:ff690a0203]学院の名前をしょってやってることや、[n]何かワケがあってのことに決まっとる",
-   "en": "I'm real sorry, everybody.[p:20] [c:ff690a0103]The Penta Fang are just[n]quellin' in their own way, that's all.[w]Sure... By the way ya do things here,[w]it might look like wreckin' stuff and callin' it[n]sealin'...[w][c:ff690a0203]But they're out there representin' the academy.[n]They gotta have some reason for it."
+   "en": "I'm real sorry, everybody.[p:20] [c:ff690a0103]The Penta Fang are just[n]quellin' in their own way, that's all.[w]Sure... By the way ya do things here,[w]it might look like wreckin' stuff and[n]callin' it sealin'...[w][c:ff690a0203]But they're out there representin' the academy.[n]They gotta have some reason for it."
   },
   {
    "id": "006c0c",
@@ -2270,14 +2270,14 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うーむ……[p:20]何とか御封地は鎮静させたし[n]結果には納得せざるをえないだろうな[w][c:ff69020103]元どおりになるまでは、しばらく時間が[n]掛かるが……",
-   "en": "Hmm...[p:20] We did manage to calm the Sealed Ground,[n]so I suppose we have to be satisfied with that.[w][c:ff69020103]It'll be some time before it's back to the way it was,[n]though..."
+   "en": "Hmm...[p:20] We did manage to calm the Sealed Ground,[n]so I suppose we have to be satisfied with that.[w][c:ff69020103]It'll be some time before it's back to the[n]way it was, though..."
   },
   {
    "id": "007a00",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "総代はん、カヅはん……[n]それに、みんなにも……[w][c:ff690a0103][c:ff3203000a000000][c:ff340300]が、おらなんだらと思うと[n]ぞっとするわ",
-   "en": "President-han, Kazu-han... And all the rest of ya,[n]too...[w][c:ff690a0103]When I think what would've happened if[n][c:ff3203000a000000][c:ff340300] hadn't been there,[w]it gives me the shivers."
+   "en": "President-han, Kazu-han... And all[n]the rest of ya, too...[w][c:ff690a0103]When I think what would've happened if[n][c:ff3203000a000000][c:ff340300] hadn't been there,[w]it gives me the shivers."
   },
   {
    "id": "007a72",

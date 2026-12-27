@@ -105,7 +105,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へーき、へーき、[n]手続きなんて何とでもなるって！",
-   "en": "No sweat, no sweat! Paperwork always works out[n]somehow!"
+   "en": "No sweat, no sweat! Paperwork always[n]works out somehow!"
   },
   {
    "id": "0003e9",
@@ -170,7 +170,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まあ、細かいことは抜きにして！[n]あたしが面倒みちゃうよ！！",
-   "en": "Anyway, never mind the details! I'll take care of[n]everything!!"
+   "en": "Anyway, never mind the details! I'll take[n]care of everything!!"
   },
   {
    "id": "0005d0",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "あ～、[p:20]今日の稽古はぁ～[n]その～[p:20]、なんだ～……",
-   "en": "Errr,[p:20] today's training, it's, uhhh...[p:20] how do I say[n]this..."
+   "en": "Errr,[p:20] today's training, it's, uhhh...[p:20][n]how do I say this..."
   },
   {
    "id": "000ac6",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "今日の稽古は頭を使うんだ！[n]頭脳だ、頭脳！",
-   "en": "Today we train with our heads! Brains, I tell ye,[n]brains!"
+   "en": "Today we train with our heads! Brains,[n]I tell ye, brains!"
   },
   {
    "id": "000b45",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あ、用事思い出した！[n]すいませんが失礼しま～す！",
-   "en": "Oh, I just remembered I got a thing! Sorry, gotta[n]ruuun!"
+   "en": "Oh, I just remembered I got a thing![n]Sorry, gotta ruuun!"
   },
   {
    "id": "000bac",

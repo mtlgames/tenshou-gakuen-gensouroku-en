@@ -70,7 +70,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "誰かが私たちの邪魔をしている？",
-   "en": "Could someone be trying to hinder[n]us?"
+   "en": "Could someone be trying[n]to hinder us?"
   },
   {
    "id": "002007",
@@ -95,7 +95,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "やりましたね[n]さぁ、先を急ぎましょう",
-   "en": "We did it! Come on, let's hurry[n]ahead!"
+   "en": "We did it! Come on, let's[n]hurry ahead!"
   },
   {
    "id": "14733a",

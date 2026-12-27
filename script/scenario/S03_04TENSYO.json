@@ -92,7 +92,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "あっ、[c:ff340000]さん、[p:30]校庭の真ん中！",
-   "en": "[w]Oh, [c:ff340000]-san,[p:30] there, in the middle of the[n]schoolyard!"
+   "en": "[w]Oh, [c:ff340000]-san,[p:30] there, in the middle[n]of the schoolyard!"
   },
   {
    "id": "0004b4",
@@ -226,14 +226,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "動物は人よりも、それを感じやすいもの[w]もしかしたらアルは、[n]ここに迷い込んでしまって[w]出られなくなったのかもしれませんね",
-   "en": "Animals sense such things more easily than people[n]do.[w]Perhaps Al wandered in here by accident[w]and was no longer able to get out."
+   "en": "Animals sense such things more easily[n]than people do.[w]Perhaps Al wandered in here by accident[w]and was no longer able to get out."
   },
   {
    "id": "000ade",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "この入り口を[n]ふさいでいるもの達のせいで、ですね[w]さっそく祓って中に入りましょう",
-   "en": "Because of the things blocking the entrance, you[n]mean.[w]Let's cleanse them right away and go inside."
+   "en": "Because of the things blocking the[n]entrance, you mean.[w]Let's cleanse them right away and go inside."
   },
   {
    "id": "000b41",
@@ -310,7 +310,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "それでも規則は規則……[w]この責は、私の名において必ずご報告し[n]罰則を謹んで受けます[w]それより……[p:20]今は先へ進みましょう",
-   "en": "Nevertheless, rules are rules...[w]I shall report this without fail in my own name,[w]take full responsibility, and humbly accept the[n]penalty.[w]For now, though...[p:20] let us press on."
+   "en": "Nevertheless, rules are rules...[w]I shall report this without fail in my own name,[w]take full responsibility, and humbly[n]accept the penalty.[w]For now, though...[p:20] let us press on."
   },
   {
    "id": "000f4b",
@@ -330,7 +330,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "だいじょうぶですよ[n]アルは絶対ここにいますから……ね？",
-   "en": "Do not worry. I am certain that Al is in here... All[n]right?"
+   "en": "Do not worry. I am certain that Al is in[n]here... All right?"
   },
   {
    "id": "000fd0",
@@ -491,21 +491,21 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "も、[p:20]申し訳ございません[n]やむなき事情ゆえ……",
-   "en": "I-[p:20]I am terribly sorry. Circumstances left me no[n]choice..."
+   "en": "I-[p:20]I am terribly sorry. Circumstances[n]left me no choice..."
   },
   {
    "id": "0018fb",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふ～む……[p:20]ワケありか、[p:20]まあいい",
-   "en": "Hmmm...[p:20] So there's a story behind it.[p:20] Well, never[n]mind."
+   "en": "Hmmm...[p:20] So there's a story behind it.[p:20][n]Well, never mind."
   },
   {
    "id": "00192d",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "[c:ff32030002000000][c:ff340300]、表仕事の打ち合わせが[n]あるんでな[w]すまないが、琴音を連れて[n]席を外してくれ",
-   "en": "[c:ff32030002000000][c:ff340300], we have a meeting about the[n]Committee's official business now.[w]Sorry, but would you take Kotone and give us the[n]room?"
+   "en": "[c:ff32030002000000][c:ff340300], we have a meeting about the[n]Committee's official business now.[w]Sorry, but would you take Kotone and[n]give us the room?"
   },
   {
    "id": "0019a4",
@@ -553,7 +553,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "[c:ff32030006000000][c:ff340300]！[n]アルさがしてくれて、ありがとぉ！",
-   "en": "[c:ff32030006000000][c:ff340300]! Thank you for looking for[n]Aaal!"
+   "en": "[c:ff32030006000000][c:ff340300]! Thank you for[n]looking for Aaal!"
   },
   {
    "id": "001beb",
@@ -574,7 +574,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "（あの、おっきいの、[n]　ぼーぼーいんかなえっていうのか）[w][c:ff69060203]（ぜったいぜったい、[n]　しかえししてやるぅ！！）",
-   "en": "(So the big meanie's name is Kanae Bozo-in...)[w][c:ff69060203](Koto's gonna get him back, for sure, for sure, for[n]SURE!!)"
+   "en": "(So the big meanie's name is Kanae Bozo-in...)[w][c:ff69060203](Koto's gonna get him back, for sure, for[n]sure, for SURE!!)"
   },
   {
    "id": "001de9",
@@ -616,7 +616,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "こら～！　[c:ff7811001e0080]ぼーぼーいんかなえ～！[n][c:ff32030006000000][c:ff340300]いじめるとはゆるさ～ん！",
-   "en": "Heeey! [c:ff7811001e0080]Kanae Bozo-iiin! Koto won't let you bully[n][c:ff32030006000000][c:ff340300]!"
+   "en": "Heeey! [c:ff7811001e0080]Kanae Bozo-iiin! Koto won't let you[n]bully [c:ff32030006000000][c:ff340300]!"
   },
   {
    "id": "001f76",
@@ -630,7 +630,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "やあやあ、おぞましきは[n]ぼーぼーいんかなえ！[w]アルのかたき！　かくごしろ～っ！",
-   "en": "Ho there, ho there! Thou art the horribibble Kanae[n]Bozo-in![w]This is for Al! Prepare thyseeelf!"
+   "en": "Ho there, ho there! Thou art the[n]horribibble Kanae Bozo-in![w]This is for Al! Prepare thyseeelf!"
   },
   {
    "id": "002020",
@@ -651,7 +651,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "琴なめると、おしりペンペンだぞ～っ！",
-   "en": "If you think Koto's a pushover, you'll get a[n]spanky-spankyyy!"
+   "en": "If you think Koto's a pushover, you'll get[n]a spanky-spankyyy!"
   },
   {
    "id": "0020cf",
@@ -817,7 +817,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "はっはっは[n]もっと胸張っていいんだぞ！",
-   "en": "Hahaha! You've every right to hold your head[n]higher!"
+   "en": "Hahaha! You've every right to hold[n]your head higher!"
   },
   {
    "id": "002a14",
@@ -845,7 +845,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そう怒るな、結[w]ちょっとした乱取りだと思えば[n]学校側も納得するさ……",
-   "en": "Don't be so angry, Yui.[w]If we call it a little sparring, the school will be[n]satisfied..."
+   "en": "Don't be so angry, Yui.[w]If we call it a little sparring, the school[n]will be satisfied..."
   },
   {
    "id": "002bd1",
@@ -866,7 +866,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "こんな事で傷つく肩書きならいらん",
-   "en": "I have no use for a title that something like this can[n]blemish."
+   "en": "I have no use for a title that something[n]like this can blemish."
   },
   {
    "id": "002c8c",
@@ -950,7 +950,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "一緒にさぁ、遠足のおやつ、[n]買いに行こうよ！",
-   "en": "Hey, c'mon, let's go buy snacks for the picnic[n]together!"
+   "en": "Hey, c'mon, let's go buy snacks for the[n]picnic together!"
   },
   {
    "id": "00305c",
@@ -1013,7 +1013,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "確かコイツさぁ、乗り物弱くて、[n]昔、バスの中で……",
-   "en": "Y'know, I'm pretty sure this guy used to get carsick,[n]too. This one time, on the bus, he..."
+   "en": "Y'know, I'm pretty sure this guy used to get carsick,[n]too. This one time, on the bus, he... "
   },
   {
    "id": "003289",
@@ -1244,7 +1244,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "そこでだ！[n]ちくっと顔をかしてくれんか？[w][c:ff69070103]この連日の修行の成果、[n]ワシの目でしかと確かめたい故……",
-   "en": "And so! Would ye come along with me a wee[n]moment?[w][c:ff69070103]I'd see with my own two eyes what all these days of[n]training have made of ye..."
+   "en": "And so! Would ye come along with me[n]a wee moment?[w][c:ff69070103]I'd see with my own two eyes what all these days of[n]training have made of ye..."
   },
   {
    "id": "003b8c",

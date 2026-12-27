@@ -82,14 +82,14 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "いつかきっと、[p:60][n]かえってきてくれるでしょ？",
-   "en": "Someday, for sure,[p:60] you'll come back home, won't[n]you?"
+   "en": "Someday, for sure,[p:60] you'll come back[n]home, won't you?"
   },
   {
    "id": "0004bf",
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "それまでね、[p:50]琴ね、[p:50][n]いいこにしてまってるね！",
-   "en": "And until then,[p:50] Koto's[p:50] gonna be good and wait for[n]you!"
+   "en": "And until then,[p:50] Koto's[p:50] gonna be good[n]and wait for you!"
   },
   {
    "id": "000506",

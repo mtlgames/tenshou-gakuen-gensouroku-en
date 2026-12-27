@@ -95,7 +95,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "やりたきゃ、勝手にやんな！！",
-   "en": "You wanna fight, then suit[n]yourselves!!"
+   "en": "You wanna fight, then[n]suit yourselves!!"
   },
   {
    "id": "0027f1",
@@ -148,7 +148,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ちっ、天照に助けられるとはね……",
-   "en": "Tch, saved by Tenshoukan, of all[n]people..."
+   "en": "Tch, saved by Tenshoukan,[n]of all people..."
   },
   {
    "id": "130ee3",
@@ -197,7 +197,7 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "くっ……これしきのことで……",
-   "en": "Ngh... Something as trivial as[n]this..."
+   "en": "Ngh... Something as[n]trivial as this..."
   },
   {
    "id": "131124",

@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "まあ、[p:20]それはそれ、[n]何でも愉しまなくちゃ[w]めでたくも先輩方が、我が天照館高校を[n]ご卒業あそばされる、ってんだから……",
-   "en": "Still,[p:20] that's that, and you gotta have fun with[n]everything![w]I mean, our most esteemed seniors are gracing[n]Tenshoukan High with their graduation, so..."
+   "en": "Still,[p:20] that's that, and you gotta have fun[n]with everything![w]I mean, our most esteemed seniors are gracing[n]Tenshoukan High with their graduation, so..."
   },
   {
    "id": "000235",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なっ、[p:30]なにバカなこと言ってんの！？[p:20][n][c:ff340000]　[c:ff340100]、[p:20]あたしの幼なじみだよ",
-   "en": "Wha--[p:30] What kinda dumb question is that!?[p:20][w]This is [c:ff340100] [c:ff340000].[p:20] We grew up[n]together!"
+   "en": "Wha--[p:30] What kinda dumb question is that!?[p:20][w]This is [c:ff340100] [c:ff340000].[p:20] We[n]grew up together!"
   },
   {
    "id": "000eb9",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "結！　[p:30]学友の前で俺を宗家と呼ぶな",
-   "en": "Yui![p:30] Don't call me \"my lord\" in front of our[n]schoolmates."
+   "en": "Yui![p:30] Don't call me \"my lord\" in front of[n]our schoolmates."
   },
   {
    "id": "001481",
@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "おい、[p:20]待てよ[p:20][n]俺も一緒に……",
-   "en": "Hey,[p:20] wait![p:20][n]I'm coming with you..."
+   "en": "Hey,[p:20] wait![p:20][n]I'm coming with you... "
   },
   {
    "id": "00179d",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふっ、[p:20]綾人様[n]嫌われてしまいましたね",
-   "en": "Hehe.[p:20] It seems they have taken a dislike to you,[n]Ayahito-sama."
+   "en": "Hehe.[p:20] It seems they have taken a dislike to[n]you, Ayahito-sama."
   },
   {
    "id": "0017ec",
@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "何よ、[p:20][c:ff32030003000000][c:ff340300]！　黙ったきりで……[p:20][n]まだ生徒総代のこと気にしてんの？",
-   "en": "What's up,[p:20] [c:ff32030003000000][c:ff340300]? You're awfully[n]quiet...[p:20][w]Still hung up on the Student President?"
+   "en": "What's up,[p:20] [c:ff32030003000000][c:ff340300]?[n]You're awfully quiet...[p:20][w]Still hung up on the Student President?"
   },
   {
    "id": "001a5c",

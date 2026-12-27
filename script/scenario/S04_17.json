@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人の本気は[n]誰も見たコトないからね……",
-   "en": "Thing is, nobody's ever seen the President go all[n]out..."
+   "en": "Thing is, nobody's ever seen the[n]President go all out..."
   },
   {
    "id": "0003da",
@@ -91,7 +91,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんだかんだで、[n]あんさんは、ポジティヴやなぁ",
-   "en": "Say what ya like, you're one positive gal, ya know[n]that?"
+   "en": "Say what ya like, you're one positive[n]gal, ya know that?"
   },
   {
    "id": "0004dd",
@@ -278,7 +278,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "昇段演武は、[p:35]下馬評で圧倒的劣勢だった[p:50][n]ニューヒーローの誕生で幕を閉じた",
-   "en": "The promotion bouts[p:35] closed with the birth of a new[n]hero,[p:50][w]an underdog almost no one had expected to win."
+   "en": "The promotion bouts[p:35] closed with the[n]birth of a new hero,[p:50][w]an underdog almost no one had expected to win."
   },
   {
    "id": "0011b5",

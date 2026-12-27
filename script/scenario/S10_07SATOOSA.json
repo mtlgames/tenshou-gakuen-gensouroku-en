@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "鳳翔",
    "jp": "それに、今、流れている切迫感……[w]なぜか、[c:ff3203000d000000][c:ff340300]から感じるモノと[n]似ている気がするのだが……[p:20][c:ff690d0203]どう思う？",
-   "en": "And there is this sense of dread flowing around us[n]now...[w]For some reason, it feels to me like what I sense[n]from [c:ff3203000d000000][c:ff340300]...[p:20][c:ff690d0203] What do you think?"
+   "en": "And there is this sense of dread flowing[n]around us now...[w]For some reason, it feels to me like what I sense[n]from [c:ff3203000d000000][c:ff340300]...[p:20][c:ff690d0203] What do you think?"
   },
   {
    "id": "000413",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "う～ん、そうかな……[w][c:ff69030103]結奈みたいな、優しいモノの方が[n]強く感じるんだけど……[w][c:ff69030203]でもさ、よく考えると、[n]結奈は、同種の気に[r:さら]曝されたから[w]験力酔いしたと思うんだ……[n]そうだよね、[c:ff32030003000000][c:ff340300]",
-   "en": "Hmmm, I dunno...[w][c:ff69030103]I'm getting more of a gentle something, like[n]Yuina...[w][c:ff69030203]But, y'know, when I really think about it, Yuina got[n]exposed to the same kind of aura as her own,[w]and I think that's why the gen power sent her[n]reeling... Right, [c:ff32030003000000][c:ff340300]?"
+   "en": "Hmmm, I dunno...[w][c:ff69030103]I'm getting more of a gentle[n]something, like Yuina...[w][c:ff69030203]But, y'know, when I really think about it, Yuina got[n]exposed to the same kind of aura as her own,[w]and I think that's why the gen power sent her[n]reeling... Right, [c:ff32030003000000][c:ff340300]?"
   },
   {
    "id": "0004de",
@@ -261,7 +261,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "じゃあ、みんな武道館で合流ね！",
-   "en": "Okay, everybody, we meet up at the Martial Arts[n]Hall!"
+   "en": "Okay, everybody, we meet up at the[n]Martial Arts Hall!"
   },
   {
    "id": "000ff5",
@@ -437,7 +437,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "待たせたな、真打ち登場や！",
-   "en": "Sorry to keep ya waitin'! The star of the show is[n]here!"
+   "en": "Sorry to keep ya waitin'! The star of[n]the show is here!"
   },
   {
    "id": "001afa",
@@ -500,7 +500,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "何だ、邪魔が入っちゃったのか……[n]じゃあ、もういいや[w][c:ff340100]くん、ここに転位界を[n]張っていくからね[w]……[p:20]紫上さんが使うような[n]小さい結界じゃないよ[w]この学校自体が[n]どっかへ消えちゃうような規模さ[w]さて、なんとか逆転写できるといいね[n]キミならなんとかできるだろ[w]じゃあ、また……[n]それとも、さようなら天照館かな[w]うふふふふふふっ",
-   "en": "Oh, we've been interrupted...[n]Never mind, then.[w][c:ff340100]-kun, I'm going to leave a transfer[n]barrier here.[w]...[p:20]Not a little one like the barriers Shinokami-san[n]uses.[w]This one's big enough to make the whole school[n]disappear.[w]Now, I do hope you can reverse the transfer.[n]You'll manage somehow, won't you?[w]Well, see you again...[n]Or should I say, farewell, Tenshoukan?[w]Hehehehehe..."
+   "en": "Oh, we've been interrupted...[n]Never mind, then.[w][c:ff340100]-kun, I'm going to leave a transfer[n]barrier here.[w]...[p:20]Not a little one like the barriers[n]Shinokami-san uses.[w]This one's big enough to make the whole[n]school disappear.[w]Now, I do hope you can reverse the transfer.[n]You'll manage somehow, won't you?[w]Well, see you again...[n]Or should I say, farewell, Tenshoukan?[w]Hehehehehe..."
   },
   {
    "id": "00220a",

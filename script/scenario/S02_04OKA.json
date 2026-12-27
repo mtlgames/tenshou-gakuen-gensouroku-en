@@ -107,7 +107,7 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "あの……",
-   "en": "Um..."
+   "en": "Um... "
   },
   {
    "id": "000401",
@@ -191,7 +191,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まさか！[p:20][n]血統ではなく、“俗”の者！？",
-   "en": "It cannot be![p:20] Not of the bloodlines at all, but a[n]\"commoner\"!?"
+   "en": "It cannot be![p:20] Not of the bloodlines at all,[n]but a \"commoner\"!?"
   },
   {
    "id": "0007db",
@@ -274,7 +274,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そっ、総代！？[p:20][n]何を納得されているんですか！？[w]ところで、綾人様はどちらへ？",
-   "en": "P-President!?[p:20][n]What exactly do you see!?[w]More to the point, where are you going,[n]Ayahito-sama?"
+   "en": "P-President!?[p:20][n]What exactly do you see!?[w]More to the point, where are you[n]going, Ayahito-sama?"
   },
   {
    "id": "000bad",
@@ -317,7 +317,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだ、[c:ff32030002000000][c:ff340300]も一緒に行こう！[p:20]　な？",
-   "en": "[w]I know! [c:ff32030002000000][c:ff340300], you come along, too![p:20] All[n]right?"
+   "en": "[w]I know! [c:ff32030002000000][c:ff340300], you come[n]along, too![p:20] All right?"
   }
  ]
 }

@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "じゃあ、みんな武道館で合流ね！",
-   "en": "Okay, everybody, we meet up at the Martial Arts[n]Hall!"
+   "en": "Okay, everybody, we meet up at the[n]Martial Arts Hall!"
   },
   {
    "id": "00088b",
@@ -322,7 +322,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "待たせたな、真打ち登場や！",
-   "en": "Sorry to keep ya waitin'! The star of the show is[n]here!"
+   "en": "Sorry to keep ya waitin'! The star of[n]the show is here!"
   },
   {
    "id": "001390",
@@ -385,7 +385,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "何だ、邪魔が入っちゃったのか……[n]じゃあ、もういいや[w][c:ff340100]くん、ここに転位界を[n]張っていくからね[w]……[p:20]紫上さんが使うような[n]小さい結界じゃないよ[w]この学校自体が[n]どっかへ消えちゃうような規模さ[w]さて、なんとか逆転写できるといいね[n]キミならなんとかできるだろ[w]じゃあ、また……[n]それとも、さようなら天照館かな[w]うふふふふふふっ",
-   "en": "Oh, we've been interrupted...[n]Never mind, then.[w][c:ff340100]-kun, I'm going to leave a transfer[n]barrier here.[w]...[p:20]Not a little one like the barriers Shinokami-san[n]uses.[w]This one's big enough to make the whole school[n]disappear.[w]Now, I do hope you can reverse the transfer.[n]You'll manage somehow, won't you?[w]Well, see you again...[n]Or should I say, farewell, Tenshoukan?[w]Hehehehehe..."
+   "en": "Oh, we've been interrupted...[n]Never mind, then.[w][c:ff340100]-kun, I'm going to leave a transfer[n]barrier here.[w]...[p:20]Not a little one like the barriers[n]Shinokami-san uses.[w]This one's big enough to make the whole[n]school disappear.[w]Now, I do hope you can reverse the transfer.[n]You'll manage somehow, won't you?[w]Well, see you again...[n]Or should I say, farewell, Tenshoukan?[w]Hehehehehe..."
   },
   {
    "id": "001aa0",

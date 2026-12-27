@@ -31,7 +31,7 @@
    "speaker": "？",
    "joined": "after",
    "jp": "ねぇ、",
-   "en": "Hey,"
+   "en": "Hey, "
   },
   {
    "id": "00056f",
@@ -151,7 +151,7 @@
    "kind": "dlg",
    "speaker": "？(宝蔵院)",
    "jp": "旅は道連れ、[p:30]世は情け！[p:70][n]さぁ、[p:30]ともに[p:30]鎮守人の道を[p:10]歩もうかの！",
-   "en": "A traveler needs a companion,[p:30] and we all need a[n]wee bit of kindness![p:70][w]Come,[p:30] lad, let us walk[p:30] the shizumori's path[p:10][n]together!"
+   "en": "A traveler needs a companion,[p:30] and we all need a[n]wee bit of kindness![p:70][w]Come,[p:30] lad, let us walk[p:30] the[n]shizumori's path[p:10] together!"
   },
   {
    "id": "000f3d",
@@ -209,14 +209,14 @@
    "kind": "dlg",
    "speaker": "？(御神)",
    "jp": "な、[p:40]何や何や、[p:30]水くさいやないかい！[p:50][n]困った時は、お互い様やろ？",
-   "en": "Hey,[p:40] what's this, what's this,[p:30] leavin' me out in the[n]cold, pal!?[p:50][w]When one of us is in a jam, we help each other out,[n]right?"
+   "en": "Hey,[p:40] what's this, what's this,[p:30] leavin' me out in the[n]cold, pal!?[p:50][w]When one of us is in a jam, we help[n]each other out, right?"
   },
   {
    "id": "0013b4",
    "kind": "dlg",
    "speaker": "？(御神)",
    "jp": "ん？　[p:35]どないしてん？[p:60][n]約束したやないかい！",
-   "en": "Hm?[p:35] What's the matter?[p:60] We made a promise, didn't[n]we?"
+   "en": "Hm?[p:35] What's the matter?[p:60] We made a[n]promise, didn't we?"
   },
   {
    "id": "0013f9",

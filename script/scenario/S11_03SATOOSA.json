@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "なになに？[n]なんでそんなにピリピリしてるの？[w]聞かれてまずいこと話してる方も[n]悪いんじゃない？[w]し・か・も、当事者がいるところで！[n]ねぇ～、[c:ff3203000b000000][c:ff340300][w]そんなところで隠れてないで[n]出てきたら？",
-   "en": "What, what? Why are you, like, so on edge?[w]If you're talking about stuff nobody's supposed to[n]hear, isn't that, like, kinda your own fault?[w]A-N-D the guy it's all about is right here! Isn't that[n]riiight, [c:ff3203000b000000][c:ff340300]?[w]Why don't you quit hiding over there and come on[n]out?"
+   "en": "What, what? Why are you, like, so on edge?[w]If you're talking about stuff nobody's supposed to[n]hear, isn't that, like, kinda your own fault?[w]A-N-D the guy it's all about is right here! Isn't that[n]riiight, [c:ff3203000b000000][c:ff340300]?[w]Why don't you quit hiding over there[n]and come on out?"
   },
   {
    "id": "000297",
@@ -71,7 +71,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "大丈夫ですよぉ、[n]心配しなくても……[w]あたしはぁ、[c:ff3203000b000000][c:ff340300]のあと[n]ついてきたから知ってるんだけど[w]もう話、終わってたみたいだしぃ",
-   "en": "It's okaaay, no need to worry...[w]I only know 'cause I, like, followed[n][c:ff3203000b000000][c:ff340300] here,[w]and it looked like you were already done talking,[n]sooo..."
+   "en": "It's okaaay, no need to worry...[w]I only know 'cause I, like, followed[n][c:ff3203000b000000][c:ff340300] here,[w]and it looked like you were already[n]done talking, sooo..."
   },
   {
    "id": "000374",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ん？　",
-   "en": "Hm?"
+   "en": "Hm? "
   },
   {
    "id": "00068a",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "[c:ff3203000b000000][c:ff340300]ったら、[n]あたしの芳しい香りを嗅ぎつけて[w]ここまで来ちゃうんだもん、[n]さっすが、救世主！",
-   "en": "Oh, [c:ff3203000b000000][c:ff340300], you, like, caught a whiff of[n]my sweet perfume[w]and followed it all the way here! That's a savior for[n]ya!"
+   "en": "Oh, [c:ff3203000b000000][c:ff340300], you, like, caught a whiff of[n]my sweet perfume[w]and followed it all the way here![n]That's a savior for ya!"
   },
   {
    "id": "0007b6",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "[r:コ]天[r:コ]照は[r:コ]天[r:コ]照で、[n]厄介を抱えているようだが……",
-   "en": "Here in Tenshou, you seem to have troubles of your[n]own..."
+   "en": "Here in Tenshou, you seem to have[n]troubles of your own..."
   },
   {
    "id": "000edb",
@@ -314,28 +314,28 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ふむ……しかし[r:キミ]天[r:ら]照の手を[n]借りることは、難しいな……",
-   "en": "Hm... But asking you at Tenshou for help would be[n]difficult..."
+   "en": "Hm... But asking you at Tenshou for help[n]would be difficult..."
   },
   {
    "id": "000fb6",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "ふむ……しかし[r:キミ]天[r:ら]照の手を[n]煩わせられんな……",
-   "en": "Hm... But we can't burden you at Tenshou with[n]this..."
+   "en": "Hm... But we can't burden you at[n]Tenshou with this..."
   },
   {
    "id": "001012",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]気遣いは無用だ[n]状況くらいこちらも読める",
-   "en": "...[p:20][c:ff6a090200]No need for concern. We can read the situation[n]too."
+   "en": "...[p:20][c:ff6a090200]No need for concern. We can read[n]the situation too."
   },
   {
    "id": "001069",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20][c:ff6a090200]気遣いは無用だ[n]状況は理解しているつもりだ",
-   "en": "...[p:20][c:ff6a090200]No need for concern. I believe I understand the[n]situation."
+   "en": "...[p:20][c:ff6a090200]No need for concern. I believe I[n]understand the situation."
   },
   {
    "id": "0010c2",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "まあ、オレらもちょいブルーでさ……[w][c:ff690c0103]ナギから、ちょっとシャレんならない[n]話を聞かされちまってな",
-   "en": "Well, we've got a touch of the blues ourselves,[n]baby...[w][c:ff690c0103]See, Nagi hit us with a story that's no joke at all."
+   "en": "Well, we've got a touch of the blues[n]ourselves, baby...[w][c:ff690c0103]See, Nagi hit us with a story that's no joke at all."
   },
   {
    "id": "0014c9",
@@ -469,7 +469,7 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested?"
+   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
   },
   {
    "id": "00168c",
@@ -477,7 +477,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested?"
+   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
   },
   {
    "id": "0016d9",
@@ -485,7 +485,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested?"
+   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
   },
   {
    "id": "001726",
@@ -493,7 +493,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested?"
+   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
   },
   {
    "id": "001773",
@@ -501,7 +501,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested?"
+   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
   },
   {
    "id": "0017c0",
@@ -509,7 +509,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested?"
+   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
   },
   {
    "id": "00180d",
@@ -517,7 +517,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested?"
+   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
   },
   {
    "id": "00185a",
@@ -525,7 +525,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested?"
+   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
   },
   {
    "id": "0018c4",
@@ -533,7 +533,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "いつまでも執行部に固執していても[n]前には進めないんじゃないか？",
-   "en": "How will you move forward if you keep clinging to[n]the Committee?"
+   "en": "How will you move forward if you keep clinging to[n]the Committee? "
   },
   {
    "id": "001936",
@@ -541,7 +541,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "いつまでも執行部に固執していても[n]前には進めないんじゃないか？",
-   "en": "How will you move forward if you keep clinging to[n]the Committee?"
+   "en": "How will you move forward if you keep clinging to[n]the Committee? "
   },
   {
    "id": "0019a8",
@@ -549,7 +549,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "いつまでも執行部に固執していても[n]前には進めないんじゃないか？",
-   "en": "How will you move forward if you keep clinging to[n]the Committee?"
+   "en": "How will you move forward if you keep clinging to[n]the Committee? "
   },
   {
    "id": "001a1a",
@@ -557,7 +557,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "いつまでも執行部に固執していても[n]前には進めないんじゃないか？",
-   "en": "How will you move forward if you keep clinging to[n]the Committee?"
+   "en": "How will you move forward if you keep clinging to[n]the Committee? "
   },
   {
    "id": "001a87",
@@ -565,7 +565,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "僕達と[r:　　　や]討魔ってみないか？",
-   "en": "Will you try quelling with us?"
+   "en": "Will you try quelling with us? "
   },
   {
    "id": "001ada",
@@ -573,7 +573,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "僕達と[r:　　　や]討魔ってみないか？",
-   "en": "Will you try quelling with us?"
+   "en": "Will you try quelling with us? "
   },
   {
    "id": "001b32",
@@ -581,7 +581,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "いつまでも執行部に固執していても[n]前には進めないんじゃないか？",
-   "en": "How will you move forward if you keep clinging to[n]the Committee?"
+   "en": "How will you move forward if you keep clinging to[n]the Committee? "
   },
   {
    "id": "001ba4",
@@ -589,7 +589,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "いつまでも執行部に固執していても[n]前には進めないんじゃないか？",
-   "en": "How will you move forward if you keep clinging to[n]the Committee?"
+   "en": "How will you move forward if you keep clinging to[n]the Committee? "
   },
   {
    "id": "001c11",
@@ -597,7 +597,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "僕達と[r:　　　や]討魔ってみないか？",
-   "en": "Will you try quelling with us?"
+   "en": "Will you try quelling with us? "
   },
   {
    "id": "001c92",
@@ -605,14 +605,14 @@
    "speaker": "飛河",
    "joined": "before",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
+   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
   },
   {
    "id": "001ce1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
+   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
   },
   {
    "id": "001d30",
@@ -633,14 +633,14 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
+   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
   },
   {
    "id": "001e09",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept you. Power and[n]all."
+   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
   },
   {
    "id": "001e58",
@@ -675,14 +675,14 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "心配はいらない",
-   "en": "No need to worry."
+   "en": "Don't worry."
   },
   {
    "id": "001ff7",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "心配はいらない",
-   "en": "No need to worry."
+   "en": "Don't worry."
   },
   {
    "id": "002022",
@@ -703,14 +703,14 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "心配はいらない",
-   "en": "No need to worry."
+   "en": "Don't worry."
   },
   {
    "id": "002107",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "心配はいらない",
-   "en": "No need to worry."
+   "en": "Don't worry."
   },
   {
    "id": "00214a",
@@ -738,7 +738,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あらまっ、ちょーしいいなあ[n]今さらこの郷に忠誠心？[w][c:ff690b0103]だっさあーー！",
-   "en": "Oh, how convenient! So NOW you're all loyal to this[n]village?[w][c:ff690b0103]That is, like, SO lame!"
+   "en": "Oh, how convenient! So NOW you're all[n]loyal to this village?[w][c:ff690b0103]That is, like, SO lame!"
   },
   {
    "id": "0022df",
@@ -849,7 +849,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "ひょー、[r:ウ]学[r:チ]院ってやっぱ、[n]金、持ってんなあ！[w]何だよ、このタワーはよっ",
-   "en": "Whew! Our academy's really rolling in it, huh,[n]baby?[w]I mean, get a load of this tower!"
+   "en": "Whew! Our academy's really rolling[n]in it, huh, baby?[w]I mean, get a load of this tower!"
   },
   {
    "id": "002916",
@@ -890,7 +890,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "待て[w]むやみにその力を使おうとするな……[n]法眼に気取られる",
-   "en": "Wait.[w]Don't use that power recklessly... Hougen will sense[n]it."
+   "en": "Wait.[w]Don't use that power recklessly...[n]Hougen will sense it."
   },
   {
    "id": "002aba",
@@ -1002,7 +1002,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "アホか、ワイはワイの使命が[n]あったんや！",
-   "en": "Ya dummy, I had a mission of my own to take care[n]of!"
+   "en": "Ya dummy, I had a mission of my[n]own to take care of!"
   },
   {
    "id": "003038",
@@ -1043,7 +1043,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "困ったときこそ、信用第一やで！！",
-   "en": "When the chips are down, that's when trust comes[n]first!!"
+   "en": "When the chips are down, that's when[n]trust comes first!!"
   },
   {
    "id": "0032c3",
@@ -1079,7 +1079,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ん？　そうやないか……",
-   "en": "Huh? That ain't it...?"
+   "en": "Huh? That ain't it...? "
   },
   {
    "id": "003462",
@@ -1205,7 +1205,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ほかのみんなも条件は同じ！[n]そろそろ裏口から突入しとるはずや[w]ワイだけ、休んでられんわ！！",
-   "en": "The rest of the gang's in the same boat! They[n]oughta be stormin' in the back way about now.[w]No way am I gonna be the only one takin' a[n]breather!!"
+   "en": "The rest of the gang's in the same boat! They[n]oughta be stormin' in the back way about now.[w]No way am I gonna be the only one[n]takin' a breather!!"
   },
   {
    "id": "003ad0",
@@ -1219,7 +1219,7 @@
    "kind": "dlg",
    "speaker": "森",
    "jp": "ふん……[n]ようやくこの騒ぎも落ち着いたか…",
-   "en": "Hmph... It seems the commotion has died down at[n]last..."
+   "en": "Hmph... It seems the commotion has[n]died down at last..."
   },
   {
    "id": "003d42",
@@ -1254,7 +1254,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それはお気の毒……[w]深雪は、見掛けによらず、[n]慎重派らしいから……",
-   "en": "Oh my, poor things...[w]Miyuki is more cautious than she looks,[n]apparently..."
+   "en": "Oh my, poor things...[w]Miyuki is more cautious than she[n]looks, apparently..."
   },
   {
    "id": "003f10",
@@ -1296,14 +1296,14 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "急ぎなさい、裏鬼門を抑えられたら……[n]東京の[r:パワ]霊[r:ー　]的[r:バラ]均[r:ンス]衡が崩されたら[w]もうひとりの鬼王が[n]邪悪として復活してしまう",
-   "en": "Hurry. If he takes the rear demon gate... If Tokyo's[n]spiritual balance of power collapses,[w]another Demon King will be revived as a being of[n]evil."
+   "en": "Hurry. If he takes the rear demon gate... If Tokyo's[n]spiritual balance of power collapses,[w]another Demon King will be revived[n]as a being of evil."
   },
   {
    "id": "004231",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "呉先生を救出後、[n]月詠学院長・森准一郎は、[w]嘉瀬審議官によって身柄を拘束され[n]神祇庁に送致された[w]私たちは飛河さんと合流後、[n]法眼の捜索をしたが、[w]その気は、ようとして探れなかった[n]そして、風間師範も……[w]やむなく一旦、[n]私たちは探査を打ち切った[w]一方、呉先生は、[n]郷の地脈と朱砂の共鳴を調査するために[w]嘉瀬審議官と共に天照郷へ入った",
-   "en": "After Kure-sensei's rescue,[w]Commissioner Kaze took Jun'ichirou Mori, the[n]Headmaster of Tsukuyomi Academy,[w]into custody and sent him to the Divine Affairs[n]Agency.[w]We joined Hikawa-san and the others and searched[n]for Hougen,[w]but there was no trace of his presence to be found.[n]Nor of Master Kazama's...[w]We had no choice but to break off the search for the[n]time being.[w]Kure-sensei, meanwhile, came to Tenshou Village[n]together with Commissioner Kaze[w]to study the resonance between the village's ley[n]lines and the cinnabar."
+   "en": "After Kure-sensei's rescue,[w]Commissioner Kaze took Jun'ichirou Mori, the[n]Headmaster of Tsukuyomi Academy,[w]into custody and sent him to the[n]Divine Affairs Agency.[w]We joined Hikawa-san and the others and searched[n]for Hougen,[w]but there was no trace of his presence to be found.[n]Nor of Master Kazama's...[w]We had no choice but to break off the search for the[n]time being.[w]Kure-sensei, meanwhile, came to Tenshou Village[n]together with Commissioner Kaze[w]to study the resonance between the village's ley[n]lines and the cinnabar."
   },
   {
    "id": "0043e2",
@@ -1383,7 +1383,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "記録を紐解いた学院長の資料によれば[n]彼らは非常な短命であること……",
-   "en": "According to the files of the Headmaster,[w]who had pored over the records, they are terribly[n]short-lived..."
+   "en": "According to the files of the Headmaster,[w]who had pored over the records, they are[n]terribly short-lived..."
   },
   {
    "id": "004881",
@@ -1404,7 +1404,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "でもね、あまりにもＤＮＡを[n]いじり倒したもんだから[w]今度は人間として[n]機能しなくなっちゃってさ[w]魂が宿らなかったって、オチ……[w][c:ff691d0103]そこで学院長は、[n]ＲＮＡを持つウィルスを使い、[w][c:ff78ffff780080]既製の人間に、簡単な遺伝子操作を[n]施術した……[w][c:ff691d0203]そのイージータイプが、ナギ君達なの",
-   "en": "Except they'd tinkered with the DNA so much[w]that now the thing wouldn't function as a human[n]being.[w]No soul would settle in it. Some punch line, huh...?[w][c:ff691d0103]So the Headmaster took a virus that carries RNA[w][c:ff78ffff780080]and used it to make a few simple genetic changes[n]to existing humans...[w][c:ff691d0203]Nagi-kun and his friends? They're that simplified[n]version."
+   "en": "Except they'd tinkered with the DNA so much[w]that now the thing wouldn't function[n]as a human being.[w]No soul would settle in it. Some punch line, huh...?[w][c:ff691d0103]So the Headmaster took a virus that carries RNA[w][c:ff78ffff780080]and used it to make a few simple genetic changes[n]to existing humans...[w][c:ff691d0203]Nagi-kun and his friends? They're that[n]simplified version."
   },
   {
    "id": "004a94",
@@ -1426,7 +1426,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それが、今、法眼と名乗る男……",
-   "en": "[w]And that is the man who now calls himself[n]Hougen..."
+   "en": "[w]And that is the man who now calls[n]himself Hougen..."
   },
   {
    "id": "004b70",
@@ -1454,14 +1454,14 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "身も心も人間じゃなかったとは、[n]さすがに驚いた……",
-   "en": "So he's not human in body or soul. Okay, even I'm[n]shocked..."
+   "en": "So he's not human in body or soul. Okay,[n]even I'm shocked..."
   },
   {
    "id": "004cf6",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そう？　そこのボウヤは[n]もっと驚いてるみたいだけど",
-   "en": "Are you? The boy over there looks a good deal more[n]shocked."
+   "en": "Are you? The boy over there looks a good[n]deal more shocked."
   },
   {
    "id": "004d31",

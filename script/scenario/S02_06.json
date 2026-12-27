@@ -64,7 +64,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "お役目を甘くみるんじゃないぞ、伽月[w][c:ff69020103]確かに俺達、執行部は、鎮守人達の[n]サポート的な役割がほとんどだ[w][c:ff69020203]だが、油断を天魔につけいられれば、[n]命を落とすことに変わりはない[w][c:ff69020103][c:ff6a020100]……[p:20][c:ff6a020200]事実、執行部の歴史の中で[n]前例があることも聞いている……[w][c:ff69020200]もっとも今後、そのようなことは[n]あってはならないし、俺がさせない[w]とにかく……[p:20]慎重に慎重を期すに[n]越したことはないんだぞ",
-   "en": "Don't you take our duties lightly, Kazuki.[w][c:ff69020103]It's true that we in the Committee mostly play a[n]supporting role to the shizumori.[w][c:ff69020203]But let a tenma exploit one careless moment, and[n]you can lose your life all the same.[w][c:ff69020103][c:ff6a020100]...[p:20][c:ff6a020200]In fact, I've heard it has happened before in the[n]Committee's history...[w][c:ff69020200]But that must never happen again, and I won't let[n]it.[w]In any case...[p:20] you can never be too careful.[n]Remember that."
+   "en": "Don't you take our duties lightly, Kazuki.[w][c:ff69020103]It's true that we in the Committee mostly play a[n]supporting role to the shizumori.[w][c:ff69020203]But let a tenma exploit one careless moment, and[n]you can lose your life all the same.[w][c:ff69020103][c:ff6a020100]...[p:20][c:ff6a020200]In fact, I've heard it has happened before in the[n]Committee's history...[w][c:ff69020200]But that must never happen again,[n]and I won't let it.[w]In any case...[p:20] you can never be too careful.[n]Remember that."
   },
   {
    "id": "000499",
@@ -198,7 +198,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "実戦においては、ただ闇雲に[n]討魔をするだけでは務まらん[w]状況をいち早く把握し、[p:20][n]臨機応変に対処することが重要だぞ",
-   "en": "In a real battle, you can't just go around quelling[n]blindly.[w]What matters is to grasp the situation quickly[p:20] and[n]adapt as it changes."
+   "en": "In a real battle, you can't just go around[n]quelling blindly.[w]What matters is to grasp the situation quickly[p:20] and[n]adapt as it changes."
   },
   {
    "id": "000aef",
@@ -289,7 +289,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "さぁて、[p:20]待ちに待ったデビュー戦だ！",
-   "en": "All right,[p:20] our big debut fight! I've been dying for[n]this!"
+   "en": "All right,[p:20] our big debut fight! I've[n]been dying for this!"
   }
  ]
 }

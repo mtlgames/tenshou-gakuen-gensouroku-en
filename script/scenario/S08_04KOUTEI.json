@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "仕方ありません……[p:20][c:ff69050103]私が奥津小路の[n]茶屋にでも連れて行ってあげましょう[w][c:ff69050203]二人とも、遠慮なくお供なさい",
-   "en": "Very well...[p:20] [c:ff69050103]I suppose I shall take you to the[n]teahouse on Okutsu Lane.[w][c:ff69050203]You may both accompany me. Do not stand on[n]ceremony."
+   "en": "Very well...[p:20] [c:ff69050103]I suppose I shall take you to the[n]teahouse on Okutsu Lane.[w][c:ff69050203]You may both accompany me. Do not[n]stand on ceremony."
   },
   {
    "id": "000204",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そういえば……[p:20]前に、九条総代に[n]意思の弱さを指摘されたことがあります[w][c:ff69040103]僕は、僕自身に……[p:20]周りの人達に[n]甘えていたんですね[w]すぐに治るようなことじゃないかも[n]しれないけど……[w]まずは、約束を守らなくちゃ……[n]そして、強くならなくちゃ……",
-   "en": "Come to think of it...[p:20] President Kujou once pointed[n]out to me how weak-willed I am.[w][c:ff69040103]I was going easy on myself...[p:20] and leaning on the[n]people around me.[w]It might not be something I can fix right away,[n]but...[w]first of all, I have to keep my promise...[n]And then, I have to get stronger..."
+   "en": "Come to think of it...[p:20] President Kujou once pointed[n]out to me how weak-willed I am.[w][c:ff69040103]I was going easy on myself...[p:20] and leaning on the[n]people around me.[w]It might not be something I can fix[n]right away, but...[w]first of all, I have to keep my promise...[n]And then, I have to get stronger..."
   },
   {
    "id": "0004a7",
@@ -222,7 +222,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "やはり風間の様子が、おかしい……[n]法眼なる[r:ばけ]怪[r:もの]人とも繋がりがありそうだ",
-   "en": "There's something wrong with Kazama, all right...[w]And it looks like he's got ties to that monster[n]Hougen."
+   "en": "There's something wrong with Kazama, all right...[w]And it looks like he's got ties to that[n]monster Hougen."
   },
   {
    "id": "000ba2",
@@ -236,7 +236,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "九条　綾人は、天が遣わし神子では[n]なかったのかもしれない……[w][c:ff69170103]風間の元へ、あの子を送っては[n]いけなかったのかもなぁ",
-   "en": "Ayahito Kujou may not have been the Divine Child[n]sent by heaven...[w][c:ff69170103]Maybe we should never have sent that boy to[n]Kazama."
+   "en": "Ayahito Kujou may not have been the Divine Child[n]sent by heaven...[w][c:ff69170103]Maybe we should never have sent that[n]boy to Kazama."
   },
   {
    "id": "000c95",

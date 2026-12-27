@@ -14,14 +14,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うわっ！？　[p:20]うわさをすれば……[n]おい！　いいかげんにしろよな！！[w]……[p:20]……[p:20][c:ff6a030200]あちゃあ、ありゃ、[n]もう正気を失ってるよ",
-   "en": "Whoa!?[p:20] Speak of the devil... Hey, you! Cut it out[n]already!![w]...[p:20]...[p:20][c:ff6a030200]Oh, man, that guy's totally lost his mind[n]already."
+   "en": "Whoa!?[p:20] Speak of the devil... Hey, you![n]Cut it out already!![w]...[p:20]...[p:20][c:ff6a030200]Oh, man, that guy's totally lost[n]his mind already."
   },
   {
    "id": "0000ea",
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "神子？　[p:20]そうか、あの時の……[w]それは都合のよいことだ[n]すべて、まとめて堕としてくれよう[w]あの九条　綾人のようにな",
-   "en": "The Divine Child?[p:20] Ah, I remember you now...[w]How very convenient. I shall cast you all down[n]together.[w]Just like that Ayahito Kujou."
+   "en": "The Divine Child?[p:20] Ah, I remember you now...[w]How very convenient. I shall cast you[n]all down together.[w]Just like that Ayahito Kujou."
   },
   {
    "id": "000165",
@@ -56,7 +56,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "では、法眼！[n]祓ってしんぜよう！　お覚悟！",
-   "en": "Then, Hougen! I shall cleanse you! Prepare[n]yourself!"
+   "en": "Then, Hougen! I shall cleanse you![n]Prepare yourself!"
   },
   {
    "id": "0002f3",
@@ -129,7 +129,7 @@
    "speaker": "法眼",
    "joined": "after",
    "jp": "ぐばぁ……",
-   "en": "Gbwah..."
+   "en": "Gbwah... "
   },
   {
    "id": "000779",
@@ -166,7 +166,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あのコワいおっちゃん、[n]あないなドッキリフェイスやのに[w]まだ正気が残ってたんやな……",
-   "en": "That scary old guy, with a shocker of a face like[n]that...[w]and he still had some of his marbles left, huh..."
+   "en": "That scary old guy, with a shocker of[n]a face like that...[w]and he still had some of his marbles left, huh..."
   },
   {
    "id": "000a39",
@@ -180,7 +180,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "浄化……[p:20]という意味では、この騒ぎ……[n]予定調和だったのかもしれない",
-   "en": "As a purification...[p:20] this disturbance may have been[n]preordained."
+   "en": "As a purification...[p:20] this disturbance may have[n]been preordained."
   },
   {
    "id": "000c01",

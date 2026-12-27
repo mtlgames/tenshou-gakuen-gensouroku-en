@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ん？　",
-   "en": "Hm?"
+   "en": "Hm? "
   },
   {
    "id": "000148",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "どうだ？　天[r:ウ]照[r:チ]館は……[n]やっていけそうか？[w]解らないことがあったら[n]遠慮なく相談しに来いよ",
-   "en": "So? Do you think you'll manage here at our[n]Tenshoukan...?[w]If there's anything you don't understand, don't[n]hesitate to come and ask."
+   "en": "So? Do you think you'll manage here at[n]our Tenshoukan...?[w]If there's anything you don't understand, don't[n]hesitate to come and ask."
   },
   {
    "id": "00026a",
@@ -257,7 +257,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そっか、天照郷は[n]郷全体が古くさいからねー",
-   "en": "Yeah? Well, everything in Tenshou Village is[n]ancient."
+   "en": "Yeah? Well, everything in Tenshou[n]Village is ancient."
   },
   {
    "id": "000bcb",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "……[p:20][c:ff6a030200]何、それ？[n]説得してるつもり？　",
-   "en": "...[p:20][c:ff6a030200]What's that?[n]You trying to talk me out of it?"
+   "en": "...[p:20][c:ff6a030200]What's that?[n]You trying to talk me out of it? "
   },
   {
    "id": "000f42",

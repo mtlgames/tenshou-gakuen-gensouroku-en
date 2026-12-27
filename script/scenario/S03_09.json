@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "はい、皆さ～ん！[n]順番にバスに乗ってください！[w]席順は特に決めていませんから[n]適当に座っていってくださいね",
-   "en": "All right, everyone! Please board the bus one at a[n]time![w]There's no fixed seating, so do sit down wherever[n]you like."
+   "en": "All right, everyone! Please board the[n]bus one at a time![w]There's no fixed seating, so do sit down wherever[n]you like."
   },
   {
    "id": "00014d",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まぁ、いいじゃないか[n]どうせ遠足みたいなもんなんだし",
-   "en": "Oh, let her be. It's only a picnic, more or less,[n]anyway."
+   "en": "Oh, let her be. It's only a picnic, more[n]or less, anyway."
   },
   {
    "id": "00051a",
@@ -154,7 +154,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね[n]多少は配慮も必要です……",
-   "en": "Yes, precisely. A certain amount of consideration is[n]needed..."
+   "en": "Yes, precisely. A certain amount of[n]consideration is needed..."
   },
   {
    "id": "000635",
@@ -175,14 +175,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですよね、さすがに、遠足とか[n]どうせ……といった言葉は……",
-   "en": "Yes, precisely. Words such as \"picnic\" or \"only\" are[n]really..."
+   "en": "Yes, precisely. Words such as \"picnic\" or[n]\"only\" are really..."
   },
   {
    "id": "00070d",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]は[n]私の味方ですよね……",
-   "en": "[c:ff32030001000000][c:ff340300], you are on my side, are you[n]not...?"
+   "en": "[c:ff32030001000000][c:ff340300], you are on my[n]side, are you not...?"
   },
   {
    "id": "000763",
@@ -217,7 +217,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]まで……[n]笑い事ではありませんよ",
-   "en": "[w]Even you, [c:ff32030001000000][c:ff340300]...? This is no laughing[n]matter."
+   "en": "[w]Even you, [c:ff32030001000000][c:ff340300]...? This is no[n]laughing matter."
   },
   {
    "id": "000883",
@@ -287,7 +287,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うっぷ……[w]何か……[p:20]気の紛れるような話は[n]ないのか？",
-   "en": "Urp...[w]Doesn't anybody...[p:20] have a story to take my mind off[n]this?"
+   "en": "Urp...[w]Doesn't anybody...[p:20] have a story to take[n]my mind off this?"
   },
   {
    "id": "000b3b",
@@ -308,7 +308,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "す、すみません[n]すっかり忘れていて……",
-   "en": "I-I am so sorry. It had completely slipped my[n]mind..."
+   "en": "I-I am so sorry. It had completely[n]slipped my mind..."
   },
   {
    "id": "000ba8",
@@ -350,7 +350,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20]一之瀬さん[n]そんなとこ突っこまないように……",
-   "en": "...[p:20]Ichinose-san, please don't go poking into such[n]things..."
+   "en": "...[p:20]Ichinose-san, please don't go poking[n]into such things..."
   },
   {
    "id": "000e52",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なあ、[c:ff32030003000000][c:ff340300]、[n]あたし、今、はしゃいでるか？",
-   "en": "Hey, [c:ff32030003000000][c:ff340300], am I being hyper right[n]now?"
+   "en": "Hey, [c:ff32030003000000][c:ff340300], am I being[n]hyper right now?"
   },
   {
    "id": "0011a6",
@@ -503,14 +503,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうこなくっちゃ！[n]遠足は、食い物が基本だもんね！",
-   "en": "Now you're talking! Food's what a picnic is all[n]about!"
+   "en": "Now you're talking! Food's what a[n]picnic is all about!"
   },
   {
    "id": "001511",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "そうこなくっちゃ！[n]遠足は、最後は体力勝負よん！",
-   "en": "Now you're talking! In the end, a picnic's all about[n]stamina!"
+   "en": "Now you're talking! In the end, a picnic's[n]all about stamina!"
   },
   {
    "id": "001553",
@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もーっ、せっかくのお弁当が[n]しめっぽくなる！",
-   "en": "Jeeez, you're gonna make my precious lunch go all[n]soggy!"
+   "en": "Jeeez, you're gonna make my precious[n]lunch go all soggy!"
   },
   {
    "id": "00164d",
@@ -566,14 +566,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "腹が減っては、イ草も喰う……[n]って言うだろ！！",
-   "en": "Like they always say, an army munches on its[n]tatami!!"
+   "en": "Like they always say, an army[n]munches on its tatami!!"
   },
   {
    "id": "0017ee",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "もーっ、[p:20][c:ff69030103]せっかくのお弁当が[n]しめっぽくなる！",
-   "en": "Jeeez,[p:20] [c:ff69030103]you're gonna make my precious lunch go all[n]soggy!"
+   "en": "Jeeez,[p:20] [c:ff69030103]you're gonna make my precious[n]lunch go all soggy!"
   },
   {
    "id": "001834",
@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "一之瀬さ～ん、[n]先ほど、何て言いました～？",
-   "en": "Ichinose-saaan, what did I tell you a little while[n]ago?"
+   "en": "Ichinose-saaan, what did I tell you a[n]little while ago?"
   },
   {
    "id": "001969",
@@ -629,7 +629,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20]一之瀬さん[n]そんなとこ突っこまないように……",
-   "en": "...[p:20]Ichinose-san, please don't go poking into such[n]things..."
+   "en": "...[p:20]Ichinose-san, please don't go poking[n]into such things..."
   },
   {
    "id": "001b3b",
@@ -881,7 +881,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "フン……[n]本音は解っていますわよ",
-   "en": "Hmph... I know perfectly well what you are really[n]thinking."
+   "en": "Hmph... I know perfectly well what you[n]are really thinking."
   },
   {
    "id": "0024d9",
@@ -951,7 +951,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20]一之瀬さん[n]そんなとこ突っこまないように……",
-   "en": "...[p:20]Ichinose-san, please don't go poking into such[n]things..."
+   "en": "...[p:20]Ichinose-san, please don't go poking[n]into such things..."
   },
   {
    "id": "002875",
@@ -965,7 +965,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほんとに……[w][c:ff69050103]私があれと同じと思われるなど[n]那須乃家に対する最大の屈辱……",
-   "en": "Really now...[w][c:ff69050103]To think that I should be lumped together with that[n]creature![w]The House of Nasuno has never suffered a greater[n]disgrace..."
+   "en": "Really now...[w][c:ff69050103]To think that I should be lumped together[n]with that creature![w]The House of Nasuno has never suffered a[n]greater disgrace..."
   },
   {
    "id": "002908",
@@ -1000,7 +1000,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "わ～い！　[c:ff32030006000000][c:ff340300]だ～！[n]ここ、ここっ！　ここすわって～！",
-   "en": "Yaaay! It's [c:ff32030006000000][c:ff340300]! Here, here! Sit[n]heeere!"
+   "en": "Yaaay! It's [c:ff32030006000000][c:ff340300]! Here,[n]here! Sit heeere!"
   },
   {
    "id": "002ac4",
@@ -1042,7 +1042,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "おい、琴音[w][c:ff69070103]いっ…犬コロを連れてきて[n]いいと思っとるのか？",
-   "en": "Hey, Kotone![w][c:ff69070103]Do ye really think it's all right to bring that m-mutt[n]along?"
+   "en": "Hey, Kotone![w][c:ff69070103]Do ye really think it's all right to bring[n]that m-mutt along?"
   },
   {
    "id": "002ce9",
@@ -1197,7 +1197,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "……[p:20]一之瀬さん[n]そんなとこ突っこまないように……",
-   "en": "...[p:20]Ichinose-san, please don't go poking into such[n]things..."
+   "en": "...[p:20]Ichinose-san, please don't go poking[n]into such things..."
   },
   {
    "id": "00330f",
@@ -1239,7 +1239,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "ん？　アル……[p:20]？[n]では……[p:20]この、ふさふさした感触は……[w][c:ff69070103]う～ん……",
-   "en": "Hm? Al...[p:20]? Then...[p:20] this soft, fluffy thing I'm feeling[n]is...[w][c:ff69070103]Unnngh..."
+   "en": "Hm? Al...[p:20]? Then...[p:20] this soft, fluffy[n]thing I'm feeling is...[w][c:ff69070103]Unnngh..."
   },
   {
    "id": "003484",
@@ -1301,7 +1301,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "早くここから離れなければ……[n]私も同じ猿に見られてしまいますわ[w][c:ff69050103][c:ff6a050100]（でも……ああ、恨めしい[n]　この制服を着ている限り……）",
-   "en": "I must get away from here at once... or people shall[n]take me for a monkey as well.[w][c:ff69050103][c:ff6a050100](And yet... Oh, how vexing! So long as I wear this[n]uniform...)"
+   "en": "I must get away from here at once... or people shall[n]take me for a monkey as well.[w][c:ff69050103][c:ff6a050100](And yet... Oh, how vexing! So long as I[n]wear this uniform...)"
   },
   {
    "id": "003863",
@@ -1344,7 +1344,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "まさに蜘蛛の子を散らすように[n]皆さん、いなくなっちゃいましたね",
-   "en": "Everyone went flying off in all directions, didn't[n]they..."
+   "en": "Everyone went flying off in all[n]directions, didn't they..."
   },
   {
    "id": "003a30",
@@ -1643,7 +1643,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "とても名残惜しいのですが……[n]次はどちらに行きましょうか",
-   "en": "I am very sorry to leave, but... where shall we go[n]next?"
+   "en": "I am very sorry to leave, but... where[n]shall we go next?"
   },
   {
    "id": "004921",
@@ -1656,7 +1656,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "ここには、アジアを中心とした、[n]数々の所蔵品が展示されています[w]考古学的な美術品や彫像など、[n]幅広いジャンルが楽しめますよ[w]でも、ほかにも見るところがありますし[n]中は、また今度にしましょうか",
-   "en": "They have a huge collection on display here, mostly[n]from Asia.[w]There's everything from archaeological treasures to[n]sculptures![w]But, um, there are other places to see, too, so maybe[n]we should save going inside for another time?"
+   "en": "They have a huge collection on display here, mostly[n]from Asia.[w]There's everything from archaeological[n]treasures to sculptures![w]But, um, there are other places to see, too, so maybe[n]we should save going inside for another time?"
   },
   {
    "id": "004a28",
@@ -1738,7 +1738,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "展示品の入れ替えでも[n]やっているんでしょうか……",
-   "en": "Maybe they're, um, changing the exhibits or[n]something..."
+   "en": "Maybe they're, um, changing the[n]exhibits or something..."
   },
   {
    "id": "004ef0",
@@ -1779,7 +1779,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "オフィシャルに[n]家康公を奉っているのが各地の東照宮[w]と考えればわかりやすいでしょうか……[w]その大権現様の総元締めが[n]日光にある東照宮になるんです",
-   "en": "Maybe it's easier to think of it this way: all the[n]Toushouguu shrines around the country[w]are where Lord Ieyasu is officially enshrined as a[n]god...[w]and the chief shrine of that great deity is the one in[n]Nikkou!"
+   "en": "Maybe it's easier to think of it this way: all the[n]Toushouguu shrines around the country[w]are where Lord Ieyasu is officially[n]enshrined as a god...[w]and the chief shrine of that great deity is[n]the one in Nikkou!"
   },
   {
    "id": "0051a5",
@@ -1821,7 +1821,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あら、いつの間に……[w]集合場所に戻らなければなりませんね[n][c:ff32030001000000][c:ff340300]……",
-   "en": "Oh my, when did that happen...?[w]We must return to the meeting place,[n][c:ff32030001000000][c:ff340300]..."
+   "en": "Oh my, when did that happen...?[w]We must return to the meeting[n]place, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "005327",
@@ -1862,14 +1862,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "彰義隊は幕藩体制の存続を[n]貫こうとした幕軍の兵で、[w]上野の山に陣を張っていたんですよね",
-   "en": "The Shougitai were soldiers of[w]the shogun's army who were determined to preserve[n]the rule of the shogunate and its feudal domains,[w]and they made their camp on Ueno Hill, did they[n]not?"
+   "en": "The Shougitai were soldiers of[w]the shogun's army who were determined to preserve[n]the rule of the shogunate and its feudal domains,[w]and they made their camp on Ueno[n]Hill, did they not?"
   },
   {
    "id": "00560b",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "鬼門守護の地に立てこもったというのが[n]あまりにも皮肉ですよね……[w][c:ff69040103]官軍の圧倒的な戦力の前に、[p:30]半日で[c:ff78ffff780080][n]蹴散らされてしまったのですが……",
-   "en": "It's just too ironic that they made their stand on the[n]very ground that guarded the demon gate...[w][c:ff69040103]Against the overwhelming might of the Imperial[n]forces,[w]they lasted[p:30] just half a day[c:ff78ffff780080] before they were[n]scattered to the winds..."
+   "en": "It's just too ironic that they made their stand on the[n]very ground that guarded the demon gate...[w][c:ff69040103]Against the overwhelming might of the[n]Imperial forces,[w]they lasted[p:30] just half a day[c:ff78ffff780080] before they were[n]scattered to the winds..."
   },
   {
    "id": "0056b8",
@@ -1897,7 +1897,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "この地でこれ以上……[p:50][n]血を流させてはいけない……",
-   "en": "I can't let any more blood...[p:50] be spilled on this[n]ground..."
+   "en": "I can't let any more blood...[p:50] be spilled[n]on this ground..."
   },
   {
    "id": "005951",
@@ -1918,7 +1918,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "し…紫上さん！　[c:ff32030004000000][c:ff340300]！[p:20][n]美術館だっ！",
-   "en": "Sh... Shinokami-san! [c:ff32030004000000][c:ff340300]![p:20] It's the art[n]museum!"
+   "en": "Sh... Shinokami-san! [c:ff32030004000000][c:ff340300]![p:20][n]It's the art museum!"
   },
   {
    "id": "005ba7",
@@ -2021,7 +2021,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "タメイキついている場合じゃありません[n]急がないと大変です！",
-   "en": "This is no time for sighing! If we don't hurry, it'll be[n]terrible!"
+   "en": "This is no time for sighing! If we don't[n]hurry, it'll be terrible!"
   },
   {
    "id": "005ee5",
@@ -2076,21 +2076,21 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "はい……[p:20]他の方は、[n]どこにいるのか見当もつきません",
-   "en": "Yes...[p:20] I have no idea where any of the others might[n]be."
+   "en": "Yes...[p:20] I have no idea where any of the[n]others might be."
   },
   {
    "id": "0061d6",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "どうしましょう？[n]手分けして他の方たちを捜しますか？",
-   "en": "What should we do? Do we split up and look for[n]them?"
+   "en": "What should we do? Do we split up[n]and look for them?"
   },
   {
    "id": "006224",
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そっ、総代！[n]実は僕……[w]那須乃さんの[r:ガ]露[r:ー]払[r:ド]いも[n]させていただいているので[w][c:ff69040103]執行部の、もうひとつのお仕事に……[n]だいたい察しはついています[w][c:ff69040203]今の僕には……[p:20]執行部の皆さんが[n]特別な力に包まれているのがわかります",
-   "en": "P-President! The truth is, I...[w]Well, I also serve as Nasuno-san's guard, so...[w][c:ff69040103]I have a pretty good idea of the Committee's other[n]job...[w][c:ff69040203]And right now...[p:20] I can see that all of you on the[n]Committee are wrapped in some special power!"
+   "en": "P-President! The truth is, I...[w]Well, I also serve as Nasuno-san's guard, so...[w][c:ff69040103]I have a pretty good idea of the[n]Committee's other job...[w][c:ff69040203]And right now...[p:20] I can see that all of you on the[n]Committee are wrapped in some special power!"
   },
   {
    "id": "006320",
@@ -2251,7 +2251,7 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "そっ、[p:20]それじゃあ、ウチの学校の生徒は[n]全員能力者……ってことですか？",
-   "en": "Th-[p:20]then all the students at our school... have[n]powers?"
+   "en": "Th-[p:20]then all the students at our[n]school... have powers?"
   },
   {
    "id": "006b87",
@@ -2265,7 +2265,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも、この力が目覚める人は、[n]ごくわずか……[w][c:ff69010103]大抵の方は、力が目覚めることなく[n]その生涯を終えてゆきます",
-   "en": "But those in whom that power awakens are very[n]few...[w][c:ff69010103]Most live out their whole lives without it ever[n]awakening."
+   "en": "But those in whom that power[n]awakens are very few...[w][c:ff69010103]Most live out their whole lives without it[n]ever awakening."
   },
   {
    "id": "006c53",
@@ -2467,14 +2467,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "早く祓わないと、外に出てしまいます[n]一体も漏らさず祓いましょう！",
-   "en": "If we do not cleanse them soon, they will get[n]outside.[w]Let us cleanse them all, down to the very last one!"
+   "en": "If we do not cleanse them soon, they[n]will get outside.[w]Let us cleanse them all, down to the very last one!"
   },
   {
    "id": "007686",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "発生している天魔は[n]大したことないようですね[w]これなら私たちだけでも大丈夫……",
-   "en": "The tenma appearing here do not seem to be very[n]strong.[w]With these, I believe we can manage even on our[n]own..."
+   "en": "The tenma appearing here do not seem[n]to be very strong.[w]With these, I believe we can manage[n]even on our own..."
   },
   {
    "id": "0076f2",
@@ -2488,7 +2488,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "若林くん！　しっかりしてください！！[n]突然のことで驚いているでしょうけど、[w]今はあなたの力が必要なのです！[n]心を強く！！",
-   "en": "Wakabayashi-kun! Hold on!! I know this has all[n]been a sudden shock to you,[w]but right now we need your power! Be strong of[n]heart!!"
+   "en": "Wakabayashi-kun! Hold on!! I know this has all[n]been a sudden shock to you,[w]but right now we need your power! Be[n]strong of heart!!"
   },
   {
    "id": "0077ad",
@@ -2604,14 +2604,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そこは、今いるこの場所です[n]ほかの部屋をあたりましょう",
-   "en": "That is the room we are in now. Let us try another[n]one."
+   "en": "That is the room we are in now. Let us[n]try another one."
   },
   {
    "id": "007f35",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そこからは邪気を感じられません[n]ほかの部屋をあたりましょう",
-   "en": "I sense no malice from there. Let us try another[n]room."
+   "en": "I sense no malice from there. Let us[n]try another room."
   },
   {
    "id": "007f9a",
@@ -2639,7 +2639,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "二階ホールのザコは[n]全部、倒してきたよ！！",
-   "en": "We took down all the small fry in the second-floor[n]hall!!"
+   "en": "We took down all the small fry in the[n]second-floor hall!!"
   },
   {
    "id": "0080c4",
@@ -2653,7 +2653,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "一之瀬さんが展示物を[n]ふたつほど破壊したこと以外は……",
-   "en": "Apart from the couple of exhibits Ichinose-san[n]smashed..."
+   "en": "Apart from the couple of exhibits[n]Ichinose-san smashed..."
   },
   {
    "id": "008123",
@@ -2702,7 +2702,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "地下？　[c:ff6a020100]……[p:20][c:ff6a020200]備品倉庫か！[w][c:ff69020103]確かに、わずかながら[n]地下から感じる……",
-   "en": "Underground? [c:ff6a020100]...[p:20][c:ff6a020200]The storage room![w][c:ff69020103]You're right, I do sense it, ever so slightly, from[n]below..."
+   "en": "Underground? [c:ff6a020100]...[p:20][c:ff6a020200]The storage room![w][c:ff69020103]You're right, I do sense it, ever so[n]slightly, from below..."
   },
   {
    "id": "00830d",
@@ -2751,7 +2751,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あなた天照館の……[p:60]九条さんでしょ？",
-   "en": "And you're Tenshoukan's...[p:60] You're Kujou-san,[n]right?"
+   "en": "And you're Tenshoukan's...[p:60] You're[n]Kujou-san, right?"
   },
   {
    "id": "008706",
@@ -2879,7 +2879,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "天魔討つにもコソコソとさぁ……[p:60][n]そんなんで、青春エンジョイしてんの？",
-   "en": "Sneaking around just to take down some tenma...[p:60][w]You guys even know how to live it up while you're[n]young?"
+   "en": "Sneaking around just to take down some tenma...[p:60][w]You guys even know how to live it up[n]while you're young?"
   },
   {
    "id": "008bdd",
@@ -2900,7 +2900,7 @@
    "kind": "dlg",
    "speaker": "京羅樹",
    "jp": "やまとなでしこを[n]絵に描いたような淑女",
-   "en": "A real lady, the very picture of traditional Japanese[n]grace..."
+   "en": "A real lady, the very picture of traditional[n]Japanese grace..."
   },
   {
    "id": "008cc4",
@@ -3008,7 +3008,7 @@
    "speaker": "九条",
    "joined": "after",
    "jp": "ずいぶん、こちらのことも[n]調べているようだが……[w]……",
-   "en": "It seems you've been looking into us rather[n]thoroughly...[w]..."
+   "en": "It seems you've been looking into us[n]rather thoroughly...[w]..."
   },
   {
    "id": "0090fe",
@@ -3044,14 +3044,14 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ちょーだっさいでしょ？[n]だれもそんな名前、認めてないのにね",
-   "en": "Isn't that, like, sooo lame? Nobody ever okayed that[n]name!"
+   "en": "Isn't that, like, sooo lame? Nobody ever[n]okayed that name!"
   },
   {
    "id": "009353",
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "あっ、そうそう……[w]あたし達だけ、キミ達のこと[n]知ってるって……不公平よねー[w]だから、ひとつだけウチらの秘密、[n]教えちゃおっかなー[w]実はねぇ……[n]そこのコーちゃんだけは……",
-   "en": "Oh, hey, that reminds me...[w]It's, like, sooo unfair that we know all about you[n]guys and you don't know us, right?[w]So maybe I'll tell you just one of our secrets![w]The truth is... out of all of us, only Kou-chan over[n]there..."
+   "en": "Oh, hey, that reminds me...[w]It's, like, sooo unfair that we know all about you[n]guys and you don't know us, right?[w]So maybe I'll tell you just one of our secrets![w]The truth is... out of all of us, only[n]Kou-chan over there..."
   },
   {
    "id": "009408",
@@ -3072,14 +3072,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "って、もうおらんし……[n]あんの陰険ブリッコ……",
-   "en": "And she's already gone... That sneaky little Miss[n]Cutesy-Pie..."
+   "en": "And she's already gone... That sneaky little[n]Miss Cutesy-Pie..."
   },
   {
    "id": "0094b4",
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あ、皆さん……[w]あんさんらは、あんな[r:ざれ]戯[r:ごと]言、[n]真に受けちゃダメやで",
-   "en": "Oh, folks...[w]don't ya go takin' that baloney seriously, now, ya[n]hear?"
+   "en": "Oh, folks...[w]don't ya go takin' that baloney[n]seriously, now, ya hear?"
   },
   {
    "id": "00950f",
@@ -3120,7 +3120,7 @@
    "kind": "dlg",
    "speaker": "宝蔵院",
    "jp": "なるほどのー……[n]ワシの居ぬ間にそんなことが……[w][c:ff69070203]いや、[p:20]この宝蔵院　鼎、[n]一生の不覚だわい",
-   "en": "I see, I see... So all that went on while I was away...[w][c:ff69070203]Nay,[p:20] 'tis the blunder of a lifetime for Kanae[n]Houzouin!"
+   "en": "I see, I see... So all that went on while I was away...[w][c:ff69070203]Nay,[p:20] 'tis the blunder of a lifetime for[n]Kanae Houzouin!"
   },
   {
    "id": "009810",
@@ -3155,14 +3155,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "しかし…[p:20]これから験力をいかに使えば[n]よいものか……",
-   "en": "But...[p:20] from now on, um, how should I use my gen[n]power...?"
+   "en": "But...[p:20] from now on, um, how should I use[n]my gen power...?"
   },
   {
    "id": "00994e",
    "kind": "dlg",
    "speaker": "九条",
    "jp": "答えは早急に出さずとも……[w]転生の力が、守るべきモノを[n]教えてくれる日が来るはずだ[w]それまで己の心技を磨いておけ……",
-   "en": "There's no need to rush to an answer...[w]The day will come when the power of reincarnation[n]shows you what you must protect.[w]Until then, keep honing your mind and your[n]skills..."
+   "en": "There's no need to rush to an answer...[w]The day will come when the power of reincarnation[n]shows you what you must protect.[w]Until then, keep honing your mind[n]and your skills..."
   },
   {
    "id": "0099c9",
@@ -3197,7 +3197,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "でもさ、総代[n]お手討ちは冗談としてもだよ[w]美沙紀が怒るのも無理ないんじゃない？[w][r:あい]月[r:つら]詠、ワケ解らず去ってったけど[n]ウチにケンカ売ってきたってことだろ？",
-   "en": "But hey, President, joking about cutting 'em down[n]aside...[w]you can't really blame Misaki for being mad, right?[w]Those Tsukuyomi guys took off without making any[n]sense,[w]but basically, they were picking a fight with us,[n]yeah?"
+   "en": "But hey, President, joking about cutting[n]'em down aside...[w]you can't really blame Misaki for being mad, right?[w]Those Tsukuyomi guys took off without[n]making any sense,[w]but basically, they were picking a[n]fight with us, yeah?"
   },
   {
    "id": "009bc1",
@@ -3211,7 +3211,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "バシっとシメた方が[n]良かったんじゃないの？[w]天照館の総代としてはさ",
-   "en": "Wouldn't it have been better to give 'em a good[n]smackdown?[w]Y'know, as Tenshoukan's President?"
+   "en": "Wouldn't it have been better to give 'em a[n]good smackdown?[w]Y'know, as Tenshoukan's President?"
   },
   {
    "id": "009c3c",
@@ -3247,7 +3247,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだな、万事うまくいくとは[n]限らないからな",
-   "en": "True, there's no guarantee that everything will go[n]well."
+   "en": "True, there's no guarantee that[n]everything will go well."
   },
   {
    "id": "009e77",

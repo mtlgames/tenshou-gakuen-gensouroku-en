@@ -7,7 +7,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "呉先生を救出後、[n]月詠学院長・森准一郎は、[w]嘉瀬審議官によって身柄を拘束され[n]神祇庁に送致された[w]私たちは飛河さんと合流後、[n]法眼の捜索をしたが、[w]その気は、ようとして探れなかった[n]そして、風間師範も……[w]やむなく一旦、[n]私たちは探査を打ち切った[w]一方、呉先生は、[n]郷の地脈と朱砂の共鳴を調査するために[w]嘉瀬審議官と共に天照郷へ入った",
-   "en": "After Kure-sensei's rescue,[w]Commissioner Kaze took Jun'ichirou Mori, the[n]Headmaster of Tsukuyomi Academy,[w]into custody and sent him to the Divine Affairs[n]Agency.[w]We joined Hikawa-san and the others and searched[n]for Hougen,[w]but there was no trace of his presence to be found.[n]Nor of Master Kazama's...[w]We had no choice but to break off the search for the[n]time being.[w]Kure-sensei, meanwhile, came to Tenshou Village[n]together with Commissioner Kaze[w]to study the resonance between the village's ley[n]lines and the cinnabar."
+   "en": "After Kure-sensei's rescue,[w]Commissioner Kaze took Jun'ichirou Mori, the[n]Headmaster of Tsukuyomi Academy,[w]into custody and sent him to the[n]Divine Affairs Agency.[w]We joined Hikawa-san and the others and searched[n]for Hougen,[w]but there was no trace of his presence to be found.[n]Nor of Master Kazama's...[w]We had no choice but to break off the search for the[n]time being.[w]Kure-sensei, meanwhile, came to Tenshou Village[n]together with Commissioner Kaze[w]to study the resonance between the village's ley[n]lines and the cinnabar."
   },
   {
    "id": "000297",
@@ -87,7 +87,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "記録を紐解いた学院長の資料によれば[n]彼らは非常な短命であること……",
-   "en": "According to the files of the Headmaster,[w]who had pored over the records, they are terribly[n]short-lived..."
+   "en": "According to the files of the Headmaster,[w]who had pored over the records, they are[n]terribly short-lived..."
   },
   {
    "id": "000736",
@@ -108,7 +108,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "でもね、あまりにもＤＮＡを[n]いじり倒したもんだから[w]今度は人間として[n]機能しなくなっちゃってさ[w]魂が宿らなかったって、オチ……[w][c:ff691d0103]そこで学院長は、[n]ＲＮＡを持つウィルスを使い、[w][c:ff78ffff780080]既製の人間に、簡単な遺伝子操作を[n]施術した……[w][c:ff691d0203]そのイージータイプが、ナギ君達なの",
-   "en": "Except they'd tinkered with the DNA so much[w]that now the thing wouldn't function as a human[n]being.[w]No soul would settle in it. Some punch line, huh...?[w][c:ff691d0103]So the Headmaster took a virus that carries RNA[w][c:ff78ffff780080]and used it to make a few simple genetic changes[n]to existing humans...[w][c:ff691d0203]Nagi-kun and his friends? They're that simplified[n]version."
+   "en": "Except they'd tinkered with the DNA so much[w]that now the thing wouldn't function[n]as a human being.[w]No soul would settle in it. Some punch line, huh...?[w][c:ff691d0103]So the Headmaster took a virus that carries RNA[w][c:ff78ffff780080]and used it to make a few simple genetic changes[n]to existing humans...[w][c:ff691d0203]Nagi-kun and his friends? They're that[n]simplified version."
   },
   {
    "id": "000949",
@@ -130,7 +130,7 @@
    "kind": "dlg",
    "speaker": "呉",
    "jp": "それが、今、法眼と名乗る男……",
-   "en": "[w]And that is the man who now calls himself[n]Hougen..."
+   "en": "[w]And that is the man who now calls[n]himself Hougen..."
   },
   {
    "id": "000a25",
@@ -158,14 +158,14 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "身も心も人間じゃなかったとは、[n]さすがに驚いた……",
-   "en": "So he's not human in body or soul. Okay, even I'm[n]shocked..."
+   "en": "So he's not human in body or soul. Okay,[n]even I'm shocked..."
   },
   {
    "id": "000bab",
    "kind": "dlg",
    "speaker": "呉",
    "jp": "そう？　そこのボウヤは[n]もっと驚いてるみたいだけど",
-   "en": "Are you? The boy over there looks a good deal more[n]shocked."
+   "en": "Are you? The boy over there looks a good[n]deal more shocked."
   },
   {
    "id": "000be6",

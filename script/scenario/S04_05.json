@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "宗家だ総代だと、おだてられ……[w]いい気になっていた事を[n]痛感させられたよ",
-   "en": "Head of the main house, President... They flattered[n]me with it all...[w]and now I know just how much I let it go to my[n]head."
+   "en": "Head of the main house, President... They flattered[n]me with it all...[w]and now I know just how much I let[n]it go to my head."
   },
   {
    "id": "000336",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ふっ……",
-   "en": "Heh..."
+   "en": "Heh... "
   },
   {
    "id": "000461",
@@ -402,7 +402,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "ケジメをつけた拓実に悪いぞ",
-   "en": "Takumi's made a clean break. You'd be letting him[n]down."
+   "en": "Takumi's made a clean break. You'd be[n]letting him down."
   },
   {
    "id": "001140",
@@ -430,7 +430,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだな、忘れるのも友情か……",
-   "en": "True. I suppose forgetting is a part of friendship,[n]too..."
+   "en": "True. I suppose forgetting is a part of[n]friendship, too..."
   },
   {
    "id": "00124d",
@@ -458,7 +458,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "しかしな、[c:ff32030002000000][c:ff340300]！[w]俺はまだ、今回の学校のやり方には[n]納得してないんだ[w][c:ff6a020100]……[p:20][c:ff6a020200][c:ff69020103]そもそも拓実を[n]ウチに引き入れたのも[w]新しい天照のルールを[n]作りたかったからだ[w][c:ff69020203]だいたい、おかしいとは思わないか？[p:20][n]学内で血統ってなんだよ？[w][c:ff69020103]元々、鎮守人が世襲制であったから[n]天照館でも血統を重んじた過去はあるが[w]今では、権威の象徴にしかすぎん[w]文武両道で、能力ある学生を鍛え[n]転生を開眼させるのが[w][c:ff69020203]本来の天照館ではなかったのか？",
-   "en": "But look, [c:ff32030002000000][c:ff340300]![w]I still haven't accepted the way the school handled[n]this.[w][c:ff6a020100]...[p:20][c:ff6a020200][c:ff69020103]The whole reason I brought Takumi into our[n]school[w]was that I wanted to make new rules for Tenshou.[w][c:ff69020203]Don't you find it strange in the first place?[p:20][n]What business do bloodlines have in a school?[w][c:ff69020103]Granted,[w]the role of shizumori used to be hereditary, so[n]Tenshoukan once set great store by ancestry, too.[w]But today it's nothing more than a symbol of[n]authority.[w]Take students with ability,[w]train them in scholarship and martial arts alike,[n]and awaken their past lives...[w][c:ff69020203]Isn't that what Tenshoukan was meant to be?"
+   "en": "But look, [c:ff32030002000000][c:ff340300]![w]I still haven't accepted the way the[n]school handled this.[w][c:ff6a020100]...[p:20][c:ff6a020200][c:ff69020103]The whole reason I brought[n]Takumi into our school[w]was that I wanted to make new rules for Tenshou.[w][c:ff69020203]Don't you find it strange in the first place?[p:20][n]What business do bloodlines have in a school?[w][c:ff69020103]Granted,[w]the role of shizumori used to be hereditary, so[n]Tenshoukan once set great store by ancestry, too.[w]But today it's nothing more than a[n]symbol of authority.[w]Take students with ability,[w]train them in scholarship and martial arts alike,[n]and awaken their past lives...[w][c:ff69020203]Isn't that what Tenshoukan was meant to be?"
   },
   {
    "id": "0014f2",
@@ -472,7 +472,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "だからこそ、拓実のウチへの編入は[n]チャンスだったんだ……",
-   "en": "That's exactly why bringing Takumi into our school[n]was such an opportunity..."
+   "en": "That's exactly why bringing Takumi into our school[n]was such an opportunity... "
   },
   {
    "id": "0015a1",
@@ -486,7 +486,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "だが、別れがあれば出会いもある……[n]すぐに月詠からの生徒もやってくる[w][c:ff6a020100][c:ff69020103]……[p:20][c:ff6a020203]沈んでいるヒマもない",
-   "en": "Still, where there are partings, there are meetings...[w]The student from Tsukuyomi will be here before[n]long.[w][c:ff6a020100][c:ff69020103]...[p:20][c:ff6a020203]We've no time to wallow."
+   "en": "Still, where there are partings, there are meetings...[w]The student from Tsukuyomi will be[n]here before long.[w][c:ff6a020100][c:ff69020103]...[p:20][c:ff6a020203]We've no time to wallow."
   },
   {
    "id": "00164f",
@@ -555,14 +555,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "いつもの[n]一之瀬さんの調子じゃないから……[w]みんな心配してるんですよ",
-   "en": "It's just, um... you're not your usual self,[n]Ichinose-san...[w]Everybody's been worried about you."
+   "en": "It's just, um... you're not your usual[n]self, Ichinose-san...[w]Everybody's been worried about you."
   },
   {
    "id": "001ae1",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "う～ん……[p:20]あたしも[n]こんな調子は苦手なんだけどさ[w][c:ff69030103]きっかけがねぇ……",
-   "en": "Hmmm...[p:20] It's not like I enjoy moping around,[n]either.[w][c:ff69030103]I just need a kick to get me going, and..."
+   "en": "Hmmm...[p:20] It's not like I enjoy moping[n]around, either.[w][c:ff69030103]I just need a kick to get me going, and..."
   },
   {
    "id": "001b8b",
@@ -633,7 +633,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっと[r:あ]落[r:た]伍[r:しら]組と一緒にしたら悪いか……",
-   "en": "[w]Oops, guess it's not fair to lump her in with us[n]fifth-raters..."
+   "en": "[w]Oops, guess it's not fair to lump her in[n]with us fifth-raters..."
   },
   {
    "id": "001e0c",
@@ -647,7 +647,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へ？　",
-   "en": "Huh?"
+   "en": "Huh? "
   },
   {
    "id": "001e90",
@@ -669,7 +669,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それで、月詠からの[n]交歓学生なんですが……",
-   "en": "Now, about the exchange student from[n]Tsukuyomi..."
+   "en": "Now, about the exchange student[n]from Tsukuyomi..."
   },
   {
    "id": "001f18",
@@ -899,7 +899,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いずれにしても、[n]ネタを引っ張る奴だなー！",
-   "en": "Either way, this guy sure knows how to build up the[n]suspense!"
+   "en": "Either way, this guy sure knows how to[n]build up the suspense!"
   },
   {
    "id": "002a1c",
@@ -1107,7 +1107,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ほなら、ワイとどこで[r:お]会うたんか[n]思い出せるか？",
-   "en": "Then can ya remember where it was you and me[n]met?"
+   "en": "Then can ya remember where it was[n]you and me met?"
   },
   {
    "id": "003285",
@@ -1181,7 +1181,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、早い話が[n]今朝から迷っとったんや、ナハハ！[w]おかげで、ええ観光になったで～[w]ええかげん、くたびれて[n]木陰で、うたた寝しとったらな…[w]こない時間になっとったんや！",
-   "en": "Aw, long story short, I been lost since this mornin',[n]nahaha![w]Got some real nice sightseein' outta it, though![w]Then I got good and pooped, so I grabbed me a[n]little snooze under a tree...[w]and whaddya know, it was already this late!"
+   "en": "Aw, long story short, I been lost since this[n]mornin', nahaha![w]Got some real nice sightseein' outta it, though![w]Then I got good and pooped, so I grabbed me a[n]little snooze under a tree...[w]and whaddya know, it was already this late!"
   },
   {
    "id": "00357c",

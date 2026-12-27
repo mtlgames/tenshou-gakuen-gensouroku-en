@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "本っ……[p:20]当に長話がスキな[n]じいさんだよな～[w][c:ff69030103]たまには、「始め！」の一言で[n]スタートしないもんかねぇ……",
-   "en": "Man, that old guy[p:20] REALLY loves the sound of his[n]own voice...[w][c:ff69030103]Couldn't he just say \"Begin!\" for once and get it[n]started?"
+   "en": "Man, that old guy[p:20] REALLY loves the sound of his[n]own voice...[w][c:ff69030103]Couldn't he just say \"Begin!\" for once[n]and get it started?"
   },
   {
    "id": "000180",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "山の麓で全員降ろされ、[n]各班とも指定されたポイントに[w]いち早く到達するという鍛錬だ",
-   "en": "Everybody is dropped off at the foot of the[n]mountains,[w]and each team tries to be the first to reach its[n]assigned point. That's the exercise."
+   "en": "Everybody is dropped off at the foot[n]of the mountains,[w]and each team tries to be the first to reach its[n]assigned point. That's the exercise."
   },
   {
    "id": "000249",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "誰に対しておっしゃってるんですの？[w][c:ff69050103]私は、那須乃家の人間、[p:20][n][c:ff69050203]俗人とは、鍛え方が違いますわ！！",
-   "en": "To whom do you imagine you are speaking?[w][c:ff69050103]I am a daughter of the house of Nasuno.[p:20][w][c:ff69050203]My training is on quite another level from that of[n]commoners!!"
+   "en": "To whom do you imagine you are speaking?[w][c:ff69050103]I am a daughter of the house of Nasuno.[p:20][w][c:ff69050203]My training is on quite another level from[n]that of commoners!!"
   },
   {
    "id": "0006ce",
@@ -465,7 +465,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "それにしてもタフやねんな[n]あんたらは……",
-   "en": "Gotta hand it to ya, though, you two are tough as[n]nails..."
+   "en": "Gotta hand it to ya, though, you two[n]are tough as nails..."
   },
   {
    "id": "0014ba",
@@ -647,7 +647,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "いえ、私がルートを遠く取りすぎて[n]しまったようで……[w][c:ff69050103]ご心配お掛けしました",
-   "en": "No, it was I who led us along too roundabout a[n]route...[w][c:ff69050103]I apologize for causing you concern."
+   "en": "No, it was I who led us along too[n]roundabout a route...[w][c:ff69050103]I apologize for causing you concern."
   },
   {
    "id": "001f75",
@@ -661,7 +661,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "でも、みんなゴールしてくれて[n]良かったわ～",
-   "en": "But you all made it to the goal, and that's what[n]counts!"
+   "en": "But you all made it to the goal, and[n]that's what counts!"
   },
   {
    "id": "001fdb",
@@ -682,7 +682,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "それより先生、[n]私たちの予選の結果は……",
-   "en": "More to the point, Sensei, our result in the[n]preliminaries..."
+   "en": "More to the point, Sensei, our result in[n]the preliminaries..."
   },
   {
    "id": "00207b",
@@ -716,7 +716,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "ほ……",
-   "en": "Oh..."
+   "en": "Oh... "
   },
   {
    "id": "0021b0",
@@ -842,7 +842,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そうですか、本番になるのが[n]待ち遠しいですね",
-   "en": "I see. You can hardly wait for the day to come,[n]then."
+   "en": "I see. You can hardly wait for the[n]day to come, then."
   },
   {
    "id": "0027f0",
@@ -877,7 +877,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "私ですか？　",
-   "en": "Me?"
+   "en": "Me? "
   },
   {
    "id": "002967",
@@ -1052,7 +1052,7 @@
    "speaker": "御神",
    "joined": "after",
    "jp": "なぁ、",
-   "en": "Heeey,"
+   "en": "Heeey, "
   },
   {
    "id": "0031d5",
@@ -1258,7 +1258,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "あの人の本気は[n]誰も見たコトないからね……",
-   "en": "Thing is, nobody's ever seen the President go all[n]out..."
+   "en": "Thing is, nobody's ever seen the[n]President go all out..."
   },
   {
    "id": "003b1a",
@@ -1287,7 +1287,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "なんだかんだで、[n]あんさんは、ポジティヴやなぁ",
-   "en": "Say what ya like, you're one positive gal, ya know[n]that?"
+   "en": "Say what ya like, you're one positive[n]gal, ya know that?"
   },
   {
    "id": "003c1d",

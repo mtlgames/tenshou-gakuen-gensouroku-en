@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "若林",
    "jp": "いつもの[n]一之瀬さんの調子じゃないから……[w]みんな心配してるんですよ",
-   "en": "It's just, um... you're not your usual self,[n]Ichinose-san...[w]Everybody's been worried about you."
+   "en": "It's just, um... you're not your usual[n]self, Ichinose-san...[w]Everybody's been worried about you."
   },
   {
    "id": "000241",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "う～ん……[p:20]あたしも[n]こんな調子は苦手なんだけどさ[w][c:ff69030103]きっかけがねぇ……",
-   "en": "Hmmm...[p:20] It's not like I enjoy moping around,[n]either.[w][c:ff69030103]I just need a kick to get me going, and..."
+   "en": "Hmmm...[p:20] It's not like I enjoy moping[n]around, either.[w][c:ff69030103]I just need a kick to get me going, and..."
   },
   {
    "id": "0002eb",
@@ -112,7 +112,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "おっと[r:あ]落[r:た]伍[r:しら]組と一緒にしたら悪いか……",
-   "en": "[w]Oops, guess it's not fair to lump her in with us[n]fifth-raters..."
+   "en": "[w]Oops, guess it's not fair to lump her in[n]with us fifth-raters..."
   },
   {
    "id": "00056c",
@@ -126,7 +126,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "へ？　",
-   "en": "Huh?"
+   "en": "Huh? "
   },
   {
    "id": "0005f0",
@@ -148,7 +148,7 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "それで、月詠からの[n]交歓学生なんですが……",
-   "en": "Now, about the exchange student from[n]Tsukuyomi..."
+   "en": "Now, about the exchange student[n]from Tsukuyomi..."
   },
   {
    "id": "000678",
@@ -378,7 +378,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "いずれにしても、[n]ネタを引っ張る奴だなー！",
-   "en": "Either way, this guy sure knows how to build up the[n]suspense!"
+   "en": "Either way, this guy sure knows how to[n]build up the suspense!"
   },
   {
    "id": "00117c",
@@ -586,7 +586,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ほなら、ワイとどこで[r:お]会うたんか[n]思い出せるか？",
-   "en": "Then can ya remember where it was you and me[n]met?"
+   "en": "Then can ya remember where it was[n]you and me met?"
   },
   {
    "id": "0019e5",
@@ -660,7 +660,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "まぁ、早い話が[n]今朝から迷っとったんや、ナハハ！[w]おかげで、ええ観光になったで～[w]ええかげん、くたびれて[n]木陰で、うたた寝しとったらな…[w]こない時間になっとったんや！",
-   "en": "Aw, long story short, I been lost since this mornin',[n]nahaha![w]Got some real nice sightseein' outta it, though![w]Then I got good and pooped, so I grabbed me a[n]little snooze under a tree...[w]and whaddya know, it was already this late!"
+   "en": "Aw, long story short, I been lost since this[n]mornin', nahaha![w]Got some real nice sightseein' outta it, though![w]Then I got good and pooped, so I grabbed me a[n]little snooze under a tree...[w]and whaddya know, it was already this late!"
   },
   {
    "id": "001cdc",

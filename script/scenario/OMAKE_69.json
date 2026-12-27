@@ -22,7 +22,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "[c:ff32030006000000][c:ff340300]、",
-   "en": "[c:ff32030006000000][c:ff340300],"
+   "en": "[c:ff32030006000000][c:ff340300], "
   },
   {
    "id": "000127",
@@ -95,7 +95,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふ、[p:20]それにしても、[p:55][n]気持ちよさそうな寝顔ですね",
-   "en": "Hehe,[p:20] just look at her.[p:55] She looks so peaceful in her[n]sleep."
+   "en": "Hehe,[p:20] just look at her.[p:55] She looks so[n]peaceful in her sleep."
   },
   {
    "id": "00032e",

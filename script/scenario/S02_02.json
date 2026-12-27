@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "少女(琴音)",
    "jp": "ピョン、[p:20]ピョン…[p:40][n]うっさぎが～…",
-   "en": "Hop,[p:20] hop...[p:40][n]Little bunnyyy..."
+   "en": "Hop,[p:20] hop...[p:40][n]Little bunnyyy... "
   },
   {
    "id": "0000d7",
@@ -231,7 +231,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ははっ、[p:20][c:ff340100]は[n]寂しがりやだかんね[w]あたしがいないとダメなのよ！　",
-   "en": "Haha,[p:20] well, [c:ff340100] here gets lonely real easy.[w]He's hopeless without me!"
+   "en": "Haha,[p:20] well, [c:ff340100] here gets lonely real easy.[w]He's hopeless without me! "
   },
   {
    "id": "000953",
@@ -308,7 +308,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あの……",
-   "en": "Um..."
+   "en": "Um... "
   },
   {
    "id": "000bbf",

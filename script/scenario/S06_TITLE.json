@@ -262,7 +262,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "ねえねえ、[c:ff32030003000000][c:ff340300]は何組？[p:20][n]白鳳だっけ、紅麒だっけ？",
-   "en": "Hey, hey, which team are you on,[n][c:ff32030003000000][c:ff340300]?[p:20][w]White Phoenix? Or was it Crimson Kirin?"
+   "en": "Hey, hey, which team are you[n]on, [c:ff32030003000000][c:ff340300]?[p:20][w]White Phoenix? Or was it Crimson Kirin?"
   },
   {
    "id": "0011a6",
@@ -414,7 +414,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "セメント勝負は楽しみだね？",
-   "en": "[w]A real showdown, no pulling punches! Can't wait,[n]huh?"
+   "en": "[w]A real showdown, no pulling punches![n]Can't wait, huh?"
   },
   {
    "id": "001813",

@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "男",
    "jp": "いつもこの奥津小路を贔屓にしてくれて[n]ありがとー！[w]さぁさぁ、そこのお兄さん！[n]お嬢さんのためにもがんばって！",
-   "en": "Thaaank you for always shopping here on Okutsu[n]Lane![w]Come on, you there, young man![n]Do your best for the young lady!"
+   "en": "Thaaank you for always shopping here[n]on Okutsu Lane![w]Come on, you there, young man![n]Do your best for the young lady!"
   },
   {
    "id": "0001f3",
@@ -185,7 +185,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "でも体復仙丹が残念賞の景品だって事、[n]菊宮さんは知らないんでしょうね[w]もし知っていたら……",
-   "en": "But I doubt Kikumiya-san knows that Healing[n]Elixirs are being handed out as consolation prizes.[w]If she ever found out..."
+   "en": "But I doubt Kikumiya-san knows that Healing[n]Elixirs are being handed out as consolation prizes.[w]If she ever found out... "
   },
   {
    "id": "00068b",
@@ -288,7 +288,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まさか！[p:20][n]血統ではなく、“俗”の者！？",
-   "en": "It cannot be![p:20] Not of the bloodlines at all, but a[n]\"commoner\"!?"
+   "en": "It cannot be![p:20] Not of the bloodlines at all,[n]but a \"commoner\"!?"
   },
   {
    "id": "000b76",
@@ -371,7 +371,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "そっ、総代！？[p:20][n]何を納得されているんですか！？[w]ところで、綾人様はどちらへ？",
-   "en": "P-President!?[p:20][n]What exactly do you see!?[w]More to the point, where are you going,[n]Ayahito-sama?"
+   "en": "P-President!?[p:20][n]What exactly do you see!?[w]More to the point, where are you[n]going, Ayahito-sama?"
   },
   {
    "id": "000f48",
@@ -414,7 +414,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "そうだ、[c:ff32030002000000][c:ff340300]も一緒に行こう！[p:20]　な？",
-   "en": "[w]I know! [c:ff32030002000000][c:ff340300], you come along, too![p:20] All[n]right?"
+   "en": "[w]I know! [c:ff32030002000000][c:ff340300], you come[n]along, too![p:20] All right?"
   }
  ]
 }

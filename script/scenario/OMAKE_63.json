@@ -14,7 +14,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "今、摂理乱るる時……[p:60][n]己が魂を解き放ち、[p:70]古の盟約を果たさん",
-   "en": "Now, in the hour when providence is in disarray,[p:60][w]we loose our very souls[p:70] and fulfill the ancient[n]covenant."
+   "en": "Now, in the hour when providence is in disarray,[p:60][w]we loose our very souls[p:70] and fulfill the[n]ancient covenant."
   },
   {
    "id": "000174",
@@ -56,7 +56,7 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "……やっぱり、[p:80]暦はシズナの[r:め]発[r:ざめ]動を[n]望んではいないさ",
-   "en": "...I still think[p:80] the calendar doesn't want Shizuna to[n]awaken."
+   "en": "...I still think[p:80] the calendar doesn't want[n]Shizuna to awaken."
   },
   {
    "id": "000402",
@@ -84,7 +84,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ワシはあの子達の無事を[p:30][n]祈願しておるのじゃ……",
-   "en": "here I am, praying[p:30] that those children come back[n]safe..."
+   "en": "here I am, praying[p:30] that those children[n]come back safe..."
   },
   {
    "id": "0004f2",
@@ -105,7 +105,7 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "よく、[p:40]天や時が時代を治めてるって[n]言うけど……",
-   "en": "People always say[p:40] it's heaven and time that rule the[n]ages..."
+   "en": "People always say[p:40] it's heaven and time[n]that rule the ages..."
   },
   {
    "id": "000595",
@@ -133,7 +133,7 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "鎮守人のみんなの無事を[p:40]祈ろうよ",
-   "en": "and for all the shizumori,[p:40] let's pray they come back[n]safe."
+   "en": "and for all the shizumori,[p:40] let's pray[n]they come back safe."
   },
   {
    "id": "0006a9",

@@ -434,22 +434,27 @@ NAME_LIST_PX   equ 320
 .org 0x147310
     addiu   a1, zero, 0x22
 
-; ---- speaker name plate: size 18 instead of 26, centred on the same place; v0 = half cells, 9 pixels each -------
+; ---- speaker name plate: size 18 instead of 26, in the middle of the wood; v0 = half cells, 9 pixels each --------
 .org 0x14697C
     sll     t7, v0, 3
     addu    t7, t7, v0
     sra     t7, t7, 1
-    addiu   t6, zero, 39            ; middle of the three cells the original has
+    addiu   t6, zero, 41            ; the original centres on 39; the wood goes on to the right
     subu    t7, t6, t7
 .org 0x146998
     nop
-.org 0x146A3C
+.org 0x146A3C                       ; a window that shakes
     addiu   a1, a1, 0x119
+    addiu   a3, zero, 18
+.org 0x146B24                       ; one that stands still
+    addiu   a1, zero, 0x119
+.org 0x146B34
     addiu   a3, zero, 18
 
 ; ---- character names: room for a surname of 146 units in battle (size 20), the shop (20), the party menu (17) -----
 .org 0x12B490
     addiu   t7, zero, 10            ; pixels per half cell
+    addiu   a0, zero, 0x60          ; was 0x48: a long name's first letter lay on the ring of the plate
 .org 0x12B4A4
     addiu   a1, zero, 0x119
 .org 0x12B4B0

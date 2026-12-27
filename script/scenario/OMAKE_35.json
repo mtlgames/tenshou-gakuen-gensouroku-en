@@ -84,7 +84,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "ならば、[p:30]私ひとりで出向こう[p:55][n]お前は好かぬ",
-   "en": "In that case,[p:30] I shall go alone.[p:55] You are not to my[n]liking."
+   "en": "In that case,[p:30] I shall go alone.[p:55] You are[n]not to my liking."
   },
   {
    "id": "00045d",
@@ -98,7 +98,7 @@
    "kind": "dlg",
    "speaker": "？(風間)",
    "jp": "あなたを[p:5]数百年[r:から]絡めていた[p:5]大地の力……[p:100][n]彼の地は天の力を借りております故",
-   "en": "The power of the earth[p:5] held you in its coils[p:5] for[n]centuries...[p:100][w]and that land has borrowed the power of heaven[n]besides."
+   "en": "The power of the earth[p:5] held you in its[n]coils[p:5] for centuries...[p:100][w]and that land has borrowed the power[n]of heaven besides."
   },
   {
    "id": "000523",

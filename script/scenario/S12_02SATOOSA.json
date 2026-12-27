@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "で、どうしたんじゃ？[n]ずいぶん落ち着かん様子じゃの",
-   "en": "Now then, what's troubling you? You seem terribly[n]restless."
+   "en": "Now then, what's troubling you? You[n]seem terribly restless."
   },
   {
    "id": "0001f9",
    "kind": "dlg",
    "speaker": "大津",
    "jp": "まぁ……[p:20]無理もあるまい[w]神子を名乗り、[n]法威を身につけたとはいえ、[w][c:ff69160203]やはり、お主のような若人には[n]荷が重すぎるというものだ……",
-   "en": "Well...[p:20] I can hardly blame you.[w]You may have taken the name of Divine Child, and[n]divine power along with it,[w][c:ff69160203]but it is still too heavy a load for one as young as[n]you..."
+   "en": "Well...[p:20] I can hardly blame you.[w]You may have taken the name of Divine Child, and[n]divine power along with it,[w][c:ff69160203]but it is still too heavy a load for one[n]as young as you..."
   },
   {
    "id": "000298",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "……[p:20][c:ff6a160200][c:ff340000]よ……[n]実に真摯な、いい目をしておる……[w]迷いなどない明日への希望を[n]見つめる瞳……[w][c:ff69160103]それなら全てを任せられる……",
-   "en": "...[p:20][c:ff6a160200][c:ff340000]... You have earnest eyes. Truly good[n]eyes...[w]Eyes without a trace of doubt, fixed upon the hope[n]of tomorrow...[w][c:ff69160103]With eyes like those, I can leave everything in your[n]hands..."
+   "en": "...[p:20][c:ff6a160200][c:ff340000]... You have earnest eyes.[n]Truly good eyes...[w]Eyes without a trace of doubt, fixed upon the hope[n]of tomorrow...[w][c:ff69160103]With eyes like those, I can leave[n]everything in your hands..."
   },
   {
    "id": "000437",
@@ -102,7 +102,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "緯脈絶え、殺界陣を敷かれたこの地に[n]天魔は大挙して押し寄せておる[w][c:ff69160103]使える鎮守人は、全て前線へ出した……[w][c:ff69160203]今や魔に堕ち、魔の強大な[n]験力を振るう風間と、[w]対峙できる力を残しているのは[n]お前達だけだ……[c:ff69160103]されば……",
-   "en": "The cross veins are severed,[w]the Killing Field is laid upon us, and tenma are[n]pouring into this land in droves.[w][c:ff69160103]Every shizumori fit to fight, I have sent to the[n]front...[w][c:ff69160203]Kazama has fallen to evil, and wields its[n]tremendous gen power.[w]The only ones left with the strength to face him are[n]you young ones...[c:ff69160103] And so..."
+   "en": "The cross veins are severed,[w]the Killing Field is laid upon us, and tenma are[n]pouring into this land in droves.[w][c:ff69160103]Every shizumori fit to fight, I have[n]sent to the front...[w][c:ff69160203]Kazama has fallen to evil, and wields its[n]tremendous gen power.[w]The only ones left with the strength to face him are[n]you young ones...[c:ff69160103] And so..."
   },
   {
    "id": "000739",
@@ -151,7 +151,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ふぁっはっは……",
-   "en": "Fah hah hah..."
+   "en": "Fah hah hah... "
   },
   {
    "id": "00094a",
@@ -228,14 +228,14 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "……[p:20]天照郷の邪気も頂点だな……[w]敵も待ち構えているだけではないか[p:20][n]……[p:20]郷に未練はないんだな？",
-   "en": "...[p:20]The malice over Tenshou Village has peaked,[n]too...[w]The enemy may not simply lie in wait.[p:20] ...[p:20]No regrets[n]about leaving the village?"
+   "en": "...[p:20]The malice over Tenshou Village[n]has peaked, too...[w]The enemy may not simply lie in wait.[p:20] ...[p:20]No regrets[n]about leaving the village?"
   },
   {
    "id": "000dc5",
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "……[p:20]……[p:20][c:ff78ffff780080][w][c:ff6a010200]郷は、鎮守人の方々が[n]守り抜いてくれると信じています[w][c:ff781f001e0080]私達は私達の責務を[n]全うすることが先決……[w][c:ff6a010100]……",
-   "en": "...[p:20]...[p:20][c:ff78ffff780080][w][c:ff6a010200]I believe that the shizumori will protect the village[n]to the end.[w][c:ff781f001e0080]What we must do first is fulfill the duty that is[n]ours...[w][c:ff6a010100]..."
+   "en": "...[p:20]...[p:20][c:ff78ffff780080][w][c:ff6a010200]I believe that the shizumori will protect the village[n]to the end.[w][c:ff781f001e0080]What we must do first is fulfill the[n]duty that is ours...[w][c:ff6a010100]..."
   },
   {
    "id": "000e80",
@@ -270,7 +270,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "まったく、単純でよろしいですこと[n]もっと優雅に行けませんの？[w][c:ff69050103]伝統ある天照館の一員として……",
-   "en": "Honestly, how nice it must be to be so simple. Can[n]you not go about it with a little more elegance?[w][c:ff69050103]As a member of Tenshoukan and its proud[n]tradition..."
+   "en": "Honestly, how nice it must be to be so simple. Can[n]you not go about it with a little more elegance?[w][c:ff69050103]As a member of Tenshoukan and its[n]proud tradition..."
   },
   {
    "id": "001041",
@@ -361,7 +361,7 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "各々が、やれることをやる……[p:40][n][c:ff69130203]当然でしょう！？",
-   "en": "So everybody does whatever they can do...[p:40] [c:ff69130203]Isn't that[n]obvious!?"
+   "en": "So everybody does whatever they can do...[p:40][n][c:ff69130203]Isn't that obvious!?"
   },
   {
    "id": "0014bc",
@@ -382,7 +382,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "お主の験力を[p:60]ワシの波動に併せ……",
-   "en": "Bring your gen power[p:60] into harmony with mine,[n]and..."
+   "en": "Bring your gen power[p:60] into harmony[n]with mine, and..."
   },
   {
    "id": "001581",
@@ -431,7 +431,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "今、摂理乱るる時……[p:60][n]己が魂を解き放ち、[p:70]古の盟約を果たさん",
-   "en": "Now, in the hour when providence is in disarray,[p:60][w]we loose our very souls[p:70] and fulfill the ancient[n]covenant."
+   "en": "Now, in the hour when providence is in disarray,[p:60][w]we loose our very souls[p:70] and fulfill the[n]ancient covenant."
   },
   {
    "id": "0017ca",
@@ -473,7 +473,7 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "……やっぱり、[p:80]暦はシズナの[r:め]発[r:ざめ]動を[n]望んではいないさ",
-   "en": "...I still think[p:80] the calendar doesn't want Shizuna to[n]awaken."
+   "en": "...I still think[p:80] the calendar doesn't want[n]Shizuna to awaken."
   },
   {
    "id": "001a58",
@@ -501,7 +501,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "ワシはあの子達の無事を[p:30][n]祈願しておるのじゃ……",
-   "en": "here I am, praying[p:30] that those children come back[n]safe..."
+   "en": "here I am, praying[p:30] that those children[n]come back safe..."
   },
   {
    "id": "001b48",
@@ -522,7 +522,7 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "よく、[p:40]天や時が時代を治めてるって[n]言うけど……",
-   "en": "People always say[p:40] it's heaven and time that rule the[n]ages..."
+   "en": "People always say[p:40] it's heaven and time[n]that rule the ages..."
   },
   {
    "id": "001beb",
@@ -550,7 +550,7 @@
    "kind": "dlg",
    "speaker": "安倍",
    "jp": "鎮守人のみんなの無事を[p:40]祈ろうよ",
-   "en": "and for all the shizumori,[p:40] let's pray they come back[n]safe."
+   "en": "and for all the shizumori,[p:40] let's pray[n]they come back safe."
   },
   {
    "id": "001cff",
@@ -612,7 +612,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "ここいらにいるんかいな？[w]暴走してる天照の柱だの、[n]風間はんは……",
-   "en": "Are they somewhere around here?[w]That pillar of Tenshou's that's goin' nuts, and[n]Kazama-han..."
+   "en": "Are they somewhere around here?[w]That pillar of Tenshou's that's goin' nuts,[n]and Kazama-han..."
   },
   {
    "id": "002072",
@@ -677,14 +677,14 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "カンニンやで、ホンマ[w]神の降臨か、最終兵器か解らへんが[n]こんな穴蔵でドカンはゴメンやで",
-   "en": "Oh, gimme a break, for real.[w]I dunno if it's the comin' of a god or the ultimate[n]weapon,[w]but I ain't gonna get blown sky-high in some hole[n]in the ground!"
+   "en": "Oh, gimme a break, for real.[w]I dunno if it's the comin' of a god or the[n]ultimate weapon,[w]but I ain't gonna get blown sky-high in some hole[n]in the ground!"
   },
   {
    "id": "002446",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "そのとき、[c:ff32030009000000][c:ff340300]に[n]何が託されているのか……？",
-   "en": "When that happens, what falls to[n][c:ff32030009000000][c:ff340300]...?"
+   "en": "When that happens, what falls[n]to [c:ff32030009000000][c:ff340300]...?"
   },
   {
    "id": "0024a9",
@@ -739,14 +739,14 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "神子が命賭けて動き出したってのに[p:50][n]黙ってられないでしょ",
-   "en": "The Divine Child is on the move and risking his[n]life![p:50][w]We can't just sit around twiddling our thumbs, now[n]can we?"
+   "en": "The Divine Child is on the move and[n]risking his life![p:50][w]We can't just sit around twiddling our thumbs, now[n]can we?"
   },
   {
    "id": "0027db",
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "仮にもあたしらは、[p:70][n]鎮守人だったりするんだよね",
-   "en": "Believe it or not,[p:70] we're shizumori ourselves, ya[n]know."
+   "en": "Believe it or not,[p:70] we're shizumori[n]ourselves, ya know."
   },
   {
    "id": "002825",
@@ -760,7 +760,7 @@
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "その道の世界じゃ、[p:45][n]ちょっとした有名人だよ",
-   "en": "But in our line of work,[p:45] we got ourselves a bit of a[n]name."
+   "en": "But in our line of work,[p:45] we got[n]ourselves a bit of a name."
   },
   {
    "id": "0028ea",
@@ -802,7 +802,7 @@
    "kind": "dlg",
    "speaker": "菊宮",
    "jp": "あいつさ、[p:85]どうも郷ハズレの壊れた社で[p:80][n]邪心に憑かれたらしいんだよ",
-   "en": "Seems the man[p:85] got himself possessed by somethin'[n]evil,[p:80][w]in some broken-down shrine on the edge of the[n]village."
+   "en": "Seems the man[p:85] got himself possessed[n]by somethin' evil,[p:80][w]in some broken-down shrine on the[n]edge of the village."
   },
   {
    "id": "002afb",
@@ -1081,7 +1081,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "……[p:20][c:ff6a0a0200]行ってもうた[w][c:ff690a0103]それにしても、[p:20]あの人らも[n]ここまで[r:とう]韜[r:かい]晦してたとは人が悪い……[w]元々、[r:　　　や]討魔る方々やったんやね",
-   "en": "...[p:20][c:ff6a0a0200]And off they went.[w][c:ff690a0103]Still,[p:20] that's a dirty trick, playin' dumb on us all this[n]time...[w]So they've been in the quellin' business from the[n]get-go, huh?"
+   "en": "...[p:20][c:ff6a0a0200]And off they went.[w][c:ff690a0103]Still,[p:20] that's a dirty trick, playin' dumb on[n]us all this time...[w]So they've been in the quellin' business from the[n]get-go, huh?"
   },
   {
    "id": "003aa9",
@@ -1130,7 +1130,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "丹生が、共鳴を始めているせいかも[n]しれませんね……[w][c:ff69010103]違う、[p:20]こ、[p:20]これは……[p:20]強い霊威……[p:20][n][c:ff32030001000000][c:ff340300]に匹敵するほどの！[w][c:ff69010203]くっ……",
-   "en": "Perhaps the cinnabar veins have begun to[n]resonate...[w][c:ff69010103]No,[p:20] th-[p:20]this is...[p:20] a powerful spiritual presence...[p:20] One[n]to rival [c:ff32030001000000][c:ff340300]![w][c:ff69010203]Ngh..."
+   "en": "Perhaps the cinnabar veins have[n]begun to resonate...[w][c:ff69010103]No,[p:20] th-[p:20]this is...[p:20] a powerful spiritual presence...[p:20] One[n]to rival [c:ff32030001000000][c:ff340300]![w][c:ff69010203]Ngh... "
   },
   {
    "id": "003d26",
@@ -1151,14 +1151,14 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "うっ……[p:20]師範に何か言われたんだね？",
-   "en": "Oh, man...[p:20] The Master told you something, didn't[n]he?"
+   "en": "Oh, man...[p:20] The Master told you[n]something, didn't he?"
   },
   {
    "id": "003e53",
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "ボクは彼の使者や代弁者でもなければ[n]擦り込まれているワケでもないよ[w][c:ff69100103]今、[p:20]キミ達と話しているのは紛れもない[n]ボク自身、[p:20]そして国津の託宣……",
-   "en": "I'm not his messenger, or his mouthpiece, and[n]nobody's brainwashed me, either.[w][c:ff69100103]The one who's talking to you now[p:20] is me, no one[n]else.[p:20][w]And what I'm telling you is the oracle of the earthly[n]gods..."
+   "en": "I'm not his messenger, or his mouthpiece, and[n]nobody's brainwashed me, either.[w][c:ff69100103]The one who's talking to you now[p:20] is[n]me, no one else.[p:20][w]And what I'm telling you is the oracle of[n]the earthly gods..."
   },
   {
    "id": "003ef8",
@@ -1200,7 +1200,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "わかっているよ[w]大事を前に純粋なニュートラル状態に[n]なってしまったんだろ？[w][c:ff69100103]大変だよね、霊的な均衡が[n]崩れてしまったんだから……[w][c:ff69100203]でもさ、ボクもシズナが目覚めると[n]どうなるのか見てみたい……",
-   "en": "I know.[w]Right on the brink of something so important, it's[n]been left in a state of pure neutrality, hasn't it?[w][c:ff69100103]It must be so hard, with the spiritual balance all in[n]ruins...[w][c:ff69100203]But, you know, I want to see it, too. What happens[n]when Shizuna wakes up..."
+   "en": "I know.[w]Right on the brink of something so important, it's[n]been left in a state of pure neutrality, hasn't it?[w][c:ff69100103]It must be so hard, with the spiritual[n]balance all in ruins...[w][c:ff69100203]But, you know, I want to see it, too. What happens[n]when Shizuna wakes up..."
   },
   {
    "id": "0041a6",
@@ -1305,7 +1305,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "[r:あま]天[r:つ]津が遣わし、[c:ff340000]さんが[p:60][n]ここに誕生したからです",
-   "en": "Because Heaven sent [c:ff340000]-san[p:60] to be born[n]here."
+   "en": "Because Heaven sent [c:ff340000]-san[p:60][n]to be born here."
   },
   {
    "id": "0046c2",
@@ -1333,7 +1333,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "きっとあなた達は、[p:55][n]邪神に勝利するでしょう",
-   "en": "I'm sure that all of you[p:55] will triumph over the evil[n]god."
+   "en": "I'm sure that all of you[p:55] will triumph[n]over the evil god."
   },
   {
    "id": "0047d6",
@@ -1347,7 +1347,7 @@
    "kind": "dlg",
    "speaker": "榊原",
    "jp": "でも……[p:50]もし、[p:35]失敗することになれば[p:80][n]ボクが奴を倒すでしょう……",
-   "en": "But...[p:50] if you should[p:35] fail,[p:80] then I'll bring him down[n]myself..."
+   "en": "But...[p:50] if you should[p:35] fail,[p:80] then I'll bring[n]him down myself..."
   },
   {
    "id": "004864",
@@ -1480,7 +1480,7 @@
    "kind": "dlg",
    "speaker": "？",
    "jp": "傷つけ合い[n]そしていたわり合う[w]さすがに若いな、諸君……",
-   "en": "You wound one another, and then you comfort one[n]another.[w]How very young you are, all of you..."
+   "en": "You wound one another, and then you[n]comfort one another.[w]How very young you are, all of you..."
   },
   {
    "id": "0050b5",
@@ -1556,7 +1556,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "美沙紀だなんて……[w]なれなれしく[n]呼ばないでいただけます……",
-   "en": "\"Misaki,\" you say...[w]I will thank you not to address me with such[n]familiarity..."
+   "en": "\"Misaki,\" you say...[w]I will thank you not to address me with[n]such familiarity..."
   },
   {
    "id": "0053f6",
@@ -1605,14 +1605,14 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "すぐに郷への包囲陣を[n]解いて下さいませんか？[w]今なら、まだ……",
-   "en": "Will you not lift the encirclement of the village at[n]once?[w]Even now, it may yet..."
+   "en": "Will you not lift the encirclement of[n]the village at once?[w]Even now, it may yet..."
   },
   {
    "id": "0056ef",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふははははは、つまらん！[n]つまらんぞ、結！[w]それでは綾人の様ではないか！[n]それもこれもくだらん時間かせぎ……か",
-   "en": "Hahahahaha, how tiresome! How tiresome you are,[n]Yui![w]Why, you might be Ayahito himself! And all of it no[n]more than a paltry bid for time...?"
+   "en": "Hahahahaha, how tiresome! How[n]tiresome you are, Yui![w]Why, you might be Ayahito himself! And all of it no[n]more than a paltry bid for time...?"
   },
   {
    "id": "00577a",
@@ -1640,21 +1640,21 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "包囲陣も解けたようですね[w]この世の成り立ち…五行に[n]己の存在まで加えて六芒星としたまでは[w]素敵な浪漫でしたけれども[n]それも潰えました",
-   "en": "It seems the encirclement has been lifted as well.[w]The very workings of this world...[w]To the five phases you added your own existence,[n]and made of them a hexagram.[w]It was a lovely, romantic dream, but it has come to[n]nothing."
+   "en": "It seems the encirclement has been lifted as well.[w]The very workings of this world...[w]To the five phases you added your own existence,[n]and made of them a hexagram.[w]It was a lovely, romantic dream, but it has[n]come to nothing."
   },
   {
    "id": "005934",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "ふははははははは、解ったぞっ[n]そうか、彩女に隼人か……",
-   "en": "Hahahahahahaha, now I see! So it was Ayame, and[n]Hayato..."
+   "en": "Hahahahahahaha, now I see! So it was[n]Ayame, and Hayato..."
   },
   {
    "id": "00597e",
    "kind": "dlg",
    "speaker": "風間",
    "jp": "まだだ……[n]まだ終わりじゃない……[w]丹生の鎮火には驚いたが、[n]少しばかり遅かったようだな[w]冥府の扉は、後一押しという[n]ところまできている……[w]そして、私の前に[n]お前達がいる……",
-   "en": "Not yet... It is not over yet...[w]I did not foresee the quenching of the cinnabar, but[n]I fear you were a little too late.[w]One last push, and the gates of the underworld will[n]open...[w]And here, before me, stand all of you..."
+   "en": "Not yet... It is not over yet...[w]I did not foresee the quenching of the cinnabar, but[n]I fear you were a little too late.[w]One last push, and the gates of the[n]underworld will open...[w]And here, before me, stand all of you..."
   },
   {
    "id": "005a37",
@@ -1668,7 +1668,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "あんた……[n]総代はんの師匠かなんか知らんけど……[w]いいトシこいて[n]未来を弄ぶような火遊びは[w]度を越しているどころか……[n]ちょっと、イタイ言動でっせ！",
-   "en": "Listen, you... I don't care if you're President-han's[n]master or what...[w]but a grown man your age, playin' with fire and[n]messin' with everybody's future?[w]That ain't just crossin' the line... Pal, it's downright[n]embarrassin'!"
+   "en": "Listen, you... I don't care if you're President-han's[n]master or what...[w]but a grown man your age, playin' with fire and[n]messin' with everybody's future?[w]That ain't just crossin' the line... Pal, it's[n]downright embarrassin'!"
   },
   {
    "id": "005b50",
@@ -1773,7 +1773,7 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "験力を突き詰めた究極の法威……[p:80][n]体が、[p:70]熱い……[p:70]焼けるようだっ！！",
-   "en": "Gen, pursued to its very end, the ultimate divine[n]power...[p:80][w]My body...[p:70] so hot...[p:70] It is as though I am burning[n]alive!!"
+   "en": "Gen, pursued to its very end, the[n]ultimate divine power...[p:80][w]My body...[p:70] so hot...[p:70] It is as though I[n]am burning alive!!"
   },
   {
    "id": "006195",
@@ -1815,7 +1815,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "全ては[c:ff32030001000000][c:ff340300]と共に……[w]行きましょう、[n]私達の真世紀のために……",
-   "en": "Whatever comes, we face it together with[n][c:ff32030001000000][c:ff340300]...[w]Let us go. For the sake of our own True Century..."
+   "en": "Whatever comes, we face it together[n]with [c:ff32030001000000][c:ff340300]...[w]Let us go. For the sake of our own True Century..."
   },
   {
    "id": "006534",
@@ -1935,7 +1935,7 @@
    "kind": "dlg",
    "speaker": "御神",
    "jp": "せやろか？……[w]そうやったら、解りやすうに[n]言えばええのに……[w][c:ff690a0103]素直やないのぉ",
-   "en": "Ya think so...?[w]If that's it, he oughta just come out and say it[n]plain...[w][c:ff690a0103]The guy's just gotta be difficult."
+   "en": "Ya think so...?[w]If that's it, he oughta just come out[n]and say it plain...[w][c:ff690a0103]The guy's just gotta be difficult."
   },
   {
    "id": "006c87",
@@ -1949,7 +1949,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "それに…終わったらお腹空いたよ！[w]生きてる実感ってヤツかな？[c:ff781c001e0080][w]やり遂げたんだね、あたしら！[n]なっ、[c:ff32030003000000][c:ff340300]！",
-   "en": "And anyway... now that it's over, I'm starving![w]I guess this is what being alive feels like?[c:ff781c001e0080][w]We did it, you guys! We really did it! Right,[n][c:ff32030003000000][c:ff340300]!?"
+   "en": "And anyway... now that it's over, I'm starving![w]I guess this is what being alive feels like?[c:ff781c001e0080][w]We did it, you guys! We really did it![n]Right, [c:ff32030003000000][c:ff340300]!?"
   },
   {
    "id": "006dc2",
@@ -1999,7 +1999,7 @@
    "speaker": "琴音",
    "joined": "after",
    "jp": "[c:ff32030006000000][c:ff340300]、",
-   "en": "[c:ff32030006000000][c:ff340300],"
+   "en": "[c:ff32030006000000][c:ff340300], "
   },
   {
    "id": "00715e",
@@ -2072,7 +2072,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ふふ、[p:20]それにしても、[p:55][n]気持ちよさそうな寝顔ですね",
-   "en": "Hehe,[p:20] just look at her.[p:55] She looks so peaceful in her[n]sleep."
+   "en": "Hehe,[p:20] just look at her.[p:55] She looks so[n]peaceful in her sleep."
   },
   {
    "id": "007365",
@@ -2086,7 +2086,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "あれから三日間……[p:20][n]私たちは魂が抜けたかのように眠り[w]そして、またいつもと変らぬ日々を[n]過ごしていた[w]でも少しだけ……[w]「[r:こう]庚[r:しん]辰[r:てん]天[r:ま]魔の[r:へん]変」と呼称されることに[n]なった今回の騒動がもたらした、[w]達成感と充実感は、めいめいに、ほんの[n]少しだけ、成長の証を感じさせていた[w]それがオトナへの階段かもしれない",
-   "en": "For three days after that...[p:20] we slept as though our[n]souls had slipped away.[w]And then we went back to spending our days just as[n]we always had.[w]Except that, just a little...[w]this turmoil, which had come to be called the[n]\"Koushin Tenma Incident,\"[w]had left us with a sense of accomplishment and[n]fulfillment.[w]In it, each of us could feel, if only faintly, a sign[n]that we had grown.[w]Perhaps those are the stairs one climbs to become[n]an adult."
+   "en": "For three days after that...[p:20] we slept as though our[n]souls had slipped away.[w]And then we went back to spending our days just as[n]we always had.[w]Except that, just a little...[w]this turmoil, which had come to be called the[n]\"Koushin Tenma Incident,\"[w]had left us with a sense of[n]accomplishment and fulfillment.[w]In it, each of us could feel, if only faintly, a sign[n]that we had grown.[w]Perhaps those are the stairs one climbs to become[n]an adult."
   },
   {
    "id": "0076a3",
@@ -2166,7 +2166,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "シズナはその力を見たがっているはず[n]ようやく思い出した……[w]邪を、黄泉を、鎮める力さえあれば[n]彼女は目覚めない……[w]かごめかごめに込められた[n]シズナの心……",
-   "en": "Shizuna must want to see that power. It's finally[n]come back to me...[w]As long as there's a power that can quell evil, that[n]can quell Yomi, she won't awaken...[w]Shizuna's heart, put into the words of \"Kagome,[n]kagome\"..."
+   "en": "Shizuna must want to see that power. It's finally[n]come back to me...[w]As long as there's a power that can quell evil, that[n]can quell Yomi, she won't awaken...[w]Shizuna's heart, put into the words of[n]\"Kagome, kagome\"..."
   },
   {
    "id": "007da4",

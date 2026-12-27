@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "大津",
    "jp": "おわ！？　なっ、[p:20]なんじゃ[n]びっくりさせおって！[w]ヌシ……[p:20]いつからそこにいた？[w][c:ff69160103]ゴホン……[p:20]まあ、それはそれとして……[p:20][n][c:ff69160203]これからお役目に向かうそうじゃな[w]綾人も出るそうじゃから[n]心配はしとらんが……",
-   "en": "Whoa!? Wh-[p:20]what's this![n]Don't frighten an old man so![w]You there...[p:20] How long have you been standing[n]there?[w][c:ff69160103]Ahem...[p:20] Well, be that as it may...[p:20][n][c:ff69160203]You are off to do your duty now, I hear.[w]Ayahito is going, too, they tell me, so I have no[n]worries on that score, but..."
+   "en": "Whoa!? Wh-[p:20]what's this![n]Don't frighten an old man so![w]You there...[p:20] How long have you been[n]standing there?[w][c:ff69160103]Ahem...[p:20] Well, be that as it may...[p:20][n][c:ff69160203]You are off to do your duty now, I hear.[w]Ayahito is going, too, they tell me, so I have no[n]worries on that score, but..."
   },
   {
    "id": "0001cc",
@@ -60,7 +60,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "これの細かい絡繰りは、こうだ[w][c:ff69020103]北北東に霊峰富士、[p:20]西北西に樹海、[p:20][n]東南東に昇竜川、[p:20]南東南に朱雀門……[w][c:ff69020203]自然と陰陽道を最大限に活用することで[p:20][n]郷全体に巨大な結界を張り巡らせている",
-   "en": "here is how the thing actually works.[w][c:ff69020103]Sacred Mt. Fuji to the north-northeast,[p:20] the Sea of[n]Trees to the west-northwest,[p:20][w]the Rising Dragon River to the east-southeast,[p:20] the[n]Suzaku Gate to the south-southeast...[w][c:ff69020203]By making the fullest use of nature and[n]onmyoudou,[p:20][w]we keep a gigantic barrier spread over the entire[n]village."
+   "en": "here is how the thing actually works.[w][c:ff69020103]Sacred Mt. Fuji to the north-northeast,[p:20] the Sea of[n]Trees to the west-northwest,[p:20][w]the Rising Dragon River to the east-southeast,[p:20] the[n]Suzaku Gate to the south-southeast...[w][c:ff69020203]By making the fullest use of nature[n]and onmyoudou,[p:20][w]we keep a gigantic barrier spread over[n]the entire village."
   },
   {
    "id": "000514",
@@ -81,7 +81,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "天魔達もまた、自然の摂理から[n]生み出された者達……[w]結界という超自然の力を持って、[n]超自然の災害を抑えているわけですが[w]これだけ大きな規模ですと、[p:20]やはり[n]すべてを封ずるまでには至りません[w][c:ff69010203]わずかな隙間から、[p:20]魑魅や霊魂といった[n]低級天魔が紛れ込み、蠢いています[w]また、[p:20]自然の理から生まれた者に、[n]勧善懲悪というものはありません",
-   "en": "the tenma, too, are beings born of the laws of[n]nature...[w]With the supernatural power of a barrier, we hold[n]supernatural disasters in check.[w]On so great a scale, however,[p:20] not everything can be[n]sealed.[w][c:ff69010203]Through the slightest gaps,[p:20] lesser tenma such as[n]goblins and wandering spirits slip in and stir.[w]What is more,[p:20][w]for those born of nature's order, there is no such[n]thing as rewarding good and punishing evil."
+   "en": "the tenma, too, are beings born of the[n]laws of nature...[w]With the supernatural power of a barrier, we hold[n]supernatural disasters in check.[w]On so great a scale, however,[p:20] not[n]everything can be sealed.[w][c:ff69010203]Through the slightest gaps,[p:20] lesser tenma such as[n]goblins and wandering spirits slip in and stir.[w]What is more,[p:20][w]for those born of nature's order, there is no such[n]thing as rewarding good and punishing evil."
   },
   {
    "id": "00070a",
@@ -95,7 +95,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "つまり、喩えるならば……[w][c:ff69020103]あまりにも強力な殺虫剤は[n]有益な虫や菌まで殺してしまう……[w][c:ff69020203]と、いう感じなんだが……",
-   "en": "In other words, if I were to compare it to[n]something...[w][c:ff69020103]Too strong an insecticide kills even the useful[n]insects and microbes...[w][c:ff69020203]It's something like that, but..."
+   "en": "In other words, if I were to compare[n]it to something...[w][c:ff69020103]Too strong an insecticide kills even the useful[n]insects and microbes...[w][c:ff69020203]It's something like that, but... "
   },
   {
    "id": "000827",
@@ -123,7 +123,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "うむ、[p:20]今はそうだ、と答えておこう[n][c:ff58020480]だが、[p:20]それだけで我々、執行……",
-   "en": "Mm.[p:20] For now, let me answer yes.[n][c:ff58020480]But[p:20] that isn't all that we, the Executive..."
+   "en": "Mm.[p:20] For now, let me answer yes.[n][c:ff58020480]But[p:20] that isn't all that we, the Executive... "
   },
   {
    "id": "000929",
@@ -320,7 +320,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "まったく、お前らは[n]意識を戦う方へ集中させおって！",
-   "en": "Honestly, all you lot could think about was the[n]fighting!"
+   "en": "Honestly, all you lot could think about[n]was the fighting!"
   },
   {
    "id": "00120e",
@@ -567,7 +567,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "次は美沙紀ちゃんと組んでもらうからね",
-   "en": "[w]Next time, you'll be teaming up with Misaki-chan,[n]okay?"
+   "en": "[w]Next time, you'll be teaming up with[n]Misaki-chan, okay?"
   },
   {
    "id": "001abf",
@@ -630,7 +630,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "……[p:20][c:ff6a020200]血統子息ということか？[w][c:ff69020103]天魔と戦うのに[n]そんな理屈は関係ないだろう",
-   "en": "...[p:20][c:ff6a020200]You mean because she's from one of the old[n]bloodlines?[w][c:ff69020103]What does that have to do with fighting tenma?"
+   "en": "...[p:20][c:ff6a020200]You mean because she's from one of[n]the old bloodlines?[w][c:ff69020103]What does that have to do with fighting tenma?"
   },
   {
    "id": "001e47",

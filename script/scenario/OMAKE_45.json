@@ -35,7 +35,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "……九条　綾人に手をつけたのは[n]失敗ね、[p:30][r:リー]梨[r:ホァ]華",
-   "en": "...Laying hands on Ayahito Kujou was a mistake,[p:30] Li[n]Hua."
+   "en": "...Laying hands on Ayahito Kujou was a[n]mistake,[p:30] Li Hua."
   },
   {
    "id": "00029d",
@@ -43,7 +43,7 @@
    "speaker": "嘉瀬",
    "joined": "after",
    "jp": "一体、ナニを企んでるの？[w]そろそろ",
-   "en": "What on earth are you people plotting?[w]Isn't it about time"
+   "en": "What on earth are you people plotting?[w]Isn't it about time "
   },
   {
    "id": "0002d0",
@@ -305,7 +305,7 @@
    "kind": "dlg",
    "speaker": "？(飛河)",
    "jp": "それが、[p:50]あなたの[n][r:こ]月[r:こ]詠でのケジメなのか？",
-   "en": "Is that[p:50] how you settle your accounts here at[n]Tsukuyomi?"
+   "en": "Is that[p:50] how you settle your accounts[n]here at Tsukuyomi?"
   },
   {
    "id": "000cc4",

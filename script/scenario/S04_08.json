@@ -47,7 +47,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "先生、そろそろ演武場に[n]移動する時間ですわ[w][c:ff69050103]その前に、菊宮堂にも[n]寄りたいですし……",
-   "en": "Sensei, it is nearly time for us to proceed to the[n]arena.[w][c:ff69050103]And I should like to call at Kikumiya-dou before[n]that..."
+   "en": "Sensei, it is nearly time for us to[n]proceed to the arena.[w][c:ff69050103]And I should like to call at[n]Kikumiya-dou before that..."
   },
   {
    "id": "000345",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "先生、御神くんは転入したてですし、[n][c:ff32030001000000][c:ff340300]と那須乃の連係も……",
-   "en": "Sensei, Mikami-kun has only just transferred here,[w]and the teamwork between [c:ff32030001000000][c:ff340300] and[n]Nasuno..."
+   "en": "Sensei, Mikami-kun has only just transferred here,[w]and the teamwork between[n][c:ff32030001000000][c:ff340300] and Nasuno..."
   },
   {
    "id": "000646",
@@ -119,7 +119,7 @@
    "speaker": "山吹",
    "joined": "after",
    "jp": "いいえ、紫上参事、甘えは禁物よ[w][c:ff69180103]「天魔に[r:お]会うては、天魔を斬り……[n]　仏に会うては、仏を斬り」[w]「ヨソ者に会うては、そいつを斬る」",
-   "en": "No, Councilor Shinokami, going easy is a big[n]no-no![w][c:ff69180103]\"Meet a tenma, slay the tenma...[n]Meet the Buddha, slay the Buddha.\"[w]\"Meet an outsider, slay HIM!\""
+   "en": "No, Councilor Shinokami, going[n]easy is a big no-no![w][c:ff69180103]\"Meet a tenma, slay the tenma...[n]Meet the Buddha, slay the Buddha.\"[w]\"Meet an outsider, slay HIM!\""
   },
   {
    "id": "00072d",

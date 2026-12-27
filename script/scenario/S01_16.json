@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "やはり、俺の目に[n]狂いは無かっただろう？",
-   "en": "You see? My eye for people is as sharp as ever, isn't[n]it?"
+   "en": "You see? My eye for people is as sharp[n]as ever, isn't it?"
   },
   {
    "id": "0000dd",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "なんで今、そんな[n]おとぎ話のキャラ話になるわけ？",
-   "en": "Why are we suddenly talking about fairy-tale[n]characters?"
+   "en": "Why are we suddenly talking about[n]fairy-tale characters?"
   },
   {
    "id": "000481",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "お前らなら信じられるだろうが……[w][c:ff69020103]このニッポンには、[n]退魔を専門とする機関がある[w]鎮守人も、その機関に所属し、[n]リアルに存在しているのだ",
-   "en": "After what you've seen, you should have no trouble[n]believing this...[w][c:ff69020103]Here in Japan, there is an agency that specializes in[n]exorcism.[w]The shizumori belong to that agency, too. They're[n]very real."
+   "en": "After what you've seen, you should have no trouble[n]believing this...[w][c:ff69020103]Here in Japan, there is an agency that[n]specializes in exorcism.[w]The shizumori belong to that agency, too. They're[n]very real."
   },
   {
    "id": "000760",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "夏っちゃんの話は、[n]解りにくかったけど……[w][c:ff69030103]つまり……[p:20]執行部に入部ってことは……",
-   "en": "Nacchan's explanation was kinda hard to follow,[n]but...[w][c:ff69030103]So basically...[p:20] joining the Committee means..."
+   "en": "Nacchan's explanation was kinda[n]hard to follow, but...[w][c:ff69030103]So basically...[p:20] joining the Committee means..."
   },
   {
    "id": "000a7d",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "九条",
    "jp": "それとも、[p:20]一度ヘマして臆したか？",
-   "en": "Or is it[p:20] that you botched things once and lost your[n]nerve?"
+   "en": "Or is it[p:20] that you botched things once[n]and lost your nerve?"
   },
   {
    "id": "000bd6",
@@ -400,7 +400,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "公認でバケモン、はっ倒せるしね！",
-   "en": "[w]And we get to whup monsters with official[n]approval!"
+   "en": "[w]And we get to whup monsters with[n]official approval!"
   },
   {
    "id": "00108b",
@@ -449,7 +449,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "それでは、改めて……[w]せんせーはココの顧問で、[p:20][n]山吹　夏子です",
-   "en": "All right then, once more, properly...[w]Teacher is the faculty adviser here,[p:20] Natsuko[n]Yamabuki!"
+   "en": "All right then, once more, properly...[w]Teacher is the faculty adviser here,[p:20][n]Natsuko Yamabuki!"
   },
   {
    "id": "00123e",

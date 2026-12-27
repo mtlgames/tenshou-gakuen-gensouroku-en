@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "さすが、我が愛弟子・綾人、[p:20][n]神子と呼ばれた男ですなあ[w]まあ、心配はいりますまい[w]あやつめの魂、迷っております故、[p:20][n]容易に甦生はいたしますまい",
-   "en": "That is my beloved pupil Ayahito for you.[p:20][n]They did not call him a Divine Child for nothing.[w]Still, there is no cause for concern.[w]His soul has lost its way.[p:20] He will not easily return to[n]life."
+   "en": "That is my beloved pupil Ayahito for you.[p:20][n]They did not call him a Divine Child for nothing.[w]Still, there is no cause for concern.[w]His soul has lost its way.[p:20] He will not[n]easily return to life."
   },
   {
    "id": "0002ef",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "法眼",
    "jp": "そうであったか……[n]あやつの、あやかしの術なのか",
-   "en": "So that is how it was... Some uncanny art of his,[n]then?"
+   "en": "So that is how it was... Some uncanny[n]art of his, then?"
   },
   {
    "id": "0003a0",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "風間",
    "jp": "（榊原　拓実以外に、存在するのか）[w][c:ff690f0103]（卦の示すより、天も早く[n]　動いているのかもしれんな）",
-   "en": "(Could there be another, besides Takumi[n]Sakakibara?)[w][c:ff690f0103](Heaven, too, may be moving sooner than the[n]divination shows.)"
+   "en": "(Could there be another, besides[n]Takumi Sakakibara?)[w][c:ff690f0103](Heaven, too, may be moving sooner than the[n]divination shows.)"
   },
   {
    "id": "00067c",

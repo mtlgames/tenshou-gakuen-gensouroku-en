@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "ようやく、校内も落ち着いて[n]きましたが……[w]まだまだ緯脈の問題も[n]解決しておらず、[w]いつ何時、討魔の必要が[n]あるやもしれません",
-   "en": "The school has at last begun to settle down...[w]but the matter of the cross veins is still far from[n]resolved,[w]and a quelling may become necessary at any[n]moment."
+   "en": "The school has at last begun to settle down...[w]but the matter of the cross veins is still[n]far from resolved,[w]and a quelling may become necessary[n]at any moment."
   },
   {
    "id": "0001b9",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "やはり、[c:ff32030001000000][c:ff340300]も[n]同意見だったとは、うれしいです",
-   "en": "I am glad to know that you are of the same mind,[n][c:ff32030001000000][c:ff340300]."
+   "en": "I am glad to know that you are of the same[n]mind, [c:ff32030001000000][c:ff340300]."
   },
   {
    "id": "000373",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "浮かれてはいられませんよ、[n][c:ff32030001000000][c:ff340300]……",
-   "en": "This is no time to be lighthearted,[n][c:ff32030001000000][c:ff340300]..."
+   "en": "This is no time to be[n]lighthearted, [c:ff32030001000000][c:ff340300]..."
   },
   {
    "id": "0004d2",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、我々の進む道は[n]決まったはずですよ",
-   "en": "But the path we are to take has already been[n]decided."
+   "en": "But the path we are to take has[n]already been decided."
   },
   {
    "id": "0006d4",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "しかし、我々の進む道は[n]決まったはずですよ",
-   "en": "But the path we are to take has already been[n]decided."
+   "en": "But the path we are to take has[n]already been decided."
   },
   {
    "id": "000741",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "前向きに現在の危機に備えましょう",
-   "en": "but let us look ahead and prepare for the present[n]crisis."
+   "en": "but let us look ahead and prepare for[n]the present crisis."
   },
   {
    "id": "000858",
