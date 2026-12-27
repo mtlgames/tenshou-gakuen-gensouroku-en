@@ -7,7 +7,7 @@ are unchanged. Movies with text show English.
 
 ## What you need
 
-Your own dump of the Japanese disc (SLPM-66382, v2.01). The patch contains no game data.
+Your own dump of the Japanese disc (SLPM-66382, v2.01). The patch alone is not playable.
 
 Original ISO: {BASE}
 

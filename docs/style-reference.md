@@ -41,7 +41,7 @@ A line any speaker could have said is a mistake. The markers on the left must tu
 | Ayahito | そう簡単にドラマは成立させないぜ？ | You don't get your big dramatic scene that easily. |
 | Yuina | 笑い事ではありません！ | This is no laughing matter! |
 | Yuina (fighting) | 祓ってしんぜよう！　お覚悟！ | I shall cleanse you! Prepare yourself! |
-| Misaki | 借りにさせてあげますわ | I shall permit you to be in my debt. |
+| Misaki | 借りにさせてあげますわ | I shall permit you to hold it over me. |
 | Houzouin | 一度で覚えんかい、かなえじゃい！ | Get it right the first time, lad! It's KanaE! |
 | Kotone | うらんでやるぞぉ～！ | Koto's gonna curse youuu! |
 | Mikami | ワイや、ワイ！ | It's me, pal! Me! |
