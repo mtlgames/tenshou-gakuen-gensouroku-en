@@ -21,3 +21,4 @@ One line each: the reference file it belongs in, then the fact.
 - `assets/batches.py`: importing a name list by Japanese overwrites places where the same word is something else (森: a person and a place). Allow a row per kind of box.
 - Agents that share a scratchpad overwrite each other's helper files: tell each to prefix its own.
 - `references/pipeline.md` §Width gate: a width check per string misses rows that several strings share (a pause, voice or jump between them leaves the cursor). Walk every script path and carry the row's width and number (`width_gate.walk_rows`).
+- `references/emulator-qa.md` §Agent playtest (PS2): PCSX2 holds the ISO open, so a build during playtests fails ("Cannot open or create output image file"): give playtesters a copy. Their long batches also outlast their own turn, and they report "waiting" several times before the real report.

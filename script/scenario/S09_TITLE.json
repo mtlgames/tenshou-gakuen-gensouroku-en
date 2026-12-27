@@ -118,14 +118,14 @@
    "kind": "dlg",
    "speaker": "石見",
    "jp": "食い付いてきましたね、[n]さすが験力使い……[w][c:ff6a170100]……[p:20][c:ff6a170200][r:れき]暦[r:めい]明[r:どう]洞の[r:れん]練を知っていますか？",
-   "en": "You took the bait. Trust a wielder of gen power to[n]do so...[w][c:ff6a170100]...[p:20][c:ff6a170200]Do you know of the trial held in Rekimei Cave?"
+   "en": "You took the bait. That's a wielder of gen[n]power for you...[w][c:ff6a170100]...[p:20][c:ff6a170200]Do you know of the trial held in Rekimei Cave?"
   },
   {
    "id": "000822",
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "？　[p:20]れきめい……？",
-   "en": "?[p:20] Reki-what...?"
+   "en": "Huh? Reki-what...?"
   },
   {
    "id": "000852",

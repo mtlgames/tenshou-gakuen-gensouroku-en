@@ -9,6 +9,10 @@ Playtest reports of 2026-12-28 (agents, episodes 1-12, from episode-opening stat
 - [x] (fixed) Settings: the button icon covered the "R" of "Restore the default settings".
 - [x] (fixed) Episode 3: the mishearing pun on "exchange student" ("ex-stench").
 - [x] (fixed) Episode 5: a page opened on "huh...?".
+- [x] (fixed) Episode 7: a lost line break left a stray "..." on Kaze's line.
+- [x] (fixed) Episode 8: missing comma in the opening narration. Episode 9: Iwami's "Trust ... to do so".
+- [x] (ruled) "... in Slot 1, formatting was successful.": the game joins a shared prefix to each result.
+- [x] (ruled) Saves made from an episode-opening state show "Episode 1": the playtest warp skips the episode counter.
 - [x] (ruled) Episode VII card: the "Japanese" flashing during the reveal is "Dark Clouds" squeezed by the card's
   animation; no picture on the built disc still has a Japanese original's pixels.
 - [x] (ruled) Opening credits: soft patches where the Japanese credits were rubbed off a moving, textured picture; a
