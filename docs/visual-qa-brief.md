@@ -56,6 +56,7 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - `menu/` and `picture/` sheets: several moments of one route, left to right, top to bottom; a half-faded or moving
   picture is caught in its animation.
 - A picture's viewer leaves out windows shown on an earlier sheet, so a sentence may go on where you cannot see it.
+  So with a line before a choice ("You'll drop off so fast," goes on in its last page).
 - `movie/` sheets: frames of the redrawn movies, in order; fades and motion blur are the movie's. Where Japanese letters flew
   over a moving picture they are rubbed out for a few frames and leave soft smudges: fine, unless a letter can still be read.
   Kanji that fly about as a combination skill's own effect stay, with an English caption (D16). Staff and cast names are
@@ -73,13 +74,16 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   goes on over the numbered `extras_char_*` sheets. "7: Chrysanthemum Festival" drops "Episode" for want of room.
   Long biography pages scroll by one line, so a line shows twice; a portrait may cover the end of "Characters".
 - `menu/battle_result`: the small Japanese list on the first tile is the developers' own menu, opened by our tool to end
-  the battle; no player sees it. `record/message`: "-san, is it?" follows a name put in by the game, "Obtained ???." is so
+  the battle; no player sees it. Its numbers and item name spin before they stop: a tile may catch two names in one. `record/message`: "-san, is it?" follows a name put in by the game, "Obtained ???." is so
   in the Japanese. "Tsukuyomi's Quelling" (a stage title) uses Tenshoukan's word on purpose, as the Japanese does.
 - "BATTLE START" and "BATTLE OVER" read downwards, turned 90 degrees; their pieces fly in one by one.
 - `menu/name*`: "AAAA" is typed by our tool to fill the fields; a full field draws its name smaller on purpose. So does a
   102-pixel box in the shop and the affinity reading ("Tamagami", "Sakakibara"). At that size an A shows little crossbar.
+- "Yabe, maybe?" is a slip of the speaker in the Japanese too (矢倍 for 安倍). The stretched "TEEEEEETH!!!!" stands alone on
+  its line on purpose. ". . . . . ." is a silence. "elders of the village" (郷のご老人達) are not the Elders (長老衆).
+  "the rear Demon Gate" has its capitals where tenma are spoken of in the same breath. "fir--" / "--st?" is one speaker cut off by the next. An item list without items has one empty highlighted row.
 - "Hades" is 冥府, "Yomi" is 黄泉: two words in the Japanese too. The chosen element icon grows over its neighbours in the
-  tamagami shop, and the box of "Affinity" in battle is empty while a character has no bonus: both as in the Japanese.
+  tamagami shop, its Orbs panel opens over the character's name, and the box of "Affinity" in battle is empty while a character has no bonus: both as in the Japanese.
 - `menu/plate_*`: a few lines of one speaker, started in the middle of a scene, to show the name plate.
 - A tile with a blank first row: in the game the line above it is still on the screen (the text joins it).
 - Several speakers under one name plate, as in the Japanese (one message quotes the others).

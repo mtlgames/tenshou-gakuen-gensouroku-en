@@ -2,7 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: next.
+- **Phase:** 9. Release: next (`tools/release.py` is still to be copied from the skill's `assets/`).
+- **Phase 8 passed (2026-12-27):** every line of the scripts, menus, records, pictures and movies seen in the emulator on one
+  build, every contact sheet with a codex verdict (`qa_gate.py check`); `tools/coverage.py`: no line unseen but those
+  `docs/text_unshown.tsv` explains, and none drawn beside the screen.
+  - Tours: `tools/tour.py state|play|sheets` (scripts, ~50 min), then in this order `tools/menus.py` (rows in
+    `tools/debug/menus.tsv`), `tools/records.py`, `tools/moviesheets.py`. Never run `menus.py` and `records.py` at the same
+    time: they make the same savestates. A run whose files did not change is skipped; any new code or font repeats all.
+  - After a new tour: `qa_gate.py init .. --build build/gensouroku_en.iso --glob "*.png"`, `todo`, `vqa.py codex`.
+    A sheet with the same pixels keeps its verdict.
+  - Found and fixed last: "Tamagami", Sakakibara and Wakabayashi were invisible in the shop's boxes and in the affinity
+    reading (`docs/re/font.md`, "Centred text").
 - **Phase 7 passed (2026-12-27):** `tools/gate.py` (tests, `batches.py check`, width gate, `docs/polish.md`, build,
   audit, leftover scan, smoke). The harness's review of the phase (3 Important) is fixed:
   - `tools/audit.py`: every changed byte of the disc accounted for (exe and SYSTEM.DAT by `romdiff.py --writes`, asm
@@ -20,17 +30,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     page where they join (D23). Typed names wider than their field are drawn smaller (D22: name entry, ranking list).
   - Open Minor findings (both reviews): the pre-commit hook does not lint the script; short last lines are not
     flagged; the hook check ignores branches into replaced blocks; the disc audit skips padding after a file's end.
-  - For phase 8: the ranking list with a typed 20-letter name has not been seen in the game.
 - **Phase 6 passed (2026-12-26):** every line is English (12678 unique), reviewed per batch and per chapter by codex (reports and
   verdicts in `work/qa/story/`, gitignored; findings turned down, with reasons: `reports/*.settled.txt`). A changed line re-opens its
   chapter: `batches.py check` compares the script as it is now with the reviewed chapters and says when to run
   `tools/review.py story`. 214 pictures and every movie with Japanese text redrawn, 36 pictures kept (`gfx/rows.tsv`).
   The harness's second review of the phase (8 findings) is fixed, the changed screens checked from cold boots.
   Seen in the game: title, extras, album, dialogue, training menu, party setup, a combination movie (507) from the disc.
-- **For phase 8 to look at:** lines the game puts the hero's name into (battle maps 03, 10, 15, 19, 23, 25-27, 30, 32, 33: they start
-  or end with `,` `'s` `--` on purpose); names of 9+ letters on plates and in the backlog; summon movies 024, 046, 147, 166, 213, 302
-  and OPENING frames 74-90 (smudges where letters flew); 魂・手 / 魂・自 = "Manual / Auto" is a guess (battle panel);
-  an album title with a comma; save files' places; the ending movie.
+- **Meant to be so:** battle lines the game puts the hero's name into (maps 03, 10, 15, 19, 23, 25-27, 30, 32, 33) start or end
+  with `,` `'s` `--`; summon movies 024, 046, 147, 166, 213, 302 and OPENING frames 74-90 have soft smudges where letters
+  flew. 魂・手 / 魂・自 = "Manual / Auto" is a guess (battle panel).
 - **Phase 5 passed (2026-12-26):** `tools/width_gate.py --marker`: 58 text groups, each with a measured width and a shot
   (`docs/boxes.tsv`; shots in `work/qa/shots/boxes/`, gitignored: without them the check fails, `docs/re/debug.md` says
   how to remake them). Rarely seen texts (soul god page, battle banners, bonus effects) were forced with `warp.lua`.
