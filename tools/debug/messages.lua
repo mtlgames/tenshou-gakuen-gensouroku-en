@@ -10,7 +10,7 @@ for line in io.lines(LIST) do
 end
 
 L.on_frame(function(f)
-  if f < FROM or (f - FROM) % HOLD ~= 0 then return end
+  if f < FROM or (f - FROM) % HOLD ~= 0 or (n == 1 and f < FROM + 48) then return end  -- a banner fades in with the first
   if n > 0 then L.shot(jobs[n][1]) end
   n = n + 1
   if n > #jobs then

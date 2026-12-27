@@ -118,6 +118,10 @@ extras_dojo_0	mode:1ac2a8@2700	100 down*3/60 circle 300 circle 500 circle 60 cir
 extras_dojo_1	mode:1ac2a8@2700	100 down*3/60 circle 300 down 60 circle 500 circle 1200 circle 200 circle 200
 extras_dojo_2	mode:1ac2a8@2700	100 down*3/60 circle 300 down*2/60 circle 500 circle 2400 circle 200 circle 200
 extras_locked	mode:1ac2a8@2700 POKE={{2690,0x1011C4,0x24020000},{2690,0x1012E4,0x24020000}}	100 circle 200 cross 100 down 60 circle 200 down*5/40 cross 100 down 60 circle 200 down*3/40
+# the widest typed names, the most money and orbs, 999 in every stat of the hero
+stress_form	formation@3700 POKE={{3600,0x1DB160,9999999},{3600,0x1DB164,999},{3600,0x1DB168,0x57575757},{3600,0x1DB16C,0x5757},{3600,0x1DB170,0x57575757},{3600,0x1DB174,0x5757},{3600,0x1DB224,999},{3600,0x1DB228,999},{3600,0x1DB22C,999},{3600,0x1DB230,999},{3600,0x1DB234,999},{3600,0x1DB238,999},{3600,0x1DB23C,999}}	200 circle 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100 cross 60 down circle 100
+stress_shop	shop@3700 POKE={{3600,0x1DB160,9999999},{3600,0x1DB164,999}}	300 circle 150 right*3/40 circle 100 up*9/20 circle 200 up 60 circle 200 circle 200 circle 200
+stress_battle	battle_command@8600 POKE={{3600,0x1DB168,0x57575757},{3600,0x1DB16C,0x5757},{3600,0x1DB170,0x57575757},{3600,0x1DB174,0x5757},{3600,0x1DB224,999},{3600,0x1DB228,999},{3600,0x1DB22C,999},{3600,0x1DB230,999},{3600,0x1DB234,999},{3600,0x1DB238,999},{3600,0x1DB23C,999}}	100 triangle 100 cross 100 down*2/40 circle 150 cross 100 circle 150 cross 100
 # name plates and forms of address no other row shows; a new line before one in its script moves its offset
 plate_graduate	str:OMAKE_02:7b@3700	200 circle*3/120
 plate_elder	str:OMAKE_09:9f@3700	200 circle*3/120

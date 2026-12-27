@@ -64,7 +64,10 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   element beside it belong to the page's own entry. Versions of one skill share a description.
   An empty description is empty in the Japanese (keys, Skill 1.., Fuutenmaru, Challenge, Healing, Cheering, the potions and
   dusts of the skill list), and so is the cut text of "None"; "For %1" is filled in on the real page ("For Inami").
-  `message` tiles stand in the fortune teller's window whoever says them; "Trailokyavijaya" and 99 are samples.
+  `message` tiles stand in the fortune teller's window (with its Yes/No) whoever says them; "Trailokyavijaya" and 99 are samples.
+  `banner`, `training`: the line at the top of a battle or training; `saved`, `episode`: the first save's place and episode;
+  `effect`, `condition`: a bonus of a soul god, one text in both rows. The same screen behind every tile is the viewer's doing.
+- `menu/plate_*`: a few lines of one speaker, started in the middle of a scene, to show the name plate.
 - A tile with a blank first row: in the game the line above it is still on the screen (the text joins it).
 - Several speakers under one name plate, as in the Japanese (one message quotes the others).
 - An item receipt at the left edge ("Received a Groopy Plush.") where the Japanese has it there; "Tsukiyomi, the moon of
