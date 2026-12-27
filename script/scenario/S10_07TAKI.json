@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "[c:ff32030009000000][c:ff340300]、朱雀門が突破された後、[n]敵はどちらに向かっている？",
-   "en": "[c:ff32030009000000][c:ff340300], the enemy broke through[n]Suzaku Gate. Which way are they heading now?"
+   "en": "Hey, [c:ff32030009000000][c:ff340300]. The enemy's past[n]Suzaku Gate. Which way are they heading now?"
   },
   {
    "id": "000326",
@@ -535,7 +535,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　　　　　第十話　寵児襲来[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": "             Episode 10: The Chosen One Strikes[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
+   "en": "             Episode 10: The Chosen One Strikes[p:30][c:ff4b0103][n]                                   [c:ff4b0402]The End"
   },
   {
    "id": "002790",

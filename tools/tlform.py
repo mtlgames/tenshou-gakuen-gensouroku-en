@@ -20,6 +20,7 @@ CALL = re.compile(r"\[c:ff3203[0-9a-f]*\]\[c:ff340300\]")
 PIECE = re.compile(CALL.pattern + r"|(?:\[[cx]:[^\]]*\])+")
 MARK = re.compile(r"\{(?:CALL|FAMILY|GIVEN|NICK|\d+|p:\d+)\}")
 GLUED = re.compile(r"(?:\{(?:\d+|p:\d+)\})+")  # a word that draws nothing
+TITLE = re.compile(r"\b(?:Mt|Dr|Mr|Ms|Mrs)\.$")  # no line or page ends here
 WRAPPED = {"dialogue", "battle message"}
 
 
@@ -96,11 +97,14 @@ def units(word):
 
 
 def words(text):
-    """Split at spaces; a word that draws nothing sticks to the next one (or to the last one)."""
+    """Split at spaces; a word that draws nothing sticks to the next one (or to the last one), "Mt." to its name."""
     out, held = [], ""
     for w in text.split():
         if GLUED.fullmatch(w):
             held += w
+        elif out and TITLE.search(out[-1]):
+            out[-1] += " " + held + w
+            held = ""
         else:
             out.append(held + w)
             held = ""
@@ -130,9 +134,9 @@ def fill(ws, box):
 def balanced(ws, box):
     """fill(), but no lone word on the last line: words move down until it is two fifths as wide as the one above."""
     lines = fill(ws, box)
-    if len(lines) < 2 or " " in lines[-1] or " " not in lines[-2] or MARK.sub("", lines[-2])[-1:] in (*".!?~", ""):
+    if len(lines) < 2 or len(words(lines[-1])) > 1 or MARK.sub("", lines[-2])[-1:] in (*".!?~", ""):
         return lines  # a sentence of one word may stand alone
-    above, below = lines[-2].split(" "), [lines[-1]]
+    above, below = words(lines[-2]), [lines[-1]]
     while len(above) > 1:
         moved = " ".join([above[-1], *below])
         wide, count = units(moved)
@@ -164,6 +168,8 @@ def cut(ws, box, first, last, middle):
                 continue
             tail = width_gate.COMMAND.sub("", MARK.sub("", ws[end - 1])).rstrip("\"')")
             cost = 100 + (0 if final or tail[-1:] in (".", "!", "?") else 25 if tail[-1:] in (",", ";", ":", "-") else 60)
+            if not final and tail[-1:] not in (".", "!", "?") and units(" ".join(ws[at:end]))[0] < 0.5 * box.units:
+                cost += 50  # "How" alone on a page
             rest = (0, ()) if final else best(end, False)
             if rest is not None and (found is None or cost + rest[0] < found[0]):
                 found = cost + rest[0], (end, *rest[1])
@@ -210,11 +216,14 @@ def layout(en, stem, e):
             out += [balanced(p, box) for p in cut(words(segment), box, first, last, box.lines)]
     if centred(jp):
         space = font.measure(" ", font.CELL)
-        out = [[" " * ((box.units - units(line)[0]) // 2 // space) + line for line in page] for page in out]
+        # the game drops the first space of a page's first row: one less on the others keeps them in line
+        out = [[" " * ((box.units - units(line)[0]) // 2 // space - (k > 0)) + line for k, line in enumerate(page)]
+               for page in out]
         out = [[line[-box.chars:] if len(line) > box.chars and line.startswith(" ") else line for line in page] for page in out]
     text = join + "[w]".join("[n]".join(page) for page in out)
     space = " " * en.endswith(" ")  # another string goes on in the row (width_gate.missing_spaces)
-    return expand(text, jp) + ("[n]" if jp.endswith("[n]") else space)
+    lead = " " * (en.startswith(" ") and not centred(jp))  # after a name the battle prints
+    return lead + expand(text, jp) + ("[n]" if jp.endswith("[n]") else space)
 
 
 FULL = str.maketrans({"…": "...", "！": "!", "？": "?", "、": ",", "。": ".", "　": " ", "～": "~", "―": "--", "・": ".",
@@ -247,7 +256,11 @@ def _selftest():
     assert done.endswith("[n]") and not list(width_gate.problems("scenario/X", {**tied, "en": done})), done
     done = layout("You see, I was invited to a tea gathering being held today...", "scenario/X", {**e, "jp": "ある"})
     assert done == "You see, I was invited to a tea gathering[n]being held today...", done
-    assert layout("Huh? ", "scenario/X", {**e, "jp": "え？"}) == "Huh? "
+    done = layout("How it feels to fail the preliminaries of the promotion bouts{p:20} and be reduced to a mere pool scrubber, "
+                  "and to be laughed at by all of Mt. Fuji...", "scenario/X", {**e, "jp": "ある[p:20]"})
+    assert not done.startswith("How[w]") and "Mt. Fuji" in done, done
+    assert layout("Huh? ","scenario/X", {**e, "jp": "え？"}) == "Huh? "
+    assert layout(" needs help.", "scenario/X", {**e, "jp": "ある"}) == " needs help."
     assert plain("……{p:20}！？") == "......{p:20}!?" and plain("はい") is None
     print("selftest ok")
 

@@ -165,6 +165,8 @@ def pictures(only=""):
     with open(ROOT / "gfx/rows.tsv", encoding="utf-8") as f:
         wanted = {Path(r["file"]).stem.lower(): r["group"] for r in csv.DictReader(f, delimiter="\t")
                   if r["file"].split("/")[1] in ("BG", "EFFECT", "OBJ") and r["group"] != "unused" and not r["keep"]}
+    # the episode 0 title is one line of three pictures, shown with the first; no script shows TIT04-08
+    wanted = {name: group for name, group in wanted.items() if group != "ep0" or name == "tit01"}
     found, like = {}, {}
     for data in scripts("scenario").values():
         ins = scr.parse(data)

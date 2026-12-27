@@ -49,7 +49,7 @@ def make_state(iso, out, scene):
         return tour.ROOT / f"work/saves/{scene[4:]}.ps2"
     name, _, more = scene.partition(" ")
     name, _, frames = name.partition("@")
-    folder = out / ("state_" + re.sub(r"\W+", "_", scene))
+    folder = out / f"state_{re.sub(r'\W+', '_', scene)[:40]}_{hashlib.sha1(scene.encode()).hexdigest()[:6]}"
     key = f"{stamp(iso)} {scene}"
     if not done(folder, key):
         args = [a for v in more.split() for a in ("--var", v)]

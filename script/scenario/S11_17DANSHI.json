@@ -675,7 +675,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "[c:ff32030009000000][c:ff340300]……[p:20]昔を思い出したよ[n]たまにはこんな日もいいな[w][c:ff69090203][c:ff32030009000000][c:ff340300]……[p:20]何のために戦う？[n][c:ff32030009000000][c:ff340300]……[p:20]僕は何のために戦う？",
-   "en": "[c:ff32030009000000][c:ff340300]...[p:20] I remembered the old days. A[n]day like this isn't bad, once in a while.[w][c:ff69090203][c:ff32030009000000][c:ff340300]...[p:20] What do you fight for?[n][c:ff32030009000000][c:ff340300]...[p:20] What do I fight for?"
+   "en": "Listen, [c:ff32030009000000][c:ff340300]...[p:20] I remembered the old[n]days. A day like this isn't bad, once in a while.[w][c:ff69090203]Tell me, [c:ff32030009000000][c:ff340300]...[p:20] What do you fight for?[n]And, [c:ff32030009000000][c:ff340300]...[p:20] what do I fight for?"
   },
   {
    "id": "001d56",
@@ -973,7 +973,7 @@
    "id": "002d48",
    "kind": "dlg",
    "jp": "　　　　　第十一話　首都燃ゆ[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": "                 Episode 11: The Capital Burns[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
+   "en": "                 Episode 11: The Capital Burns[p:30][c:ff4b0103][n]                                   [c:ff4b0402]The End"
   },
   {
    "id": "002dd7",

@@ -69,7 +69,7 @@
    "id": "000364",
    "kind": "dlg",
    "jp": "　　　　体練聖石を　もらった[n]　　　　霊翔聖石を　もらった",
-   "en": "                    Received Holy Vigor Stone.[n]                      Received Holy Gen Stone."
+   "en": "                    Received Holy Vigor Stone.[n]                     Received Holy Gen Stone."
   },
   {
    "id": "00046c",
@@ -166,7 +166,7 @@
    "id": "000c17",
    "kind": "dlg",
    "jp": "　　　　　第四話　災厄な男[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": "                 Episode 4: A Disaster of a Man[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
+   "en": "                 Episode 4: A Disaster of a Man[p:30][c:ff4b0103][n]                                   [c:ff4b0402]The End"
   }
  ]
 }

@@ -201,6 +201,10 @@ name_length:                    ; a0 = name -> v0 = length + 1, for the half tha
     jal     name_draw_box
 .org 0x15DC70                   ; a name in the ranking list (a tail call)
     j       name_draw_list
+.org 0x13E948                   ; the label before both names: the family name comes first ("Name" is the ranking's too)
+    lui     t0, hi(last_label)
+.org 0x13E950
+    addiu   t0, t0, lo(last_label)
 .org 0x13E9C4                   ; the nickname's label, 80 pixels before its box: size 20
     addiu   a1, zero, 0x1A
 .org 0x13E9D4

@@ -607,7 +607,7 @@
    "speaker": "紫上",
    "joined": "after",
    "jp": "総代も総代です[w]もう少し言葉を選んで頂かないと……",
-   "en": "And you are no better, President.[w]You really[w]must choose your words with a little more care..."
+   "en": "And you are no better, President.[w]You really must choose your[w]words with a little more care..."
   },
   {
    "id": "001b22",
@@ -1692,7 +1692,7 @@
    "kind": "dlg",
    "speaker": "琴音",
    "jp": "かなえちゃんってば、アルといっしょに[n]ぐーぐーゆってたよ！",
-   "en": "Kanae-chan, you and Al were going \"zzz, zzz\"[n]together!"
+   "en": "Kanae-chan, you and Al were[n]going \"zzz, zzz\" together!"
   },
   {
    "id": "004996",
@@ -3853,7 +3853,7 @@
    "id": "00bbd4",
    "kind": "dlg",
    "jp": "　　　　　第三話　学院推参[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": "                Episode 3: The Academy Arrives[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
+   "en": "                Episode 3: The Academy Arrives[p:30][c:ff4b0103][n]                                   [c:ff4b0402]The End"
   },
   {
    "id": "00bc54",

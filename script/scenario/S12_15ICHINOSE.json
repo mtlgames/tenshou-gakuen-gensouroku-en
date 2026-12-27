@@ -379,7 +379,7 @@
    "speaker": "？",
    "joined": "after",
    "jp": "[c:ff32030009000000][c:ff340300]",
-   "en": "[c:ff32030009000000][c:ff340300]"
+   "en": "Hey, [c:ff32030009000000][c:ff340300]..."
   },
   {
    "id": "0020da",
@@ -2437,7 +2437,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "やっと出張から解放されたわ……[n]嘉瀬さんとね、お伊勢参りよ[w][c:ff69180103]朱砂と呪を使って、構造線まわりの[n]丹生中和をしてきたんだけどね……",
-   "en": "I'm finally free from that business trip... Kaze-san[n]and I went on a pilgrimage to Ise, you know.[w][c:ff69180103]We[w]used cinnabar and spells to go around neutralizing[n]the cinnabar veins along the tectonic line..."
+   "en": "I'm finally free from that business trip... Kaze-san[n]and I went on a pilgrimage to Ise, you know.[w][c:ff69180103]We used cinnabar and spells[w]to go around neutralizing the cinnabar veins along[n]the tectonic line..."
   },
   {
    "id": "008c2c",

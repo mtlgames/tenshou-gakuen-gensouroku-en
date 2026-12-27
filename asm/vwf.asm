@@ -30,6 +30,7 @@ NAME_GIVEN_PX  equ 100
 NAME_NICK_PX   equ 148
 NAME_RANK_PX   equ 240
 NAME_LIST_PX   equ 320
+BACKLOG_SIZE   equ 22
 
 ; ---- the general text routine 0x109A18(x, y, z, size, string, colour) ----------------------------------------------
 .org 0x109ACC
@@ -356,6 +357,18 @@ NAME_LIST_PX   equ 320
 .org 0x14819C                   ; one-byte character: t7 = x
     j       backlog_char
     addiu   s5, s5, 1
+; size 22 (was 26 in steps of 24): the widest row, 520 units from x = 128, ends before the scroll bar at 592
+.org 0x147B28
+    addiu   t6, s4, BACKLOG_SIZE*8  ; lower edge: 16ths of a line of a field
+.org 0x147BA0
+    addiu   t3, t3, BACKLOG_SIZE
+.org 0x147C04
+    addiu   t6, s3, BACKLOG_SIZE*16 ; right edge
+; the speaker, from x = 32, at the plate's size
+.org 0x147590
+    addiu   a1, s2, 3
+.org 0x14759C
+    addiu   a3, zero, 18
 
 ; ---- battle messages: a colour run starts where the text before it ends ------------------------------------------
 .org 0x12B28C                   ; s1 = first character of the run
@@ -727,7 +740,7 @@ backlog_char:
     addu    t7, t7, s5
     lbu     a0, LOG_TEXT-1(t7)
     jal     vwf_scale_always
-    addiu   a1, zero, 24
+    addiu   a1, zero, BACKLOG_SIZE
     lw      t7, 0x38(sp)
     addu    t7, t7, v1
     j       0x147BB0
@@ -969,6 +982,8 @@ name_signs:                     ; rows of the name-entry page
     .sjis   "０１２３４５６７８９．－’　　　　　　　"
 name_blank:
     .sjis   "　　　　　　　　　　　　　　　　　　　　"
+last_label:
+    .asciiz "Last"
 
 .align 4
 name_cursor:                    ; -> a0 = x of the slot being typed, in the size its name is drawn at. Keeps a3.

@@ -14,7 +14,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "　我が校のみならず、[p:80]郷全体の[n]　未来を……』",
-   "en": "                       the future of our school[p:80][n]                     and of the entire village...'"
+   "en": "                       the future of our school[p:80][n]                    and of the entire village...'"
   },
   {
    "id": "00011e",
@@ -756,7 +756,7 @@
    "id": "002aec",
    "kind": "dlg",
    "jp": "　　　　第八話　陽はまた昇る[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": "                  Episode 8: The Sun Also Rises[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
+   "en": "                  Episode 8: The Sun Also Rises[p:30][c:ff4b0103][n]                                   [c:ff4b0402]The End"
   }
  ]
 }

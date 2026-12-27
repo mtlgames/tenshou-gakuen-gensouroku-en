@@ -204,7 +204,7 @@
    "kind": "dlg",
    "speaker": "山吹",
    "jp": "でね、武道の能力に秀でた者の中から[n]真のエクソシストを……",
-   "en": "So,[w]you see, we take students with exceptional martial[n]arts skills and train them to be true exorcists..."
+   "en": "So, you see, we take students[w]with exceptional martial arts skills and train them[n]to be true exorcists..."
   },
   {
    "id": "00088a",
@@ -443,21 +443,21 @@
    "kind": "dlg",
    "joined": "after",
    "jp": "　　　　　　　天照郷[p:60][n]　　　古くから魔を撃ち破り続け[p:120][n]　国を災厄から鎮守りし人々が棲む[p:60][n]　　　　　輪廻転生の故郷",
-   "en": "                             Tenshou Village.[p:60][n]     Ever striking down evil, since the days of old,[p:120][n]those who guard the land from calamity dwell here,[p:60][n]                  in the cradle of reincarnation."
+   "en": "                             Tenshou Village.[p:60][n]    Ever striking down evil, since the days of old,[p:120][n]those who guard the land from calamity dwell here,[p:60][n]                 in the cradle of reincarnation."
   },
   {
    "id": "0014e4",
    "kind": "dlg",
    "joined": "both",
    "jp": "　光の時代を護り続ける転生者たちは[p:60][n]　　　　為政者から為政者へと",
-   "en": "  The reborn, who go on guarding this age of light,[p:60][n]                  have been spoken of in secret,"
+   "en": "  The reborn, who go on guarding this age of light,[p:60][n]                 have been spoken of in secret,"
   },
   {
    "id": "001547",
    "kind": "dlg",
    "joined": "both",
    "jp": "　　　密やかに語り継がれ続け[p:60][n]　常に影として国の護符とされてきた",
-   "en": "            whispered from one ruler to the next,[p:60][n]   ever the nation's talisman, ever in the shadows."
+   "en": "            whispered from one ruler to the next,[p:60][n]  ever the nation's talisman, ever in the shadows."
   },
   {
    "id": "0015b4",
@@ -471,21 +471,21 @@
    "kind": "dlg",
    "joined": "both",
    "jp": "　各地で魔を撃ち払う執行人として[p:60][n]　　　闇の世界を跋扈している",
-   "en": "      stride through a world of darkness, charged[p:60][n]    with driving evil from every corner of the land."
+   "en": "      stride through a world of darkness, charged[p:60][n]   with driving evil from every corner of the land."
   },
   {
    "id": "001684",
    "kind": "dlg",
    "joined": "both",
    "jp": "　　　公立天照学園高等学校…[p:60][n]彼ら『鎮守人』となるべき転生の者を[p:120][n]　開眼たらしめん宿命の学舎である",
-   "en": "               Tenshoukan Public High School...[p:60][n]       the school destined to awaken those reborn[p:120][n]                         to become shizumori."
+   "en": "               Tenshoukan Public High School...[p:60][n]      the school destined to awaken those reborn[p:120][n]                        to become shizumori."
   },
   {
    "id": "00171f",
    "kind": "dlg",
    "joined": "before",
    "jp": "　　　　　　一章　終了[n]　　　　セーブ・ロード画面へ",
-   "en": "                             End of Chapter 1[n]                       To the save/load screen"
+   "en": "                             End of Chapter 1[n]                      To the save/load screen"
   },
   {
    "id": "001825",

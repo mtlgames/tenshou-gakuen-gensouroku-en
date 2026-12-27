@@ -1334,7 +1334,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "昇段演武で予選落ちした[p:60][n]プール磨き女の気持ちなど……",
-   "en": "How[w]it feels to fail the preliminaries of the promotion[n]bouts[p:60] and be reduced to a mere pool scrubber..."
+   "en": "How it feels to fail the preliminaries[w]of the promotion bouts[p:60] and be reduced to a mere[n]pool scrubber..."
   },
   {
    "id": "003e85",
@@ -1600,7 +1600,7 @@
    "id": "004d55",
    "kind": "dlg",
    "jp": "　　　　　第四話　災厄な男[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": "                 Episode 4: A Disaster of a Man[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
+   "en": "                 Episode 4: A Disaster of a Man[p:30][c:ff4b0103][n]                                   [c:ff4b0402]The End"
   },
   {
    "id": "004e42",

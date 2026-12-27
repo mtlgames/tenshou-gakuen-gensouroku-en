@@ -283,7 +283,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "綾人様！　笑い事ではありません！[n]校内校外において私闘は一切厳禁！[w]ましてや、験力を使った事が公になれば[n]執行部もタダでは済みませぬ",
-   "en": "Ayahito-sama![w]This is no laughing matter! Private duels are[n]strictly forbidden, on school grounds and off![w]Worse still,[w]should it become known that gen power was used,[n]the Executive Committee shall not go unpunished!"
+   "en": "Ayahito-sama![w]This is no laughing matter! Private duels are[n]strictly forbidden, on school grounds and off![w]Worse still, should it become known that gen power[n]was used,[w]the Executive Committee shall not go unpunished!"
   },
   {
    "id": "000fba",
@@ -368,7 +368,7 @@
    "kind": "dlg",
    "speaker": "紫上",
    "jp": "[c:ff32030001000000][c:ff340300]も研修の希望は[n]出されてましたよね？[w]実は、この東京行き……[n]執行部は全員参加ということですので",
-   "en": "[c:ff32030001000000][c:ff340300],[w]you have handed in your application for the field[n]study as well, have you not?[w]The truth is, for this trip to Tokyo... every member[n]of the Executive Committee is to take part."
+   "en": "[c:ff32030001000000][c:ff340300], you have handed in your[n]application for the field study as well,[w]have you not?[w]The truth is, for this trip to Tokyo... every member[n]of the Executive Committee is to take part."
   },
   {
    "id": "0012fc",

@@ -55,6 +55,16 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - Light blue text is a thought or an emphasised line of the original.
 - `menu/` and `picture/` sheets: several moments of one route, left to right, top to bottom; a half-faded or moving
   picture is caught in its animation.
+- A picture's viewer leaves out windows shown on an earlier sheet, so a sentence may go on where you cannot see it.
+- The game's own look, as in the Japanese: the red arrow of the party screen lies over a JOIN stamp; opened menus cover
+  the rank, the TRN label and the edge of "Party Setup"; item slots with "?" are items never owned (their descriptions
+  are on the `shop_*` sheets); the leftmost place of the tournament bracket is empty; name cards sit off-centre.
+- Narrow description boxes wrap by themselves: one word on their last line is fine.
+- Decided by the project (docs/decisions.md D14, D15): the brush-written logo 転生學園幻蒼録 stays; chapter titles are
+  turned 90 degrees, their numbers are Roman numerals made of brush strokes. Shop lanterns and curtains, framed
+  calligraphy and other scenery of a street or room stay Japanese.
+- "Misa" is one man's nickname for Misaki, and a promotion "trial" is another event than the "bouts". The map says
+  "Kouwaen", lists say "Kouwaen Garden". Hikawa calls the hero "you", in lower case.
 - The crest 天 on uniforms, name plates and banners, and illegible background writing stay.
 - The hero is Asuka Inami, nickname Baracchi; a character's own accent (Mikami, Houzouin) is meant.
 

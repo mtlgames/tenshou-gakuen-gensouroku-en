@@ -114,7 +114,7 @@ for), 綾人様 "Ayahito-sama", 総代 "President". Misaki calls Ayahito 御前 
 | 御封地 | Sealed Ground / Seal Site | | 封処/封所 "seal site" | |
 | 菊宮堂 | Kikumiya-dou | | the shop | |
 | 藍碧台 | Ranpeki Heights | | | |
-| 興和苑 | Kouwaen | | garden | |
+| 興和苑 | Kouwaen / Kouwaen Garden | | garden; the second as a place name on the map and plates | |
 | 奥津小路 | Okutsu Lane | | | |
 | 昇竜の滝 | Rising Dragon Falls / Behind Dragon Falls | | the second only on its narrow place plate | |
 | 逢魔が池 | Ouma Pond | | | |

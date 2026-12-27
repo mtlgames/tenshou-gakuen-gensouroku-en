@@ -171,7 +171,7 @@
    "id": "000830",
    "kind": "dlg",
    "jp": "　　　　　一之瀬の上段突き！[n]　　　　　那須乃は避けた！",
-   "en": "                        Ichinose's High Punch![n]                            Nasuno dodged it!"
+   "en": "                        Ichinose's High Punch![n]                           Nasuno dodged it!"
   },
   {
    "id": "000879",
@@ -184,7 +184,7 @@
    "id": "0008e3",
    "kind": "dlg",
    "jp": "　　　　　　那須乃の攻撃！[n]　　　　　一之瀬にダメージ！",
-   "en": "                              Nasuno attacks![n]                       Ichinose takes damage!"
+   "en": "                              Nasuno attacks![n]                      Ichinose takes damage!"
   },
   {
    "id": "00092c",
@@ -198,7 +198,7 @@
    "kind": "dlg",
    "speaker": "伽月",
    "jp": "　　　　一之瀬の中段前蹴り！[n]　　　　那須乃にダメージ！",
-   "en": "                     Ichinose's Mid Front Kick![n]                        Nasuno takes damage!"
+   "en": "                     Ichinose's Mid Front Kick![n]                       Nasuno takes damage!"
   },
   {
    "id": "0009dd",
@@ -225,7 +225,7 @@
    "id": "000a7b",
    "kind": "dlg",
    "jp": "　　　　　那須乃の不意打ち！[n]　　　　だが、一之瀬は避けた！",
-   "en": "                      Nasuno's surprise attack![n]                       But Ichinose dodged it!"
+   "en": "                      Nasuno's surprise attack![n]                      But Ichinose dodged it!"
   },
   {
    "id": "000ac8",
@@ -238,7 +238,7 @@
    "id": "000b3e",
    "kind": "dlg",
    "jp": "　　　　一之瀬の下段回し蹴り！[n]　　　　だが、那須乃は避けた！",
-   "en": "               Ichinose's Low Roundhouse Kick![n]                        But Nasuno dodged it!"
+   "en": "               Ichinose's Low Roundhouse Kick![n]                       But Nasuno dodged it!"
   },
   {
    "id": "000b8d",
@@ -276,7 +276,7 @@
    "id": "000c70",
    "kind": "dlg",
    "jp": "　　　　　　那須乃の攻撃！[n]　　　　　一之瀬はかわした！",
-   "en": "                              Nasuno attacks![n]                           Ichinose evaded it!"
+   "en": "                              Nasuno attacks![n]                          Ichinose evaded it!"
   },
   {
    "id": "000cb9",
@@ -289,7 +289,7 @@
    "id": "000d35",
    "kind": "dlg",
    "jp": "　　　一之瀬の上段回し蹴り！[n]　　　　那須乃にダメージ！",
-   "en": "               Ichinose's High Roundhouse Kick![n]                        Nasuno takes damage!"
+   "en": "               Ichinose's High Roundhouse Kick![n]                       Nasuno takes damage!"
   },
   {
    "id": "000d7e",
@@ -303,7 +303,7 @@
    "kind": "dlg",
    "speaker": "那須乃",
    "jp": "　　　　一之瀬の中段肘打ち！[n]　　　だが、那須乃はかわした！",
-   "en": "                   Ichinose's Mid Elbow Strike![n]                        But Nasuno evaded it!"
+   "en": "                   Ichinose's Mid Elbow Strike![n]                       But Nasuno evaded it!"
   },
   {
    "id": "000e39",
@@ -316,7 +316,7 @@
    "id": "000e84",
    "kind": "dlg",
    "jp": "　　　　　那須乃の反撃！[n]　　　だが、一之瀬はかわした！",
-   "en": "                       Nasuno counterattacks![n]                        But Ichinose evaded it!"
+   "en": "                       Nasuno counterattacks![n]                       But Ichinose evaded it!"
   },
   {
    "id": "000ecd",
@@ -343,7 +343,7 @@
    "id": "000f68",
    "kind": "dlg",
    "jp": "　　　　　一之瀬の下段突き！[n]　　　　だが、那須乃は避けた！",
-   "en": "                         Ichinose's Low Punch![n]                        But Nasuno dodged it!"
+   "en": "                         Ichinose's Low Punch![n]                       But Nasuno dodged it!"
   },
   {
    "id": "000fb5",
@@ -395,7 +395,7 @@
    "id": "0010da",
    "kind": "dlg",
    "jp": "　　　　　　一之瀬の攻撃！[n]　　　だが、那須乃はかわした！",
-   "en": "                             Ichinose attacks![n]                        But Nasuno evaded it!"
+   "en": "                             Ichinose attacks![n]                       But Nasuno evaded it!"
   },
   {
    "id": "001125",
@@ -408,7 +408,7 @@
    "id": "001185",
    "kind": "dlg",
    "jp": "　　　　　　那須乃の反撃！[n]　　　　　一之瀬にダメージ！",
-   "en": "                       Nasuno counterattacks![n]                       Ichinose takes damage!"
+   "en": "                       Nasuno counterattacks![n]                      Ichinose takes damage!"
   },
   {
    "id": "0011ce",
@@ -428,7 +428,7 @@
    "id": "001240",
    "kind": "dlg",
    "jp": "　　　　一之瀬の中段膝蹴り！[n]　　　だが、那須乃はかわした！",
-   "en": "                    Ichinose's Mid Knee Strike![n]                        But Nasuno evaded it!"
+   "en": "                    Ichinose's Mid Knee Strike![n]                       But Nasuno evaded it!"
   },
   {
    "id": "00128d",
@@ -455,7 +455,7 @@
    "id": "001360",
    "kind": "dlg",
    "jp": "　　　　　那須乃の不意打ち！[n]　　　　だが、一之瀬は避けた！",
-   "en": "                      Nasuno's surprise attack![n]                       But Ichinose dodged it!"
+   "en": "                      Nasuno's surprise attack![n]                      But Ichinose dodged it!"
   },
   {
    "id": "0013ad",
@@ -468,7 +468,7 @@
    "id": "00140b",
    "kind": "dlg",
    "jp": "　　　一之瀬の下段カニばさみ！[n]　　　　那須乃にダメージ！",
-   "en": "                   Ichinose's Low Crab Scissors![n]                        Nasuno takes damage!"
+   "en": "                   Ichinose's Low Crab Scissors![n]                       Nasuno takes damage!"
   },
   {
    "id": "001456",
@@ -1617,7 +1617,7 @@
    "id": "0050d0",
    "kind": "dlg",
    "jp": "　　　　第二話　執行部、西へ[p:30][c:ff4b0103][n]　　　　　　　[c:ff4b0402]　完　",
-   "en": "            Episode 2: The Committee Goes West[p:30][c:ff4b0103][n]                                    [c:ff4b0402]The End"
+   "en": "            Episode 2: The Committee Goes West[p:30][c:ff4b0103][n]                                   [c:ff4b0402]The End"
   },
   {
    "id": "005185",

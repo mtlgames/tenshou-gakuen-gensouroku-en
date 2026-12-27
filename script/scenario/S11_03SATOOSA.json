@@ -92,7 +92,7 @@
    "kind": "dlg",
    "speaker": "姫宮",
    "jp": "ねぇねぇ、[c:ff3203000b000000][c:ff340300]、陰でコソコソ[n]何してるんだろうねぇ？[w]聞きたいよねぇ？",
-   "en": "Hey,[w]hey, [c:ff3203000b000000][c:ff340300], I wonder what they're,[n]like, sneaking around doing behind our backs?[w]You so wanna know, don'tcha?"
+   "en": "Hey, hey, [c:ff3203000b000000][c:ff340300],[w]I wonder what they're, like, sneaking around doing[n]behind our backs?[w]You so wanna know, don'tcha?"
   },
   {
    "id": "000454",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "[c:ff32030009000000][c:ff340300]……[n]キミはどうするつもりだ？",
-   "en": "[c:ff32030009000000][c:ff340300]... What do you intend to do?"
+   "en": "And [c:ff32030009000000][c:ff340300]... What do you intend to do?"
   },
   {
    "id": "00163f",
@@ -469,7 +469,7 @@
    "speaker": "飛河",
    "joined": "after",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
+   "en": "Listen, [c:ff32030009000000][c:ff340300]... The Penta Fang[n]would welcome you anytime. Interested? "
   },
   {
    "id": "00168c",
@@ -477,7 +477,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
+   "en": "Listen, [c:ff32030009000000][c:ff340300]... The Penta Fang[n]would welcome you anytime. Interested? "
   },
   {
    "id": "0016d9",
@@ -485,7 +485,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
+   "en": "Listen, [c:ff32030009000000][c:ff340300]... The Penta Fang[n]would welcome you anytime. Interested? "
   },
   {
    "id": "001726",
@@ -493,7 +493,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
+   "en": "Listen, [c:ff32030009000000][c:ff340300]... The Penta Fang[n]would welcome you anytime. Interested? "
   },
   {
    "id": "001773",
@@ -501,7 +501,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
+   "en": "Listen, [c:ff32030009000000][c:ff340300]... The Penta Fang[n]would welcome you anytime. Interested? "
   },
   {
    "id": "0017c0",
@@ -509,7 +509,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
+   "en": "Listen, [c:ff32030009000000][c:ff340300]... The Penta Fang[n]would welcome you anytime. Interested? "
   },
   {
    "id": "00180d",
@@ -517,7 +517,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
+   "en": "Listen, [c:ff32030009000000][c:ff340300]... The Penta Fang[n]would welcome you anytime. Interested? "
   },
   {
    "id": "00185a",
@@ -525,7 +525,7 @@
    "speaker": "飛河",
    "joined": "both",
    "jp": "ペンタファングは、いつでも[n][c:ff32030009000000][c:ff340300]を歓迎するが？",
-   "en": "[c:ff32030009000000][c:ff340300]... The Penta Fang would[n]welcome you anytime. Interested? "
+   "en": "Listen, [c:ff32030009000000][c:ff340300]... The Penta Fang[n]would welcome you anytime. Interested? "
   },
   {
    "id": "0018c4",
@@ -605,14 +605,14 @@
    "speaker": "飛河",
    "joined": "before",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
+   "en": "[w]Hear me, [c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
   },
   {
    "id": "001ce1",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
+   "en": "[w]Hear me, [c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
   },
   {
    "id": "001d30",
@@ -633,14 +633,14 @@
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
+   "en": "[w]Hear me, [c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
   },
   {
    "id": "001e09",
    "kind": "dlg",
    "speaker": "飛河",
    "jp": "僕達なら、[c:ff32030009000000][c:ff340300]を[n]受け止めることができる…",
-   "en": "[w][c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
+   "en": "[w]Hear me, [c:ff32030009000000][c:ff340300]... We can accept[n]you. Power and all."
   },
   {
    "id": "001e58",
@@ -1369,7 +1369,7 @@
    "kind": "dlg",
    "speaker": "嘉瀬",
    "jp": "あの肉体は、ヒトゲノムの情報から、[n]ムダを省いて造られた、[w]降魔用のクローンだったワケ[p:20][n]ベースになったのは……[w][c:ff691d0103]天照郷出身の“神子”候補だった[n]鎮守人から採取された細胞らしいわ",
-   "en": "They took the data from the human genome,[n]trimmed off the waste,[w]and built that body as a clone for subduing[n]demons, get it?[p:20] And the cells they used...?[w][c:ff691d0103]Apparently,[w]they came from a shizumori from Tenshou Village,[n]one who'd been a candidate for \"Divine Child.\""
+   "en": "They took the data from the human genome,[n]trimmed off the waste,[w]and built that body as a clone for subduing[n]tenma, get it?[p:20] And the cells they used...?[w][c:ff691d0103]Apparently, they came from a shizumori from[n]Tenshou Village,[w]one who'd been a candidate for \"Divine Child.\""
   },
   {
    "id": "00478b",

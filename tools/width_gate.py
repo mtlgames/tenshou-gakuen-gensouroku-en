@@ -140,7 +140,11 @@ def windows(data, english):
 
 def window_problems(pieces):
     """A message as the battle window draws it: 2 rows, each of 36 bytes and 520 units, with the widest names. A row
-    that is too long wraps in mid-word and pushes the rest down."""
+    that is too long wraps in mid-word and pushes the rest down. Strings that meet in a row need a space between them."""
+    drawn = [re.sub(r"\[(?![nw]\]).*?\]", "", p) if isinstance(p, str) else "\0" for p in pieces]  # \0: a name
+    for a, b in zip(drawn, drawn[1:]):
+        if re.search(r"[\w,.!?;:\0]$", a) and re.match(r"[\w\0]", b) and not (a.endswith("...") and b == "\0"):
+            yield f"no space between {a!r} and {b!r}"
     for measure, most, unit in ((lambda s: len(s.encode("cp932")), boxes_px.BATTLE.chars, "bytes"),
                                 (lambda s: font.measure(s, font.CELL), boxes_px.BATTLE.units, "units")):
         def name(kind, speaker):

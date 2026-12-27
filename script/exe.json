@@ -1848,7 +1848,7 @@
    "id": "0c8060",
    "kind": "menu",
    "jp": "１００の金子を頂くことに[n]なりまするが、よろしいか？",
-   "en": "I must ask of thee a fee of 100 yen. Is[n]this agreeable?"
+   "en": "I must ask of thee a fee of 100 yen.[n]Is this agreeable?"
   },
   {
    "id": "0c8098",
@@ -2418,7 +2418,7 @@
    "id": "0c9670",
    "kind": "menu",
    "jp": "　ボタンを押すと初期設定に戻ります",
-   "en": "     button: Restore the default settings"
+   "en": "button: Restore the default settings"
   },
   {
    "id": "0c96d8",
