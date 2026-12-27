@@ -7,6 +7,7 @@ trials and the training say; card: the memory card's messages; banner, training:
 saved, episode: the list of saves; effect, condition: a soul god's bonus; rank; place (tools/debug/messages.lua). Starts from the
 states of the menu tour. A run is skipped while the disc, its viewer and its row below are unchanged."""
 import json
+import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -27,7 +28,7 @@ RECORDS = {
                   ((0, 200, 220, 270), 8, 12))}
 SAVES = "900 start 150 start 150 circle 500 down 60 circle 300"  # the list of saves; its first is episode 1, "Episode End"
 STRINGS = {
-    "message": ([(0xC6AF8, 0xC85FF)], {"PLACE": 0x1ED120, "ROW": 65}, "fortune@3700", "300", ((0, 284, 640, 480), 2, 7)),
+    "message": ([(0xC6AF8, 0xC85FF)], {"PLACE": 0x1ED120, "ROW": 65}, "fortune@3700", "300 circle 300", ((0, 284, 640, 480), 2, 7)),
     "card": ([(0xBF5C0, 0xBFC40)], {"PLACE": 0x1BE858}, "formation@3700", "200 circle 60 down down down down down circle 200 circle 200",
              ((0, 180, 640, 220), 2, 24)),
     "banner": ([(0xC01B8, 0xC01BF), (0xC0AD8, 0xC0B2F), (0xDA478, 0xDA4AF)], {"PLACE": 0x1E54E8}, "battle_command@8600", "100",
@@ -43,13 +44,11 @@ STRINGS = {
                   "200 circle 60 down circle 100", ((400, 90, 640, 320), 4, 3)),
     "rank": ([(0xC1CA0, 0xC20FF), (0xDAA50, 0xDAB2F)],{"PLACE": 0x1D9A58}, "formation@3700", "200", ((0, 200, 220, 240), 8, 16)),
     "place": ([(0xC8670, 0xC86EF), (0xDB2A0, 0xDB32F)], {"PLACE": 0x1DA2A0}, "map@4400", "100 l2 100", ((100, 35, 640, 65), 3, 16))}
-SAMPLES = {"%s": "Trailokyavijaya", "%d": "99"}  # a wide name
+WIDE = "Trailokyavijaya"  # a wide name
 
 
 def shown(entry):
-    text = entry["en"]
-    for code, sample in SAMPLES.items():
-        text = text.replace(code, sample)
+    text = re.sub(r"%[.\d]*d", "99", entry["en"]).replace("%s", WIDE)
     return f"{entry['id']}\t{textfmt.encode(text, 'exe').hex()}"
 
 

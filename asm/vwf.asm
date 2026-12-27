@@ -656,8 +656,12 @@ copy_long_text:                 ; strcpy(a0, a1), a1 may be a long text
 message_begin:                  ; so may a text the game puts in the message window
     move    t9, ra
     move    t6, a1
-    jal     long_text
+    lbu     t8, 3(a0)
+    bnez    t8, @@set           ; a long name with more behind it ("-san, is it?") is copied out below
     move    a1, a0
+    jal     long_text
+    nop
+@@set:
     sw      a1, 0x414(t4)
     move    t3, a1              ; a name sprintf put in may be one as well: then show a copy with the names written out
     addiu   t2, zero, 1
