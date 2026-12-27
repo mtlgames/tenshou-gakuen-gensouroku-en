@@ -24,6 +24,5 @@ exe:0c8a18	log message (printf 0x100388) before the game stops on a broken scrip
 system:021dcb	the start code (0x100640-0x1006A4) points these descriptions of Fuutenmaru to an empty text
 system:0264e3	the start code (0x100640-0x1006A4) points these descriptions of Shishitobi to an empty text
 exe:0d9c70	no code reads it: only a pointer at 0x1D8C78 that nothing refers to (the OK of name entry is a picture)
-exe:0dae90	label of the name fields that name entry draws no more: asm/vwf.asm puts "Last" there
 exe:0da808	form of address, drawn letter by letter in a message: seen on menu/plate_chan_01
 exe:0c12d8	form of address, drawn letter by letter in a message: seen on menu/plate_darling_01

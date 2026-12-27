@@ -46,7 +46,9 @@ Triangle on the map opens the party menu, Start the map menu, L2 the list of pla
 | Address | What |
 |---|---|
 | 0x13F3B0 | load script: a0 = path, copied to 0x1EFC18, but the loader keeps reading a0: to rename, hook the entry and repoint a0 |
-| 0x1DB160 | money (u32) |
+| 0x1DB160 | money (u32, at most 99,999); spirit orbs at 0x1DB164 (at most 999) |
+| 0x1DA27C | episode number; the shop offers "Tamagami" from episode 2 on |
+| gp | 0x1E09F0 |
 | 0x1405D8 | script reader loop: `00` end, `0A` newline, `FF` command, else 2-byte char |
 | 0x1407E0 | command handler; jump table 0x1C52FC, script pointer `gp-0x6008` (past the `FF`) |
 | 0x1DA278 | game mode word |

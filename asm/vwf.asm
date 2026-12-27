@@ -24,11 +24,11 @@ NAME_ALONE  equ -0x6018     ; gp: not 0 = the ranking's name, in the buffer RANK
 NAME_ACTOR  equ -0x6014     ; gp: names of the hero: +8 given, +0x10 family, +0x18 nickname
 RANK_NAME   equ 0x1ABC90
 ; Pixels each name may take (tools/width_gate.py reads these): up to the given name, the label "Nickname", the
-; panel's edge; the ranking's ten boxes; a row of the ranking list.
+; panel's edge; the ranking's ten boxes, with room for the cursor behind it; a row of the ranking list.
 NAME_FAMILY_PX equ 76
 NAME_GIVEN_PX  equ 100
 NAME_NICK_PX   equ 148
-NAME_RANK_PX   equ 240
+NAME_RANK_PX   equ 226
 NAME_LIST_PX   equ 320
 LABEL_PX       equ 86          ; inside the frame of a 102-pixel box
 BACKLOG_SIZE   equ 22

@@ -42,6 +42,9 @@ The screen is 640x448.
 - **Wide skill names** (over 182 units, up to 234): `fields.py` puts a byte 02 before the long text; the two text routines
   then draw it at three quarters of the size (`begin_general`, `begin_clipped`), `vwf_cells` measures it so. Inside a
   sentence ("Learned %s") the byte is dropped and the name has full size.
+- **Centred text:** x = (box - width) >> 1 without a sign in the original, so a text wider than its box is nowhere on the
+  screen. `box_label` shrinks those of the 102-pixel boxes (shop options, page titles, character names; affinity
+  reading). `tools/debug/drawn.lua` logs such a text as OFFSCREEN and `tools/coverage.py` fails on it.
 - **Long texts:** `text.md`, "Text that grows".
 - **Full name as a form of address:** the two composers (0x144194 messages, 0x12923C battle) print `%s %s%s` with
   given and family swapped (D1: Western order).

@@ -2,6 +2,7 @@
 titlemenu	titlemenu@2300	down*4/40
 config	config@2900	down*5/50 up right 60 triangle 100
 name	name@2700	circle*3/60 r1 100 circle 60 r1 100 r1 100 start 120 circle 200 start 100 circle 200 start 100 circle 200
+name_ranking	name@2900 POKE={{2850,0x1DA9D8,1}}	60 circle*21/30
 map	map@4400	100 right*4/80 l2 100 down*7/40 cross 100 start 100 down*3/60 cross 100 triangle 150
 map_menu	map_menu@4600	circle 150 circle 100 down*3/60 cross 100 cross 100 down circle 150 circle 100 cross 100 cross 100 down circle 150 circle 100 cross 100 cross 100 down circle 150 circle 100
 map_start	map@4400	100 start 120 down 60 down 60 down 60 up 60 circle 200 circle 200 circle 200

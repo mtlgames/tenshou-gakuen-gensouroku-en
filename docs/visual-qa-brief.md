@@ -76,6 +76,10 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   the battle; no player sees it. `record/message`: "-san, is it?" follows a name put in by the game, "Obtained ???." is so
   in the Japanese. "Tsukuyomi's Quelling" (a stage title) uses Tenshoukan's word on purpose, as the Japanese does.
 - "BATTLE START" and "BATTLE OVER" read downwards, turned 90 degrees; their pieces fly in one by one.
+- `menu/name*`: "AAAA" is typed by our tool to fill the fields; a full field draws its name smaller on purpose. So does a
+  102-pixel box in the shop and the affinity reading ("Tamagami", "Sakakibara"). At that size an A shows little crossbar.
+- "Hades" is 冥府, "Yomi" is 黄泉: two words in the Japanese too. The chosen element icon grows over its neighbours in the
+  tamagami shop, and the box of "Affinity" in battle is empty while a character has no bonus: both as in the Japanese.
 - `menu/plate_*`: a few lines of one speaker, started in the middle of a scene, to show the name plate.
 - A tile with a blank first row: in the game the line above it is still on the screen (the text joins it).
 - Several speakers under one name plate, as in the Japanese (one message quotes the others).
