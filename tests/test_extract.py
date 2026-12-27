@@ -175,7 +175,7 @@ def test_battle_maps_hold_no_other_text(sources):
 @needs_disc
 def test_no_other_file_holds_text():
     """Every other IMAGE.BIN file (pictures blanked, media and developer files skipped) has no Japanese sentence."""
-    skip = re.compile(r"(?i)\.(tm2|pss|ads|jpg|gf|exe|txt|bat)$|[\\/](script|battle[\\/]map|stream|sound)[\\/]")
+    skip = re.compile(r"(?i)\.(tm2|pss|ads|jpg|gf|exe|bat)$|[\\/](dir|readme|log)\.txt$|[\\/](script|battle[\\/]map|stream|sound)[\\/]")
     found = []
     with open(arc.ISO, "rb") as f:
         for entry in arc.entries(f):

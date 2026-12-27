@@ -284,7 +284,7 @@ def classify(name):
         return "advlist", f"advlist_{folder.split('/')[-1].lower()}"
     if folder == "RES/OMAKE" and file in ("ALBUM.CSV", "BGM.CSV", "CHARACTER.CSV", "SE.CSV", "VOICE.CSV"):
         return "csv", f"omake/{stem.lower()}"
-    if folder == "RES/OMAKE/TEXT" and stem.startswith("BU"):
+    if folder == "RES/OMAKE/TEXT" and ext == "TXT":  # BU*.TXT, and TEST.TXT: the dog's
         return "text", f"omake/{stem.lower()}"
     return None
 

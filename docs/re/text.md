@@ -16,7 +16,7 @@ pointers; `tools/textfmt.py` has the token syntax (`[n] [w] [p:N] [r:..] [c:hex]
 | `battle/` | `RES/BATTLE/MAP/*.BIN` | battle bytecode; title/win/lose strings NUL-terminated |
 | `system.json` | `RES/SYSTEM.DAT` | records: character, item, skill names, descriptions |
 | `advlist_*.json` | `ADVMODE/ADVLIST.BIN`, `BG/ADVLIST.BIN` | u32 length + name |
-| `omake/` | `OMAKE/*.CSV` (first column), `OMAKE/TEXT/BU*.TXT` | CRLF text |
+| `omake/` | `OMAKE/*.CSV` (first column), `OMAKE/TEXT/*.TXT` (`TEST.TXT` is the dog's) | CRLF text |
 | `exe.json` | `SLPM_655.98` | NUL strings, 8-aligned, in place |
 
 57k strings, 1.2M characters; unique (speaker, jp) pairs are only ~13k / 270k, so translate each once (phase 6).

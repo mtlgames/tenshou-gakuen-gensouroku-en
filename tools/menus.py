@@ -4,16 +4,20 @@
     python -X utf8 tools/menus.py --jp [REGEX]   the original disc: work/qa/tour_jp/menu/..., for the reviewers to compare
 
 A row: name, scene (warp.lua, with the frames of the cold boot after @, and more of its variables after a space), buttons
-in warp.lua's form (`circle*3/60 down 200`). A scene `sav:NAME` is a cold boot with work/saves/NAME.ps2. A run is skipped while the disc, the row and warp.lua are unchanged."""
+in warp.lua's form (`circle*3/60 down 200`). A scene `sav:NAME` is a cold boot with work/saves/NAME.ps2. A run is skipped while the row, warp.lua and the files
+of the disc its scene can show are unchanged (a savestate: while the disc is)."""
 import hashlib
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
+from functools import lru_cache
 from pathlib import Path
 
 from PIL import Image, ImageChops, ImageStat
 
 import arc
+import extract
+import iso9660
 import tour
 
 sys.path.append(str(tour.ROOT / "tools/debug"))
@@ -33,6 +37,29 @@ def rows(only=""):
 def stamp(iso):
     st = iso.stat()
     return f"{st.st_size} {st.st_mtime_ns} {hashlib.sha1(WARP.read_bytes()).hexdigest()}"
+
+
+@lru_cache
+def files(iso, _changed):
+    """(layout of tools/extract.py or None, name, hash) of every file of the disc's archive, and of the executable."""
+    found = []
+    with open(iso, "rb") as f:
+        listing = {path: (lba * 2048, size) for path, lba, size, *_ in iso9660.listing(f)}
+        base = listing["/IMAGE.BIN"][0]
+        for entry in arc.entries(f, base):
+            found.append(((extract.classify(entry[0]) or (None,))[0], entry[0], hashlib.sha1(arc.read(f, entry, base)).hexdigest()))
+        at, size = listing["/SLPM_655.98"]
+        f.seek(at)
+        return [*found, ("exe", "exe", hashlib.sha1(f.read(size)).hexdigest())]
+
+
+def shown(iso, scene):
+    """Hash of what a scene can show: without the story scripts for a menu, without the extras' texts outside the extras."""
+    skip = set()
+    if re.match(r"(map|shop|formation|battle_command|titlemenu|name|config|mode)\b|map_", scene):
+        skip = {"scenario"} if scene.startswith("mode") else {"scenario", "csv", "text"}
+    kept = [x for x in files(iso, iso.stat().st_mtime_ns) if x[0] not in skip]
+    return hashlib.sha1(repr(kept).encode() + WARP.read_bytes()).hexdigest()
 
 
 def done(out, key):
@@ -86,8 +113,9 @@ def different(shots):
 def walk(iso, out, row, state):
     name, scene, buttons = row
     folder = out / name
-    key = f"{stamp(iso)} {row}"
+    key = f"{shown(iso, scene)} {row}"
     if not done(folder, key):
+        state = state.result()
         for old in folder.glob("*.png"):
             old.unlink()
         steps, _ = explore.route(buttons + " 60")
@@ -113,9 +141,10 @@ def main(argv):
         if old.stem.rpartition("_")[0] not in named:
             old.unlink()
     with ThreadPoolExecutor(8) as pool:
-        states = {scene: pool.submit(make_state, Path(iso), out, scene) for scene in dict.fromkeys(r[1] for r in wanted)}
-        states = {scene: s.result() for scene, s in states.items()}
-        work = [pool.submit(walk, Path(iso), out, r, states[r[1]]) for r in wanted]
+        iso = Path(iso)
+        stale = [r[1] for r in wanted if not done(out / r[0], f"{shown(iso, r[1])} {r}")]
+        states = {scene: pool.submit(make_state, iso, out, scene) for scene in dict.fromkeys(stale)}  # before the walks
+        work = [pool.submit(walk, iso, out, r, states.get(r[1])) for r in wanted]
         lines = [print(w.result(), flush=True) or w.result() for w in work]
     return any("FAILED" in x for x in lines)
 

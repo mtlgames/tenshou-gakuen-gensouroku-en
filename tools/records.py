@@ -60,7 +60,7 @@ def view(kind):
     entries = [e for e in entries if e.get("en") and any(a <= int(e["id"], 16) <= b for a, b in ranges)]
     listed = "".join((e["id"] if kind in RECORDS else shown(e)) + "\n" for e in entries)
     out = tour.ROOT / "work/qa/menus" / f"record_{kind}"  # tools/coverage.py reads the logs there
-    key = f"{menus.stamp(tour.ISO)} {row} {viewer.read_bytes() + menus.DRAWN.read_bytes()} {listed}"
+    key = f"{menus.shown(tour.ISO, scene)} {row}{viewer.read_bytes() + menus.DRAWN.read_bytes()} {listed}"
     if not menus.done(out, key):
         state = menus.make_state(tour.ISO, out.parent, scene)
         for old in out.glob("*.png"):
@@ -85,6 +85,7 @@ def view(kind):
 
 
 if __name__ == "__main__":
+    menus.shown(tour.ISO, "")  # reads the disc once, before the threads ask
     with ThreadPoolExecutor() as pool:
         lines = [print(x, flush=True) or x for x in pool.map(view, sys.argv[1:] or RECORDS | STRINGS)]
     sys.exit(any("FAILED" in x for x in lines))
