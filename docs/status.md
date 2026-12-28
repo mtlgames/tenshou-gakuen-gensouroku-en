@@ -2,13 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: passed; v1.0 built and verified, not published (the owner publishes).
+- **Phase:** done. v1.0 published 2026-12-28 (GitHub release `v1.0`). Next: player bug reports (GitHub issues).
+- **Disk cleaned after the release** (skill's `scripts/clean.py`): `build/`, the emulators and tools under `tools/` and most
+  of `work/` are gone; refetch and rebuild as in `AGENTS.md`. Saves, `work/states/` and the QA records are kept.
 - **Phase 9 passed (2026-12-28):** `tools/release.py --version 1.0` (`--force` to rebuild it) -> `release/`: xdelta (137 MB)
   and zip with `docs/patch/README.md`, re-applied to the clean disc and audited. Agent playtests of episodes 1-12 from their
   openings (early part of each; no battle, default answers); findings in `docs/bugs.md`, all fixed or ruled, tours re-run.
   Scenes past those openings were seen only in the viewer and menu tours.
-- **Before publishing (owner):** the patch carries 169 MB of re-encoded movie pictures, i.e. the game's footage under the
-  English text (D24); publishing steps in the skill's `references/pipeline.md` §Publish. Not tested on real hardware.
+- The patch carries 169 MB of re-encoded movie pictures; the owner approved publishing it so (D24). Not tested on real
+  hardware.
 - **Phase 8 passed (2026-12-27):** every line of the scripts, menus, records, pictures and movies seen in the emulator on one
   build, every contact sheet with a codex verdict (`qa_gate.py check`); `tools/coverage.py`: no line unseen but those
   `docs/text_unshown.tsv` explains, and none drawn beside the screen.
