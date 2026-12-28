@@ -4,7 +4,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** done. v1.0 published 2026-12-28 (GitHub release `v1.0`). Next: player bug reports (GitHub issues).
 - **Disk cleaned after the release** (skill's `scripts/clean.py`): `build/`, the emulators and tools under `tools/` and most
-  of `work/` are gone; refetch and rebuild as in `AGENTS.md`. Saves, `work/states/` and the QA records are kept.
+  of `work/` are gone; refetch and rebuild as in `AGENTS.md`. Saves, `work/states/` and the QA records are kept;
+  savestates and cards of old test runs are in `work/states/_runs/` (2.8 GB, safe to delete).
 - **Phase 9 passed (2026-12-28):** `tools/release.py --version 1.0` (`--force` to rebuild it) -> `release/`: xdelta (137 MB)
   and zip with `docs/patch/README.md`, re-applied to the clean disc and audited. Agent playtests of episodes 1-12 from their
   openings (early part of each; no battle, default answers); findings in `docs/bugs.md`, all fixed or ruled, tours re-run.
